@@ -1,16 +1,11 @@
 import type { VocabItem } from "@/types/database";
-import { fixVocabWord, isBadWordForm, isEmptyVocabWord, isProperNounVocabStrict } from "@/lib/lesson-materials/bad-word-forms";
+import { fixVocabWord, isBadWordForm, isProperNounVocabStrict, isUsableRelatedWord, splitRelatedWords } from "@/lib/lesson-materials/bad-word-forms";
 import type {
   OnePageContent,
 } from "@/lib/lesson-materials/one-page";
 import type { TestBookMaterial, TestBookProjectInput, TestBookVocabRow } from "@/lib/lesson-materials/test-book";
 
-function splitList(raw: string | null | undefined): string[] {
-  return (raw ?? "")
-    .split(/[,;/]/)
-    .map((w) => w.trim())
-    .filter((w) => w && !isEmptyVocabWord(w));
-}
+const splitList = splitRelatedWords;
 
 /**
  * 자료함 「단어」 탭 단어장을 수업용 자료 「단어 시험지」에 넣을 수 있게 지문 하나처럼 묶는다
@@ -37,7 +32,7 @@ export function vocabSetAsProject(
       antonyms: splitList(i.antonyms),
       forms: (Array.isArray(i.forms) ? i.forms : []).filter((f) => !isBadWordForm(i.word, f.word)),
       phrase: "",
-      confusables: Array.isArray(i.confusables) ? i.confusables : [],
+      confusables: (Array.isArray(i.confusables) ? i.confusables : []).filter((w) => isUsableRelatedWord(String(w ?? ""))),
       key: false,
       listNo,
     }));

@@ -8,7 +8,7 @@ import { findPhrase } from "@/lib/lesson-materials/one-page";
 import type { LessonPackVocabItem } from "@/lib/lesson-materials/generate-lesson-pack";
 import type { TestBookVocabRow } from "@/lib/lesson-materials/test-book";
 import { engcoreWordLevel } from "@/lib/vocab/engcore-level";
-import { isBadWordForm, isEmptyVocabWord, isProperNounVocab } from "@/lib/lesson-materials/bad-word-forms";
+import { isBadWordForm, isEmptyVocabWord, isProperNounVocab, isUsableRelatedWord, splitRelatedWords } from "@/lib/lesson-materials/bad-word-forms";
 
 /** 파생어는 지문당 이만큼의 낱말에만, 낱말마다 둘까지(선생님 2026-10-25: 안 나올 것까지 많이 할 필요 없다) */
 // 지침은 예전 그대로 넉넉히 받는다(줄여 적으면 gpt-4o-mini가 아예 빈 배열만 준다 — 2026-10-25 확인). 줄이는 것은 아래 코드가 한다.
@@ -47,9 +47,8 @@ function parseJson(text: string): unknown {
 }
 
 const list = (v: unknown): string[] =>
-  (Array.isArray(v) ? v : typeof v === "string" ? v.split(/[,/;]/) : [])
-    .map((s) => String(s ?? "").trim())
-    .filter(Boolean)
+  // 「n/a」를 슬래시로 쪼개 「n」「a」가 반의어 보기로 나오던 것을 막는다(윌링어학원 2026-11-29)
+  (Array.isArray(v) ? v.map((s) => String(s ?? "").trim()).filter(isUsableRelatedWord) : typeof v === "string" ? splitRelatedWords(v) : [])
     .slice(0, 3);
 
 const POS = new Set(["n.", "v.", "a.", "ad.", "prep.", "conj.", "구"]);

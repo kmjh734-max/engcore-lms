@@ -10,7 +10,7 @@
  * 규칙에 따라 조립하므로, 견본과 뽑기 모두 모델을 다시 부르지 않는다.
  * 섞기는 열쇠(seed)로 정해진다 — 교재 견본은 늘 같은 열쇠, 뽑기는 누를 때마다 새 열쇠.
  */
-import { fixVocabWord, isBadWordForm, isEmptyVocabWord, isProperNounVocab } from "@/lib/lesson-materials/bad-word-forms";
+import { fixVocabWord, isBadWordForm, isEmptyVocabWord, isProperNounVocab, isUsableRelatedWord } from "@/lib/lesson-materials/bad-word-forms";
 import { sameCaseChoices } from "@/lib/lesson-materials/choice-case";
 import {
   createSeededRng,
@@ -207,8 +207,10 @@ export function mergeTestBookVocabHints(
       .map((r) => ({
         ...r,
         word: fixVocabWord(r.word),
-        synonyms: r.synonyms.filter((w) => !isEmptyVocabWord(w)),
-        antonyms: r.antonyms.filter((w) => !isEmptyVocabWord(w)),
+        // 이미 저장된 재료의 「n」「a」(n/a를 쪼갠 것)도 읽을 때 뺀다(윌링어학원 2026-11-29)
+        synonyms: r.synonyms.filter(isUsableRelatedWord),
+        antonyms: r.antonyms.filter(isUsableRelatedWord),
+        confusables: (r.confusables ?? []).filter(isUsableRelatedWord),
         forms: r.forms.filter((f) => !isBadWordForm(r.word, f.word)),
       })),
   };
@@ -1717,7 +1719,7 @@ function choiceDistractors(rows: TestBookVocabRow[], r: TestBookVocabRow, correc
   const stem = (w: string) => w.toLowerCase().replace(/[^a-z]/g, "").slice(0, 5);
   const banned = new Set([r.word, ...r.synonyms, ...r.antonyms, correct].map((w) => w.toLowerCase()));
   const bannedStems = new Set([r.word, correct].map(stem).filter((s) => s.length >= 4));
-  const ok = (w: string) => !!w.trim() && !banned.has(w.toLowerCase()) && !bannedStems.has(stem(w));
+  const ok = (w: string) => isUsableRelatedWord(w) && !banned.has(w.toLowerCase()) && !bannedStems.has(stem(w));
   const out: string[] = [];
   const add = (list: string[]) => {
     for (const w of list) {
@@ -1903,12 +1905,12 @@ export function buildVocabExam(
       // 첫 글자는 알려 주지 않는다(선생님 2026-10-21)
       .map((r) => ({ prompt: r.meaning, answer: r.word, passage: r.passage, wordNo: r.wordNo })),
     synonym: rows.flatMap((r) => {
-      const c = r.synonyms[0];
+      const c = r.synonyms.find(isUsableRelatedWord);
       const m = c ? mcq(r, c, `s|${r.word}`) : null;
       return m ? [{ prompt: r.word, ...m, passage: r.passage, wordNo: r.wordNo }] : [];
     }),
     antonym: rows.flatMap((r) => {
-      const c = r.antonyms[0];
+      const c = r.antonyms.find(isUsableRelatedWord);
       const m = c ? mcq(r, c, `a|${r.word}`) : null;
       return m ? [{ prompt: r.word, ...m, passage: r.passage, wordNo: r.wordNo }] : [];
     }),

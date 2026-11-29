@@ -120,6 +120,27 @@ export function isEmptyVocabWord(word: string): boolean {
   return /^(none|n\/a|nil|null|없음|-+)$/i.test(word.trim());
 }
 
+/**
+ * 쉼표·세미콜론·슬래시로 적힌 동의어·반의어 목록을 나눈다. 「n/a」를 슬래시로 먼저 쪼개 「n」「a」가 반의어
+ * 보기로 나오던 것(윌링어학원 2026-11-29)을 막으려고, 빈 값 표시는 나누기 전에 지우고 두 글자 미만·품사 약어
+ * (n. v. a. ad.)·영어 글자 없는 조각은 버린다.
+ */
+export function splitRelatedWords(raw: string | null | undefined): string[] {
+  return String(raw ?? "")
+    .replace(/(^|[\s,;(])(n\/a|none|nil|null|없음)(?=$|[\s,;)])/gi, "$1")
+    .split(/[,;/]/)
+    .map((w) => w.trim())
+    .filter((w) => isUsableRelatedWord(w));
+}
+
+/** 동반의어·혼동어휘 보기로 쓸 수 있는 낱말인지(영어로 시작, 두 글자 이상, 품사 약어·빈 값 표시 아님) */
+export function isUsableRelatedWord(w: string): boolean {
+  const t = w.trim();
+  if (!/^[A-Za-z][A-Za-z' -]*[A-Za-z]$/.test(t)) return false;
+  if (isEmptyVocabWord(t)) return false;
+  return !/^(n|v|a|ad|adj|adv|prep|conj|pron)$/i.test(t);
+}
+
 /** 모델이 잘못 만든 원형을 바로잡는다(endowe → endow) — 이미 저장된 단어를 읽을 때 쓴다 */
 export function fixVocabWord(word: string): string {
   return word.trim().toLowerCase() === "endowe" ? "endow" : word;

@@ -1,5 +1,6 @@
 import type { VocabItem } from "@/types/database";
 import { seededRandom, shuffleWith } from "@/lib/vocab/build-stage3-questions";
+import { splitRelatedWords } from "@/lib/lesson-materials/bad-word-forms";
 
 /**
  * 단어학습 4단계 「동반의어 객관식」.
@@ -35,10 +36,7 @@ export type SynonymItem = Pick<VocabItem, "id" | "word" | "meaning" | "synonyms"
 
 /** 쉼표·세미콜론·슬래시로 적힌 동반의어 목록을 나눈다 */
 export function splitRelated(text: string | null | undefined): string[] {
-  return String(text ?? "")
-    .split(/[,;/]/)
-    .map((s) => s.trim())
-    .filter((s) => /[A-Za-z]/.test(s));
+  return splitRelatedWords(text);
 }
 
 /** 같은 뿌리(exclusion·excluded)는 오답으로 쓰지 않는다 — 둘 다 답처럼 보인다 */

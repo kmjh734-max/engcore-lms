@@ -1,5 +1,6 @@
 import { meaningProfile, overlaps, safeFillersFor } from "@/lib/vocab/synonym-test";
 import type { VocabItem } from "@/types/database";
+import { splitRelatedWords } from "@/lib/lesson-materials/bad-word-forms";
 import { buildChoices } from "@/lib/vocab/generate-test-questions";
 import type {
   ExamPrintConfig,
@@ -26,10 +27,7 @@ export interface PrintExamQuestion {
 
 /** "period, expression, condition" → 낱말 목록 */
 function splitList(raw: string | null | undefined): string[] {
-  return (raw ?? "")
-    .split(/[,;/]/)
-    .map((w) => w.trim())
-    .filter(Boolean);
+  return splitRelatedWords(raw);
 }
 
 const norm = (w: string) => w.trim().toLowerCase();
