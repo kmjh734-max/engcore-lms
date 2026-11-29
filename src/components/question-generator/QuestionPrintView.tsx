@@ -1990,7 +1990,7 @@ export function QuestionPrintView({
   const printBody = (
     <>
           {designStyle !== "base" ? <link rel="stylesheet" href={DESIGN_FONTS_HREF} /> : null}
-          {designStyle === "school" ? <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&display=swap" /> : null}
+          {designStyle === "school" ? <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" /> : null}
           <div
             ref={measureRef}
             aria-hidden

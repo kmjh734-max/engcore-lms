@@ -625,7 +625,12 @@
 .qg-school .qg-print-passage-p,
 .qg-school .qg-print-given-box,
 .qg-school .qg-print-choices li {
-  font-family: "Times New Roman", "Noto Serif KR", serif;
+  /*
+   * Tinos = Times New Roman과 글자 폭이 같은 웹 글꼴. 「PDF로 저장」 서버 Chrome에는 Times New Roman이 없어 영어가
+   * Noto Serif KR 로마자(더 넓다)로 그려져, 화면에서 잰 쪽 나눔보다 길어지고 단 아래가 잘렸다(윌링 2026-11-29).
+   * 화면·서버가 같은 글꼴로 재고 그리게 Tinos를 먼저 쓴다.
+   */
+  font-family: Tinos, "Times New Roman", "Noto Serif KR", serif;
   color: #000;
 }
 .qg-school .qg-print-card {
