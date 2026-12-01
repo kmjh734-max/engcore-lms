@@ -300,6 +300,12 @@ const SAMPLES: Record<string, TypeSample> = {
     shape: "서술형. 본문 낱말을 찾아 형태를 바꿔 쓰기 — ⓐ 세 낱말, ⓑ 한 낱말(품사 바꾸기)",
     lines: ["요약문: What keeps a reader going is __________ __________ __________ ."],
   },
+  요약문빈칸단어: {
+    name: "요약문 빈칸 · 한 단어씩",
+    stem: "빈칸 ⓐ, ⓑ에 들어갈 말을 본문에서 찾아 알맞은 형태로 바꿔 각각 한 단어로 쓰시오.",
+    shape: "서술형. 본문 낱말을 찾아 품사를 바꿔 한 단어씩 쓰기",
+    lines: ["요약문: Readers keep going because of their ⓐ__________, not out of ⓑ__________.", "→ 답: ⓐ curiosity (본문 curious) / ⓑ obligation (본문 obliged)"],
+  },
   요약표빈칸단어: {
     name: "요약표 빈칸 · 본문 단어",
     stem: "다음 글의 내용을 표로 정리하고자 할 때, 빈칸 (A), (B), (C)에 들어갈 말을 본문에서 찾아 각각 한 단어로 쓰시오.",

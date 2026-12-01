@@ -1203,6 +1203,7 @@ word1 / word2 / … (6~10개, 정답 ⓐ+ⓑ를 섞은 핵심 단어. 동사는 
 - choices 없음. explanation 한글: 각 낱말이 본문 어디에 근거하는지 한 줄씩.`;
       }
       if (code === "요약문빈칸3단어") return summaryFindTransformRules(3);
+      if (code === "요약문빈칸단어") return summaryOneWordRules();
       return `요지 영작. <조건>이 있으면 questionText에 넣고, correctAnswer에 영어 한 문장.`;
     }
     case "short_title":
@@ -1242,6 +1243,28 @@ function summaryFindTransformRules(n: 2 | 3): string {
 - choices 없음. explanation 한글: 칸마다 「본문 depend → dependence(전치사 뒤 명사)」처럼 무엇을 어떻게 바꿨는지와 근거 문장.`;
 }
 
+/** 요약문 빈칸 한 단어씩(ⓐⓑ, 필요하면 ⓒ) — 본문 낱말을 찾아 형태를 바꿔 쓴다(선생님 2026-11-25 규칙) */
+function summaryOneWordRules(): string {
+  return `서술형 · 요약문 빈칸 · 본문 낱말을 찾아 형태를 바꿔 한 단어씩 (ⓐ ⓑ, 필요하면 ⓒ):
+- passageModified 생략. 지문 영어만.
+- questionText 형식(필수):
+<조건>
+○ 본문에서 찾아 쓰되, 요약문에 맞게 단어의 형태를 바꿔 쓸 것
+○ ⓐ, ⓑ는 각각 한 단어로 쓸 것
+
+<요약문>
+(영어 paraphrase 요약 한 문장. 빈칸 ⓐ__________ 와 ⓑ__________ — 칸마다 한 단어. 필요하면 ⓒ도)
+
+- 첫 철자·글자 수 힌트를 주지 않는다.
+- 칸마다 답은 본문 낱말을 찾아 품사를 바꾼 한 단어다: 동사→명사, 형용사→명사·부사, 명사→형용사 등(예: depend → dependence, effective → effectively, able → ability). 시제·-ing·분사·수만 바꾸는 칸은 하나까지.
+- 본문 꼴 그대로 들어가는 칸은 만들지 않는다. 본문에 그 바뀐 꼴이 이미 있는 낱말도 고르지 않는다.
+- 바꾼 꼴은 빈칸 자리 문법이 강제해야 한다(관사·전치사 뒤 = 명사, be 뒤 = 형용사, 동사를 꾸밈 = 부사). 그래야 답이 하나로 정해진다.
+- ⓐ와 ⓑ는 요약문에서 맡는 역할이 달라야 한다(서로 바꿔 넣어도 말이 되면 안 된다). 대명사·관사·전치사·be동사 답 금지.
+- 요약문은 글 전체의 핵심(주장·인과·대비)을 담는다. 빈칸 두 개가 그 핵심 낱말이어야 한다.
+- correctAnswer: "ⓐ: dependence / ⓑ: effectively" 형식
+- choices 없음. explanation 한글: 칸마다 「본문 depend → dependence(전치사 뒤 명사)」처럼 무엇을 어떻게 바꿨는지와 근거 문장.`;
+}
+
 /** 같은 뿌리인가(어간 앞 60%·4글자 이상, 불규칙 꼴) */
 function sameRoot(a: string, b: string): boolean {
   if (a === b) return true;
@@ -1254,8 +1277,9 @@ function sameRoot(a: string, b: string): boolean {
  * 요약문 2·3단어 정답 검사 — ⓐ는 본문에 연속으로 나오는 n단어와 차례·뿌리가 같고 적어도 한 낱말은 꼴이 달라야,
  * ⓑ·ⓒ는 본문 낱말과 뿌리가 같되 본문에 그 꼴 그대로는 없어야 한다. 문제가 없으면 null.
  */
-function summaryTransformProblem(passage: string, phrase: string, n: number, singles: string[]): string | null {
+function summaryTransformProblem(passage: string, phrase: string, n: number, singles: string[], singlesOnly = false): string | null {
   const toks = (passage.toLowerCase().replace(/[’‘]/g, "'").match(/[a-z']+/g) ?? []).map((w) => w.replace(/'s$/, ""));
+  if (singlesOnly) return singleWordProblems(toks, singles);
   const words = (phrase.toLowerCase().replace(/[’‘]/g, "'").match(/[a-z']+/g) ?? []).map((w) => w.replace(/'s$/, ""));
   if (words.length !== n) return `요약문 정답 ⓐ는 ${n}단어여야 합니다(지금 ${words.length}단어).`;
   if (passageHasConsecutiveWords(passage, phrase, n)) {
@@ -1266,6 +1290,10 @@ function summaryTransformProblem(passage: string, phrase: string, n: number, sin
     if (words.every((w, k) => sameRoot(w, toks[i + k]!))) found = true;
   }
   if (!found) return `요약문 정답 ⓐ「${phrase}」의 낱말들이 본문에 같은 차례로 이어 나오지 않습니다. 본문에 연속으로 나오는 ${n}단어의 꼴만 바꿔 씁니다.`;
+  return singleWordProblems(toks, singles);
+}
+
+function singleWordProblems(toks: string[], singles: string[]): string | null {
   for (const one of singles) {
     const w = (one.toLowerCase().match(/[a-z']+/g) ?? [])[0] ?? "";
     if (!w || w.length < 3) continue;
@@ -2830,7 +2858,8 @@ export function assertBasicQuestionShape(
     option.type === "summary_short" &&
     (option.aingkaCode === "요약문빈칸영작" ||
       option.aingkaCode === "요약문빈칸2단어" ||
-      option.aingkaCode === "요약문빈칸3단어")
+      option.aingkaCode === "요약문빈칸3단어" ||
+      option.aingkaCode === "요약문빈칸단어")
   ) {
     const qt = q.questionText || "";
     const blocks = parseSummaryWritingBlocks(qt);
@@ -2867,6 +2896,16 @@ export function assertBasicQuestionShape(
       // 본문 낱말을 찾아 형태를 바꿔 쓰기(선생님 2026-11-25) — 꼴은 바뀌고 뿌리는 본문에 있어야 한다
       const singles = [...ans.matchAll(/[ⓑⓒ]\s*[:：]?\s*([^/ⓐⓑⓒ\n]+)/g)].map((x) => x[1]!.trim());
       const problem = summaryTransformProblem(passage, phrase, n, singles);
+      if (problem) return problem;
+    }
+
+    if (option.aingkaCode === "요약문빈칸단어") {
+      // 칸마다 한 단어, 뿌리는 본문에 있고 그 꼴 그대로는 본문에 없어야 한다
+      const blanks = [...ans.matchAll(/[ⓐⓑⓒ]\s*[:：]?\s*([^/ⓐⓑⓒ\n]+)/g)].map((x) => x[1]!.trim());
+      if (blanks.length < 2) return "요약문 정답은 ⓐ, ⓑ 칸마다 한 단어씩 「ⓐ: … / ⓑ: …」로 씁니다.";
+      const multi = blanks.find((b) => (b.match(/[A-Za-z'’-]+/g) ?? []).length !== 1);
+      if (multi) return `요약문 정답 「${multi}」는 한 단어여야 합니다.`;
+      const problem = summaryTransformProblem(passage, "", 0, blanks, true);
       if (problem) return problem;
     }
 
@@ -3284,6 +3323,7 @@ export async function generateOneQuestion(opts: {
     "요약문빈칸영작",
     "요약문빈칸2단어",
     "요약문빈칸3단어",
+    "요약문빈칸단어",
   ]);
   const isSummaryBlank =
     option.type === "summary_short" &&

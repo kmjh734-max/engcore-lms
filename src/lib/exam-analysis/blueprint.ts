@@ -140,8 +140,47 @@ function pickByStem(it: ExamItemRow): Pick | null {
   if (/제목을.*(영어|조건)/.test(stem)) return { key: "writing:na:default:주제문작성", substituted: true };
   if (/영영\s*풀이/.test(stem)) return { key: "writing:na:default:어휘빈칸공통", substituted: true };
   if (/표/.test(stem) && /\(A\)/.test(stem) && /(찾아|본문|글에서)/.test(stem)) return { key: "summary_short:na:default:요약표빈칸단어" };
-  if (/요약/.test(stem) && /(찾아|본문에서|글에서)/.test(stem)) return { key: "summary_short:na:default:요약문빈칸2단어" };
+  if (/요약/.test(stem) && /(찾아|본문에서|글에서)/.test(stem)) return { key: summaryKeyByConditions(it) };
+  const cond = String(it.conditions ?? "");
+  // 어법 고쳐 쓰기·빈칸 쓰기가 섞인 묶음 문항은 이름 표대로 둔다(배열·요약으로 잘못 가지 않게)
+  const mixed = /어법|고쳐|틀린/.test(stem);
+  // 요약문 빈칸: <보기> 표현을 쓰면 보기 배열형, 아니면 조건(한 단어씩·2·3단어)으로 가른다
+  // (신도림고2 서술 4·5 「각각 한 단어」가 2단어형으로 가 ⓐ가 두 단어였다, 2026-12-02)
+  if (/요약/.test(stem) && /빈칸/.test(stem) && !mixed) {
+    if (/보기/.test(`${stem} ${cond}`)) return { key: "summary_short:na:default:요약문빈칸영작" };
+    return { key: summaryKeyByConditions(it) };
+  }
+  // 배열 영작: 조건 글귀로 기본·어형변화·단어 추가를 가른다(난이도로만 가르니 「어형 변화 없이」도 어형변화형이 나왔다)
+  // 「<보기>에서 골라 쓰시오」「찾아 쓰시오」는 배열이 아니라 낱말 고르기다(구현고2 서술 3 재구성 빈칸) — 이름 표로 넘긴다
+  if (
+    /<보기>|보기의|제시어|배열/.test(`${stem} ${cond}`) &&
+    /(영작|완성|배열|활용)/.test(stem) &&
+    !/요약|골라|에서 찾아|재구성/.test(stem) &&
+    !mixed
+  ) {
+    const add = /(단어|낱말|변형|변화)\s*[·,]?\s*추가|추가\s*(가능|하여|해서)|한\s*(단어|낱말)\s*추가|필요한\s*(단어|낱말)/.test(cond) && !negatedIn(cond, "추가");
+    const change = /어형|변형|변화|형태/.test(cond) && !negatedIn(cond, "(?:어형|변형|변화|형태)");
+    if (add) return { key: "writing:na:default:제시어배열단어추가" };
+    if (change) return { key: "writing:na:default:제시어배열어형변화" };
+    return { key: "writing:na:default:제시어배열기본" };
+  }
   return null;
+}
+
+/**
+ * 조건 글귀에서 그 말이 막혀 있는가 — 「변형·추가 금지」「단어 추가 없음」「중복·추가·어형 변화 없이」.
+ * 그 말 뒤 열 글자 안에 없이·금지·없음·하지 않·불가가 오면 막힌 것이다(쉼표·세미콜론을 넘지 않는다).
+ */
+function negatedIn(cond: string, word: string): boolean {
+  return new RegExp(`${word}[^,;]{0,10}?(없이|금지|없음|하지\\s*않|불가)`).test(cond);
+}
+
+/** 요약문 서술형: 조건이 「각각 한 단어」면 한 단어씩 형, 「세 단어」면 3단어형, 아니면 ⓐ 2단어형 */
+function summaryKeyByConditions(it: ExamItemRow): string {
+  const t = `${it.stem ?? ""} ${it.conditions ?? ""}`;
+  if (/각각\s*(본문에서\s*)?한\s*(단어|낱말)|한\s*(단어|낱말)씩|각\s*(칸|빈칸)?\s*한\s*(단어|낱말)/.test(t)) return "summary_short:na:default:요약문빈칸단어";
+  if (/세\s*(단어|낱말)|3\s*단어/.test(t)) return "summary_short:na:default:요약문빈칸3단어";
+  return "summary_short:na:default:요약문빈칸2단어";
 }
 
 /** 유형 이름을 표에서 찾을 때 「추론」·띄어쓰기 차이는 같게 본다(주장추론=주장, 지칭추론=지칭 대상) */
@@ -226,8 +265,20 @@ export function schoolItemNote(it: ExamItemRow, opts: { passageRewrite?: boolean
     );
   }
   if (it.difficulty_reason?.trim()) lines.push(`- 난이도(${it.level}): ${it.difficulty_reason.trim().slice(0, 200)} — 이보다 쉽게 만들지 않는다.`);
-  // 발문·난이도만 있는 예전 분석은 넘기지 않는다(유형 규칙이 이미 다룬다)
-  const hasStyle = it.answer_style || it.choice_lang || it.choice_avg_words || it.level_reason || it.distractor_method || it.passage_change;
+  /*
+   * 서술형은 기출의 조건·문법·답 꼴을 늘 넘긴다 — 객관식용 칸(정답 꼴·선택지)이 비어 있다고 통째로 안 넘겨
+   * 동형 서술형이 기출과 다른 꼴로 단조롭게 나왔다(윌링 신도림고2 2026-12-02 「서술형이 두 가지로만」).
+   * 문법은 이번 시험 범위 단원 문법이 있으면 그것이 먼저다(지난 시험 문법을 그대로 쓰지 않는다).
+   */
+  if (it.is_subjective) {
+    if (it.conditions?.trim()) lines.push(`- 원래 조건: ${it.conditions.trim().slice(0, 200)} — 단어 수·어형 변화 여부·추가 여부 같은 조건 꼴을 그대로 따른다(유형 형식 규칙과 부딪히면 유형 형식 규칙이 먼저).`);
+    if (it.grammar_point?.trim()) lines.push(`- 원래 문항 문법: ${it.grammar_point.trim().slice(0, 120)} — 참고만 한다. 이번 시험 범위 단원 문법이 주어지면 그것으로 낸다.`);
+    if (it.answer_guess?.trim()) lines.push(`- 원래 정답 꼴(내용은 베끼지 말고 길이·꼴만 참고): ${it.answer_guess.trim().slice(0, 160)}`);
+  }
+  // 발문·난이도만 있는 예전 분석은 넘기지 않는다(유형 규칙이 이미 다룬다) — 서술형은 조건·문법·답 꼴이 있으면 넘긴다
+  const hasStyle =
+    it.answer_style || it.choice_lang || it.choice_avg_words || it.level_reason || it.distractor_method || it.passage_change ||
+    (it.is_subjective && (it.conditions?.trim() || it.grammar_point?.trim() || it.answer_guess?.trim()));
   if (!hasStyle) return "";
   return `이 문항은 원래 시험지 ${it.item_no}번을 따라 만든다. 그 문항을 이렇게 냈다 — 유형 규칙은 그대로 지키고, 아래와 같게 만든다.\n${lines.join("\n")}`;
 }
