@@ -49,5 +49,21 @@ export function mockSharedRuns(qs: MockRunRow[]): { start: number; end: number; 
     }
     i += 1;
   }
-  return runs;
+  /*
+   * 둘째: 위 묶음에 안 든 이어진 문항이 찍을 지문까지 글자 그대로 같으면 묶는다(한글 파일이 하던 것을 화면도 같게).
+   * 같은 지문 문항을 차례로 만들면 뒤 문항이 앞 문항 표시가 든 지문을 그대로 쓴다(빈칸 지문 + 내용 불일치 등).
+   * 화면은 이 묶음을 몰라 지문을 두 번 찍고 「[1~2] 다음 글을 읽고」도 없었다 — 한글 파일만 묶여 나왔다
+   * (윌링 2026-12-01 「1지문 다문항 번호 배치가 사이트에서만 비정상」).
+   */
+  const covered = new Set<number>();
+  for (const r of runs) for (let k = r.start; k < r.end; k++) covered.add(k);
+  const extra: typeof runs = [];
+  for (let i = 0; i < qs.length; ) {
+    const pass = covered.has(i) ? "" : normalizePassage(questionPassage(qs[i]!));
+    let j = i + 1;
+    while (pass && j < qs.length && !covered.has(j) && normalizePassage(questionPassage(qs[j]!)) === pass) j++;
+    if (j - i >= 2) extra.push({ start: i, end: j, passage: questionPassage(qs[i]!) });
+    i = pass ? j : i + 1;
+  }
+  return [...runs, ...extra].sort((a, b) => a.start - b.start);
 }

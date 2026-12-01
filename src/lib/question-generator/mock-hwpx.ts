@@ -23,6 +23,10 @@ export type MockHwpxItem = {
   subjective?: boolean;
   /** 같은 지문 묶음의 첫 문항 위에 찍는 머리글(「[3~5] 다음 글을 읽고, 물음에 답하시오.」) */
   groupHead?: string;
+  /** 해설지: 정답(①·영작 답 …) — answerKey 일 때만 쓴다 */
+  answer?: string;
+  /** 해설지: 해설 글 */
+  explanation?: string;
 };
 
 export type MockHwpxInput = {
@@ -36,6 +40,11 @@ export type MockHwpxInput = {
   closing?: string; // 마지막 확인 문구
   /** 지문 속 그림 표시([[FIG:주소]])의 그림 바이트 — 주소별. 없으면 표시 줄은 빼고 찍는다 */
   figures?: Record<string, MockFigure>;
+  /**
+   * 해설지로 만든다(윌링 2026-12-01 「해설지도 한글 파일로」) — 머리 아래 빠른 정답 표, 문항마다 번호·정답·해설.
+   * 문제(지문·보기)는 찍지 않는다(사이트 해설지와 같게).
+   */
+  answerKey?: { quick: Array<{ label: string; ans: string }> };
 };
 
 /** 한글 파일에 넣을 그림 하나(PNG·JPEG) */
@@ -381,6 +390,23 @@ export function buildMockHwpxSection(input: MockHwpxInput) {
     P({ align: "LEFT", line: 100 }, `<hp:run charPrIDRef="${tiny}">${secPr}${oneCol}</hp:run><hp:run charPrIDRef="${tiny}">${footer}${table(TEXT_W, 5, head, { pad: mm(1.8), noSplit: true })}<hp:t/></hp:run>`) +
     P({ line: 100, next: mm(1.5) }, `<hp:run charPrIDRef="${tiny}"/>`);
 
+  // 해설지: 머리 아래 빠른 정답 표(한 줄에 10문항, 번호 줄·정답 줄)
+  if (input.answerKey?.quick.length) {
+    const q = input.answerKey.quick;
+    const cell = (t: string, bold = false) => P({ align: "CENTER", line: 130 }, runs(t || " ", { pt: SZ.choice, bold }));
+    const rows: string[][] = [];
+    for (let i = 0; i < q.length; i += 10) {
+      const part = q.slice(i, i + 10);
+      const pad = (xs: string[]) => [...xs, ...Array.from({ length: 10 - xs.length }, () => cell(""))];
+      rows.push([cell("번호", true), ...pad(part.map((x) => cell(x.label, true)))]);
+      rows.push([cell("정답", true), ...pad(part.map((x) => cell(x.ans)))]);
+    }
+    const fr = [0.1, ...Array.from({ length: 10 }, () => 0.09)];
+    body +=
+      P({ align: "LEFT", line: 130, next: mm(1.2) }, runs("빠른 정답", { pt: SZ.stem, bold: true })) +
+      anchor({ line: 100, next: mm(3) }, gridTable(TEXT_W, rows, 3, fr));
+  }
+
   // 2) 본문 2단(가운데 줄)
   const twoCol = `<hp:ctrl><hp:colPr id="" type="NEWSPAPER" layout="LEFT" colCount="2" sameSz="1" sameGap="${COL_GAP}"><hp:colLine type="SOLID" width="0.12 mm" color="#000000"/></hp:colPr></hp:ctrl>`;
   body += P({ line: 100 }, `<hp:run charPrIDRef="${tiny}">${twoCol}</hp:run>`);
@@ -503,6 +529,22 @@ export function buildMockHwpxSection(input: MockHwpxInput) {
   }
 
   for (const it of input.items) {
+    if (input.answerKey) {
+      // 해설지 한 문항: 「번호  정답」 굵게 → 해설(문장이 길면 한 칸 표가 쪽을 넘어 이어진다)
+      const ansP = P(
+        { align: "LEFT", line: 150, left: mm(3.2), indent: -mm(3.2), next: mm(1.2) },
+        `<hp:run charPrIDRef="${chars.get({ pt: SZ.stem, bold: true })}"><hp:t>${esc(it.label)}  </hp:t></hp:run>` +
+          runs(`정답  ${it.answer?.trim() || "-"}`, { pt: SZ.stem, bold: true }),
+      );
+      const exp = String(it.explanation ?? "")
+        .split(/\n+/)
+        .map((x) => x.trim())
+        .filter(Boolean)
+        .map((x) => psgP(x, SZ.extra))
+        .join("");
+      body += anchor({ line: 100, next: mm(3.5) }, table(COL_W, 2, ansP + exp + gap(0.6)));
+      continue;
+    }
     const pts = typeof it.points === "number" ? ` [${Math.round(it.points * 10) / 10}점]` : "";
     // 줄마다 문단 — <가>/<나>·Q/A·(가)~(차) 어휘 줄이 한 덩어리로 붙었다(구현고2 서비스 회차 2026-11-25). 빈 줄은 문단 사이 틈
     const passageBox = (text: string) => {

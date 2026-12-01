@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Icon } from "@/components/layout/NavIcon";
-import { applySlotEdits, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, isSubjectiveOptionKey, objectiveKeyFor, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
 import { passageKindFromLabel } from "@/lib/exam-analysis/passage-kind";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { billingFeatureFor } from "@/lib/question-generator/billing-buckets";
@@ -199,10 +199,13 @@ export function ExamMockBuilder({
     return new Map(slots.map((s, i) => [s.no, rows[i]!]));
   }, [slots, slotEdit, typeChoices]);
 
+  /** 만들 문항 수 — 뺀 번호는 세지 않는다 */
+  const makeCount = slots.filter((s) => !slotEdit[s.no]?.removed).length;
   /** 값 받는 갈래별 문항 수. 바꿔 둔 유형이 있으면 그것으로 센다(서버와 같은 잣대) */
   const mockBilling = useMemo(() => {
     const sum: Record<string, number> = {};
     for (const s of slots) {
+      if (slotEdit[s.no]?.removed) continue;
       const key = slotEdit[s.no]?.optionKey ?? s.optionKey;
       const feature = billingFeatureFor(key);
       sum[feature] = (sum[feature] ?? 0) + 1;
@@ -373,8 +376,8 @@ export function ExamMockBuilder({
       description: "분석해 둔 학교 시험과 같은 번호·유형·난이도·배점으로 새 시험지를 만듭니다.",
       subject:
         rounds > 1
-          ? `고른 지문 ${chosen.length}개 · ${round}차~${round + rounds - 1}차 ${rounds}회 · 문항 ${slots.length * rounds}개`
-          : `고른 지문 ${chosen.length}개 · 문항 ${slots.length}개`,
+          ? `고른 지문 ${chosen.length}개 · ${round}차~${round + rounds - 1}차 ${rounds}회 · 문항 ${makeCount * rounds}개`
+          : `고른 지문 ${chosen.length}개 · 문항 ${makeCount}개`,
       /*
        * 갈래마다 값이 다른데 지문 수로 한 갈래만 세고 있었다 — 보신 금액과 빠져나간
        * 금액이 달랐다(2026-10-01 선생님 지적). 서버가 차감할 때와 같은 잣대로 센다.
@@ -735,11 +738,72 @@ export function ExamMockBuilder({
               문장 삽입·무관한 문장은 6문장 이상인 지문에서 만들어요. 고른 지문이 모두 짧으면 같은 난이도의 순서 배열로 만들어요.
             </p>
           ) : null}
-          {[...editedSlots.values()].some((r) => r.kindChanged) ? (
+          {[...editedSlots.values()].some((r) => r.kindChanged || r.removed) ? (
             <p className="mt-1 text-xs text-slate-500">
-              객관식↔서술형을 바꾼 문항이 있어 번호를 다시 매겼어요(객관식 1, 2 … · 서술형 따로). 배점은 칸에서 고칠 수 있어요.
+              객관식↔서술형을 바꾸거나 뺀 문항이 있어 번호를 다시 매겼어요(객관식 1, 2 … · 서술형 따로). 배점은 칸에서 고칠 수 있어요.
             </p>
           ) : null}
+          {(() => {
+            /*
+             * 이번 시험에 서답형이 없는 학교 — 지난 시험지로 만든 설계도라 서답형이 그대로 따라온다(윌링 2026-12-01).
+             * 한 번에 객관식으로 바꾸거나 빼고, 칸마다 다시 고칠 수 있다.
+             */
+            const subj = slots.filter((s) => isSubjectiveOptionKey(s.optionKey));
+            if (!subj.length) return null;
+            const touched = subj.some((s) => slotEdit[s.no]?.removed || (slotEdit[s.no]?.optionKey && slotEdit[s.no]!.optionKey !== s.optionKey));
+            const btn = "h-7 rounded-lg border border-slate-300 bg-white px-2.5 text-[12px] font-semibold text-slate-700 hover:bg-slate-50";
+            return (
+              <div className="mt-2 flex flex-wrap items-center gap-1.5 rounded-lg bg-slate-50 px-2.5 py-2 text-[12px] text-slate-600">
+                <span className="mr-1">
+                  원래 시험지 서답형 <b>{subj.length}</b>문항 — 이번 시험이 객관식만이면
+                </span>
+                <button
+                  type="button"
+                  className={btn}
+                  onClick={() =>
+                    setSlotEdit((p) => {
+                      const next = { ...p };
+                      for (const s of subj) {
+                        const level = p[s.no]?.level ?? s.level;
+                        next[s.no] = { ...p[s.no], removed: undefined, points: undefined, optionKey: objectiveKeyFor(s.optionKey, level) };
+                      }
+                      return next;
+                    })
+                  }
+                >
+                  모두 객관식으로 바꾸기
+                </button>
+                <button
+                  type="button"
+                  className={btn}
+                  onClick={() =>
+                    setSlotEdit((p) => {
+                      const next = { ...p };
+                      for (const s of subj) next[s.no] = { ...p[s.no], optionKey: undefined, removed: true };
+                      return next;
+                    })
+                  }
+                >
+                  모두 빼기
+                </button>
+                {touched ? (
+                  <button
+                    type="button"
+                    className="h-7 px-1.5 text-[12px] font-semibold text-slate-500 hover:text-slate-800"
+                    onClick={() =>
+                      setSlotEdit((p) => {
+                        const next = { ...p };
+                        for (const s of subj) next[s.no] = { ...p[s.no], optionKey: undefined, removed: undefined, points: undefined };
+                        return next;
+                      })
+                    }
+                  >
+                    서답형 되돌리기
+                  </button>
+                ) : null}
+              </div>
+            );
+          })()}
           <ul className="mt-3 space-y-2">
             {groups.map((g, gi) => (
               <li key={gi} className="rounded-lg border border-slate-200 p-2.5">
@@ -762,9 +826,9 @@ export function ExamMockBuilder({
                 </div>
                 <ul className="mt-1.5 space-y-1">
                   {g.map((s) => (
-                    <li key={s.no} className="flex flex-wrap items-center gap-1.5 text-[13px]">
+                    <li key={s.no} className={`flex flex-wrap items-center gap-1.5 text-[13px]${editOf(s.no).removed ? " opacity-40" : ""}`}>
                       <b className="w-10 shrink-0" title={editedSlots.get(s.no)?.no !== s.no ? `원래 시험지 ${s.no}번` : undefined}>
-                        {editedSlots.get(s.no)?.no ?? s.no}
+                        {editOf(s.no).removed ? <s>{s.no}</s> : (editedSlots.get(s.no)?.no ?? s.no)}
                       </b>
                       <select
                         aria-label={`${s.no}번 난이도`}
@@ -826,6 +890,15 @@ export function ExamMockBuilder({
                         />
                         점
                       </label>
+                      <button
+                        type="button"
+                        aria-label={editOf(s.no).removed ? `${s.no}번 다시 넣기` : `${s.no}번 빼기`}
+                        title={editOf(s.no).removed ? "다시 넣기" : "이 번호는 만들지 않기"}
+                        onClick={() => setEdit(s.no, { removed: editOf(s.no).removed ? undefined : true })}
+                        className="h-7 shrink-0 rounded px-1.5 text-[11px] font-semibold text-slate-500 hover:bg-slate-100 hover:text-red-600"
+                      >
+                        {editOf(s.no).removed ? "다시 넣기" : "빼기"}
+                      </button>
                       <span className={`w-full pl-11 text-[11px] ${s.substituted ? "text-amber-700" : "text-slate-400"}`}>
                         원래 시험지: {s.sourceType}
                         {s.sourceKind ? ` · ${s.sourceKind === "textbook" ? "교과서" : "모의고사·외부"} 지문` : ""}
@@ -865,7 +938,7 @@ export function ExamMockBuilder({
           <span className="text-xs text-slate-500">2회차부터는 지문마다 유형을 새로 섞어요</span>
         ) : null}
         <span className="text-sm text-slate-500">
-          {slots.length * rounds}문항 · 약 {(slots.length * rounds * pricePerQuestion).toLocaleString("ko-KR")}크레딧 (만든 문항 수만큼)
+          {makeCount * rounds}문항 · 약 {(makeCount * rounds * pricePerQuestion).toLocaleString("ko-KR")}크레딧 (만든 문항 수만큼)
         </span>
         <button
           type="button"

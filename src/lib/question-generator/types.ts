@@ -139,6 +139,11 @@ export interface GenerationRequestConfig {
    */
   grammarWritingMode?: "passage" | "paraphrase";
   /**
+   * 동형모의고사: 이번 시험 범위 교과서 단원 문법(고른 교과서 지문의 출처 → 과 → 단원 문법).
+   * 서술형 영작은 지난 시험지가 아니라 이 문법으로 만든다(윌링 2026-12-01 「교과서를 알면 이번 시험 문법을 안다」).
+   */
+  examUnitGrammar?: { title: string; label: string | null; writing: string | null }[];
+  /**
    * 제시어 배열을 지문 문장 그대로 낼지, 고쳐 써서 낼지.
    * 기본은 지문 그대로(선생님 결정 2026-09-29). 예전에는 늘 고쳐 썼다.
    */

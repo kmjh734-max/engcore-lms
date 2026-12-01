@@ -245,6 +245,15 @@ export function toRow(
   };
 }
 
+/**
+ * 동형모의고사 「지정 문법」 영작의 범위 — 선생님이 따로 정하지 않았으면 이번 시험 범위 단원 문법 가운데
+ * 감지 규칙이 있는 이름(윌링 2026-12-01). 없으면 undefined(예전처럼 지문에서 찾음).
+ */
+function unitWritingScope(config: GenerationRequestConfig): string[] | undefined {
+  const xs = [...new Set((config.examUnitGrammar ?? []).map((g) => g.writing).filter((x): x is string => Boolean(x)))];
+  return xs.length ? xs : undefined;
+}
+
 async function generateWithValidation(opts: {
   passage: string;
   analysis: PassageAnalysis;
@@ -253,6 +262,8 @@ async function generateWithValidation(opts: {
   overallDifficulty: string;
   levelBrief?: string;
   grammarScope?: string[];
+  /** 동형모의고사: 이번 시험 범위 교과서 단원 문법 */
+  examUnitGrammar?: GenerationRequestConfig["examUnitGrammar"];
   grammarWritingMode?: "passage" | "paraphrase";
   /** 제시어 배열을 지문 그대로 낼지 (기본: 지문 그대로) */
   wordOrderMode?: "passage" | "paraphrase";
@@ -1539,7 +1550,8 @@ export async function runGenerationJob(
       levelBrief: config.levelBrief,
       // 원래 시험지 그 번호를 어떻게 냈는지(선생님 2026-11-25)
       schoolItemNote: item.slot?.schoolNote,
-      grammarScope: config.grammarScope,
+      grammarScope: config.grammarScope ?? unitWritingScope(config),
+      examUnitGrammar: config.examUnitGrammar,
       grammarWritingMode: config.grammarWritingMode,
       wordOrderMode: config.wordOrderMode ?? "passage",
       retries: item.slot ? 2 : undefined,
@@ -1716,7 +1728,8 @@ export async function runGenerationJob(
             targetLevel: item.slot?.level ?? null,
             paraphraseGrammarVocab: config.paraphraseGrammarVocab === true,
             levelBrief: config.levelBrief,
-            grammarScope: config.grammarScope,
+            grammarScope: config.grammarScope ?? unitWritingScope(config),
+            examUnitGrammar: config.examUnitGrammar,
             grammarWritingMode: config.grammarWritingMode,
             wordOrderMode: config.wordOrderMode ?? "passage",
             retries: 1,

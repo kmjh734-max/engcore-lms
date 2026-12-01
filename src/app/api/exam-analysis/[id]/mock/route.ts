@@ -15,6 +15,7 @@ import { runGenerationChunkAndChain } from "@/lib/question-generator/job-chain";
 import type { GenerationRequestConfig } from "@/lib/question-generator/types";
 import { MIN_SENTENCES_FOR_INSERTION_IRRELEVANT } from "@/lib/question-generator/constants";
 import { countEnglishSentences } from "@/lib/question-generator/text-utils";
+import { textbookUnitKey, unitGrammarFor, type UnitGrammarPoint } from "@/lib/grammar/textbook-unit-grammar";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -58,12 +59,20 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
   const admin = createAdminClient();
   const materialIds = inputs.map((p) => p.materialItemId).filter((x): x is string => Boolean(x));
   const materials = new Map<string, { title: string; text: string }>();
+  /*
+   * 이번 시험 범위 단원 문법 — 고른 교과서 지문의 출처(「공통영어2 NE능률(민병천) 4과 본문2」)로 과를 찾아
+   * 그 과 단원 문법을 모은다. 서술형 영작은 지난 시험지 문법이 아니라 이것으로 만든다(윌링 2026-12-01).
+   */
+  const unitGrammar: UnitGrammarPoint[] = [];
   if (materialIds.length) {
     const loaded = await loadAcademyMaterialPassages(admin, profile.academy_id, materialIds);
     // 2~4문장짜리 본문은 같은 과의 앞 본문을 붙여 쓴다(material-passages.ts에 까닭)
     const extended = await extendShortMaterialPassages(admin, profile.academy_id, loaded, countEnglishSentences);
     for (const m of loaded) {
       materials.set(m.projectId, { title: `${m.folder} · ${m.title}`, text: extended.get(m.projectId) ?? m.text });
+      for (const g of unitGrammarFor(textbookUnitKey(m.source))) {
+        if (!unitGrammar.some((x) => x.title === g.title)) unitGrammar.push(g);
+      }
     }
   }
   const passages = inputs.map((p, i) => {
@@ -109,8 +118,11 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
 
   // 선생님이 바꾼 유형·난이도·배점 — 객관식↔서술형이 바뀌면 번호도 다시 매긴다(화면과 같은 함수)
   const edited = applySlotEdits(slots, body.slotEdit, (k) => Boolean(findOptionByKey(k)));
+  if (edited.every((e) => e.removed)) {
+    return NextResponse.json({ ok: false, message: "만들 문항이 없어요. 뺀 번호를 다시 넣어 주세요." }, { status: 400 });
+  }
   function buildBlueprint(assignment: number[], round: number) {
-    return slots.map((s, slotIdx) => {
+    return slots.flatMap((s, slotIdx) => {
       const want = assignment[unitOf(s, slotIdx)];
       let passageIndex =
         Number.isInteger(want) && want! >= 0 && want! < passages.length
@@ -118,6 +130,8 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
           : (unitOf(s, slotIdx) + round - 1) % passages.length;
       // 선생님이 그 번호의 유형·난이도를 바꿨으면 그것을 쓴다
       const e = edited[slotIdx]!;
+      // 선생님이 뺀 번호(이번 시험에 없는 서답형 등)는 만들지 않는다
+      if (e.removed) return [];
       const level = e.level;
       let optionKey = e.optionKey;
       // 순서 배열을 한 방식으로 고르면 문항 난이도와 상관없이 그 버전으로
@@ -134,7 +148,7 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
       }
       // 원래 문항을 어떻게 냈는지는 유형을 그대로 둘 때만 넘긴다(선생님이 유형을 바꾸면 맞지 않는다)
       const schoolNote = optionKey === s.optionKey ? s.schoolNote : undefined;
-      return { no: e.no, passageIndex, optionKey, level, points: e.points, ...(schoolNote ? { schoolNote } : {}) };
+      return [{ no: e.no, passageIndex, optionKey, level, points: e.points, ...(schoolNote ? { schoolNote } : {}) }];
     });
   }
 
@@ -162,7 +176,9 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
    * 일치개수 지문에 어형변화 정답 문장, 어법개수 지문에 빈칸 정답이 그대로 보였다). 화면이 정해 보낸 자리는 그대로 둔다.
    */
   const unitKeys: string[][] = Array.from({ length: unitCount }, () => []);
-  slots.forEach((s, slotIdx) => unitKeys[unitOf(s, slotIdx)]!.push(edited[slotIdx]!.optionKey));
+  slots.forEach((s, slotIdx) => {
+    if (!edited[slotIdx]!.removed) unitKeys[unitOf(s, slotIdx)]!.push(edited[slotIdx]!.optionKey);
+  });
   const sent = (u: number) => {
     const want = Array.isArray(body.assignment) ? body.assignment[u] : undefined;
     return Number.isInteger(want) && want! >= 0 && want! < passages.length;
@@ -237,6 +253,7 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
     ...(body.wordOrderMode ? { wordOrderMode: body.wordOrderMode } : {}),
     ...(body.orderMode === "excerpt" ? { orderMode: "excerpt" as const } : {}),
     ...(body.grammarWritingMode ? { grammarWritingMode: body.grammarWritingMode } : {}),
+    ...(unitGrammar.length ? { examUnitGrammar: unitGrammar } : {}),
     // 원래 시험지에서 잰 수준을 그대로 넘긴다(선생님 요청 2026-09-28: 수준이 정말 반영되도록)
     levelBrief: levelBriefFor({
       sentenceWords: a.sentence_words,

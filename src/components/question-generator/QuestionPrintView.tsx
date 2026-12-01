@@ -220,7 +220,8 @@ function schoolTextDefaults(m: SchoolExamMeta, objN: number, subjN: number, tota
       ...(subjN ? ["○ 서답형 답은 답안지 서답형 칸에 검정 볼펜으로 쓰시오."] : []),
     ].join("\n"),
     runLeft: `${g ? `${g} ` : ""}${m.subject}`,
-    runRight: `${m.school ? `${m.school} 대비 ` : ""}동형모의고사${m.round ? ` ${m.round}회` : ""}`,
+    // 둘째 쪽 머리 오른쪽(학교 이름 대비 …)은 기본으로 비운다 — 윌링 2026-12-01 「학교 이름은 안 나와도 된다」. 칸에 적으면 나온다
+    runRight: "",
     footLeft: `${g ? `${g} ` : ""}${m.subject}`,
     check: "",
   };
@@ -1416,6 +1417,8 @@ export function QuestionPrintView({
        * 해설지도 같은 차례로 번호를 매기므로 나누기는 문제지·해설지에서 똑같이 한다.
        */
       const later: QuestionRow[] = [];
+      /** 묶음 머리 id → 그 아래 문항 수(동형모의고사 번호를 다시 매길 때 머리를 고쳐 쓴다) */
+      const setSizes = new Map<string, number>();
       for (const key of order) {
         const all = byPassage.get(key)!;
         const original0 = all[0]!.passage_original || questionPassage(all[0]!);
@@ -1440,18 +1443,51 @@ export function QuestionPrintView({
           : null;
         const shared = new Set(mergedPassage ? shareable : []);
         const sharedPassage = mergedPassage ?? original;
+        setSizes.set(`set:${key}`, list.length);
         items.push({
           kind: "set",
           id: `set:${key}`,
           head: `[${num}~${num + list.length - 1}] 다음 글을 읽고, 물음에 답하시오.`,
           passage: sharedPassage,
-          source: branding.hideOrigin ? undefined : passageSources[list[0]!.passage_id ?? ""],
+          // 동형모의고사는 학교 시험지처럼 묶음 위에 자료 폴더·지문 제목을 찍지 않는다(윌링 2026-12-01 「구현1 · 동물 실험…」)
+          source: branding.hideOrigin || examMeta ? undefined : passageSources[list[0]!.passage_id ?? ""],
         });
         for (const q of list) {
-          items.push({ kind: "q", id: q.id, q, num: num++, hidePassage: !marked(q) || shared.has(q) });
+          /*
+           * 찍을 지문이 묶음 지문과 글자까지 같으면 다시 찍지 않는다 — 동형모의고사는 같은 지문 문항을 차례로 만들어
+           * 내용 일치 문항도 앞 어법 문항의 ①~⑤ 표시 지문을 그대로 갖고 있어, 같은 지문이 두 번 찍혔다(윌링 2026-12-01).
+           */
+          const same = normalizePassage(questionPassage(q)) === normalizePassage(sharedPassage);
+          items.push({ kind: "q", id: q.id, q, num: num++, hidePassage: !marked(q) || shared.has(q) || same });
         }
       }
       for (const q of spreadByPassage(later)) items.push({ kind: "q", id: q.id, q, num: num++ });
+      /*
+       * 동형모의고사를 지문별로 묶으면 문항 차례가 바뀐다. 문항에는 원래 시험지 번호(9, 서술 2 …)가, 묶음 머리에는
+       * 새 차례 번호([1~3])가 찍혀 서로 어긋났다(윌링 2026-12-01 「1지문 다문항 번호 배치가 비정상」).
+       * 바뀐 차례대로 객관식 1, 2 … · 서술형 따로 다시 매기고, 머리도 그 번호로 쓴다. 해설지·한글 파일도 같은 번호.
+       */
+      if (examMeta) {
+        const subjPrefix =
+          shown.map((q) => String(q.item_no ?? "").trim()).find((no) => no && !/^\d+$/.test(no))?.replace(/\d+\s*$/, "").trim() || "서술";
+        let o = 0;
+        let sj = 0;
+        const out = items.map((it) =>
+          it.kind === "q"
+            ? { ...it, q: { ...it.q, item_no: isSubjectiveKey(it.q.option_key) ? `${subjPrefix} ${++sj}` : String(++o) } }
+            : it
+        );
+        for (let i = 0; i < out.length; i++) {
+          const it = out[i]!;
+          if (it.kind !== "set") continue;
+          const nos: string[] = [];
+          for (let k = i + 1; k < out.length && out[k]!.kind === "q"; k++) nos.push((out[k] as { q: QuestionRow }).q.item_no ?? "");
+          const n = setSizes.get(it.id) ?? nos.length;
+          const run = nos.slice(0, n);
+          if (run.length) out[i] = { ...it, head: `[${run[0]}~${run[run.length - 1]}] 다음 글을 읽고, 물음에 답하시오.` };
+        }
+        return out;
+      }
       return items;
     }
     if (printLayout !== "byType") {
@@ -1787,6 +1823,47 @@ export function QuestionPrintView({
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = `${(t.subject || "동형모의고사").replace(/[\\/:*?"<>|]/g, "")}${m.round ? `_${m.round}회` : ""}.hwpx`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
+
+  /**
+   * 해설지 한글 파일(.hwpx) — 문제지와 같은 머리(맨 위 줄은 「정답 및 해설」), 빠른 정답 표, 문항마다 정답·해설.
+   * 윌링 2026-12-01 「해설지도 한글(HWP) 파일로 다운로드」.
+   */
+  function downloadAnswerHwpx(m: SchoolExamMeta) {
+    const t = schoolTexts(m);
+    let objI = 0;
+    const qs = displayItems.flatMap((it) => (it.kind === "q" ? [it.q] : []));
+    const labelOf = (q: QuestionRow) => {
+      const sj = isSubjectiveKey(q.option_key);
+      if (!sj) objI++;
+      const no = String(q.item_no ?? "").trim();
+      return no || (sj ? "서답형" : String(objI));
+    };
+    const labels = qs.map(labelOf);
+    const items: MockHwpxItem[] = qs.map((q, i) => ({
+      label: /^\d+$/.test(labels[i]!) ? `${labels[i]}.` : `[${labels[i]}]`,
+      stem: "",
+      answer: formatAnswer(q.correct_answer),
+      explanation: String(q.explanation ?? ""),
+    }));
+    const bytes = buildMockHwpx({
+      t1: t.t1.replace(/\s*문제지\s*$/, "") + " 정답 및 해설",
+      title: [t.gradeBadge, t.subject].filter((x) => x.trim()).join("  "),
+      left: "",
+      nameLine: "",
+      notice: [],
+      footLeft: t.footLeft,
+      items,
+      answerKey: { quick: qs.map((q, i) => ({ label: labels[i]!, ans: quickAnswerText(q.correct_answer) })) },
+    });
+    const blob = new Blob([bytes as BlobPart], { type: "application/hwp+zip" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `${(t.subject || "동형모의고사").replace(/[\\/:*?"<>|]/g, "")}${m.round ? `_${m.round}회` : ""}_해설지.hwpx`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -2300,6 +2377,19 @@ export function QuestionPrintView({
           ) : null}
 
           <MaterialDesignPicker value={md} onChange={chooseMd} />
+
+          {mode === "answers" && examMeta ? (
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
+              <button
+                type="button"
+                className="flex w-full items-center justify-center rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700"
+                onClick={() => downloadAnswerHwpx(examMeta)}
+              >
+                한글 파일로 받기 (해설지 .hwpx)
+              </button>
+              <p className="mt-1 text-[11px] leading-snug text-slate-500">빠른 정답 표와 문항별 정답·해설이 들어갑니다. 제목은 문제지에서 고친 글귀를 따릅니다.</p>
+            </div>
+          ) : null}
 
           {schoolForm && examMeta ? (
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">

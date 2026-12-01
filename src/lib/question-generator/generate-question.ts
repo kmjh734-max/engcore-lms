@@ -44,6 +44,7 @@ import {
   parseWordOrderBlocks,
 } from "@/lib/question-generator/text-utils";
 import { MIN_SENTENCES_FOR_INSERTION_IRRELEVANT } from "@/lib/question-generator/constants";
+import { detectUnitGrammar, type UnitGrammarPoint } from "@/lib/grammar/textbook-unit-grammar";
 import {
   CHART_UNFIT_TYPES,
   cleanSourcePassage,
@@ -207,7 +208,9 @@ function typeRules(
   /** 같은 유형이 작업 전체에서 몇 번째인가 — 개수·자리·정답 번호를 돌리는 데 쓴다 */
   turn = 0,
   /** 작업 설정 「지문 바꿔 쓰기」를 켰는지 — 끄면 문장삽입 상도 주어진 문장을 원문 그대로 낸다 */
-  paraphraseOn = false
+  paraphraseOn = false,
+  /** 동형모의고사: 이번 시험 범위 단원 문법과 이번 문항에 쓸 것 — 있으면 제시어 배열 포커스를 이것으로 */
+  unitFocus: { point: UnitGrammarPoint; all: UnitGrammarPoint[]; inPassage: boolean } | null = null
 ): string {
   const code = option.aingkaCode || "";
   const en = option.choiceLanguage === "english";
@@ -1008,7 +1011,30 @@ LANGUAGE: 지문·정답 영어만.`;
             : code === "제시어배열어형변화"
               ? "inflect"
               : "add";
-        const { focusBlock, point, c } = pickWordOrderFocus(mode);
+        // 지문 그대로가 기본이다(선생님 결정 2026-09-29)
+        const wordOrderKeepPassage = wordOrderMode !== "paraphrase";
+        const picked = pickWordOrderFocus(mode);
+        const { point, c } = picked;
+        /*
+         * 동형모의고사는 이번 시험 범위 교과서 단원 문법으로 — 일반 문법 목록에서 무작위로 뽑으면 범위 밖 문법
+         * (가정법 과거완료 등)이 「정답에 드러나게 다듬어도 됨」 규칙을 타고 정답에 들어갔다(윌링 2026-12-01).
+         */
+        const focusBlock = unitFocus
+          ? [
+              "=== 이번 문항 제시어 배열 포커스 (이번 시험 범위 교과서 단원 문법) ===",
+              `모드: ${mode === "basic" ? "기본(어형 변화 금지)" : mode === "inflect" ? "어형변화 허용" : "단어 추가·변화 허용"}`,
+              `이번 시험 범위 단원 문법: ${unitFocus.all.map((g) => g.title).join(" · ")}`,
+              `이번 문항 문법: ${unitFocus.point.title}`,
+              "",
+              "필수 규칙:",
+              "1) 지문에서 의미상·논리상 중요한 문장/절을 골라 ⓐ 빈칸으로 둔다 (군더더기·연결어만 뽑지 말 것).",
+              unitFocus.inPassage || wordOrderKeepPassage
+                ? `2) 정답 문장은 「${unitFocus.point.title}」이(가) 쓰인 문장으로 고른다${wordOrderKeepPassage ? "(지문 그대로 — 고쳐 쓰지 않는다. 그런 문장이 없으면 가장 중요한 문장)" : ""}.`
+                : `2) 중요한 문장을 「${unitFocus.point.title}」을(를) 쓰는 꼴로 다듬어 정답으로 한다(뜻·흐름은 지킨다).`,
+              "3) 위 범위 밖 문법(가정법·도치 등 이번 단원 문법이 아닌 것)을 일부러 넣어 고쳐 쓰지 않는다.",
+              "4) <해석>은 빈칸 정답의 자연스러운 한국어. <보기>는 정답을 섞은 단어(모드 규칙 준수).",
+            ].join("\n")
+          : picked.focusBlock;
         /*
          * 쓸 문장을 코드가 골라 준다.
          *
@@ -1016,8 +1042,6 @@ LANGUAGE: 지문·정답 영어만.`;
          * 모델이 문장을 고쳐 써 와서 버리는 일이 잦았다(여섯 번에 네 번). 어느 문장을
          * 쓸지 미리 박아 주면 벗어날 데가 없다. 슬롯마다 다른 문장을 준다.
          */
-        // 지문 그대로가 기본이다(선생님 결정 2026-09-29)
-        const wordOrderKeepPassage = wordOrderMode !== "paraphrase";
         /** 지문 대신 지울 글귀만 받는다(grammar-spots.ts, 2026-11-28) */
         const wordOrderSpotOn = !paraphraseOn && WORD_ORDER_SPOT_CODES.has(code);
         const catalog = wordOrderCatalogBrief();
@@ -1087,7 +1111,7 @@ ${modeRules}
 - 금지: 이번 POINT와 무관한 단순 SVO만 반복, 지문과 무관한 새 주제 문장
 
 --- 이번 문항 ---
-${focusBlock}${mode === "basic" ? "" : `\n(정답 예: ${c.example})`}`;
+${focusBlock}${mode === "basic" || unitFocus ? "" : `\n(정답 예: ${c.example})`}`;
       }
       return `Korean prompt + <조건> + given words in questionText. Model English answer in correctAnswer. passageModified optional.`;
     }
@@ -3096,6 +3120,8 @@ export async function generateOneQuestion(opts: {
   levelBrief?: string;
   /** 조건 영작에서 쓸 어법 이름 목록. 비우면 교재 기준 30가지에서 고른다 */
   grammarScope?: string[];
+  /** 동형모의고사: 이번 시험 범위 교과서 단원 문법 — 제시어 배열을 이 문법으로 만든다 */
+  examUnitGrammar?: UnitGrammarPoint[];
   grammarWritingMode?: "passage" | "paraphrase";
   /** 제시어 배열을 지문 그대로 낼지, 고쳐 써서 낼지 (기본: 지문 그대로) */
   wordOrderMode?: "passage" | "paraphrase";
@@ -3584,12 +3610,32 @@ export async function generateOneQuestion(opts: {
    * 데운다(primeQuestionCache). 그러면 같은 유형의 모든 문항이 첫 메시지를 캐시로 읽는다.
    * 유형 규칙 가운데 문항마다 달라지는 부분(「--- 이번 문항 ---」 아래)은 둘째 메시지로 보낸다.
    */
+  /*
+   * 동형모의고사 제시어 배열: 이번 시험 범위 단원 문법에서 이번 문항 문법 하나를 작업 차례로 돌려 고른다.
+   * 지문에 이미 쓰인 문법을 먼저(지문 그대로 모드는 그 문장을 빈칸으로 한다).
+   */
+  const unitFocus = (() => {
+    const all = opts.examUnitGrammar ?? [];
+    if (!all.length || !/제시어배열/.test(option.aingkaCode ?? "")) return null;
+    const sents = String(passage ?? "").split(ENGLISH_SENTENCE_GAP).map((t) => t.trim()).filter(Boolean);
+    const found = all.filter((g) => sents.some((t) => detectUnitGrammar(t, [g]).length > 0));
+    const turn = (opts.typeTurn ?? opts.diversitySlot?.index ?? 0) + (opts.copyIndex ?? 0);
+    const pool = found.length ? found : all;
+    const point = pool[turn % pool.length]!;
+    return {
+      point,
+      all,
+      inPassage: found.includes(point),
+      sentences: sents.filter((t) => detectUnitGrammar(t, [point]).length > 0),
+    };
+  })();
   const typeRulesFull = typeRules(
     option,
     opts.grammarWritingMode ?? "paraphrase",
     opts.wordOrderMode ?? "passage",
     opts.typeTurn ?? opts.diversitySlot?.index ?? 0,
-    opts.paraphraseGrammarVocab === true
+    opts.paraphraseGrammarVocab === true,
+    unitFocus
   );
   const ITEM_MARK = "\n\n--- 이번 문항 ---\n";
   const markAt = typeRulesFull.indexOf(ITEM_MARK);
@@ -3782,7 +3828,9 @@ export async function generateOneQuestion(opts: {
       if (titleMerged(t)) s -= 10;
       return s;
     };
-    const scored = sents.map((t, i) => ({ t, s: importance(t, i) })).filter((x) => x.s > -10);
+    // 동형모의고사: 이번 시험 범위 단원 문법이 든 문장을 먼저(중요도에 크게 더한다)
+    const unitSents = new Set(unitFocus?.sentences ?? []);
+    const scored = sents.map((t, i) => ({ t, s: importance(t, i) + (unitSents.has(t) ? 6 : 0) })).filter((x) => x.s > -10);
     const ranked = scored.length ? scored : sents.map((t) => ({ t, s: 0 }));
     const best = Math.max(...ranked.map((x) => x.s));
     // 가장 중요한 쪽에서 고르되, 같은 지문에서 사본이 다른 문장을 쓰도록 두세 문장은 남긴다

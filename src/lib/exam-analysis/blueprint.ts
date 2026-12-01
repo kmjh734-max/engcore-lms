@@ -277,7 +277,29 @@ export function buildMockSlots(
 export const isSubjectiveOptionKey = (key: string | null | undefined) =>
   /^(writing|summary_short):/.test(String(key ?? "")) || /:(어법오류수정\d|어법문장오류수정)$/.test(String(key ?? ""));
 
-export type MockSlotEdit = { optionKey?: string; level?: "상" | "중" | "하"; points?: number | null };
+export type MockSlotEdit = {
+  optionKey?: string;
+  level?: "상" | "중" | "하";
+  points?: number | null;
+  /** 이 번호를 만들지 않는다(윌링 2026-12-01 「이번 시험은 객관식만 — 서답형을 삭제」) */
+  removed?: boolean;
+};
+
+/**
+ * 서답형 유형 → 가장 가까운 객관식 유형. 이번 시험에 서답형이 없는 학교에서 「모두 객관식으로」 할 때 쓴다
+ * (윌링 2026-12-01 — 지난 시험지로 설계도를 만들어 서답형이 그대로 따라왔다).
+ */
+export function objectiveKeyFor(key: string, level: "상" | "중" | "하"): string {
+  if (!isSubjectiveOptionKey(key)) return key;
+  const code = key.split(":").pop() ?? "";
+  const hi = level === "상" ? "high" : "low";
+  if (/오류수정|제시어배열|문법조건영작|구문변환/.test(code)) return "grammar:na:default:어법추론";
+  if (/^요약/.test(code)) return level === "상" ? "sentence_blank:en:high:요약완성AB" : "sentence_blank:en:mid:요약완성AB";
+  if (code === "주제문작성") return `topic:en:${hi}:주제추론`;
+  if (/지칭|특정표현/.test(code)) return "underlined_inference:en:default:함축의미추론";
+  if (code === "어휘빈칸공통") return "vocabulary:na:default:어휘추론";
+  return `content_true:en:${hi}:내용일치`;
+}
 
 /**
  * 선생님이 바꾼 유형·난이도·배점을 설계도에 입힌다 — 만들기 화면과 서버가 같은 함수를 쓴다.
@@ -292,7 +314,7 @@ export function applySlotEdits(
   slots: { no: string; optionKey: string; level: "상" | "중" | "하"; points?: number | null }[],
   edits: Record<string, MockSlotEdit> | null | undefined,
   validKey: (key: string) => boolean = () => true
-): { no: string; optionKey: string; level: "상" | "중" | "하"; points: number | null; kindChanged: boolean }[] {
+): { no: string; optionKey: string; level: "상" | "중" | "하"; points: number | null; kindChanged: boolean; removed: boolean }[] {
   const isNumNo = (no: string) => /^\d+$/.test(no.trim());
   const subjPrefix = (slots.find((s) => !isNumNo(s.no))?.no.replace(/\d+\s*$/, "") || "서술 ").replace(/\s*$/, " ");
   const median = (xs: number[]) => {
@@ -312,12 +334,13 @@ export function applySlotEdits(
     const kindChanged = subj !== isSubjectiveOptionKey(s.optionKey);
     const manual = typeof e.points === "number" && Number.isFinite(e.points) && e.points >= 0 ? Math.round(e.points * 10) / 10 : null;
     const points = manual ?? (kindChanged ? ((subj ? subjPts : objPts) ?? s.points ?? null) : (s.points ?? null));
-    return { no: s.no, optionKey, level: (e.level ?? s.level) as "상" | "중" | "하", points, kindChanged, subj };
+    return { no: s.no, optionKey, level: (e.level ?? s.level) as "상" | "중" | "하", points, kindChanged, subj, removed: e.removed === true };
   });
-  if (rows.some((r) => r.kindChanged)) {
+  // 갈래가 바뀌었거나 뺀 번호가 있으면 남은 문항만 차례대로 다시 매긴다(뺀 번호는 원래 번호 그대로 둔다)
+  if (rows.some((r) => r.kindChanged || r.removed)) {
     let o = 0;
     let q = 0;
-    for (const r of rows) r.no = r.subj ? `${subjPrefix}${++q}` : String(++o);
+    for (const r of rows) if (!r.removed) r.no = r.subj ? `${subjPrefix}${++q}` : String(++o);
   }
   return rows.map(({ subj: _s, ...r }) => r);
 }
