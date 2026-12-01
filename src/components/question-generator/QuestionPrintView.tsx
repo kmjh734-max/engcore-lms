@@ -1344,8 +1344,26 @@ export function QuestionPrintView({
     [questions]
   );
   const scaledQuestions = useMemo(() => {
-    if (!examMeta || !scaleTo100 || rawTotal <= 0 || rawTotal === 100) return questions;
-    return scalePointsTo100(questions);
+    if (!examMeta) return questions;
+    /*
+     * 못 만든 번호가 있으면 번호가 건너뛰었다(신도림고2 「1·2번에서 4번으로」) — 객관식·서답형을 각각 차례대로 다시 매긴다.
+     * 빈 번호가 없으면 손대지 않는다.
+     */
+    const nums = questions.map((q) => String(q.item_no ?? "").trim()).filter((n) => /^\d+$/.test(n)).map(Number);
+    const subj = questions.map((q) => String(q.item_no ?? "").trim()).filter((n) => /\d+$/.test(n) && !/^\d+$/.test(n));
+    const gap = nums.some((n, i) => n !== i + 1) || subj.some((n, i) => Number(n.match(/(\d+)$/)![1]) !== i + 1);
+    let o = 0;
+    let sj = 0;
+    const renum = gap
+      ? questions.map((q) => {
+          const no = String(q.item_no ?? "").trim();
+          if (/^\d+$/.test(no)) return { ...q, item_no: String(++o) };
+          if (/\d+$/.test(no)) return { ...q, item_no: no.replace(/\d+$/, String(++sj)) };
+          return q;
+        })
+      : questions;
+    if (!scaleTo100 || rawTotal <= 0 || rawTotal === 100) return renum;
+    return scalePointsTo100(renum);
   }, [questions, examMeta, scaleTo100, rawTotal]);
   const shown = useMemo(() => {
     if (offTypes.size === 0) return scaledQuestions;
