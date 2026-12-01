@@ -192,26 +192,47 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
    * 모드에서는 단원 문법을 넣을 수가 없어 아무 문장이나 나왔다(윌링 신도림고2 실제 생성 2026-12-01 서술 3).
    * 단원 문법이 든 지문을 혼자 쓰는 다른 칸(지문을 자르는 삽입·무관 문장 칸은 빼고)과 지문을 맞바꾼다 — 지문은 모두 한 번씩 그대로 쓰인다.
    */
-  const hasUnitGrammar = passages.map((p) =>
-    unitGrammar.length > 0 &&
-    p.text.split(ENGLISH_SENTENCE_GAP).some((t) => detectUnitGrammar(t, unitGrammar).length > 0)
+  /** 지문마다 든 단원 문법 이름 */
+  const passageGrammars = passages.map((p) =>
+    unitGrammar.length
+      ? [...new Set(p.text.split(ENGLISH_SENTENCE_GAP).flatMap((t) => detectUnitGrammar(t, unitGrammar)))]
+      : []
   );
+  /*
+   * 제시어 배열 칸이 여럿이면 서로 다른 단원 문법이 나오게 — 신도림고2 서술 1·3이 둘 다 whoever(복합관계대명사)였고
+   * 독립부정사(To be sure …)는 한 번도 안 나왔다(2026-12-01 실제 생성). 아직 안 나온 문법이 든 지문을 먼저 준다.
+   */
   function moveUnitGrammarPassages(bp: ReturnType<typeof buildBlueprint>): ReturnType<typeof buildBlueprint> {
     if (!unitGrammar.length) return bp;
     const out = bp.map((b) => ({ ...b }));
     const uses = (pi: number) => out.filter((x) => x.passageIndex === pi).length;
     const isWordOrder = (k: string) => /제시어배열/.test(k);
+    const covered = new Set<string>();
+    const fresh = (pi: number) => passageGrammars[pi]!.some((g) => !covered.has(g));
+    const has = (pi: number) => passageGrammars[pi]!.length > 0;
     for (const b of out) {
-      if (!isWordOrder(b.optionKey) || hasUnitGrammar[b.passageIndex] || uses(b.passageIndex) !== 1) continue;
-      const c = out.find(
-        (x) =>
-          !isWordOrder(x.optionKey) &&
-          !/^(sentence_insertion|irrelevant_sentence):/.test(x.optionKey) &&
-          hasUnitGrammar[x.passageIndex] &&
-          uses(x.passageIndex) === 1
-      );
-      if (!c) continue;
-      [b.passageIndex, c.passageIndex] = [c.passageIndex, b.passageIndex];
+      if (!isWordOrder(b.optionKey)) continue;
+      const ok = has(b.passageIndex) && (fresh(b.passageIndex) || covered.size >= unitGrammar.length);
+      if (!ok && uses(b.passageIndex) === 1) {
+        // 고른 지문 가운데 아직 안 쓴 것 먼저(다른 칸은 건드리지 않는다) — 안 나온 문법이 든 것 > 아무 단원 문법이 든 것
+        const spares = passages.map((_, pi) => pi).filter((pi) => has(pi) && uses(pi) === 0);
+        const spare = spares.find(fresh) ?? (has(b.passageIndex) ? undefined : spares[0]);
+        if (spare !== undefined) {
+          b.passageIndex = spare;
+        } else {
+          // 없으면 단원 문법 지문을 혼자 쓰는 다른 칸과 맞바꾼다(지문을 자르는 삽입·무관 문장 칸은 빼고)
+          const cands = out.filter(
+            (x) =>
+              !isWordOrder(x.optionKey) &&
+              !/^(sentence_insertion|irrelevant_sentence):/.test(x.optionKey) &&
+              has(x.passageIndex) &&
+              uses(x.passageIndex) === 1
+          );
+          const c = cands.find((x) => fresh(x.passageIndex)) ?? (has(b.passageIndex) ? undefined : cands[0]);
+          if (c) [b.passageIndex, c.passageIndex] = [c.passageIndex, b.passageIndex];
+        }
+      }
+      for (const g of passageGrammars[b.passageIndex]!) covered.add(g);
     }
     return out;
   }

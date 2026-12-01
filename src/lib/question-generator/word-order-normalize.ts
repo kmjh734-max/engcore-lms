@@ -435,8 +435,16 @@ export function lemmaEnglishToken(
   if (/^[a-z]+oes$/i.test(lower) && lower.length > 4) {
     return lower.slice(0, -2);
   }
-  // -sses / -ches / -shes / -xes / -zes → drop -es
-  if (/(?:ss|ch|sh|x|z)es$/i.test(lower)) {
+  /*
+   * -zes: 원형이 -ze(prioritize·organize·analyze·freeze·size)면 s 하나만, -zz(buzz·fizz)면 es를 뗀다.
+   * 예전엔 다 es를 떼 제시어 배열 보기에 「prioritiz」가 나왔다(윌링 신도림고2 실제 생성 2026-12-01).
+   */
+  if (/zes$/i.test(lower)) {
+    if (/^quizzes$/i.test(lower)) return "quiz";
+    return /zzes$/i.test(lower) ? lower.slice(0, -2) : lower.slice(0, -1);
+  }
+  // -sses / -ches / -shes / -xes → drop -es
+  if (/(?:ss|ch|sh|x)es$/i.test(lower)) {
     return lower.slice(0, -2);
   }
   /*

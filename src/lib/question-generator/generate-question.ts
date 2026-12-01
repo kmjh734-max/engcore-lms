@@ -3808,7 +3808,8 @@ export async function generateOneQuestion(opts: {
       .map((t) => t.trim())
       .filter((t) => {
         const n = t.split(/\s+/).length;
-        return n >= 8 && n <= 26;
+        // 단원 문법 문장은 조금 길어도 받는다 — 27낱말 「Today, whoever wants to watch …」이 길이로 빠져 다른 문장이 나왔다(윌링 2026-12-01)
+        return (n >= 8 && n <= 26) || (unitFocus?.sentences.includes(t) === true && n >= 6 && n <= 34);
       });
     if (sents.length === 0) return "";
     /*
