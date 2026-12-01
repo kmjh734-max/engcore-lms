@@ -775,3 +775,50 @@
   margin-bottom: 0;
   padding-bottom: 0;
 }
+
+/* 동형모의고사 해설지 — 한글 해설지(.hwpx)와 같은 흑백 표·「n. 정답 ①」(선생님 2026-12-01) */
+.qg-school .qg-school-quick-label {
+  margin: 2.4mm 0 1.2mm;
+  font-size: 9.5pt;
+  font-weight: 700;
+}
+.qg-school .qg-quick-answers {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 3mm;
+  font-size: 9pt;
+  color: #000;
+}
+.qg-school .qg-quick-answers th,
+.qg-school .qg-quick-answers td {
+  border: 0.6pt solid #000 !important;
+  background: none !important;
+  color: #000 !important;
+  padding: 0.6mm 0.8mm;
+  text-align: center;
+  font-weight: 400;
+  height: 5.6mm;
+}
+.qg-school .qg-quick-answers th,
+.qg-school .qg-quick-answers-no td {
+  font-weight: 700;
+  background: #f2f2f2 !important;
+}
+.qg-school .qg-quick-answers-sub {
+  font-size: 8.5pt;
+}
+.qg-school .qg-print-answer-head,
+.qg-school .qg-print-answer-mark,
+.qg-school .qg-school-ans-label {
+  color: #000 !important;
+  font-weight: 700;
+}
+.qg-school .qg-print-answer-head {
+  font-size: 9.5pt;
+  margin-bottom: 1mm;
+}
+.qg-school .qg-print-answer-body {
+  color: #000;
+  font-size: 9pt;
+  line-height: 1.55;
+}

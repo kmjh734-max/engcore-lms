@@ -962,17 +962,20 @@ function AnswerBlock({
   q,
   index,
   part,
+  school,
 }: {
   q: QuestionRow;
   index: number;
   part?: PrintPiecePart;
+  /** 동형모의고사: 한글 해설지와 같은 「n. 정답 ①」, 보기 단어 없음(선생님 2026-12-01) */
+  school?: boolean;
 }) {
   const { cardClass, range, head, tail } = pieceProps(part);
   // 해설이 한 단보다 길면 문장 단위로 나눠 다음 단에 잇는다.
   // (white-space: normal이라 줄바꿈은 원래도 한 칸으로 보였다)
   const explanation = String(q.explanation ?? "").replace(/\s+/g, " ").trim();
   const units = splitPrintUnits(explanation ? [explanation] : []);
-  const hardWords = questionNeedsVocabGloss({
+  const hardWords = !school && questionNeedsVocabGloss({
     choices: q.choices,
     questionType: q.question_type,
     optionKey: q.option_key,
@@ -986,6 +989,7 @@ function AnswerBlock({
       {head ? (
         <p className="qg-print-answer-head" data-qg-head="">
           <span className={`qg-print-q-num${qNo(q, index).length > 2 ? " qg-print-q-num--wide" : ""}`}>{qNo(q, index)}</span>{" "}
+          {school ? <b className="qg-school-ans-label">정답 </b> : null}
           <span className="qg-print-answer-mark">
             {formatAnswer(q.correct_answer)}
           </span>
@@ -1144,7 +1148,15 @@ export function QuestionPrintView({
   /** 디자인 — 모든 자료가 하나를 같이 쓴다(material-design.ts, 선생님 2026-10-21). 통합자료는 design으로 준다. */
   const [md, chooseMd] = useMaterialDesign(design);
   const schoolForm = mode === "exam" && examMeta != null;
-  const designStyle = (schoolForm ? "school" : QUESTION_BASE_STYLE[md]) as QuestionDesignStyle;
+  /*
+   * 동형모의고사(시험 분석으로 만든 작업)는 자료 디자인 A~D를 고르지 않고 학교 시험지 양식 하나로 — 문제지·해설지 모두
+   * (선생님 2026-12-01 「동형모의고사 디자인 abcd 하지 말고 하나로 통일」). 해설지가 고른 A~D 디자인을 따라가고 있었다.
+   */
+  const mockForm = examMeta != null;
+  /** 동형모의고사 해설지 — 한글 해설지(.hwpx)와 같은 머리·빠른 정답·「정답 ①」 꼴(선생님 2026-12-01 「해설지도 한글 양식이랑 맞춰」) */
+  const mockAnswers = mode === "answers" && mockForm && !embedded;
+  const designStyle = (mockForm ? "school" : QUESTION_BASE_STYLE[md]) as QuestionDesignStyle;
+  const mdClass = materialDesignClass(mockForm ? "a" : md);
   /*
    * 유형 차례(유형 코드 목록). 빈 목록은 기본 차례다.
    * 선생님 요청(2026-10-20): 유형별 출력에서 유형 순서를 바꿀 수 있게. 한 번 정하면
@@ -1601,7 +1613,10 @@ export function QuestionPrintView({
 
       const mmToPx = (mm: number) => (mm * 96) / 25.4;
       // 학교 시험지 양식: 첫 쪽은 머리·안내 상자가 크고, 다음 쪽은 머리 없이 한 줄
-      const firstColMax = mmToPx(designStyle === "school" ? 206 : 232);
+      const quickRows = Math.ceil(displayItems.filter((it) => it.kind === "q").length / 10);
+      const firstColMax = mmToPx(
+        mockAnswers ? 258 - (30 + 7 + quickRows * 2 * 6.4) : designStyle === "school" ? 206 : 232
+      );
       const nextColMax = mmToPx(designStyle === "school" ? 258 : 240);
 
       /**
@@ -1786,6 +1801,7 @@ export function QuestionPrintView({
 
   function renderHeader(compact: boolean, pageIdx: number, totalPages: number) {
     if (schoolForm && examMeta) return renderSchoolHeader(pageIdx, examMeta);
+    if (mockAnswers && examMeta) return renderSchoolAnswerHeader(pageIdx, examMeta);
     return renderBrandHeader(compact, pageIdx, totalPages);
   }
 
@@ -1966,6 +1982,36 @@ export function QuestionPrintView({
     );
   }
 
+  /** 동형모의고사 해설지 머리 — 한글 해설지와 같이 「… 정답 및 해설」 상자 + 학교 동형모의고사 제목 + 빠른 정답 표 */
+  function renderSchoolAnswerHeader(pageIdx: number, m: SchoolExamMeta) {
+    const t = schoolTexts(m);
+    if (pageIdx > 0)
+      return (
+        <header className="qg-school-runhead">
+          <span>{t.runLeft}</span>
+          <span>{t.runRight}</span>
+        </header>
+      );
+    return (
+      <header className="qg-school-head">
+        <div className="qg-school-box">
+          <p className="qg-school-t1">{`${t.t1.replace(/\s*문제지\s*$/, "")} 정답 및 해설`.trim()}</p>
+          <div className="qg-school-t2">
+            <span />
+            <h1>{t.subject}</h1>
+            <span />
+          </div>
+        </div>
+        <p className="qg-school-quick-label">빠른 정답</p>
+        <QuickAnswerTable
+          items={displayItems.flatMap((it) =>
+            it.kind === "q" ? [{ num: it.num, label: it.q.item_no?.trim() || undefined, ans: quickAnswerText(it.q.correct_answer) }] : []
+          )}
+        />
+      </header>
+    );
+  }
+
   function renderBrandHeader(compact: boolean, pageIdx: number, totalPages: number) {
     /*
      * 보기 단어 QR 은 생성 묶음에 딸린 것이라, 골라 묶은 시험지에는 걸지 않는다.
@@ -2049,12 +2095,12 @@ export function QuestionPrintView({
   }
 
   function renderFooter(pageIdx: number) {
-    if (schoolForm && examMeta)
+    if ((schoolForm || mockAnswers) && examMeta)
       return (
         <footer className="qg-school-foot">
           <span>{schoolTexts(examMeta).footLeft}</span>
           <span className="qg-school-pno">{pageIdx + 1} / {sheetPages.length}</span>
-          {schoolTexts(examMeta).check ? <span className="qg-school-chk">{schoolTexts(examMeta).check}</span> : <span />}
+          {schoolTexts(examMeta).check && !mockAnswers ? <span className="qg-school-chk">{schoolTexts(examMeta).check}</span> : <span />}
         </footer>
       );
     return (
@@ -2109,7 +2155,7 @@ export function QuestionPrintView({
         }
       />
     ) : (
-      <AnswerBlock q={item.q} index={item.num} part={part} />
+      <AnswerBlock q={item.q} index={item.num} part={part} school={mockForm} />
     );
   }
 
@@ -2130,7 +2176,7 @@ export function QuestionPrintView({
           <div
             ref={measureRef}
             aria-hidden
-            className={`qg-print-measure font-print no-print ${designClass(designStyle)} ${materialDesignClass(md)}`}
+            className={`qg-print-measure font-print no-print ${designClass(designStyle)} ${mdClass}`}
             style={{ width: `${COL_WIDTH_MM}mm` }}
           >
             {displayItems.map((item) => (
@@ -2142,9 +2188,9 @@ export function QuestionPrintView({
 
           <div
             id="qg-print-root"
-            className={`max-w-[210mm] px-4 py-6 print:mx-0 print:max-w-none print:px-0 print:py-0 ${designClass(designStyle)} ${materialDesignClass(md)}`}
+            className={`max-w-[210mm] px-4 py-6 print:mx-0 print:max-w-none print:px-0 print:py-0 ${designClass(designStyle)} ${mdClass}`}
           >
-            {mode === "answers" && !embedded ? (
+            {mode === "answers" && !embedded && !mockAnswers ? (
               // 해설지 맨 앞 「빠른 정답」(리얼영어 시험지 모양, 2026-11-23). 쪽 나눔 계산과 엇갈리지 않게 따로 한 쪽.
               <article className="qg-print-page qg-print-sheet qg-print-page-break">
                 {renderHeader(false, 0, sheetPages.length)}
@@ -2435,7 +2481,7 @@ export function QuestionPrintView({
             </div>
           ) : null}
 
-          <MaterialDesignPicker value={md} onChange={chooseMd} />
+          {mockForm ? null : <MaterialDesignPicker value={md} onChange={chooseMd} />}
 
           {mode === "answers" && examMeta ? (
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
