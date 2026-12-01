@@ -1064,7 +1064,7 @@ export function ExamMockBuilder({
                           if (!fb) return null;
                           return (
                             <b className="mr-1 font-semibold text-amber-700">
-                              지문이 짧아(약 {n}문장) {/빈칸/.test(fb) ? "빈칸" : "순서 배열"}으로 만들어요 ·
+                              지문이 짧아(약 {n}문장) {/빈칸/.test(fb) ? "빈칸으로" : "순서 배열로"} 만들어요 ·
                             </b>
                           );
                         })()}
