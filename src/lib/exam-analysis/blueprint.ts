@@ -24,7 +24,68 @@ export type MockSlot = BlueprintSlot & {
   sourceKind?: "textbook" | "mock" | null;
   /** 원래 문항 정답이 본문 그대로/바꿔 말함 — 설계도 화면에 보인다 */
   answerStyle?: "verbatim" | "paraphrase" | "partial" | null;
+  /** 함께 본 다른 기출에서 꼴을 가져왔으면 그 시험 이름·번호(「2026 1학기 중간 서술 3」) */
+  fromRef?: string;
 };
+
+/**
+ * 지문이 짧아 그 유형으로 낼 수 없으면 같은 난이도의 다른 유형 — 선생님 2026-12-02 「지문이 너무 짧으면 순서 문제 같은 데
+ * 적합하지 않으니 다른 문항으로」. 지문은 그대로 두고 유형만 바꾼다(예전엔 다른 긴 지문으로 옮겨 같은 지문이 두 번 나왔다).
+ * 삽입·무관 문장은 6문장, 순서 배열은 5문장이 있어야 한다. 바꿀 필요 없으면 null.
+ */
+export function shortPassageFallback(optionKey: string, sentences: number, level: "상" | "중" | "하"): string | null {
+  const tier = level === "상" ? "high" : "low";
+  if (/^(sentence_insertion|irrelevant_sentence):/.test(optionKey) && sentences < 6) {
+    return sentences >= 5 ? `order:na:${tier}:순서추론` : `sentence_blank:en:${tier}:빈칸추론`;
+  }
+  if (/^order:/.test(optionKey) && sentences < 5) return `sentence_blank:en:${tier}:빈칸추론`;
+  return null;
+}
+
+/** 함께 볼 기출 하나 — 같은 학교 다른 학기·다른 해 시험 */
+export type RefExam = { id: string; label: string; slots: MockSlot[] };
+
+/**
+ * 틀은 이번(최신) 기출, 서술형 꼴은 여러 기출에서 — 선생님 2026-12-02 「여러 기출을 입력할 수 있게」, 고른 방식
+ * 「틀은 최신, 유형은 여러 기출」. 번호·배점·난이도·지문 묶음은 이번 시험 그대로 두고, 서술형 칸의 유형이 앞 칸과
+ * 겹치면 함께 본 기출에 나왔는데 아직 안 쓴 서술형 꼴(조건·발문 메모까지)로 바꾼다. 여러 기출에 자주 나온 꼴부터.
+ * 신도림고2처럼 「배열 두 번·어법 두 번·요약 두 번」이 다른 학기 꼴로 넓어진다. 화면과 서버가 같은 함수를 쓴다.
+ */
+export function widenWithReferences(main: MockSlot[], refs: RefExam[]): MockSlot[] {
+  if (!refs.length) return main;
+  const subj = (k: string) => isSubjectiveOptionKey(k);
+  const pool: { slot: MockSlot; label: string; freq: number }[] = [];
+  const freq = new Map<string, number>();
+  for (const r of refs) for (const x of r.slots) if (subj(x.optionKey)) freq.set(x.optionKey, (freq.get(x.optionKey) ?? 0) + 1);
+  for (const r of refs) {
+    for (const x of r.slots) {
+      if (!subj(x.optionKey) || pool.some((p) => p.slot.optionKey === x.optionKey)) continue;
+      pool.push({ slot: x, label: `${r.label} ${x.no}`.trim(), freq: freq.get(x.optionKey) ?? 0 });
+    }
+  }
+  pool.sort((a, b) => b.freq - a.freq);
+  const used = new Set<string>();
+  return main.map((s) => {
+    if (!subj(s.optionKey)) return s;
+    if (!used.has(s.optionKey)) {
+      used.add(s.optionKey);
+      return s;
+    }
+    const cand = pool.find((p) => !used.has(p.slot.optionKey) && !main.some((m) => m.optionKey === p.slot.optionKey));
+    if (!cand) return s;
+    used.add(cand.slot.optionKey);
+    return {
+      ...s,
+      optionKey: cand.slot.optionKey,
+      typeLabel: cand.slot.typeLabel,
+      sourceType: cand.slot.sourceType,
+      substituted: cand.slot.substituted,
+      schoolNote: cand.slot.schoolNote,
+      answerStyle: cand.slot.answerStyle ?? null,
+      fromRef: cand.label,
+    };
+  });
+}
 
 type Pick = { key: string; substituted?: boolean };
 

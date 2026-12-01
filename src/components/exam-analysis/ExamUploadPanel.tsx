@@ -66,10 +66,92 @@ export function ExamUploadPanel({ basePath }: { basePath: string }) {
   const [step, setStep] = useState<Step>("idle");
   const [progress, setProgress] = useState({ done: 0, total: 0 });
   const [message, setMessage] = useState<string | null>(null);
+  /*
+   * 시험지 여러 개를 한꺼번에(파일 하나 = 시험지 하나) — 선생님 2026-12-02 「여러 기출을 입력할 수 있게, 시험지를 여러 개
+   * 업로드해서」. 같은 학교 기출을 여럿 넣어 두면 동형모의고사가 「함께 볼 기출」로 서술형 꼴을 더 넓게 고른다.
+   */
+  const [multi, setMulti] = useState(false);
+  const [labels, setLabels] = useState<Record<number, string>>({});
+  const [examNo, setExamNo] = useState({ done: 0, total: 0 });
   const busy = step !== "idle" && step !== "failed";
+  const fileLabel = (i: number) => labels[i] ?? files[i]?.name.replace(/\.[^.]+$/, "") ?? "";
+
+  /** 파일들을 쪽 그림으로 (원본은 서버에 남기지 않는다) */
+  async function toPages(list: File[]): Promise<string[]> {
+    const pages: string[] = [];
+    for (const f of list) {
+      if (f.type === "application/pdf" || /\.pdf$/i.test(f.name)) {
+        const jpgs = await pdfFileToJpegFiles(f, {
+          maxPages: 20,
+          onProgress: (cur, total) => setProgress({ done: cur, total }),
+        });
+        for (const j of jpgs) pages.push(await fileToDataUrl(j));
+      } else if (f.type.startsWith("image/")) {
+        pages.push(await toJpeg(await fileToDataUrl(f)));
+      }
+    }
+    return pages;
+  }
+
+  /** 쪽 그림 한 벌 = 시험지 하나를 읽히고 분석한다. 분석 id를 돌려준다 */
+  async function analyzeOne(pages: string[], m: typeof meta): Promise<string> {
+    const { id } = await postJson("/api/exam-analysis", { pageCount: pages.length, ...m, matchMaterials });
+    setStep("reading");
+    setProgress({ done: 0, total: pages.length });
+    let next = 0;
+    let done = 0;
+    const worker = async () => {
+      while (next < pages.length) {
+        const i = next++;
+        const r = await postJson(`/api/exam-analysis/${id}/pages`, { pageNo: i + 1, image: pages[i] });
+        if (!r.complete) {
+          await postJson(`/api/exam-analysis/${id}/pages`, { pageNo: i + 1, halves: await splitHalves(pages[i]!) });
+        }
+        done++;
+        setProgress({ done, total: pages.length });
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(6, pages.length) }, () => worker()));
+    setStep("analyzing");
+    await postJson(`/api/exam-analysis/${id}/analyze`, {});
+    return id!;
+  }
+
+  async function startMulti() {
+    setMessage(null);
+    setStep("preparing");
+    try {
+      const sets: string[][] = [];
+      for (const f of files) {
+        const pages = await toPages([f]);
+        if (pages.length === 0) throw new Error(`「${f.name}」은 PDF나 사진이 아니에요.`);
+        if (pages.length > 20) throw new Error(`「${f.name}」이 20쪽을 넘어요.`);
+        sets.push(pages);
+      }
+      const go = await askCreditConfirm({
+        title: "시험 분석",
+        description: "올린 시험지마다 따로 읽어 문항 차례와 배점, 출처를 정리합니다. 같은 학교 기출은 동형모의고사에서 함께 볼 수 있습니다.",
+        subject: `시험지 ${sets.length}개`,
+        items: [{ feature: "school_exam_analysis", quantity: sets.length }],
+        sample: "exam_mock",
+      });
+      if (!go) { setStep("idle"); return; }
+      for (let k = 0; k < sets.length; k++) {
+        setExamNo({ done: k, total: sets.length });
+        await analyzeOne(sets[k]!, { ...meta, examLabel: fileLabel(k) || meta.examLabel });
+      }
+      setExamNo({ done: sets.length, total: sets.length });
+      router.push(basePath);
+      router.refresh();
+    } catch (e) {
+      setStep("failed");
+      setMessage(e instanceof Error ? e.message : "분석하지 못했어요.");
+    }
+  }
 
   async function start() {
     if (files.length === 0) return;
+    if (multi && files.length > 1) return startMulti();
     setMessage(null);
     setStep("preparing");
     try {
@@ -174,9 +256,20 @@ export function ExamUploadPanel({ basePath }: { basePath: string }) {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {files.map((f, i) => (
-              <div key={i} className="flex items-center justify-between bg-white px-2.5 py-1.5 rounded border border-slate-200 text-xs">
-                <span className="truncate text-slate-700 font-medium pr-2">{f.name} <span className="text-slate-400 font-normal">({Math.round(f.size / 1024)}KB)</span></span>
-                <button type="button" onClick={(e) => { e.preventDefault(); setFiles(prev => prev.filter((_, idx) => idx !== i)); }} className="text-slate-400 hover:text-red-500 px-1">
+              <div key={i} className="flex items-center justify-between gap-2 bg-white px-2.5 py-1.5 rounded border border-slate-200 text-xs">
+                {multi ? (
+                  <input
+                    aria-label={`${f.name} 시험 이름`}
+                    className="ui-input h-7 min-w-0 flex-1 text-xs"
+                    value={fileLabel(i)}
+                    disabled={busy}
+                    placeholder="시험 이름 (예: 2026 1학기 기말)"
+                    onChange={(e) => setLabels({ ...labels, [i]: e.target.value })}
+                  />
+                ) : (
+                  <span className="truncate text-slate-700 font-medium pr-2">{f.name} <span className="text-slate-400 font-normal">({Math.round(f.size / 1024)}KB)</span></span>
+                )}
+                <button type="button" onClick={(e) => { e.preventDefault(); setFiles(prev => prev.filter((_, idx) => idx !== i)); setLabels({}); }} className="text-slate-400 hover:text-red-500 px-1">
                   ✕
                 </button>
               </div>
@@ -185,12 +278,29 @@ export function ExamUploadPanel({ basePath }: { basePath: string }) {
         </div>
       )}
 
+      <label className="mt-3 flex cursor-pointer items-start gap-2 text-sm text-slate-700">
+        <input
+          id="exam-multi"
+          type="checkbox"
+          className="mt-0.5 h-4 w-4 accent-brand-600"
+          checked={multi}
+          disabled={busy}
+          onChange={(e) => setMulti(e.target.checked)}
+        />
+        <span>
+          시험지 여러 개를 한꺼번에 (파일 하나 = 시험지 하나)
+          <span className="block text-xs text-slate-500">
+            같은 학교의 다른 학기·다른 해 기출을 함께 올려 두면, 동형모의고사를 만들 때 「함께 볼 기출」로 서술형 꼴을 더 넓게 골라요. 시험지마다 따로 분석해요.
+          </span>
+        </span>
+      </label>
+
       <div className="mt-3 grid gap-2 sm:grid-cols-3">
         <input id="exam-school" className={input} placeholder="학교 (비우면 시험지에서 읽어요)" value={meta.schoolName} disabled={busy}
           onChange={(e) => setMeta({ ...meta, schoolName: e.target.value })} />
         <input id="exam-grade" className={input} placeholder="학년 (예: 1)" value={meta.grade} disabled={busy}
           onChange={(e) => setMeta({ ...meta, grade: e.target.value })} />
-        <input id="exam-label" className={input} placeholder="시험 (예: 2026 1학기 중간)" value={meta.examLabel} disabled={busy}
+        <input id="exam-label" className={input} placeholder={multi ? "시험 이름은 파일마다 위에서" : "시험 (예: 2026 1학기 중간)"} value={meta.examLabel} disabled={busy || multi}
           onChange={(e) => setMeta({ ...meta, examLabel: e.target.value })} />
       </div>
 
@@ -216,7 +326,11 @@ export function ExamUploadPanel({ basePath }: { basePath: string }) {
           disabled={busy || files.length === 0}
           className="inline-flex h-10 items-center rounded-lg bg-brand-600 px-5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50"
         >
-          {busy ? "분석 중…" : "분석하기 · 3,000크레딧"}
+          {busy
+            ? "분석 중…"
+            : multi && files.length > 1
+              ? `시험지 ${files.length}개 분석하기 · ${(3000 * files.length).toLocaleString()}크레딧`
+              : "분석하기 · 3,000크레딧"}
         </button>
         {step === "preparing" ? (
           <span className="text-sm text-slate-600">
@@ -225,7 +339,7 @@ export function ExamUploadPanel({ basePath }: { basePath: string }) {
         ) : null}
         {step === "reading" ? (
           <span className="text-sm text-slate-600">
-            시험지 읽는 중 {progress.done}/{progress.total}쪽
+            {examNo.total > 1 ? `시험지 ${examNo.done + 1}/${examNo.total} · ` : ""}시험지 읽는 중 {progress.done}/{progress.total}쪽
           </span>
         ) : null}
         {step === "analyzing" ? (

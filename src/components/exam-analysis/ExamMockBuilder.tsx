@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Icon } from "@/components/layout/NavIcon";
-import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, shortPassageFallback, widenWithReferences, type RefExam, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
 import { passageKindFromLabel } from "@/lib/exam-analysis/passage-kind";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { recommendAssignment, type PassageFeatures } from "@/lib/exam-analysis/passage-fit";
@@ -34,7 +34,7 @@ const LV: Record<string, string> = { 하: "bg-[#f1e3c6] text-[#6b5f4b]", 중: "b
 export function ExamMockBuilder({
   analysisId,
   examTitle,
-  slots,
+  slots: baseSlots,
   groupCount,
   materials,
   backHref,
@@ -43,6 +43,7 @@ export function ExamMockBuilder({
   round,
   examVocabLevel = null,
   initialPassageIds = [],
+  refExams = [],
   textbookOpen = false,
 }: {
   analysisId: string;
@@ -61,8 +62,21 @@ export function ExamMockBuilder({
   examVocabLevel?: string | null;
   /** 수업자료에서 골라 들어온 지문(수업자료 id) — 고른 순서대로 미리 넣어 둔다 */
   initialPassageIds?: string[];
+  /** 함께 볼 기출(같은 학년 다른 분석) — 서술형 꼴을 넓힌다 */
+  refExams?: (RefExam & { sameSchool: boolean })[];
 }) {
   const router = useRouter();
+  /*
+   * 함께 볼 기출: 틀(번호·배점)은 이 시험, 서술형 꼴은 여러 기출에서(선생님 2026-12-02). 같은 학교 것은 처음부터 켠다.
+   * 서버(mock route)도 refAnalysisIds 로 같은 widenWithReferences 를 돌려 화면과 같은 설계도로 만든다.
+   */
+  const [refOn, setRefOn] = useState<Set<string>>(() => new Set(refExams.filter((r) => r.sameSchool).map((r) => r.id)));
+  const refKey = [...refOn].sort().join(",");
+  const slots = useMemo(
+    () => widenWithReferences(baseSlots, refExams.filter((r) => refOn.has(r.id))),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [baseSlots, refExams, refKey]
+  );
   const [tab, setTab] = useState<"material" | "paste">(materials.length ? "material" : "paste");
   const [mockOpen, setMockOpen] = useState(false);
   /** 지문 고르기 창을 열 때 모의고사·교과서 중 어느 쪽부터 보일지 */
@@ -86,6 +100,8 @@ export function ExamMockBuilder({
    * 그 까닭을 기억해 두고, 선생님이 그 칸을 바꾸면 까닭은 지운다(바꾼 지문은 추천이 아니다).
    */
   const [rec, setRec] = useState<{ assignment: number[]; reasons: string[] } | null>(null);
+  /** 추천 때 서버가 잰 지문별 문장 수(없으면 낱말 수로 어림) — 짧은 지문 칸 안내에 쓴다 */
+  const [sentenceCounts, setSentenceCounts] = useState<number[] | null>(null);
   const [recBusy, setRecBusy] = useState(false);
 
   /*
@@ -335,6 +351,7 @@ export function ExamMockBuilder({
       );
       if (!got) throw new Error(`고른 지문(${chosen.length}개)이 지문 자리(${live.filter((g) => g.length).length}곳)보다 적어 추천할 수 없어요. 지문을 더 골라 주세요.`);
       setRec(got);
+      setSentenceCounts(data.features.map((f) => f.sentences));
       setOverride(Object.fromEntries(got.assignment.map((p, g) => [g, p] as const).filter(([, p]) => p >= 0)));
     } catch (e) {
       setMessage(e instanceof Error ? e.message : "추천하지 못했어요.");
@@ -345,7 +362,16 @@ export function ExamMockBuilder({
   // 지문을 새로 고르거나 묶음이 바뀌면 추천도 버린다(자리 번호 뜻이 달라진다)
   useEffect(() => {
     setRec(null);
+    setSentenceCounts(null);
   }, [unitSig, chosen.length]);
+  /** 고른 지문 i 의 문장 수(추천 때 잰 값, 없으면 낱말 17개에 한 문장으로 어림) */
+  const sentencesOf = (i: number): number | null => {
+    if (i < 0 || !chosen[i]) return null;
+    if (sentenceCounts?.[i] != null) return sentenceCounts[i]!;
+    const c = chosen[i]!;
+    const words = c.kind === "material" ? c.words : c.text.split(/\s+/).filter(Boolean).length;
+    return Math.round(words / 17);
+  };
 
   /** 원래 시험지와 지금 배정의 교과서·모의 문항 수 */
   const sourceMix = useMemo(() => {
@@ -468,6 +494,7 @@ export function ExamMockBuilder({
           passages: chosen.map((c) => (c.kind === "material" ? { materialItemId: c.id } : { text: c.text, title: c.title })),
           assignment,
           perSlot,
+          refAnalysisIds: [...refOn],
           slotEdit,
           overallDifficulty,
           paraphraseGrammarVocab: paraphraseGV,
@@ -821,9 +848,36 @@ export function ExamMockBuilder({
           <p className="mt-0.5 text-xs text-slate-500">
             원래 시험의 지문 묶음마다 새 지문이 들어가요. 문항마다 난이도와 유형도 바꿀 수 있어요.
           </p>
+          {refExams.length ? (
+            <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50/70 p-2.5">
+              <p className="text-xs font-bold text-slate-700">함께 볼 기출</p>
+              <p className="mt-0.5 text-[11px] text-slate-500">
+                번호·배점은 이 시험 그대로, 서술형이 겹치면 고른 기출에 나온 다른 서술형 꼴로 바꿔요.
+              </p>
+              <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1">
+                {refExams.map((r) => (
+                  <label key={r.id} className="flex items-center gap-1.5 text-[12px] text-slate-700">
+                    <input
+                      type="checkbox"
+                      className="h-3.5 w-3.5 accent-brand-600"
+                      checked={refOn.has(r.id)}
+                      onChange={(e) => {
+                        const next = new Set(refOn);
+                        if (e.target.checked) next.add(r.id);
+                        else next.delete(r.id);
+                        setRefOn(next);
+                      }}
+                    />
+                    {r.label}
+                    <span className="text-slate-400">(서술형 {r.slots.filter((x) => isSubjectiveOptionKey(x.optionKey)).length})</span>
+                  </label>
+                ))}
+              </div>
+            </div>
+          ) : null}
           {slots.some((s) => /^(sentence_insertion|irrelevant_sentence):/.test(s.optionKey)) ? (
             <p className="mt-1 text-xs text-slate-500">
-              문장 삽입·무관한 문장은 6문장 이상인 지문에서 만들어요. 고른 지문이 모두 짧으면 같은 난이도의 순서 배열로 만들어요.
+              문장 삽입·무관한 문장은 6문장, 순서 배열은 5문장 이상인 지문에서 만들어요. 배정한 지문이 짧으면 지문은 그대로 두고 같은 난이도의 순서 배열·빈칸으로 바꿔 만들어요.
             </p>
           ) : null}
           {[...editedSlots.values()].some((r) => r.kindChanged || r.removed) ? (
@@ -991,6 +1045,18 @@ export function ExamMockBuilder({
                         {editOf(s.no).removed ? "다시 넣기" : "빼기"}
                       </button>
                       <span className={`w-full pl-11 text-[11px] ${s.substituted ? "text-amber-700" : "text-slate-400"}`}>
+                        {(() => {
+                          const n = sentencesOf(assignment[gi] ?? -1);
+                          const key = editOf(s.no).optionKey ?? s.optionKey;
+                          const fb = n != null ? shortPassageFallback(key, n, editOf(s.no).level ?? s.level) : null;
+                          if (!fb) return null;
+                          return (
+                            <b className="mr-1 font-semibold text-amber-700">
+                              지문이 짧아(약 {n}문장) {/빈칸/.test(fb) ? "빈칸" : "순서 배열"}으로 만들어요 ·
+                            </b>
+                          );
+                        })()}
+                        {s.fromRef ? <b className="mr-1 font-semibold text-brand-700">다른 기출({s.fromRef})의 꼴 ·</b> : null}
                         원래 시험지: {s.sourceType}
                         {s.sourceKind ? ` · ${s.sourceKind === "textbook" ? "교과서" : "모의고사·외부"} 지문` : ""}
                         {s.answerStyle

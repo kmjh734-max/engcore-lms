@@ -116,6 +116,18 @@ export function slotFit(optionKey: string, f: PassageFeatures): { score: number;
 }
 
 /**
+ * 한 지문 여러 문항(원래 시험에서 같은 지문으로 2문항 이상 낸 자리) — 길고 문장이 많은 지문(교과서 긴 본문 등)이
+ * 맞는다. 짧은 지문에 여러 문항을 붙이면 표시가 겹치고 답이 서로 드러난다(선생님 2026-12-02 「긴 지문은 다문항」).
+ */
+export function multiFit(questions: number, f: PassageFeatures): { score: number; why: string[] } {
+  if (questions < 2) return { score: 0, why: [] };
+  const long = f.words >= 200 || f.sentences >= 10;
+  const short = f.words < 140 || f.sentences < 7;
+  const score = (long ? 4 : 0) + (f.words >= 260 ? 2 : 0) - (short ? 6 : 0);
+  return { score: score * (questions - 1), why: long ? [`긴 지문(${f.sentences}문장) · ${questions}문항`] : [] };
+}
+
+/**
  * 칸 묶음(단위)마다 지문을 하나씩 — 점수 합이 가장 크게(헝가리안). 지문이 칸보다 적으면 null(예전 배정을 쓴다).
  * unitKeys[u] = 그 단위 문항들의 유형 키, unitKinds[u]·passageKinds[p] = 교과서/모의 갈래(같으면 더 준다),
  * fixed[u] = 선생님이 손으로 정한 지문(그대로 둔다). 빈 단위(뺀 문항만)는 -1.
@@ -134,6 +146,7 @@ export function recommendAssignment(
     const uk = opts.unitKinds?.[u];
     const pk = opts.passageKinds?.[p];
     if (uk && pk) s += uk === pk ? 3 : -3;
+    s += multiFit(unitKeys[u]!.length, features[p]!).score;
     return s;
   };
   // 헝가리안(최소 비용) — 행 = 단위, 열 = 남은 지문
@@ -186,7 +199,8 @@ export function recommendAssignment(
   const reasons = unitKeys.map((keys, u) => {
     const p = assignment[u]!;
     if (p < 0 || !keys.length) return "";
-    const why = [...new Set(keys.flatMap((k) => slotFit(k, features[p]!).why))].slice(0, 2);
+    const multi = multiFit(keys.length, features[p]!).why;
+    const why = [...new Set([...multi, ...keys.flatMap((k) => slotFit(k, features[p]!).why)])].slice(0, 2);
     return why.join(" · ");
   });
   return { assignment, reasons };

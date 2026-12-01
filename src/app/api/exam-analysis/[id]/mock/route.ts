@@ -3,7 +3,7 @@ import { after, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { loadOwnAnalysis, requireExamStaff } from "@/lib/exam-analysis/access";
-import { applySlotEdits, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, shortPassageFallback, widenWithReferences, type MockSlotEdit, type RefExam } from "@/lib/exam-analysis/blueprint";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { levelBriefFor } from "@/lib/exam-analysis/reading-level";
 import { countExamMocks, loadExamAnalysis } from "@/lib/exam-analysis/load";
@@ -13,7 +13,6 @@ import { billingFeatureFor } from "@/lib/question-generator/billing-buckets";
 import { createJobFromConfig } from "@/lib/question-generator/create-job";
 import { runGenerationChunkAndChain } from "@/lib/question-generator/job-chain";
 import type { GenerationRequestConfig } from "@/lib/question-generator/types";
-import { MIN_SENTENCES_FOR_INSERTION_IRRELEVANT } from "@/lib/question-generator/constants";
 import { countEnglishSentences, ENGLISH_SENTENCE_GAP } from "@/lib/question-generator/text-utils";
 import { detectUnitGrammar, textbookUnitKey, unitGrammarFor, type UnitGrammarPoint } from "@/lib/grammar/textbook-unit-grammar";
 
@@ -38,6 +37,8 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
   const body = (await request.json().catch(() => ({}))) as { passages?: PassageIn[]; assignment?: number[];
     /** 배정을 문항마다 보냈는가 (묶음을 푼 경우) */
     perSlot?: boolean; title?: string; round?: number;
+    /** 함께 볼 기출 분석 id(같은 학년 다른 시험) */
+    refAnalysisIds?: unknown;
     /** 변형문제 화면과 같은 만들기 설정 (선생님 요청 2026-09-30) */
     overallDifficulty?: string;
     paraphraseGrammarVocab?: boolean;
@@ -93,12 +94,37 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
   if (!data || data.items.length === 0) {
     return NextResponse.json({ ok: false, message: "분석한 문항이 없어요." }, { status: 400 });
   }
-  const { slots, groupCount } = buildMockSlots(data.items, { passageRewrite: body.paraphraseGrammarVocab === true });
+  const built = buildMockSlots(data.items, { passageRewrite: body.paraphraseGrammarVocab === true });
+  const groupCount = built.groupCount;
+  /*
+   * 함께 볼 기출(화면에서 고른 같은 학년 다른 분석) — 서술형 꼴을 넓힌다. 화면과 같은 차례(최근 것부터)로 읽어야
+   * widenWithReferences 가 화면에 보인 설계도와 같은 유형을 고른다(선생님 2026-12-02 「여러 기출」).
+   */
+  const refIds = (Array.isArray(body.refAnalysisIds) ? body.refAnalysisIds : []).filter((x): x is string => typeof x === "string" && x !== id).slice(0, 12);
+  const refExams: RefExam[] = [];
+  if (refIds.length) {
+    const adminRef = createAdminClient();
+    const { data: refRows } = await adminRef
+      .from("school_exam_analyses")
+      .select("id,school_name,exam_label,created_at")
+      .eq("academy_id", profile.academy_id)
+      .in("id", refIds)
+      .order("created_at", { ascending: false });
+    for (const r of refRows ?? []) {
+      const ref = await loadExamAnalysis(r.id, profile.academy_id);
+      if (!ref?.items.length) continue;
+      refExams.push({
+        id: r.id,
+        label: [r.school_name, r.exam_label].filter(Boolean).join(" ") || "다른 기출",
+        slots: buildMockSlots(ref.items, { passageRewrite: body.paraphraseGrammarVocab === true }).slots,
+      });
+    }
+  }
+  const slots = widenWithReferences(built.slots, refExams);
   const firstRound = (await countExamMocks(id, profile.academy_id)) + 1;
   const rounds = Math.min(10, Math.max(1, Math.floor(Number(body.rounds) || 1)));
-  // 문장 삽입·무관한 문장은 6문장 이상 지문이 있어야 만들 수 있다. 짧으면 긴 지문으로 옮기고,
-  // 긴 지문이 하나도 없으면 같은 난이도의 순서 배열로 바꾼다(빈 번호가 생기지 않게).
-  const longEnough = passages.map((p) => countEnglishSentences(p.text) >= MIN_SENTENCES_FOR_INSERTION_IRRELEVANT);
+  // 지문마다 문장 수 — 순서·삽입·무관 문장을 낼 수 있는지 본다(shortPassageFallback)
+  const passageSentences = passages.map((p) => countEnglishSentences(p.text));
   /*
    * 고른 지문을 하나도 남기지 않고 쓴다.
    *
@@ -122,7 +148,7 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
   function buildBlueprint(assignment: number[], round: number) {
     return slots.flatMap((s, slotIdx) => {
       const want = assignment[unitOf(s, slotIdx)];
-      let passageIndex =
+      const passageIndex =
         Number.isInteger(want) && want! >= 0 && want! < passages.length
           ? want!
           : (unitOf(s, slotIdx) + round - 1) % passages.length;
@@ -136,14 +162,9 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
       if (optionKey.startsWith("order:") && (body.orderMode === "original" || body.orderMode === "paraphrase")) {
         optionKey = `order:na:${body.orderMode === "original" ? "low" : "high"}:순서추론`;
       }
-      if (/^(sentence_insertion|irrelevant_sentence):/.test(optionKey) && !longEnough[passageIndex]) {
-        // 긴 지문 가운데 아직 안 쓴(덜 쓴) 것으로 옮긴다 — 첫 긴 지문으로만 옮기면 두 문항이 한 지문을 함께 써 답이 드러났다
-        const used = assignment.filter((x) => Number.isInteger(x));
-        const longs = longEnough.map((ok, i) => (ok ? i : -1)).filter((i) => i >= 0);
-        const alt = longs.length ? longs.reduce((b, i) => (used.filter((x) => x === i).length < used.filter((x) => x === b).length ? i : b)) : -1;
-        if (alt >= 0) passageIndex = alt;
-        else optionKey = `order:na:${level === "상" ? "high" : "low"}:순서추론`;
-      }
+      // 지문이 짧아 순서·삽입·무관 문장을 낼 수 없으면 지문은 그대로 두고 같은 난이도의 다른 유형으로(2026-12-02)
+      const fallback = shortPassageFallback(optionKey, passageSentences[passageIndex] ?? 0, level);
+      if (fallback) optionKey = fallback;
       // 원래 문항을 어떻게 냈는지는 유형을 그대로 둘 때만 넘긴다(선생님이 유형을 바꾸면 맞지 않는다)
       const schoolNote = optionKey === s.optionKey ? s.schoolNote : undefined;
       return [{ no: e.no, passageIndex, optionKey, level, points: e.points, ...(schoolNote ? { schoolNote } : {}) }];
