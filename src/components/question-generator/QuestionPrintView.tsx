@@ -326,6 +326,11 @@ function scalePointsTo100<T extends { points?: number | null }>(qs: T[]): T[] {
   return out;
 }
 
+/** 발문 「윗글의 …」 → 「다음 글의 …」 — 그 문항 지문이 발문 아래에 따로 찍힐 때 */
+function ownPassageStem<T extends string | null | undefined>(stem: T): T {
+  return (typeof stem === "string" ? stem.replace(/^(\s*)윗\s?글/, "$1다음 글") : stem) as T;
+}
+
 function pointsTag(q: QuestionRow): string {
   return typeof q.points === "number" ? ` [${q.points}점]` : "";
 }
@@ -762,6 +767,8 @@ function QuestionBlock({
       ? ""
       : cleanQuestionText(q.question_text);
   const passage = hidePassage ? "" : questionPassage(q);
+  // 지문이 발문 아래에 따로 찍히면 「윗글의」가 아니라 「다음 글의」(윌링 신도림고2 2026-12-01 — 원래 시험의 묶음 발문이 따라왔다)
+  const stem = passage ? ownPassageStem(q.instruction) : q.instruction;
   const bogiLines = isCount ? parseBogiLines(q.question_text) : [];
   const showChoices =
     !isCount &&
@@ -790,7 +797,7 @@ function QuestionBlock({
             <span className={`qg-print-q-num qg-print-count-num${qNo(q, index).length > 2 ? " qg-print-q-num--wide" : ""}`}>
               {qNo(q, index)}
             </span>{" "}
-            {q.instruction}
+            {stem}
             {pointsTag(q)}
           </p>
         ) : null}
@@ -822,7 +829,7 @@ function QuestionBlock({
         <div data-qg-head="">
           {passageSource ? <p className="qg-print-q-source">{passageSource}</p> : null}
           <p className="qg-print-q-head">
-            <span className={`qg-print-q-num${qNo(q, index).length > 2 ? " qg-print-q-num--wide" : ""}`}>{qNo(q, index)}</span> {q.instruction}
+            <span className={`qg-print-q-num${qNo(q, index).length > 2 ? " qg-print-q-num--wide" : ""}`}>{qNo(q, index)}</span> {stem}
             {pointsTag(q)}
           </p>
           {isInsertion && extra ? (
@@ -1853,6 +1860,10 @@ export function QuestionPrintView({
         for (let k = i + 1; k < j; k++) items[k] = { ...items[k]!, passage: undefined };
       }
       i = j;
+    }
+    // 묶음 밖에서 자기 지문을 따로 찍는 문항은 「윗글의」 → 「다음 글의」(화면 QuestionBlock 과 같게)
+    for (let k = 0; k < items.length; k++) {
+      if (items[k]!.passage && !items[k]!.groupHead) items[k] = { ...items[k]!, stem: ownPassageStem(items[k]!.stem) };
     }
     // 지문 속 도표 그림([[FIG:주소]])은 받아서 한글 파일 안에 넣는다 — 표시가 없으면 아무것도 받지 않는다
     const figures = await loadMockFigures(items);

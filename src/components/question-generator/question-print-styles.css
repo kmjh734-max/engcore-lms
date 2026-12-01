@@ -667,6 +667,11 @@
   font-size: 9pt;
   line-height: 1.55;
 }
+/* 선지도 지문과 같은 글꼴·크기로 — 8.5pt라 「지문과 선지 폰트가 달라 글씨가 작다」(윌링 2026-12-01). 한글 파일도 둘 다 9pt */
+.qg-school .qg-print-choices li {
+  font-size: 9pt;
+  line-height: 1.5;
+}
 .qg-school .qg-print-given-box {
   border: 0.75pt solid #000;
   background: none;

@@ -14,8 +14,8 @@ import { createJobFromConfig } from "@/lib/question-generator/create-job";
 import { runGenerationChunkAndChain } from "@/lib/question-generator/job-chain";
 import type { GenerationRequestConfig } from "@/lib/question-generator/types";
 import { MIN_SENTENCES_FOR_INSERTION_IRRELEVANT } from "@/lib/question-generator/constants";
-import { countEnglishSentences } from "@/lib/question-generator/text-utils";
-import { textbookUnitKey, unitGrammarFor, type UnitGrammarPoint } from "@/lib/grammar/textbook-unit-grammar";
+import { countEnglishSentences, ENGLISH_SENTENCE_GAP } from "@/lib/question-generator/text-utils";
+import { detectUnitGrammar, textbookUnitKey, unitGrammarFor, type UnitGrammarPoint } from "@/lib/grammar/textbook-unit-grammar";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
@@ -187,6 +187,34 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
     );
     return reduceAnswerLeaks(base, unitKeys, { fixed: base.map((_, u) => sent(u)) });
   }
+  /*
+   * 제시어 배열 서술형은 단원 문법이 든 지문으로 — 단원 문법 문장이 없는 지문(소설 Tilly 이야기)이 가면 지문 그대로
+   * 모드에서는 단원 문법을 넣을 수가 없어 아무 문장이나 나왔다(윌링 신도림고2 실제 생성 2026-12-01 서술 3).
+   * 단원 문법이 든 지문을 혼자 쓰는 다른 칸(지문을 자르는 삽입·무관 문장 칸은 빼고)과 지문을 맞바꾼다 — 지문은 모두 한 번씩 그대로 쓰인다.
+   */
+  const hasUnitGrammar = passages.map((p) =>
+    unitGrammar.length > 0 &&
+    p.text.split(ENGLISH_SENTENCE_GAP).some((t) => detectUnitGrammar(t, unitGrammar).length > 0)
+  );
+  function moveUnitGrammarPassages(bp: ReturnType<typeof buildBlueprint>): ReturnType<typeof buildBlueprint> {
+    if (!unitGrammar.length) return bp;
+    const out = bp.map((b) => ({ ...b }));
+    const uses = (pi: number) => out.filter((x) => x.passageIndex === pi).length;
+    const isWordOrder = (k: string) => /제시어배열/.test(k);
+    for (const b of out) {
+      if (!isWordOrder(b.optionKey) || hasUnitGrammar[b.passageIndex] || uses(b.passageIndex) !== 1) continue;
+      const c = out.find(
+        (x) =>
+          !isWordOrder(x.optionKey) &&
+          !/^(sentence_insertion|irrelevant_sentence):/.test(x.optionKey) &&
+          hasUnitGrammar[x.passageIndex] &&
+          uses(x.passageIndex) === 1
+      );
+      if (!c) continue;
+      [b.passageIndex, c.passageIndex] = [c.passageIndex, b.passageIndex];
+    }
+    return out;
+  }
   const blueprints: { round: number; blueprint: ReturnType<typeof buildBlueprint> }[] = [];
   for (let r = 0; r < rounds; r++) {
     const round = firstRound + r;
@@ -206,6 +234,7 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
       }
       blueprint = best!;
     }
+    blueprint = moveUnitGrammarPassages(blueprint);
     remember(blueprint);
     blueprints.push({ round, blueprint });
   }

@@ -171,12 +171,26 @@ function finishSpots(
   let out = "";
   let prev = 0;
   cuts.forEach((c, i) => {
-    out += `${passage.slice(prev, c.start)}${MARKS[i]}<u>${c.show}</u>`;
+    out += `${matchArticle(passage.slice(prev, c.start), c.show)}${MARKS[i]}<u>${c.show}</u>`;
     prev = c.end;
   });
   const order = cuts.map((c) => c.src);
   const moved = dropped.length > 0 || order.some((o, i) => o !== i);
   return { passageModified: out + passage.slice(prev), ...(moved ? { order } : {}), ...(dropped.length ? { dropped } : {}) };
+}
+
+/**
+ * 밑줄 바로 앞 관사(a/an)를 바꿔 넣은 낱말에 맞춘다 — 「an overpowering」을 minor로 바꾸고 「an ③minor」가 그대로 남아
+ * 관사만 보고 틀린 자리를 알 수 있었다(윌링 신도림고2 실제 생성 어휘개수 2026-12-01).
+ */
+function matchArticle(before: string, show: string): string {
+  const m = before.match(/(?<![A-Za-z])([Aa])(n?)(\s+)$/);
+  const w = show.replace(/^[^A-Za-z]+/, "");
+  if (!m || !w) return before;
+  const vowel =
+    (/^[aeiou]/i.test(w) && !/^(uni|use|usu|uti|eu|one|once|ur[aeiou])/i.test(w)) || /^(hour|honest|honou?r|heir)/i.test(w);
+  const want = vowel ? `${m[1]}n` : m[1]!;
+  return `${before.slice(0, before.length - m[0].length)}${want}${m[3]}`;
 }
 
 /** 자리마다 지문 전체에서 찾는다 — ctx가 한 번만 나오고 그 안에 orig가 있거나, ctx가 어긋났어도 orig가 지문에 한 번뿐이면. 하나라도 모호하면 null */

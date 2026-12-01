@@ -381,7 +381,8 @@ export const WRITING_GRAMMARS: WritingGrammar[] = [
     label: "독립부정사",
     form: "to be sure, so to speak",
     hint: "문장 전체를 꾸미는 굳어진 to부정사.",
-    check: /\b(to\s+be\s+sure|so\s+to\s+speak|to\s+begin\s+with|needless\s+to\s+say|to\s+tell\s+the\s+truth|strange\s+to\s+say)\b/i,
+    // 교과서에 나온 꼴까지(신도림고2 영어Ⅱ 「To come to the point」「To put it another way」 — 2026-12-01 놓쳤다)
+    check: /\b(to\s+be\s+sure|so\s+to\s+speak|to\s+begin\s+with|needless\s+to\s+say|to\s+tell\s+the\s+truth|strange\s+to\s+say|to\s+come\s+to\s+the\s+point|to\s+put\s+it\s+(?:another\s+way|simply|briefly|differently)|to\s+be\s+honest|to\s+be\s+frank|to\s+make\s+matters\s+worse|to\s+say\s+nothing\s+of|not\s+to\s+mention|to\s+sum\s+up|to\s+be\s+brief)\b/i,
     textbookBooks: 2,
   },
 ];

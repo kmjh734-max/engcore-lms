@@ -3830,7 +3830,13 @@ export async function generateOneQuestion(opts: {
     };
     // 동형모의고사: 이번 시험 범위 단원 문법이 든 문장을 먼저(중요도에 크게 더한다)
     const unitSents = new Set(unitFocus?.sentences ?? []);
-    const scored = sents.map((t, i) => ({ t, s: importance(t, i) + (unitSents.has(t) ? 6 : 0) })).filter((x) => x.s > -10);
+    /*
+     * 단원 문법이 든 문장이 있으면 그 문장들 안에서만 고른다 — 더해 주기만 했더니 결론 문장(As a result …)이 더 무거워
+     * 「Whoever desires …」를 두고 단원 문법 없는 문장이 나왔다(윌링 신도림고2 실제 생성 2026-12-01).
+     */
+    const scoredAll = sents.map((t, i) => ({ t, s: importance(t, i) + (unitSents.has(t) ? 6 : 0) })).filter((x) => x.s > -10);
+    const unitOnly = scoredAll.filter((x) => unitSents.has(x.t));
+    const scored = unitOnly.length ? unitOnly : scoredAll;
     const ranked = scored.length ? scored : sents.map((t) => ({ t, s: 0 }));
     const best = Math.max(...ranked.map((x) => x.s));
     // 가장 중요한 쪽에서 고르되, 같은 지문에서 사본이 다른 문장을 쓰도록 두세 문장은 남긴다
