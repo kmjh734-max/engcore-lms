@@ -3629,6 +3629,21 @@ export async function generateOneQuestion(opts: {
       sentences: sents.filter((t) => detectUnitGrammar(t, [point]).length > 0),
     };
   })();
+  /*
+   * 동형모의고사 어법(객관식·서술형 고쳐 쓰기): 지문에 이번 시험 범위 단원 문법이 쓰인 문장이 있으면 밑줄 하나는 그 자리에.
+   * 윌링 2026-12-01 「서술형은 이번 시험 문법과 지문으로」 — 제시어 배열만 단원 문법을 보고 어법 고쳐 쓰기는 무작위 목록뿐이었다.
+   */
+  const unitGrammarSpotRule = (() => {
+    const all = opts.examUnitGrammar ?? [];
+    if (!all.length || option.type !== "grammar") return "";
+    const sents = String(passage ?? "").split(ENGLISH_SENTENCE_GAP).map((t) => t.trim()).filter(Boolean);
+    const hits = sents.filter((t) => detectUnitGrammar(t, all).length > 0).slice(0, 4);
+    if (!hits.length) return "";
+    return [
+      `- 이번 시험 범위 단원 문법: ${all.map((g) => g.title).join(" · ")}. 아래 문장의 단원 문법 자리(예: whoever·To be sure 같은 그 문법 낱말·형태)에 밑줄 하나를 꼭 둔다 — 틀린 곳으로 써도 맞는 곳으로 둬도 된다(틀리게 하면 그 문법의 형태를 틀리게).`,
+      ...hits.map((t) => `  · ${t}`),
+    ].join("\n");
+  })();
   const typeRulesFull = typeRules(
     option,
     opts.grammarWritingMode ?? "paraphrase",
@@ -3643,6 +3658,7 @@ export async function generateOneQuestion(opts: {
   const typeRulesForItem = markAt >= 0 ? typeRulesFull.slice(markAt + ITEM_MARK.length) : "";
 
   const itemRules = [
+    ...(unitGrammarSpotRule ? [unitGrammarSpotRule] : []),
     `- instruction EXACTLY: ${JSON.stringify(forcedInstruction)}`,
     `- ${questionTextRule}`,
     `- ${passageModifiedRule}`,
