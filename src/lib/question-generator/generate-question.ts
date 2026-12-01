@@ -992,6 +992,7 @@ word1 / word2 / … (정답 문장의 낱말을 원형으로 흩어 놓는다. 8
 - 그 표현의 문맥 의미와 같은 말이 본문 다른 곳에 연속 구로 있어야 함.
 - 없으면 {"skip":true,"reason":"문맥 동의 구 없음"}.
 - 정답 구 단어 수 N = 4~10 (본문 연속 단어 수와 일치).
+- 정답 구는 밑줄 표현과 <b>다른 낱말로</b> 같은 뜻을 나타내야 한다 — 밑줄 표현의 내용어를 둘 넘게 그대로 쓰는 구는 안 된다(낱말만 맞춰 찾게 된다). 그런 짝이 없으면 다른 표현에 밑줄을 친다.
 - questionText:
 <지칭답란>
 ⓐ
@@ -2473,6 +2474,18 @@ export function assertBasicQuestionShape(
       }
       const um = mod.match(/<u>([\s\S]*?)<\/u>/i);
       const expr = (um?.[1] || "").replace(/\s+/g, " ").trim();
+      /*
+       * 정답 구가 밑줄 표현과 내용어를 거의 같이 쓰면 뜻을 몰라도 낱말만 맞춰 찾는다 — 윌링 운영 생성(2026-12-02)
+       * 「the pursuit of fair equality of opportunity」 → 「seeking fair equality of opportunity for individuals」.
+       * 밑줄 표현의 내용어(4글자 이상) 가운데 정답에도 있는 것이 둘 넘거나 절반 넘으면 다시 만든다.
+       */
+      const content = (t: string) =>
+        [...new Set((t.toLowerCase().match(/[a-z]{4,}/g) ?? []).filter((w) => !/^(that|this|with|from|have|they|their|there|which|what|when|into|about|would|could|should|being|been)$/.test(w)))];
+      const exprWords = content(expr);
+      const shared = exprWords.filter((w) => content(ans).some((a) => a === w || a.startsWith(w.slice(0, 5)) || w.startsWith(a.slice(0, 5))));
+      if (exprWords.length && (shared.length >= 3 || shared.length / exprWords.length > 0.5)) {
+        return `정답 구가 밑줄 표현과 낱말이 너무 겹칩니다(${shared.join(", ")}). 밑줄 표현과 다른 말로 같은 뜻을 나타내는 본문 구를 고르거나, 그런 구가 있는 다른 표현에 밑줄을 칩니다.`;
+      }
       if (expr) {
         q.instruction = `다음 글의 밑줄 친 ${expr}가 문맥상 의미하는 바를 본문에서 찾아 ${n}단어의 영어로 쓰시오.`;
       }
