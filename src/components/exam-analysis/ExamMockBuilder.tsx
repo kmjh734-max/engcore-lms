@@ -329,32 +329,50 @@ export function ExamMockBuilder({
       passageKinds: chosenKinds,
     });
   }, [groups, override, chosen.length, defaultAssignment, unitKeys, chosenKinds]);
-  async function recommend() {
+  /*
+   * 처음부터 유형 맞춤으로 배정하고, 버튼을 다시 누르면 맞춤 안에서 섞는다(선생님 2026-12-02 「애초부터 유형 맞춤으로,
+   * 버튼을 누르면 랜덤으로 맞추게」). 지문 특징은 고른 지문이 같으면 한 번만 받아 둔다.
+   */
+  const chosenKey = chosen.map((c) => (c.kind === "material" ? c.id : c.key)).join("|");
+  const [featureCache, setFeatureCache] = useState<{ key: string; list: PassageFeatures[] } | null>(null);
+  async function loadFeatures(): Promise<PassageFeatures[]> {
+    if (featureCache?.key === chosenKey) return featureCache.list;
+    const res = await fetch(`/api/exam-analysis/${analysisId}/mock/recommend`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        passages: chosen.map((c) => (c.kind === "material" ? { materialItemId: c.id } : { text: c.text, title: c.title })),
+      }),
+    });
+    const data = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string; features?: PassageFeatures[] };
+    if (!res.ok || !data.features) throw new Error(data.message ?? "추천하지 못했어요.");
+    setFeatureCache({ key: chosenKey, list: data.features });
+    return data.features;
+  }
+  /** jitter 0 = 가장 잘 맞는 배정, 크면 잘 맞는 것들 사이에서 섞는다. quiet = 저절로 할 때(안내를 띄우지 않는다) */
+  async function recommend(jitter = 0, quiet = false) {
     if (!chosen.length || recBusy) return;
     setRecBusy(true);
-    setMessage(null);
+    if (!quiet) setMessage(null);
     try {
-      const res = await fetch(`/api/exam-analysis/${analysisId}/mock/recommend`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          passages: chosen.map((c) => (c.kind === "material" ? { materialItemId: c.id } : { text: c.text, title: c.title })),
-        }),
-      });
-      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string; features?: PassageFeatures[] };
-      if (!res.ok || !data.features) throw new Error(data.message ?? "추천하지 못했어요.");
+      const features = await loadFeatures();
       const live = groups.map((gs) => gs.filter((x) => !slotEdit[x.no]?.removed));
       const got = recommendAssignment(
         live.map((gs) => gs.map((x) => slotEdit[x.no]?.optionKey ?? x.optionKey)),
-        data.features,
-        { unitKinds: groupKinds, passageKinds: chosenKinds }
+        features,
+        { unitKinds: groupKinds, passageKinds: chosenKinds, jitter }
       );
-      if (!got) throw new Error(`고른 지문(${chosen.length}개)이 지문 자리(${live.filter((g) => g.length).length}곳)보다 적어 추천할 수 없어요. 지문을 더 골라 주세요.`);
+      setSentenceCounts(features.map((f) => f.sentences));
+      if (!got) {
+        // 지문이 자리보다 적으면 맞춤을 못 한다 — 섞기만 하거나(버튼) 예전 배정 그대로(저절로)
+        if (jitter > 0) reshuffleAssignment();
+        if (!quiet) setMessage(`고른 지문(${chosen.length}개)이 지문 자리(${live.filter((g) => g.length).length}곳)보다 적어 유형 맞춤 없이 섞었어요. 지문을 더 고르면 맞춰 드려요.`);
+        return;
+      }
       setRec(got);
-      setSentenceCounts(data.features.map((f) => f.sentences));
       setOverride(Object.fromEntries(got.assignment.map((p, g) => [g, p] as const).filter(([, p]) => p >= 0)));
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : "추천하지 못했어요.");
+      if (!quiet) setMessage(e instanceof Error ? e.message : "추천하지 못했어요.");
     } finally {
       setRecBusy(false);
     }
@@ -364,6 +382,13 @@ export function ExamMockBuilder({
     setRec(null);
     setSentenceCounts(null);
   }, [unitSig, chosen.length]);
+  // 지문을 고르거나 묶음이 바뀌면 잠깐 뒤 저절로 유형 맞춤(가장 잘 맞는 배정)
+  useEffect(() => {
+    if (!chosen.length) return;
+    const t = setTimeout(() => void recommend(0, true), 700);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [chosenKey, unitSig]);
   /** 고른 지문 i 의 문장 수(추천 때 잰 값, 없으면 낱말 17개에 한 문장으로 어림) */
   const sentencesOf = (i: number): number | null => {
     if (i < 0 || !chosen[i]) return null;
@@ -813,31 +838,18 @@ export function ExamMockBuilder({
             <div className="flex items-center gap-1.5">
               <button
                 type="button"
-                onClick={() => void recommend()}
-                disabled={!chosen.length || recBusy}
-                title="지문마다 어떤 유형이 잘 맞는지 재서 칸에 짝지어요. 고른 뒤에도 칸마다 바꿀 수 있어요."
+                onClick={() => void recommend(4)}
+                disabled={chosen.length < 2 || recBusy}
+                title="지문마다 잘 맞는 유형을 지키면서 다른 조합으로 섞어요. 칸마다 손으로 바꿀 수도 있어요."
                 className="h-8 rounded-lg bg-brand-600 px-3 text-[13px] font-semibold text-white hover:bg-brand-700 disabled:opacity-40"
               >
-                {recBusy ? "추천하는 중…" : "유형 맞춤 추천"}
+                {recBusy ? "맞추는 중…" : "유형 맞춤 다시 섞기"}
               </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setRec(null);
-                  reshuffleAssignment();
-                }}
-                disabled={chosen.length < 2}
-                className="h-8 rounded-lg border border-slate-300 px-3 text-[13px] font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40"
-              >
-                지문 다시 섞기
-              </button>
-              {Object.keys(override).length ? (
+
+              {chosen.length ? (
                 <button
                   type="button"
-                  onClick={() => {
-                    setOverride({});
-                    setRec(null);
-                  }}
+                  onClick={() => void recommend(0)}
                   className="h-8 rounded-lg px-2.5 text-[13px] font-semibold text-slate-500 hover:text-slate-800"
                 >
                   처음대로

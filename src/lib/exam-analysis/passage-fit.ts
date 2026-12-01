@@ -135,7 +135,7 @@ export function multiFit(questions: number, f: PassageFeatures): { score: number
 export function recommendAssignment(
   unitKeys: string[][],
   features: PassageFeatures[],
-  opts: { unitKinds?: (string | null)[]; passageKinds?: (string | null)[]; fixed?: (number | null)[] } = {}
+  opts: { unitKinds?: (string | null)[]; passageKinds?: (string | null)[]; fixed?: (number | null)[]; jitter?: number } = {}
 ): { assignment: number[]; reasons: string[] } | null {
   const units = unitKeys.map((keys, u) => ({ u, keys })).filter((x) => x.keys.length > 0 && opts.fixed?.[x.u] == null);
   const taken = new Set((opts.fixed ?? []).filter((x): x is number => x != null && x >= 0));
@@ -152,7 +152,9 @@ export function recommendAssignment(
   // 헝가리안(최소 비용) — 행 = 단위, 열 = 남은 지문
   const n = units.length;
   const m = free.length;
-  const cost = units.map(({ u }) => free.map((p) => -score(u, p)));
+  // jitter: 잘 맞는 것들 사이에서 섞기(「유형 맞춤 다시 섞기」) — 점수에 0~jitter 를 더한다
+  const j = opts.jitter ?? 0;
+  const cost = units.map(({ u }) => free.map((p) => -(score(u, p) + (j > 0 ? Math.random() * j : 0))));
   const INF = 1e9;
   const uPot = new Array(n + 1).fill(0);
   const vPot = new Array(m + 1).fill(0);
