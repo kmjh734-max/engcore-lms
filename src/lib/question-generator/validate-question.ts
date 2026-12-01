@@ -1324,7 +1324,11 @@ export function validateGeneratedQuestion(opts: {
   const formChanged = /형태를 바꿔|어형을 바꿔|형태를 변형/.test(q.questionText ?? "");
   if (ansText && formChanged) {
     const bodyWords = `${opts.passage} ${q.passageModified ?? ""}`.toLowerCase().match(/[a-z]{3,}/g) ?? [];
-    const parts = [...ansText.matchAll(/\([A-G]\)\s*[:：]\s*([^/]+)/g)].map((m) => m[1]!.trim());
+    // ⓐⓑ 꼴(요약문 2·3단어, 2026-12-01 형태 바꾸기로)도 낱말마다 본다
+    const parts = [
+      ...[...ansText.matchAll(/\([A-G]\)\s*[:：]\s*([^/]+)/g)].map((m) => m[1]!.trim()),
+      ...[...ansText.matchAll(/[ⓐ-ⓖ]\s*[:：]\s*([^/]+)/g)].flatMap((m) => m[1]!.trim().split(/\s+/)),
+    ];
     for (const text of parts) {
       const w = text.toLowerCase().replace(/[^a-z]/g, "");
       if (w.length < 4) continue;

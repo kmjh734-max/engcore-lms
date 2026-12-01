@@ -1146,24 +1146,7 @@ word1 / word2 / … (6~10개, 정답 ⓐ+ⓑ를 섞은 핵심 단어. 동사는 
 - choices 없음. explanation 한글: 정답 + 지문 어디에 근거하는지.
 - 금지: 조건 줄에 "<보기>의"처럼 태그 형태로 쓰기. "보기의"로 쓸 것.`;
       }
-      if (code === "요약문빈칸2단어") {
-        return `서술형 · 요약문 빈칸 · 본문에서 연속 2단어 찾기 (수특형):
-- passageModified 생략. 지문 영어만.
-- questionText 형식(필수):
-<조건>
-○ 본문에서 찾아 쓸 것
-○ ⓐ는 본문에 나오는 연속된 두 단어로 쓸 것
-○ ⓑ(및 ⓒ가 있으면)는 본문의 한 단어로 쓸 것 (형태 변형 금지)
-○ 본문에 제시된 단어의 형태를 변형하지 말 것
-
-<요약문>
-(영어 paraphrase 요약. ⓐ__________ 는 연속 2단어 자리, ⓑ__________ 는 1단어. 필요 시 ⓒ도 1단어)
-
-- 정답 구는 반드시 원문 passage에 연속으로 그대로 존재 (대소문자만 달라도 됨).
-- 빈칸 답은 글의 내용을 담은 낱말이어야 한다 — 대명사(they·it·them)·관사·전치사·be동사만으로 된 답 금지(2026-11-24 「how new ⓑ once seemed」의 답 they).
-- correctAnswer: "ⓐ: social muscle / ⓑ: compassion" 형식
-- choices 없음. explanation 한글: 본문 어디 근거인지.`;
-      }
+      if (code === "요약문빈칸2단어") return summaryFindTransformRules(2);
       if (code === "요약표빈칸단어") {
         /*
          * 선생님 요청(2026-09-28): 지문 내용을 표로 정리하고 (A)(B)(C)를 본문 단어로
@@ -1219,24 +1202,7 @@ word1 / word2 / … (6~10개, 정답 ⓐ+ⓑ를 섞은 핵심 단어. 동사는 
 - correctAnswer 형식: "(A): separate / (B): email / (C): boundaries"
 - choices 없음. explanation 한글: 각 낱말이 본문 어디에 근거하는지 한 줄씩.`;
       }
-      if (code === "요약문빈칸3단어") {
-        return `서술형 · 요약문 빈칸 · 본문에서 연속 3단어 찾기 (수특형):
-- passageModified 생략. 지문 영어만.
-- questionText 형식(필수):
-<조건>
-○ 본문에서 찾아 쓸 것
-○ ⓐ는 본문에 나오는 연속된 세 단어로 쓸 것
-○ ⓑ(및 ⓒ가 있으면)는 본문의 한 단어로 쓸 것 (형태 변형 금지)
-○ 본문에 제시된 단어의 형태를 변형하지 말 것
-
-<요약문>
-(영어 paraphrase 요약. 핵심 빈칸 ⓐ__________ = 연속 3단어, ⓑ__________ 는 1단어)
-
-- 정답 ⓐ 구는 원문에 연속 3단어로 존재해야 함.
-- ⓑ는 정확히 한 단어다. 「1~2단어」처럼 범위를 주면 한 단어로 줄여 써도 맞아 답이 둘이 된다(2026-10-04 시험: greater consistency / consistency, audible signals / signals).
-- correctAnswer: "ⓐ: … … … / ⓑ: …" 형식
-- choices 없음. explanation 한글.`;
-      }
+      if (code === "요약문빈칸3단어") return summaryFindTransformRules(3);
       return `요지 영작. <조건>이 있으면 questionText에 넣고, correctAnswer에 영어 한 문장.`;
     }
     case "short_title":
@@ -1245,6 +1211,68 @@ word1 / word2 / … (6~10개, 정답 ⓐ+ⓑ를 섞은 핵심 단어. 동사는 
     default:
       return `Follow Korean high-school 학력평가 mock-exam variation style (고1 level).`;
   }
+}
+
+/**
+ * 요약문 빈칸 2·3단어: 본문 낱말을 찾아 형태를 바꿔 쓰기 — 선생님 2026-11-25 「주어진 철자로 요약문을 적게 하지 마.
+ * 찾아 쓰되 형태를 변형하는 식으로」(모든 학교·모든 작업). 예전에는 「본문 그대로, 형태 변형 금지」라
+ * 본문을 훑기만 해도 답이 보였다(윌링 신도림고2 서술 4·5, 2026-12-01).
+ */
+function summaryFindTransformRules(n: 2 | 3): string {
+  const nKo = n === 2 ? "두" : "세";
+  return `서술형 · 요약문 빈칸 · 본문 낱말을 찾아 형태를 바꿔 쓰기 (ⓐ ${n}단어 · ⓑ 한 단어):
+- passageModified 생략. 지문 영어만.
+- questionText 형식(필수):
+<조건>
+○ 본문에서 찾아 쓰되, 요약문에 맞게 단어의 형태를 바꿔 쓸 것
+○ ⓐ는 ${nKo} 단어, ⓑ(및 ⓒ가 있으면)는 한 단어로 쓸 것
+
+<요약문>
+(영어 paraphrase 요약 1~2문장. ⓐ__________ 는 ${n}단어 자리, ⓑ__________ 는 1단어. 필요하면 ⓒ도 1단어)
+
+- 첫 철자·글자 수 힌트를 주지 않는다.
+- 빈칸마다 답은 본문 낱말을 찾아 형태를 바꾼 꼴이다. 본문 꼴 그대로 들어가는 칸은 만들지 않는다.
+  · ⓑ(와 ⓒ)는 품사를 바꾼다: 동사→명사, 형용사→명사·부사, 명사→형용사 등. 예: 본문 depend → dependence, effective → effectively, grow → growth, able → ability, analyze → analysis.
+  · ⓐ는 본문에 연속으로 나오는 ${n}단어를 같은 차례로 쓰되, 그 가운데 적어도 한 낱말의 형태를 바꾼다. 품사 바꾸기가 좋고(본문 rapid growth → 요약문 "… can ⓐ rapidly grow"), 동사 시제·-ing·분사·수 바꾸기도 ⓐ에서는 된다.
+  · 바꾼 꼴은 요약문의 빈칸 자리 문법이 강제해야 한다(관사·전치사 뒤 = 명사, be 뒤 = 형용사, 동사를 꾸밈 = 부사, 조동사 뒤 = 원형). 그래야 답이 하나로 정해진다.
+  · 본문에 그 바뀐 꼴이 이미 있는 낱말은 고르지 않는다(본문에 grow와 growth가 다 있으면 growth를 답으로 쓰지 않는다).
+- 빈칸 답은 글의 내용을 담은 낱말이어야 한다 — 대명사·관사·전치사·be동사만으로 된 답 금지.
+- 본문의 다른 낱말을 바꿔 넣어도 자연스러우면 요약문을 고쳐 답을 하나로 좁힌다.
+- correctAnswer: "ⓐ: rapidly grow / ⓑ: dependence" 형식
+- choices 없음. explanation 한글: 칸마다 「본문 depend → dependence(전치사 뒤 명사)」처럼 무엇을 어떻게 바꿨는지와 근거 문장.`;
+}
+
+/** 같은 뿌리인가(어간 앞 60%·4글자 이상, 불규칙 꼴) */
+function sameRoot(a: string, b: string): boolean {
+  if (a === b) return true;
+  if (a.length < 4 || b.length < 4) return false;
+  const st = (w: string) => w.slice(0, Math.max(4, Math.floor(w.length * 0.6)));
+  return b.startsWith(st(a)) || a.startsWith(st(b)) || rootedByIrregular(a, [b]);
+}
+
+/**
+ * 요약문 2·3단어 정답 검사 — ⓐ는 본문에 연속으로 나오는 n단어와 차례·뿌리가 같고 적어도 한 낱말은 꼴이 달라야,
+ * ⓑ·ⓒ는 본문 낱말과 뿌리가 같되 본문에 그 꼴 그대로는 없어야 한다. 문제가 없으면 null.
+ */
+function summaryTransformProblem(passage: string, phrase: string, n: number, singles: string[]): string | null {
+  const toks = (passage.toLowerCase().replace(/[’‘]/g, "'").match(/[a-z']+/g) ?? []).map((w) => w.replace(/'s$/, ""));
+  const words = (phrase.toLowerCase().replace(/[’‘]/g, "'").match(/[a-z']+/g) ?? []).map((w) => w.replace(/'s$/, ""));
+  if (words.length !== n) return `요약문 정답 ⓐ는 ${n}단어여야 합니다(지금 ${words.length}단어).`;
+  if (passageHasConsecutiveWords(passage, phrase, n)) {
+    return `요약문 정답 ⓐ「${phrase}」가 본문 꼴 그대로입니다. 본문 낱말을 찾아 형태를 바꿔 쓰게 합니다(적어도 한 낱말의 꼴을 바꾼다).`;
+  }
+  let found = false;
+  for (let i = 0; i + n <= toks.length && !found; i++) {
+    if (words.every((w, k) => sameRoot(w, toks[i + k]!))) found = true;
+  }
+  if (!found) return `요약문 정답 ⓐ「${phrase}」의 낱말들이 본문에 같은 차례로 이어 나오지 않습니다. 본문에 연속으로 나오는 ${n}단어의 꼴만 바꿔 씁니다.`;
+  for (const one of singles) {
+    const w = (one.toLowerCase().match(/[a-z']+/g) ?? [])[0] ?? "";
+    if (!w || w.length < 3) continue;
+    if (toks.includes(w)) return `요약문 정답 「${one}」가 본문에 그 꼴 그대로 있습니다. 본문 낱말의 품사를 바꾼 꼴로 씁니다.`;
+    if (!toks.some((t) => sameRoot(w, t))) return `요약문 정답 「${one}」의 뿌리가 본문에 없습니다. 본문 낱말을 찾아 꼴을 바꿔 씁니다.`;
+  }
+  return null;
 }
 
 /** 지문 표지와 정답이 묶이거나 개수 보기가 고정인 유형은 셔플 금지 */
@@ -2836,9 +2864,10 @@ export function assertBasicQuestionShape(
         ans.match(/ⓐ\s*[:：]?\s*([^/ⓐⓑⓒ\n]+)/i) ||
         ans.match(/^([^/]+)/);
       const phrase = (m?.[1] || "").trim();
-      if (!passageHasConsecutiveWords(passage, phrase, n)) {
-        return `요약문 ${n}단어 정답(ⓐ)이 본문에 연속 ${n}단어로 있어야 합니다.`;
-      }
+      // 본문 낱말을 찾아 형태를 바꿔 쓰기(선생님 2026-11-25) — 꼴은 바뀌고 뿌리는 본문에 있어야 한다
+      const singles = [...ans.matchAll(/[ⓑⓒ]\s*[:：]?\s*([^/ⓐⓑⓒ\n]+)/g)].map((x) => x[1]!.trim());
+      const problem = summaryTransformProblem(passage, phrase, n, singles);
+      if (problem) return problem;
     }
 
     if (option.aingkaCode === "요약문빈칸영작") {

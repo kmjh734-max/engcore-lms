@@ -679,7 +679,7 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
         false,
         "요약문 빈칸 · 본문 연속 2단어 찾기",
         "요약문빈칸2단어",
-        "다음 글의 내용을 바탕으로 요약문의 빈칸에 들어갈 말을 본문에서 찾아 쓰시오."
+        "다음 글의 내용을 바탕으로 요약문의 빈칸에 들어갈 말을 본문에서 찾아 알맞은 형태로 바꿔 쓰시오."
       ),
       opt(
         "summary_short",
@@ -690,7 +690,7 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
         false,
         "요약문 빈칸 · 본문 연속 3단어 찾기",
         "요약문빈칸3단어",
-        "다음 글의 내용을 바탕으로 요약문의 빈칸에 들어갈 말을 본문에서 찾아 쓰시오."
+        "다음 글의 내용을 바탕으로 요약문의 빈칸에 들어갈 말을 본문에서 찾아 알맞은 형태로 바꿔 쓰시오."
       ),
       opt(
         "summary_short",
