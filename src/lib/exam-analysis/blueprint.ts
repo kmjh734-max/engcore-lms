@@ -1,4 +1,5 @@
 import { findOptionByKey } from "@/lib/question-generator/question-types";
+import { showsPassageAsIs } from "@/lib/exam-analysis/passage-leak";
 import type { BlueprintSlot } from "@/lib/question-generator/types";
 import { typeNameFromKey, type ExamItemRow, type ExamLevel } from "@/lib/exam-analysis/types";
 
@@ -271,6 +272,62 @@ export function buildMockSlots(
     } satisfies MockSlot;
   });
   return { slots, groupCount: group + 1 };
+}
+
+/**
+ * 동형모의고사 한 번에 받는 지문 수(서버가 이만큼에서 자른다). 30이던 때 폴더 「전체 선택」 42지문을 고르면
+ * 화면은 31번째 뒤 지문도 배정했는데 서버가 버려 그 자리에 앞 지문이 또 들어갔다(윌링 신도림고2 2026-12-01).
+ */
+export const MAX_MOCK_PASSAGES = 60;
+
+/**
+ * 문항마다 몇 번째 지문 자리(단위)에 들어가는지 — 화면(ExamMockBuilder)과 서버(mock route)가 같이 쓴다.
+ *
+ * 고른 지문이 원래 시험 지문 수보다 많으면 묶음을 풀어 남는 지문도 다 쓰게 한다. 예전에는 묶음을 전부 풀어
+ * 문항마다 한 자리씩 줬는데, 그러면 「원래 25지문·32문항」 시험에 지문 30개를 고를 때 자리가 32개라 지문 둘은
+ * 반드시 두 번 쓰였고(같은 지문이 2번·14번에 변형만 되어 나옴), 갈래 맞추기와 겹쳐 다섯 지문이 남았다
+ * (윌링 신도림고2 2026-12-01). 이제는 고른 지문 수만큼만 묶음을 푼다 — 남은 묶음은 원래 시험처럼
+ * 같은 지문 이어진 문항으로 나온다. 원문을 바꿔 보이는 문항끼리 묶인 것, 큰 묶음부터 푼다.
+ * removed: 뺀 번호 — 세지 않고 자기 묶음 자리에 그대로 둔다.
+ */
+export function mockUnitIndex(
+  slots: { group: number; optionKey: string }[],
+  groupCount: number,
+  passageCount: number,
+  removed: boolean[] = []
+): number[] {
+  const byGroup: number[][] = Array.from({ length: groupCount }, () => []);
+  slots.forEach((s, i) => {
+    if (!removed[i]) byGroup[s.group]?.push(i);
+  });
+  let units = byGroup.filter((u) => u.length > 0);
+  const marks = (u: number[]) => u.filter((i) => !showsPassageAsIs(slots[i]!.optionKey)).length;
+  while (units.length < passageCount) {
+    let best = -1;
+    units.forEach((u, k) => {
+      if (u.length < 2) return;
+      if (best < 0) return void (best = k);
+      const b = units[best]!;
+      if (u.length > b.length || (u.length === b.length && marks(u) > marks(b))) best = k;
+    });
+    if (best < 0) break;
+    const u = units[best]!;
+    units = [...units.slice(0, best), u.slice(0, -1), [u[u.length - 1]!], ...units.slice(best + 1)];
+  }
+  const out = slots.map(() => -1);
+  units.forEach((u, k) => u.forEach((i) => (out[i] = k)));
+  // 뺀 번호는 같은 묶음의 살아 있는 문항 자리로, 없으면 뒤에 따로 자리를 둔다(지문은 배정하지 않는다)
+  let extra = units.length;
+  const groupUnit = new Map<number, number>();
+  slots.forEach((s, i) => {
+    if (out[i]! >= 0 && !groupUnit.has(s.group)) groupUnit.set(s.group, out[i]!);
+  });
+  slots.forEach((s, i) => {
+    if (out[i]! >= 0) return;
+    if (!groupUnit.has(s.group)) groupUnit.set(s.group, extra++);
+    out[i] = groupUnit.get(s.group)!;
+  });
+  return out;
 }
 
 /** 서답형(서술형) 유형인가 — 인쇄(QuestionPrintView)와 같은 잣대 */

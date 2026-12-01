@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Icon } from "@/components/layout/NavIcon";
-import { applySlotEdits, isSubjectiveOptionKey, objectiveKeyFor, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
 import { passageKindFromLabel } from "@/lib/exam-analysis/passage-kind";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { billingFeatureFor } from "@/lib/question-generator/billing-buckets";
@@ -214,19 +214,27 @@ export function ExamMockBuilder({
   }, [slots, slotEdit]);
 
   const perSlot = chosen.length > groupCount;
+  /** 문항마다 지문 자리 — 고른 지문 수만큼만 묶음을 푼다(서버와 같은 mockUnitIndex, 윌링 2026-12-01) */
+  const removedKey = slots.map((s) => (slotEdit[s.no]?.removed ? 1 : 0)).join("");
+  const unitIdx = useMemo(
+    () => mockUnitIndex(slots, groupCount, Math.min(chosen.length, MAX_MOCK_PASSAGES), removedKey.split("").map((c) => c === "1")),
+    [slots, groupCount, chosen.length, removedKey]
+  );
   /*
    * 묶음이 풀리고 다시 묶이면 손으로 바꿔 둔 자리의 번호 뜻이 달라진다
    * (묶음 번호 ↔ 문항 번호). 엉뚱한 지문이 붙지 않게 비운다.
    */
+  const unitSig = unitIdx.join(",");
   useEffect(() => {
     setOverride({});
-  }, [perSlot]);
+  }, [unitSig]);
   const groups = useMemo(() => {
-    if (perSlot) return slots.map((s) => [s]);
-    const out: MockSlot[][] = Array.from({ length: groupCount }, () => []);
-    for (const s of slots) out[s.group]!.push(s);
-    return out;
-  }, [slots, groupCount, perSlot]);
+    const out: MockSlot[][] = [];
+    slots.forEach((s, i) => (out[unitIdx[i]!] ??= []).push(s));
+    return out.filter(Boolean);
+  }, [slots, unitIdx]);
+  /** 뺀 번호만 든 자리 — 지문을 주지 않는다 */
+  const liveGroup = groups.map((gs) => gs.some((s) => !slotEdit[s.no]?.removed));
   /*
    * 교과서·모의고사 지문 비율을 원래 시험지에 맞춘다 — 선생님 지적(2026-11-25)
    * 「교과서·모의고사 지문의 비율도 맞춰서 실제 동형도 그렇게 맞춰야 해」.
@@ -250,15 +258,36 @@ export function ExamMockBuilder({
       mock: chosen.map((_, i) => i).filter((i) => chosenKinds[i] === "mock"),
     };
     const turn = { textbook: round - 1, mock: round - 1 };
-    return groups.map((_, g) => {
+    let live = 0;
+    const base = groups.map((_, g) => {
+      if (!liveGroup[g]) return -1;
       const k = groupKinds[g];
       const pool = k ? pools[k] : [];
       // 같은 갈래 지문이 있으면 그 안에서 돌려 쓴다. 없으면 예전처럼 차례로
       if (pool.length) return pool[turn[k!]++ % pool.length]!;
-      return (g + round - 1) % n;
+      return (live++ + round - 1) % n;
     });
+    /*
+     * 갈래 안에서만 돌리면 한 갈래 지문은 두 번 쓰이고 다른 지문은 남는다(신도림고2 2026-12-01: 7개 두 번·5개 남음).
+     * 두 번째로 쓰인 자리는 안 쓴 지문으로 바꾼다 — 같은 갈래 먼저, 없으면 아무 지문이나.
+     */
+    const used = new Set<number>();
+    const dupAt: number[] = [];
+    base.forEach((p, g) => {
+      if (p < 0) return;
+      if (used.has(p)) dupAt.push(g);
+      else used.add(p);
+    });
+    const unused = chosen.map((_, i) => i).filter((i) => !used.has(i));
+    for (const g of dupAt) {
+      if (!unused.length) break;
+      const k = groupKinds[g];
+      const at = Math.max(0, unused.findIndex((i) => k && chosenKinds[i] === k));
+      base[g] = unused.splice(at, 1)[0]!;
+    }
+    return base;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [chosen.length, chosenKinds, groups, round, groupKinds.join(",")]);
+  }, [chosen.length, chosenKinds, groups, round, groupKinds.join(","), liveGroup.join(",")]);
   /** 묶음마다 문항 유형 키(바꿔 둔 유형이 있으면 그것) — 한 지문을 두 문항이 쓸 때 답이 드러나는지 가린다 */
   const unitKeys = useMemo(
     () => groups.map((gs) => gs.map((s) => slotEdit[s.no]?.optionKey ?? s.optionKey)),
@@ -446,7 +475,9 @@ export function ExamMockBuilder({
           <h2 className="text-base font-bold text-slate-900">1. 시험 범위 지문</h2>
           <p className="mt-0.5 text-xs text-slate-500">
             {perSlot
-              ? `고른 ${chosen.length}개 지문이 문항마다 하나씩 다 들어가요.`
+              ? liveGroup.filter(Boolean).length < chosen.length
+                ? `지문 자리 ${liveGroup.filter(Boolean).length}곳에 고른 지문을 하나씩 넣어요(같은 지문 두 번 없음). 남는 ${chosen.length - liveGroup.filter(Boolean).length}개는 여러 회차를 만들 때 다음 회차에 써요.`
+                : `고른 ${chosen.length}개 지문이 한 번씩 다 들어가요.`
               : `원래 시험처럼 지문 ${groupCount}개를 고르면 한 지문씩 배정돼요. 적게 고르면 돌아가며 여러 번 써요.`}
           </p>
           <div className="mt-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50/70 p-3">

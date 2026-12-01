@@ -3,7 +3,7 @@ import { after, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { loadOwnAnalysis, requireExamStaff } from "@/lib/exam-analysis/access";
-import { applySlotEdits, buildMockSlots, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { levelBriefFor } from "@/lib/exam-analysis/reading-level";
 import { countExamMocks, loadExamAnalysis } from "@/lib/exam-analysis/load";
@@ -50,7 +50,7 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
     /** 한 번에 만들 회차 수 (선생님 요청 2026-10-10) */
     rounds?: number;
   };
-  const inputs = (body.passages ?? []).slice(0, 30);
+  const inputs = (body.passages ?? []).slice(0, MAX_MOCK_PASSAGES);
   if (inputs.length === 0) {
     return NextResponse.json({ ok: false, message: "시험 범위 지문을 1개 이상 골라 주세요." }, { status: 400 });
   }
@@ -110,14 +110,12 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
    * 고른 지문이 묶음보다 많으면 묶음을 풀어 문항마다 다른 지문을 준다.
    * 그러면 문항 수만큼은 반드시 쓰인다. 손으로 정해 둔 자리는 그대로 지킨다.
    */
-  const spread = passages.length > groupCount;
-  // 화면이 문항마다 정해 보내면 그 차례로 읽는다 (묶음을 푼 경우)
-  const perSlot = body.perSlot === true;
-  const unitOf = (s: (typeof slots)[number], slotIdx: number) => (perSlot || spread ? slotIdx : s.group);
-  const unitCount = perSlot || spread ? slots.length : groupCount;
-
   // 선생님이 바꾼 유형·난이도·배점 — 객관식↔서술형이 바뀌면 번호도 다시 매긴다(화면과 같은 함수)
   const edited = applySlotEdits(slots, body.slotEdit, (k) => Boolean(findOptionByKey(k)));
+  // 고른 지문 수만큼만 묶음을 푼다 — 화면(ExamMockBuilder)과 같은 함수라 화면이 보낸 자리 번호와 맞는다(윌링 2026-12-01)
+  const unitIdx = mockUnitIndex(slots, groupCount, passages.length, edited.map((e) => Boolean(e.removed)));
+  const unitOf = (_s: (typeof slots)[number], slotIdx: number) => unitIdx[slotIdx]!;
+  const unitCount = Math.max(0, ...unitIdx) + 1;
   if (edited.every((e) => e.removed)) {
     return NextResponse.json({ ok: false, message: "만들 문항이 없어요. 뺀 번호를 다시 넣어 주세요." }, { status: 400 });
   }
@@ -277,7 +275,20 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
   const jobIds: string[] = [];
   for (const { round, blueprint } of blueprints) {
     // 회차 이름은 자동으로 「1차」「2차」… — 이 시험으로 만든 동형모의고사 차례대로
-    const config: GenerationRequestConfig = { ...baseConfig, title: `${baseTitle} ${round}차`, blueprint };
+    /*
+     * 그 회차에 배정된 지문만 작업에 넘긴다 — 작업은 받은 지문을 모두 분석(유료)하므로, 폴더 「전체 선택」으로
+     * 문항 수보다 많이 고르면 안 쓰는 지문까지 값을 썼다(지문 한도를 30 → 60으로 늘리며 2026-12-01).
+     */
+    const usedIdx = [...new Set(blueprint.map((b) => b.passageIndex))].sort((x, y) => x - y);
+    const remap = new Map(usedIdx.map((pi, k) => [pi, k]));
+    const roundPassages = usedIdx.map((pi) => passages[pi]!);
+    const config: GenerationRequestConfig = {
+      ...baseConfig,
+      passage: roundPassages[0]!.text,
+      passages: roundPassages,
+      title: `${baseTitle} ${round}차`,
+      blueprint: blueprint.map((b) => ({ ...b, passageIndex: remap.get(b.passageIndex)! })),
+    };
     const result = await createJobFromConfig(supabase, profile.id, profile.academy_id, {
       ...config,
       _billing: { mode: "post", billed: 0, billedAt: new Date(0).toISOString() },

@@ -1683,7 +1683,11 @@ export async function runGenerationJob(
       const noSub = new Set((process.env.QG_NO_SUB_CODES ?? "").split(",").map((s) => s.trim()).filter(Boolean));
       // 어휘는 다른 유형으로 바꾸지 않는다 — 다만 도표 지문이면 어휘 자체를 안 만들어 번호가 비므로 바꾼다
       const chart = isChartDescriptionPassage(cleanSourcePassage(String(item.passageText ?? "")));
-      if ((result.skipped || !result.payload) && (item.option.type !== "vocabulary" || chart) && !noSub.has(item.option.aingkaCode ?? "")) {
+      /*
+       * 동형모의고사 칸(item.slot)은 어휘도 바꿔 만든다 — 번호가 비면 시험지가 안 된다(윌링 신도림고2 2026-12-01:
+       * 22번 어휘개수가 검수에 걸려 그냥 빠져 3·22번이 없고 총점 94.6). 어휘끼리(개수 ↔ 추론) 먼저 바꾼다.
+       */
+      if ((result.skipped || !result.payload) && (item.option.type !== "vocabulary" || chart || item.slot) && !noSub.has(item.option.aingkaCode ?? "")) {
         const requestedLabel = item.option.label || item.option.key.split(":").pop() || "";
         /*
          * 왜 고른 유형으로 안 됐는지 적어 둔다.
@@ -1713,7 +1717,22 @@ export async function runGenerationJob(
           .filter((alt) => !setCfg || setFallbackAllowed(alt.key, siblings.map((w) => w.option.key)))
           .sort((a, b) => usedScore(a) - usedScore(b));
         // 대체 후보는 앞의 셋까지만 — 다 실패하는 지문에서 후보마다 두 번씩 값만 쓰던 것을 막는다
-        for (const alt of alternatives.slice(0, 3)) {
+        const tries = alternatives.slice(0, 3);
+        /*
+         * 동형모의고사 칸은 셋 다 안 되면 어느 지문에나 되는 내용 일치·불일치로 마지막 한 번 더 —
+         * 신도림고2 3번 제목추론이 대체 셋까지 다 걸려 번호가 비었다(2026-12-01).
+         */
+        if (item.slot) {
+          const tier = (item.slot.level ?? "하") === "상" ? "high" : "low";
+          for (const k of [`content_false:en:${tier}:내용불일치`, `content_true:en:${tier}:내용일치`]) {
+            const o = findOptionByKey(k);
+            if (o && !tries.some((t) => t.key === k) && !siblings.some((w) => w.option.key === k)) {
+              tries.push(o);
+              break;
+            }
+          }
+        }
+        for (const alt of tries) {
           const retry = await generateWithValidation({
             passage: item.passageText,
             analysis: item.analysis,
@@ -2073,6 +2092,9 @@ function fallbackOptionsFor(optionKey: string, level: "상" | "중" | "하", tur
   };
   const keys = /^grammar:/.test(optionKey)
     ? ["grammar:na:default:어법추론", "grammar:na:default:어법개수"]
+    : /^vocabulary:/.test(optionKey)
+      ? // 어휘는 어휘끼리 먼저(동형 칸만 여기로 온다) — 그래도 안 되면 읽기형
+        ["vocabulary:na:default:어휘추론", "vocabulary:na:default:어휘개수", ...rotate([`topic:en:${tier}:주제추론`, `title:en:${tier}:제목추론`])]
     : /^(writing|summary_short):/.test(optionKey)
       ? [
           // 지칭이 안 되면 같은 갈래(특정 표현 뜻 찾아 쓰기)부터 — 구현고2 서술 2가 제시어 배열로 바뀌었다(2026-11-24)
