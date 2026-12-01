@@ -309,6 +309,23 @@ function qNo(q: QuestionRow, index: number): string {
   return q.item_no?.trim() || padNo(index);
 }
 
+/** 배점 합을 100점으로 — 비율대로 0.1점 단위, 반올림 차이는 배점이 가장 큰 문항에 더한다 */
+function scalePointsTo100<T extends { points?: number | null }>(qs: T[]): T[] {
+  const total = qs.reduce((a, q) => a + (typeof q.points === "number" ? q.points : 0), 0);
+  if (total <= 0) return qs;
+  const out = qs.map((q) => (typeof q.points === "number" ? { ...q, points: Math.round((q.points * 1000) / total) / 10 } : q));
+  const sum = out.reduce((a, q) => a + (typeof q.points === "number" ? q.points : 0), 0);
+  const diff = Math.round((100 - sum) * 10) / 10;
+  if (diff !== 0) {
+    let big = -1;
+    out.forEach((q, i) => {
+      if (typeof q.points === "number" && (big < 0 || q.points > (out[big]!.points as number))) big = i;
+    });
+    if (big >= 0) out[big] = { ...out[big]!, points: Math.round(((out[big]!.points as number) + diff) * 10) / 10 };
+  }
+  return out;
+}
+
 function pointsTag(q: QuestionRow): string {
   return typeof q.points === "number" ? ` [${q.points}점]` : "";
 }
@@ -1317,12 +1334,25 @@ export function QuestionPrintView({
   const [dragFrom, setDragFrom] = useState<number | null>(null);
   const [dragOver, setDragOver] = useState<number | null>(null);
   /** 끈 유형을 뺀 문항 */
+  /*
+   * 동형모의고사 배점을 100점으로 환산 — 윌링 2026-12-01 「100점으로 자동 환산되는 기능」.
+   * 서답형을 빼거나 못 만든 번호가 있으면 합이 94.6점처럼 모자랐다. 배점 비율은 그대로 두고 0.1점 단위로 맞춘다.
+   */
+  const [scaleTo100, setScaleTo100] = useState(true);
+  const rawTotal = useMemo(
+    () => Math.round(questions.reduce((a, q) => a + (typeof q.points === "number" ? q.points : 0), 0) * 10) / 10,
+    [questions]
+  );
+  const scaledQuestions = useMemo(() => {
+    if (!examMeta || !scaleTo100 || rawTotal <= 0 || rawTotal === 100) return questions;
+    return scalePointsTo100(questions);
+  }, [questions, examMeta, scaleTo100, rawTotal]);
   const shown = useMemo(() => {
-    if (offTypes.size === 0) return questions;
-    return groupQuestionsByPrintType(questions, typeOrder)
+    if (offTypes.size === 0) return scaledQuestions;
+    return groupQuestionsByPrintType(scaledQuestions, typeOrder)
       .filter((g) => !offTypes.has(g.code))
       .flatMap((g) => g.items);
-  }, [questions, offTypes, typeOrder]);
+  }, [scaledQuestions, offTypes, typeOrder]);
 
   const displayItems: DisplayItem[] = useMemo(() => {
     if (shown.length === 0) return [];
@@ -2395,6 +2425,12 @@ export function QuestionPrintView({
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
               <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                 <p className="text-xs font-semibold text-slate-700">학교 시험지 양식 글귀</p>
+                {rawTotal > 0 && rawTotal !== 100 ? (
+                  <label className="flex items-center gap-1.5 text-xs text-slate-700">
+                    <input type="checkbox" checked={scaleTo100} onChange={(e) => setScaleTo100(e.target.checked)} />
+                    배점 100점으로 환산 <span className="text-slate-500">(지금 합 {rawTotal}점)</span>
+                  </label>
+                ) : null}
                 <button
                   type="button"
                   className="text-xs text-brand-700 hover:underline"
