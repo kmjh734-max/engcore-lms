@@ -7,6 +7,34 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { HOMEWORK_CHECK_LABELS, listStudyPlans, loadStudyPlan, type HomeworkCheck } from "@/lib/study-plan";
 import { weeksInMonth } from "@/lib/study-plan/weekday-dates";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
+import {
+  computePlanDoneCells,
+  planAreaKind,
+  refineState,
+  type PlanDoneCell,
+  type PlanDoneState,
+} from "@/lib/study-plan/plan-done";
+
+/** 「실제」 줄 색 — 선생님 편집 화면과 같은 뜻 */
+const ACTUAL_TONE: Record<PlanDoneState, string> = {
+  done: "text-emerald-700",
+  partial: "text-amber-700",
+  missing: "text-rose-600",
+  upcoming: "text-slate-400",
+  none: "text-slate-400",
+};
+
+/** 듣기·단어 칸 아래 「실제: …」 — 학생도 계획과 실제 한 것을 나란히 본다(선생님 2026-12-02) */
+function ActualText({ cell, progress }: { cell: PlanDoneCell | undefined; progress: string }) {
+  if (!cell) return null;
+  const state = refineState(cell, progress);
+  if (state === "none" || state === "upcoming") return null;
+  return (
+    <p className={`mt-1 text-xs ${ACTUAL_TONE[state]}`}>
+      <span className="font-semibold">실제</span> {cell.text}
+    </p>
+  );
+}
 
 interface PageProps {
   searchParams: Promise<{ year?: string; month?: string }>;
@@ -46,6 +74,11 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
     loadStudyPlan(admin, profile!.id, year, month),
     listStudyPlans(admin, profile!.id),
   ]);
+  // 듣기·단어를 실제로 했는지 — 못 읽어도 일정표는 보여 준다
+  const done = plan
+    ? await computePlanDoneCells(admin, { studentId: profile!.id, year, month, sessionDates: plan.sessionDates }).catch(() => null)
+    : null;
+  const cellOf = new Map((done?.cells ?? []).map((c) => [`${c.area}-${c.week}-${c.index}`, c]));
 
   return (
     <div>
@@ -112,6 +145,9 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
                             {e.progress ? <p className="text-slate-800">{e.progress}</p> : null}
                             {e.homework ? <p className="text-brand-700">숙제: {e.homework}</p> : null}
                             {e.note ? <p className="text-xs text-slate-500">{e.note}</p> : null}
+                            {planAreaKind(r.area) ? (
+                              <ActualText cell={cellOf.get(`${planAreaKind(r.area)}-${r.week}-${i}`)} progress={e.progress} />
+                            ) : null}
                             <CheckMark check={e.check} />
                             {!e.progress && !e.homework && !e.note && !e.check ? (
                               <span className="text-slate-300">–</span>

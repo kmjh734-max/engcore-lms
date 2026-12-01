@@ -5,6 +5,7 @@ import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createStudyPlan, saveStudyPlanRows, type Attendance, type PlanRow } from "@/lib/study-plan";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
+import { syncPlan } from "@/lib/study-plan/auto-check";
 import { monthSessionDates, sessionsPerWeekFrom, weekdayLabel } from "@/lib/study-plan/weekday-dates";
 import { studentClassWeekdays } from "@/lib/study-plan/student-weekdays";
 import { loadStudentTodayStatus, type TodayStudyStatus } from "@/lib/study-plan/today-status";
@@ -82,7 +83,7 @@ export async function savePlanAction(input: {
 
   const { data: plan } = await admin
     .from("study_plans")
-    .select("id, academy_id")
+    .select("id, academy_id, student_id, year, month, session_dates")
     .eq("id", input.planId)
     .maybeSingle();
   if (!plan || plan.academy_id !== profile.academy_id) {
@@ -101,6 +102,22 @@ export async function savePlanAction(input: {
   } catch (e) {
     // 실패를 삼키지 않는다 — 삼키면 저장된 줄 알고 화면을 닫는다
     return { ok: false, message: e instanceof Error ? e.message : "저장하지 못했어요." };
+  }
+  /*
+   * 화면을 열어 둔 사이에 학생이 듣기·단어를 끝냈으면 서버가 찍은 「완료」가 이 저장으로 덮였을 수 있다.
+   * 저장한 표를 학생 기록과 다시 맞춘다(선생님 2026-12-02). 못 맞춰도 저장은 된 것이다.
+   */
+  try {
+    await syncPlan(admin, {
+      planId: input.planId,
+      studentId: String(plan.student_id),
+      year: Number(plan.year),
+      month: Number(plan.month),
+      sessionDates: input.sessionDates ?? ((plan.session_dates ?? {}) as Record<string, string[]>),
+      sessions: input.sessionsPerWeek,
+    });
+  } catch (e) {
+    console.error("[study-plan] sync after save failed", e);
   }
   revalidatePath("/admin/study-plans");
   // 학생이 보는 화면도 다시 그리게 한다

@@ -1,6 +1,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { ScheduleAssignmentRow } from "@/lib/listening/schedule/types";
 import { fetchAllRows } from "@/lib/supabase/fetch-all-rows";
+import { syncStudyPlanAutoChecksQuietly } from "@/lib/study-plan/auto-check";
 
 async function refreshDailyTaskCounts(
   admin: SupabaseClient,
@@ -20,14 +21,21 @@ async function refreshDailyTaskCounts(
       ? "in_progress"
       : "pending";
 
-  await admin
+  const { data: updated } = await admin
     .from("listening_daily_tasks")
     .update({
       completed_count: completedCount,
       status: nextStatus,
       completed_at: allDone ? new Date().toISOString() : null,
     })
-    .eq("id", dailyTaskId);
+    .eq("id", dailyTaskId)
+    .select("student_id, task_date");
+
+  // 하루 과제를 다 끝내면 학습일정표 그 회차 듣기 칸에 「완료」를 찍는다(선생님 2026-12-02)
+  const row = updated?.[0];
+  if (allDone && row?.student_id) {
+    await syncStudyPlanAutoChecksQuietly(admin, String(row.student_id), [String(row.task_date ?? "")]);
+  }
 
   return { completedCount, allDone };
 }

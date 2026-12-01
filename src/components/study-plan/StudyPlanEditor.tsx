@@ -4,14 +4,15 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Alert } from "@/components/ui/Alert";
 import { Button } from "@/components/ui/Button";
 import { classScheduleAction, createPlanAction, savePlanAction } from "@/app/admin/study-plans/actions";
+import { loadAssignedPlan, loadPlanDoneStatus, findVocabSetsForPlanDays } from "@/lib/study-plan/auto-fill";
 import {
-  loadAssignedPlan,
-  loadPlanDoneStatus,
-  type AutoFillArea,
+  planAreaKind as autoFillArea,
+  plannedDaysOf,
+  refineState,
   type PlanDoneArea,
   type PlanDoneCell,
   type PlanDoneState,
-} from "@/lib/study-plan/auto-fill";
+} from "@/lib/study-plan/plan-done";
 import {
   ATTENDANCE_LABELS,
   emptyEntry,
@@ -109,43 +110,6 @@ function ActualLine({ cell, state }: { cell: PlanDoneCell; state: PlanDoneState 
   );
 }
 
-/** 진도 칸의 "Day 15, 16" · "Day 9,10" · "Day 1~3" 에서 Day 번호들을 뽑는다 */
-function plannedDaysOf(text: string): number[] {
-  const out: number[] = [];
-  const re = /day\s*([\d][\d\s,~\-]*)/gi;
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(text)) !== null) {
-    for (const part of m[1]!.split(",")) {
-      const range = /(\d+)\s*[~\-]\s*(\d+)/.exec(part);
-      if (range) {
-        for (let d = Number(range[1]); d <= Number(range[2]) && d - Number(range[1]) < 50; d += 1) out.push(d);
-      } else {
-        const n = Number(part.trim());
-        if (n) out.push(n);
-      }
-    }
-  }
-  return [...new Set(out)];
-}
-
-/**
- * 단어 칸은 계획에 적힌 Day 와 실제 합격한 Day 를 맞춰 본다.
- * "Day 11, 12" 인데 Day11 불합격·Day12 2단계면 「덜 함」, 둘 다 합격이면 「했음」.
- * 계획에 Day 가 없으면 서버가 준 상태(단계를 하나라도 끝냈으면 했음)를 그대로 쓴다.
- */
-function refineState(cell: PlanDoneCell, progress: string): PlanDoneState {
-  if (cell.area !== "vocab") return cell.state;
-  if (cell.state === "upcoming" || cell.state === "none") return cell.state;
-  const planned = plannedDaysOf(progress);
-  if (planned.length === 0) return cell.state;
-  const passed = new Set(cell.passedDays ?? []);
-  const touched = new Set(cell.touchedDays ?? []);
-  const hit = planned.filter((d) => passed.has(d)).length;
-  if (hit === planned.length) return "done";
-  if (hit > 0 || planned.some((d) => touched.has(d)) || (cell.touchedDays?.length ?? 0) > 0) return "partial";
-  return "missing";
-}
-
 /** 영역 이름·교재명으로 강좌(영상) 기록과 이어지는 줄인지 — "강좌/영상/인강" 이거나 교재명이 듣는 강좌 이름과 같을 때 */
 function isCourseRow(area: string, textbook: string, courseTitles: string[]): boolean {
   if (courseTitles.length === 0) return false;
@@ -162,9 +126,12 @@ function isCourseRow(area: string, textbook: string, courseTitles: string[]): bo
 /** 숙제 확인 네 단계 단추 */
 function CheckButtons({
   value,
+  auto,
   onPick,
 }: {
   value: HomeworkCheck;
+  /** 학생이 끝내서 저절로 찍힌 「완료」 */
+  auto?: boolean;
   onPick: (next: HomeworkCheck) => void;
 }) {
   const tone: Record<Exclude<HomeworkCheck, "">, string> = {
@@ -173,7 +140,7 @@ function CheckButtons({
     done: "border-emerald-500 bg-emerald-50 text-emerald-700",
   };
   return (
-    <div className="flex gap-0.5">
+    <div className="flex items-center gap-0.5" title={auto ? "학생이 끝내서 저절로 찍힌 완료예요. 누르면 손으로 바꿀 수 있어요." : undefined}>
       {(Object.keys(HOMEWORK_CHECK_LABELS) as Array<Exclude<HomeworkCheck, "">>).map((key) => {
         const on = value === key;
         return (
@@ -189,16 +156,9 @@ function CheckButtons({
           </button>
         );
       })}
+      {auto && value === "done" ? <span className="shrink-0 pl-0.5 text-[10px] font-semibold text-emerald-600">자동</span> : null}
     </div>
   );
-}
-
-/** 영역 이름을 보고 듣기·단어 중 무엇과 이어지는지 고른다 */
-function autoFillArea(area: string): AutoFillArea | null {
-  const t = area.replace(/\s/g, "");
-  if (t.includes("듣기")) return "listening";
-  if (t.includes("단어") || t.includes("어휘")) return "vocab";
-  return null;
 }
 
 /**
@@ -223,7 +183,7 @@ function applyAutoDone(
       if (!cell || refineState(cell, e.progress) !== "done") return e;
       touched = true;
       count += 1;
-      return { ...e, check: "done" as HomeworkCheck };
+      return { ...e, check: "done" as HomeworkCheck, auto: true };
     });
     return touched ? { ...r, entries } : r;
   });
@@ -264,6 +224,28 @@ export function StudyPlanEditor({
   const [attendance, setAttendance] = useState<Record<string, Attendance[]>>(plan?.attendance ?? {});
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+
+  /**
+   * 단어 칸 「시험지」 — 진도 칸의 Day 와 교재명으로 배정된 단어장을 찾아 시험지 인쇄 화면을 연다.
+   * 선생님 요청(2026-12-02): 일정표에서 단어가 Day 1, 2 이면 거기서 바로 1, 2 시험지를 뽑게.
+   */
+  async function openVocabExam(textbook: string, days: number[]) {
+    // 팝업 막힘을 피하려고 누른 순간 창부터 연다
+    const win = window.open("about:blank", "_blank");
+    const r = await findVocabSetsForPlanDays({ studentId: student.id, textbook, days });
+    if (!r.ok) {
+      win?.close();
+      setMsg({ ok: false, text: r.message });
+      return;
+    }
+    if (r.missing.length > 0) {
+      setMsg({ ok: false, text: `Day ${r.missing.join(", ")} 단어장은 이 학생에게 배정된 것이 없어 빼고 뽑았어요.` });
+    }
+    const params = new URLSearchParams({ sets: r.setIds.join(","), mode: "exam", back: "/admin/study-plans" });
+    const url = `/admin/vocab/print?${params.toString()}`;
+    if (win) win.location.href = url;
+    else window.location.href = url;
+  }
   /** 목차에서 고르기: 어느 칸에 넣을지 */
   const [picking, setPicking] = useState<{ week: number; area: string; index: number } | null>(null);
   /** 듣기·단어에서 끌어오는 중인 영역 이름 */
@@ -1015,6 +997,16 @@ export function StudyPlanEditor({
                               className="ui-input h-8 flex-1 text-sm"
                               placeholder={linked ? "계획" : "학습진도"}
                             />
+                            {kind === "vocab" && plannedDaysOf(entry.progress).length > 0 ? (
+                              <button
+                                type="button"
+                                onClick={() => openVocabExam(row.textbook, plannedDaysOf(entry.progress))}
+                                title={`${entry.progress} 단어 시험지 뽑기`}
+                                className="h-8 shrink-0 rounded-md border border-slate-200 px-2 text-xs font-semibold text-slate-600 hover:bg-slate-50"
+                              >
+                                시험지
+                              </button>
+                            ) : null}
                             {linked ? null : (
                               <button
                                 type="button"
@@ -1053,10 +1045,12 @@ export function StudyPlanEditor({
                           />
                           <CheckButtons
                             value={entry.check}
+                            auto={Boolean(entry.auto)}
                             onPick={(next) =>
                               patch(week, area, (r) => ({
                                 ...r,
-                                entries: r.entries.map((x, k) => (k === i ? { ...x, check: next } : x)),
+                                // 선생님이 고른 값은 손으로 찍은 것 — 저절로 바뀌지 않는다
+                                entries: r.entries.map((x, k) => (k === i ? { ...x, check: next, auto: false } : x)),
                               }))
                             }
                           />

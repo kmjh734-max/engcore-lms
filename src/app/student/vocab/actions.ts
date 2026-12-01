@@ -1,5 +1,6 @@
 "use server";
 
+import { syncStudyPlanAutoChecksQuietly } from "@/lib/study-plan/auto-check";
 import { revalidatePath } from "next/cache";
 import { flushAiUsage, setAiUsage } from "@/lib/ai-usage/context";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -594,6 +595,11 @@ export async function submitStage4(
   }
 
   revalidateSet(setId);
+
+  // 종합테스트에 처음 붙으면 학습일정표 그 회차 단어 칸에 「완료」를 찍는다(선생님 2026-12-02)
+  if (passed && !progress.stage4_passed_at) {
+    await syncStudyPlanAutoChecksQuietly(admin, studentId);
+  }
 
   return {
     ...actionSuccess(passed ? "합격이에요!" : "아쉬워요. 다시 도전해 보세요."),

@@ -32,6 +32,11 @@ export type PlanEntry = {
   homework: string;
   note: string;
   check: HomeworkCheck;
+  /**
+   * 학생이 듣기·단어를 끝내서 서버가 저절로 「완료」를 찍었으면 true.
+   * 선생님이 손으로 찍은 칸(auto 없음)은 저절로 바꾸지 않는다(2026-12-02).
+   */
+  auto?: boolean;
 };
 
 /** 회차 출결 — 빈 문자열은 아직 적지 않음 */
@@ -84,6 +89,7 @@ export function fitEntries(entries: unknown, sessions: number): PlanEntry[] {
       note: String(e.note ?? ""),
       // 예전에 저장한 줄에는 이 칸이 없다 — 모르는 값은 빈 칸으로 둔다
       check: (HOMEWORK_CHECKS as string[]).includes(check) ? (check as HomeworkCheck) : "",
+      ...(e.auto === true && check === "done" ? { auto: true } : {}),
     };
   });
 }
