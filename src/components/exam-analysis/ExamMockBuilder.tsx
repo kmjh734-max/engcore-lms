@@ -7,6 +7,7 @@ import { Icon } from "@/components/layout/NavIcon";
 import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
 import { passageKindFromLabel } from "@/lib/exam-analysis/passage-kind";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
+import { recommendAssignment, type PassageFeatures } from "@/lib/exam-analysis/passage-fit";
 import { billingFeatureFor } from "@/lib/question-generator/billing-buckets";
 import { QUESTION_TYPE_GROUPS } from "@/lib/question-generator/question-types";
 import type { MaterialPassage } from "@/lib/exam-analysis/load";
@@ -80,6 +81,12 @@ export function ExamMockBuilder({
   const [rounds, setRounds] = useState(1);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
+  /*
+   * 「유형 맞춤 추천」 — 지문마다 어떤 유형이 잘 맞는지 재서 칸에 짝짓는다(선생님 2026-12-02). 추천한 지문과
+   * 그 까닭을 기억해 두고, 선생님이 그 칸을 바꾸면 까닭은 지운다(바꾼 지문은 추천이 아니다).
+   */
+  const [rec, setRec] = useState<{ assignment: number[]; reasons: string[] } | null>(null);
+  const [recBusy, setRecBusy] = useState(false);
 
   /*
    * 고른 지문이 원래 시험의 지문 묶음보다 많으면 묶음을 푼다.
@@ -306,6 +313,40 @@ export function ExamMockBuilder({
       passageKinds: chosenKinds,
     });
   }, [groups, override, chosen.length, defaultAssignment, unitKeys, chosenKinds]);
+  async function recommend() {
+    if (!chosen.length || recBusy) return;
+    setRecBusy(true);
+    setMessage(null);
+    try {
+      const res = await fetch(`/api/exam-analysis/${analysisId}/mock/recommend`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          passages: chosen.map((c) => (c.kind === "material" ? { materialItemId: c.id } : { text: c.text, title: c.title })),
+        }),
+      });
+      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string; features?: PassageFeatures[] };
+      if (!res.ok || !data.features) throw new Error(data.message ?? "추천하지 못했어요.");
+      const live = groups.map((gs) => gs.filter((x) => !slotEdit[x.no]?.removed));
+      const got = recommendAssignment(
+        live.map((gs) => gs.map((x) => slotEdit[x.no]?.optionKey ?? x.optionKey)),
+        data.features,
+        { unitKinds: groupKinds, passageKinds: chosenKinds }
+      );
+      if (!got) throw new Error(`고른 지문(${chosen.length}개)이 지문 자리(${live.filter((g) => g.length).length}곳)보다 적어 추천할 수 없어요. 지문을 더 골라 주세요.`);
+      setRec(got);
+      setOverride(Object.fromEntries(got.assignment.map((p, g) => [g, p] as const).filter(([, p]) => p >= 0)));
+    } catch (e) {
+      setMessage(e instanceof Error ? e.message : "추천하지 못했어요.");
+    } finally {
+      setRecBusy(false);
+    }
+  }
+  // 지문을 새로 고르거나 묶음이 바뀌면 추천도 버린다(자리 번호 뜻이 달라진다)
+  useEffect(() => {
+    setRec(null);
+  }, [unitSig, chosen.length]);
+
   /** 원래 시험지와 지금 배정의 교과서·모의 문항 수 */
   const sourceMix = useMemo(() => {
     const orig = { textbook: 0, mock: 0 };
@@ -745,7 +786,19 @@ export function ExamMockBuilder({
             <div className="flex items-center gap-1.5">
               <button
                 type="button"
-                onClick={reshuffleAssignment}
+                onClick={() => void recommend()}
+                disabled={!chosen.length || recBusy}
+                title="지문마다 어떤 유형이 잘 맞는지 재서 칸에 짝지어요. 고른 뒤에도 칸마다 바꿀 수 있어요."
+                className="h-8 rounded-lg bg-brand-600 px-3 text-[13px] font-semibold text-white hover:bg-brand-700 disabled:opacity-40"
+              >
+                {recBusy ? "추천하는 중…" : "유형 맞춤 추천"}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setRec(null);
+                  reshuffleAssignment();
+                }}
                 disabled={chosen.length < 2}
                 className="h-8 rounded-lg border border-slate-300 px-3 text-[13px] font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40"
               >
@@ -754,7 +807,10 @@ export function ExamMockBuilder({
               {Object.keys(override).length ? (
                 <button
                   type="button"
-                  onClick={() => setOverride({})}
+                  onClick={() => {
+                    setOverride({});
+                    setRec(null);
+                  }}
                   className="h-8 rounded-lg px-2.5 text-[13px] font-semibold text-slate-500 hover:text-slate-800"
                 >
                   처음대로
@@ -856,6 +912,9 @@ export function ExamMockBuilder({
                     ))}
                   </select>
                 </div>
+                {rec && rec.assignment[gi] === assignment[gi] && rec.reasons[gi] ? (
+                  <p className="mt-1 text-[11px] text-brand-700">추천 · {rec.reasons[gi]}</p>
+                ) : null}
                 <ul className="mt-1.5 space-y-1">
                   {g.map((s) => (
                     <li key={s.no} className={`flex flex-wrap items-center gap-1.5 text-[13px]${editOf(s.no).removed ? " opacity-40" : ""}`}>
