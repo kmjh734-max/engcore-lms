@@ -23,6 +23,7 @@ import {
 import {
   emptyMarkupUsage,
   generateSentenceMarkup,
+  primeAnalysisMarkupCache,
   type MarkupUsage,
 } from "@/lib/lesson-materials/generate-analysis-markup";
 import { verifyAnalysisMarkups } from "@/lib/lesson-materials/analysis-markup-verify";
@@ -800,7 +801,8 @@ export async function generateAnalysisReport(input: {
     const markupUsage: MarkupUsage = emptyMarkupUsage();
     /** 문장별 부연 설명. 표시 분석 호출이 같이 받아 온다(예전 분석서의 추가 설명 자리). */
     const markupNotes: string[] = [];
-    const markupTask = runWithConcurrency(
+    // 12개를 한꺼번에 띄우기 전에 공통 지시문을 한 번 데운다(primeAnalysisMarkupCache 설명).
+    const markupTask = primeAnalysisMarkupCache({ apiKey, signal: controller.signal }).then(() => runWithConcurrency(
       lines,
       MARKUP_CONCURRENCY,
       async (line, i) => {
@@ -824,7 +826,7 @@ export async function generateAnalysisReport(input: {
           return null;
         }
       }
-    );
+    ));
 
     let grammarPart: RawAnalysisResponse;
     let markups: Array<AnalysisSentenceMarkup | null>;

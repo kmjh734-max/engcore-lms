@@ -81,6 +81,44 @@ export function resolveAnalysisMarkupEffort(): "low" | "medium" | "high" {
 
 type Called = { text: string; inputTokens: number; outputTokens: number };
 
+/**
+ * 캐시 데우기(2026-12-02). 문장 표시는 문장마다 12개씩 한꺼번에 부르는데, 캐시가 식어 있으면
+ * 첫 12개가 모두 공통 지시문(약 8,500토큰)을 제값에 읽는다(미금 12-02: 그런 호출이 문장당 30원 → 70~94원).
+ * 지시문(system)과 응답 꼴만 먼저 한 번 보내 16토큰에서 끊어 두면 뒤 호출들이 캐시로 읽는다.
+ * gpt-5.6은 앞 요청 전체가 메시지 단위로 새 요청의 앞부분일 때만 읽으므로 system 하나만 보낸다.
+ * 실패해도 분석서 만들기에는 상관없다. 사용량은 openAiFetch가 기록한다.
+ */
+export async function primeAnalysisMarkupCache(input: { apiKey: string; signal: AbortSignal }): Promise<void> {
+  const model = resolveAnalysisMarkupModel();
+  const body: Record<string, unknown> = {
+    model,
+    messages: [{ role: "system", content: ANALYSIS_MARKUP_SYSTEM_PROMPT }],
+    prompt_cache_key: "analysis-markup",
+    response_format: {
+      type: "json_schema",
+      json_schema: { name: "analysis_markup", strict: true, schema: ANALYSIS_MARKUP_SCHEMA },
+    },
+  };
+  if (studentRecordModelSupportsTemperature(model)) body.temperature = 0.2;
+  if (isGpt5FamilyModel(model)) {
+    body.max_completion_tokens = 16;
+    body.reasoning_effort = resolveAnalysisMarkupEffort();
+  } else {
+    body.max_tokens = 16;
+  }
+  try {
+    const res = await openAiFetch("https://api.openai.com/v1/chat/completions", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${input.apiKey}` },
+      signal: input.signal,
+      body: JSON.stringify(body),
+    });
+    await res.text();
+  } catch {
+    // 데우기는 덤이다
+  }
+}
+
 async function callMarkup(input: {
   apiKey: string;
   user: string;
