@@ -1,5 +1,5 @@
 import { rebalanceJobAnswers } from "@/lib/question-generator/answer-balance";
-import { unscrambleJobWordBanks } from "@/lib/question-generator/bank-order";
+import { unscrambleJobWordBanks, unscrambleWordBanks } from "@/lib/question-generator/bank-order";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { sweepSavedQuestions } from "@/lib/question-generator/final-sweep";
 import { aiReviewEnabled, reviewGeneratedQuestion } from "@/lib/question-generator/ai-review";
@@ -2230,6 +2230,11 @@ export async function regenerateSingleQuestion(opts: {
     delete patch.instruction;
     delete patch.question_text;
     delete patch.passage_modified;
+  }
+  // 서술형 <보기>가 정답 차례 그대로면 섞기(작업 마무리와 같게, 2026-12-04)
+  if (typeof patch.question_text === "string" && typeof patch.correct_answer === "string") {
+    const un = unscrambleWordBanks(patch.question_text, patch.correct_answer);
+    if (un) patch.question_text = un;
   }
 
   await admin
