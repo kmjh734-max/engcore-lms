@@ -1,4 +1,5 @@
 import { rebalanceJobAnswers } from "@/lib/question-generator/answer-balance";
+import { unscrambleJobWordBanks } from "@/lib/question-generator/bank-order";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { sweepSavedQuestions } from "@/lib/question-generator/final-sweep";
 import { aiReviewEnabled, reviewGeneratedQuestion } from "@/lib/question-generator/ai-review";
@@ -922,6 +923,12 @@ async function finalizeGenerationJob(
     await rebalanceJobAnswers(createAdminClient(), jobId);
   } catch (e) {
     console.error("answer rebalance failed", e);
+  }
+  // 서술형 <보기>가 정답 차례 그대로면 다시 섞기(이근찬 선생님 2026-12-04) — 학교 양식 서술형은 섞는 길을 안 탔다
+  try {
+    await unscrambleJobWordBanks(createAdminClient(), jobId);
+  } catch (e) {
+    console.error("word bank unscramble failed", e);
   }
 
   const completed = await countSavedQuestions(jobId);
