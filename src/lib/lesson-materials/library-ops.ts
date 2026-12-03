@@ -407,6 +407,102 @@ export async function copyLessonMaterialProjects(
   };
 }
 
+/**
+ * 고른 지문 여러 개를 하나로 합친 새 지문을 만든다 — 원본은 그대로 둔다.
+ * Jayden 선생님 2026-12-03: 「학교 선생님이 교과서 본문을 편집하셔서, 입력해 둔 지문들을 합치고 싶다」.
+ * 문장(영어·해석)은 받은 차례대로 이어 붙이고, 분석·수업용 자료처럼 지문 하나에 딸린 결과는 옮기지 않는다
+ * (합친 글과 맞지 않으므로 새로 만든다). 새 지문은 첫 지문의 폴더 맨 뒤에 둔다.
+ */
+export async function mergeLessonMaterialProjects(
+  role: Role,
+  input: { projectIds: string[]; title: string }
+): Promise<ActionResult & { projectId?: string }> {
+  const { profile, error } = await requireRole(role);
+  if (error) return error;
+
+  const ids = [...new Set((input.projectIds ?? []).filter(Boolean))];
+  if (ids.length < 2) return actionError("합칠 지문을 2개 이상 골라 주세요.");
+  const title = (input.title ?? "").trim();
+  if (!title) return actionError("합친 지문의 제목을 입력해 주세요.");
+
+  const supabase = await createClient();
+  let projectQuery = supabase
+    .from("lesson_material_projects")
+    .select("id,title,source,folder_id,teacher_id")
+    .in("id", ids)
+    .eq("academy_id", profile!.academy_id!)
+    .is("deleted_at", null);
+  if (role === "teacher") {
+    projectQuery = projectQuery.or(`teacher_id.eq.${profile!.id},created_by.eq.${profile!.id}`);
+  }
+  const { data: projects, error: projectsErr } = await projectQuery;
+  if (projectsErr) return actionError(projectsErr.message);
+  if ((projects?.length ?? 0) !== ids.length) return actionError("고른 지문 중 찾을 수 없는 것이 있습니다.");
+
+  const { data: items, error: itemsErr } = await pageRows((from, to) =>
+    supabase
+      .from("lesson_material_items")
+      .select("project_id,label,title,english_text,korean_text,order_index")
+      .in("project_id", ids)
+      .order("order_index", { ascending: true })
+      .order("id", { ascending: true })
+      .range(from, to)
+  );
+  if (itemsErr) return actionError(itemsErr.message);
+
+  const byProject = new Map<string, NonNullable<typeof items>>();
+  for (const it of items ?? []) {
+    const list = byProject.get(it.project_id) ?? [];
+    list.push(it);
+    byProject.set(it.project_id, list);
+  }
+  const merged = ids.flatMap((id) => byProject.get(id) ?? []);
+  if (merged.length === 0) return actionError("고른 지문에 문장이 없습니다.");
+
+  const first = projects!.find((p) => p.id === ids[0])!;
+  const sources = [...new Set(ids.map((id) => projects!.find((p) => p.id === id)?.source?.trim()).filter(Boolean))];
+  const nextIndex = await nextOrderIndexInFolder(supabase, profile!.academy_id!, first.folder_id ?? null);
+
+  const { data: inserted, error: insertErr } = await supabase
+    .from("lesson_material_projects")
+    .insert({
+      folder_id: first.folder_id ?? null,
+      title,
+      title_en: null,
+      source: sources.length === 1 ? sources[0] : (first.source ?? null),
+      teacher_id: role === "teacher" ? profile!.id : (first.teacher_id ?? null),
+      created_by: profile!.id,
+      academy_id: profile!.academy_id,
+      order_index: nextIndex,
+      deleted_at: null,
+    })
+    .select("id")
+    .single();
+  if (insertErr || !inserted?.id) return actionError(insertErr?.message ?? "합치지 못했습니다.");
+
+  const rows = merged.map((it, i) => ({
+    project_id: inserted.id,
+    label: it.label,
+    title: it.title,
+    english_text: it.english_text,
+    korean_text: it.korean_text,
+    order_index: i,
+    academy_id: profile!.academy_id,
+  }));
+  const { error: itemInsertErr } = await supabase.from("lesson_material_items").insert(rows);
+  if (itemInsertErr) {
+    // 문장 없는 빈 지문을 남기지 않는다
+    await supabase.from("lesson_material_projects").delete().eq("id", inserted.id);
+    return actionError(itemInsertErr.message);
+  }
+
+  revalidateLibrary(role);
+  return {
+    ...actionSuccess(`지문 ${ids.length}개를 「${title}」 하나로 합쳤습니다(문장 ${rows.length}개). 원본은 그대로 있습니다.`),
+    projectId: inserted.id,
+  };
+}
+
 export async function saveLessonMaterialProjectWorkspace(
   role: Role,
   input: {

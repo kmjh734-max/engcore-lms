@@ -17,6 +17,7 @@ import {
 import {
   copyLessonMaterialProjects,
   createLessonMaterialFolder,
+  mergeLessonMaterialProjects,
   deleteLessonMaterialFolder,
   moveLessonMaterialProjects,
   permanentlyDeleteLessonMaterialProjects,
@@ -956,6 +957,29 @@ export function LessonMaterialsLibrary({
                     </div>
                   ) : null}
                 </div>
+                {selectedCount >= 2 ? (
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="secondary"
+                    disabled={pending}
+                    title="고른 지문들을 폴더 차례대로 이어 붙여 새 지문 하나를 만듭니다. 원본은 그대로 남습니다."
+                    onClick={() => {
+                      // 합치는 차례는 폴더에 보이는 지문 차례(1번 지문부터) — 화면 정렬과 상관없이
+                      const order = selectedInInputOrder;
+                      const titleOf = (id: string) => activeProjects.find((p) => p.id === id)?.title ?? "";
+                      const list = order.map((id, i) => `${i + 1}. ${titleOf(id)}`).join("\n");
+                      const name = window.prompt(
+                        `아래 차례대로 지문 ${order.length}개를 이어 붙여 새 지문 하나를 만듭니다.\n원본 지문은 그대로 남아요.\n\n${list}\n\n합친 지문의 제목:`,
+                        `${titleOf(order[0]!)} (합본)`
+                      );
+                      if (name === null) return;
+                      runAction(() => mergeLessonMaterialProjects(role, { projectIds: order, title: name }));
+                    }}
+                  >
+                    합치기 ({selectedCount})
+                  </Button>
+                ) : null}
               </>
             ) : null}
 
