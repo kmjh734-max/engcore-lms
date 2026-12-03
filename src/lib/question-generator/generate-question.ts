@@ -1561,7 +1561,7 @@ function checkTitleSubject(raw: Record<string, unknown>, key: number, passage: s
   return null;
 }
 
-const NO_SHUFFLE_TYPES = new Set([
+export const NO_SHUFFLE_TYPES = new Set([
   "vocabulary",
   "grammar",
   "irrelevant_sentence",
@@ -1602,7 +1602,7 @@ function parseChoiceAnswer(raw: unknown): number | null {
  *
  * 이제 자리바꿈 전체를 해설에 적용한다. 한 번에 바꿔야 서로 덮어쓰지 않는다.
  */
-function shuffleObjectiveChoices(
+export function shuffleObjectiveChoices(
   choices: Array<{ number: number; text: string }>,
   correctAnswer: number,
   explanation: string,

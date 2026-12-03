@@ -1,3 +1,4 @@
+import { rebalanceJobAnswers } from "@/lib/question-generator/answer-balance";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { sweepSavedQuestions } from "@/lib/question-generator/final-sweep";
 import { aiReviewEnabled, reviewGeneratedQuestion } from "@/lib/question-generator/ai-review";
@@ -915,6 +916,12 @@ async function finalizeGenerationJob(
     swept.push(...(await sweepSavedQuestions(admin, jobId, rc.paraphraseGrammarVocab === true)));
   } catch (e) {
     console.error("final sweep failed", e);
+  }
+  // 시험지 차례대로 정답 번호 고르게(같은 번호 셋 연속·쏠림 막기, Jayden 선생님 2026-12-03) — 옮길 수 있는 문항만
+  try {
+    await rebalanceJobAnswers(createAdminClient(), jobId);
+  } catch (e) {
+    console.error("answer rebalance failed", e);
   }
 
   const completed = await countSavedQuestions(jobId);

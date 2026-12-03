@@ -173,6 +173,11 @@ function pickByStem(it: ExamItemRow): Pick | null {
       return { key: "sentence_blank:en:default:빈칸단어" };
     // 상황에 맞게 영작한 문장 (a)~(e)의 적절성 — 문장 단위 어법 판단
     if (/영작/.test(stem) && /적절하지 않은|틀린/.test(stem)) return { key: "grammar:na:default:어법통문장", substituted: true };
+    // 문장 통째로 밑줄 친 어법(「밑줄 친 문장 중 어법상 틀린 문장은?」「틀린 문장을 모두 고르면」) — 어법(통문장)으로.
+    // 낱말 밑줄 어법추론으로 나왔다(Jayden 선생님 2026-12-03 「문법 전체 밑줄 유형이 동형에서는 안 될까요」, 기출 23문항이 이 꼴).
+    // 개수형(문장 (a)~(g) 중 옳은 문장의 개수)은 문장 단위 개수 유형이 없어 그대로 둔다
+    if (/어법/.test(stem) && /문장/.test(stem) && /(틀린|적절하지 않은|어색한)\s*(것이 포함된\s*)?문장/.test(stem) && !/개수|갯수|고쳐|수정|영작|배열|변형|합/.test(stem))
+      return { key: "grammar:na:default:어법통문장", substituted: /모두|있는 대로|두\s*개|2\s*개/.test(stem) };
     if (/답할 수 있는 질문/.test(stem)) return { key: "sentence_blank:en:default:답변가능개수" };
     if (/(예시|사례)로?.*(적절|부합|해당)/.test(stem)) return { key: "sentence_blank:en:default:사례분류" };
     // 「두 개 고르면」은 변형문제에 없어 같은 갈래(어법/어휘)의 개수형으로
