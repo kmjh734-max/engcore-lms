@@ -190,7 +190,10 @@ function pickByStem(it: ExamItemRow): Pick | null {
     // 밑줄이 가리키는 대상(객관식 지칭)은 변형문제에 객관식이 없어 밑줄 의미로 가장 가깝게
     if (/가리키는/.test(stem)) return { key: "underlined_inference:en:default:함축의미추론", substituted: true };
     if (/필자가 주장하는|필자의 주장/.test(stem)) return { key: `summary_mcq:ko:${hi}:요지추론`, substituted: true };
-    return null;
+    // 대화 (A)~(E) 중 흐름에 맞지 않는 말 — 흐름과 무관한 문장 고르기가 가장 가깝다(내용 일치로 갔다)
+    if (/흐름/.test(stem) && /(적절하지 않은|어색한|어울리지 않는)/.test(stem) && !/순서/.test(stem))
+      return { key: `irrelevant_sentence:na:${hi}:무관한문장`, substituted: true };
+    return pickByEnglishStem(stem, hi);
   }
   // 어법상 틀린 것 n개를 골라 고쳐 쓰기 — 3개 이상이면 3개형
   if (/어법/.test(stem) && /고쳐|수정/.test(stem) && !/순서|요약/.test(stem)) {
@@ -229,6 +232,31 @@ function pickByStem(it: ExamItemRow): Pick | null {
     if (change) return { key: "writing:na:default:제시어배열어형변화" };
     return { key: "writing:na:default:제시어배열기본" };
   }
+  return null;
+}
+
+/**
+ * 영어로 쓴 발문(대원국제중 꼴 「Among ⓐ~ⓔ … grammatically INCORRECT?」) — 이름 표에 없는 이름(「어법 — 틀린 것」
+ * 「글의 순서」)이라 모두 내용 일치로 떨어졌다(2026-12-03 기출 882문항 대조: 영어 발문 31문항). 같은 유형이 변형문제에 있으면 그리로.
+ */
+function pickByEnglishStem(stem: string, hi: "high" | "low"): Pick | null {
+  if ((stem.match(/\b[A-Za-z]{4,}\b/g) ?? []).length < 5) return null;
+  if (/grammatically\s+(INCORRECT|incorrect|wrong|not correct)/.test(stem)) return { key: "grammar:na:default:어법추론" };
+  if (/grammatically\s+correct/i.test(stem)) return { key: "grammar:na:default:어법추론", substituted: true };
+  if (/order of (the )?paragraphs|logical order/i.test(stem)) return { key: `order:na:${hi}:순서추론` };
+  if (/underlined words?.*(INAPPROPRIATE|NOT appropriate|inappropriate)/.test(stem)) return { key: "vocabulary:na:default:어휘추론" };
+  if (/summary of the passage/i.test(stem) && /blank/i.test(stem))
+    return { key: hi === "high" ? "sentence_blank:en:high:요약완성AB" : "sentence_blank:en:mid:요약완성AB" };
+  if (/\(X\),?\s*\(Y\)/.test(stem)) return { key: "sentence_blank:en:default:빈칸단어", substituted: true };
+  if (/fits? (in )?the blank/i.test(stem)) return { key: `sentence_blank:en:${hi}:빈칸추론` };
+  if (/author'?s purpose|purpose (for|of) (writing|using)/i.test(stem)) return { key: "underlined_inference:en:default:목적추론" };
+  if (/can (best )?be inferred/i.test(stem)) return { key: `content_true:en:${hi}:내용일치` };
+  if (/TWO .*true/.test(stem)) return { key: `content_true:en:${hi}:내용일치`, substituted: true };
+  if (/NOT true|false\b/i.test(stem)) return { key: `content_false:en:${hi}:내용불일치` };
+  if (/\btrue\b/i.test(stem) && /according to/i.test(stem)) return { key: `content_true:en:${hi}:내용일치` };
+  // 영영풀이(낱말 뜻 고르기)는 변형문제에 없어 낱말 쓰임 판단으로 — 내용 일치보다 가깝다
+  if (/meanings?.*(match|use of the word)/i.test(stem)) return { key: "vocabulary:na:default:어휘추론", substituted: true };
+  if (/what does it mean|best meaning|mean by/i.test(stem)) return { key: "underlined_inference:en:default:함축의미추론" };
   return null;
 }
 
