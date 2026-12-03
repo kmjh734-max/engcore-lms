@@ -147,6 +147,8 @@ export function recommendAssignment(
     const pk = opts.passageKinds?.[p];
     if (uk && pk) s += uk === pk ? 3 : -3;
     s += multiFit(unitKeys[u]!.length, features[p]!).score;
+    // 350낱말 넘는 긴 지문(합친 교과서 본문 등)은 한 문항 자리보다 다문항 자리로(2026-12-03 「1지문 다문항은 길어도 된다」)
+    if (unitKeys[u]!.length < 2 && features[p]!.words > 350) s -= 8;
     return s;
   };
   // 헝가리안(최소 비용) — 행 = 단위, 열 = 남은 지문

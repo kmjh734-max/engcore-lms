@@ -3,7 +3,7 @@ import { after, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { loadOwnAnalysis, requireExamStaff } from "@/lib/exam-analysis/access";
-import { applySlotEdits, nextRoundAssignment, regroupSlots, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, shortPassageFallback, widenWithReferences, type MockSlotEdit, type RefExam } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, nextRoundAssignment, regroupSlots, scalePointsTo100, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, shortPassageFallback, widenWithReferences, type MockSlotEdit, type RefExam } from "@/lib/exam-analysis/blueprint";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { levelBriefFor } from "@/lib/exam-analysis/reading-level";
 import { countExamMocks, loadExamAnalysis } from "@/lib/exam-analysis/load";
@@ -140,6 +140,17 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
    */
   // 선생님이 바꾼 유형·난이도·배점 — 객관식↔서술형이 바뀌면 번호도 다시 매긴다(화면과 같은 함수)
   const edited = applySlotEdits(slots, body.slotEdit, (k) => Boolean(findOptionByKey(k)));
+  /*
+   * 총점은 저절로 100점으로 — 번호를 빼거나 배점을 고치면 합이 어긋났다(Jayden 선생님 2026-12-03 「총 배점 맞추기」,
+   * 선생님 「자동으로 100점」). 비율대로 0.1점 단위, 인쇄 화면과 같은 함수. 배점이 하나도 없으면 그대로.
+   */
+  {
+    const live = edited.filter((e) => !e.removed);
+    const scaled = scalePointsTo100(live.map((e) => ({ points: e.points })));
+    live.forEach((e, k) => {
+      if (typeof scaled[k]!.points === "number") e.points = scaled[k]!.points as number;
+    });
+  }
   // 고른 지문 수만큼만 묶음을 푼다 — 화면(ExamMockBuilder)과 같은 함수라 화면이 보낸 자리 번호와 맞는다(윌링 2026-12-01)
   const unitIdx = mockUnitIndex(slots, groupCount, passages.length, edited.map((e) => Boolean(e.removed)));
   const unitOf = (_s: (typeof slots)[number], slotIdx: number) => unitIdx[slotIdx]!;

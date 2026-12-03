@@ -40,6 +40,7 @@ import {
 import { isSetMarkKey } from "@/lib/question-generator/passage-set";
 import { mergeMarkedPassages } from "@/lib/question-generator/passage-set-merge";
 import { mockSharedRuns } from "@/lib/question-generator/mock-shared-runs";
+import { scalePointsTo100 } from "@/lib/exam-analysis/blueprint";
 import "./question-print-styles.css";
 import "@/components/lesson-materials/material-design.css";
 import { MaterialDesignPicker } from "@/components/lesson-materials/MaterialDesignPicker";
@@ -310,26 +311,15 @@ function qNo(q: QuestionRow, index: number): string {
   return q.item_no?.trim() || padNo(index);
 }
 
-/** 배점 합을 100점으로 — 비율대로 0.1점 단위, 반올림 차이는 배점이 가장 큰 문항에 더한다 */
-function scalePointsTo100<T extends { points?: number | null }>(qs: T[]): T[] {
-  const total = qs.reduce((a, q) => a + (typeof q.points === "number" ? q.points : 0), 0);
-  if (total <= 0) return qs;
-  const out = qs.map((q) => (typeof q.points === "number" ? { ...q, points: Math.round((q.points * 1000) / total) / 10 } : q));
-  const sum = out.reduce((a, q) => a + (typeof q.points === "number" ? q.points : 0), 0);
-  const diff = Math.round((100 - sum) * 10) / 10;
-  if (diff !== 0) {
-    let big = -1;
-    out.forEach((q, i) => {
-      if (typeof q.points === "number" && (big < 0 || q.points > (out[big]!.points as number))) big = i;
-    });
-    if (big >= 0) out[big] = { ...out[big]!, points: Math.round(((out[big]!.points as number) + diff) * 10) / 10 };
-  }
-  return out;
-}
 
 /** 발문 「윗글의 …」 → 「다음 글의 …」 — 그 문항 지문이 발문 아래에 따로 찍힐 때 */
 function ownPassageStem<T extends string | null | undefined>(stem: T): T {
   return (typeof stem === "string" ? stem.replace(/^(\s*)윗\s?글/, "$1다음 글") : stem) as T;
+}
+
+/** 발문 「다음 글의 …」 → 「윗글의 …」 — 「[n~m] 다음 글을 읽고」 묶음 안 문항(지문은 위에 한 번만 찍힌다, 2026-12-03) */
+function setPassageStem<T extends string | null | undefined>(stem: T): T {
+  return (typeof stem === "string" ? stem.replace(/^(\s*)다음\s?글/, "$1윗글") : stem) as T;
 }
 
 function pointsTag(q: QuestionRow): string {
@@ -1419,7 +1409,14 @@ export function QuestionPrintView({
             });
           }
           const inRun = run && i >= run.start && i < run.end;
-          items.push({ kind: "q", id: shown[i]!.id, q: shown[i]!, num: i + 1, ...(inRun ? { hidePassage: true } : {}) });
+          const q0 = shown[i]!;
+          items.push({
+            kind: "q",
+            id: q0.id,
+            q: inRun ? { ...q0, instruction: setPassageStem(q0.instruction) } : q0,
+            num: i + 1,
+            ...(inRun ? { hidePassage: true } : {}),
+          });
           if (run && i === run.end - 1) r++;
         }
         return items;
@@ -1859,6 +1856,7 @@ export function QuestionPrintView({
       for (let k = run.start; k < run.end; k++) {
         covered.add(k);
         if (k > run.start) items[k] = { ...items[k]!, passage: undefined };
+        items[k] = { ...items[k]!, stem: setPassageStem(items[k]!.stem) };
       }
     }
     const normP = (t?: string) => (t ?? "").replace(/\s+/g, " ").trim();
@@ -1874,7 +1872,7 @@ export function QuestionPrintView({
       if (j - i >= 2) {
         const nums = items.slice(i, j).map((x) => x.label.replace(/[.[\]]/g, "").trim());
         items[i] = { ...items[i]!, groupHead: `[${nums[0]}~${nums[nums.length - 1]}] 다음 글을 읽고, 물음에 답하시오.` };
-        for (let k = i + 1; k < j; k++) items[k] = { ...items[k]!, passage: undefined };
+        for (let k = i; k < j; k++) items[k] = { ...items[k]!, ...(k > i ? { passage: undefined } : {}), stem: setPassageStem(items[k]!.stem) };
       }
       i = j;
     }

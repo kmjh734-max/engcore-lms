@@ -358,15 +358,21 @@ export function buildMockSlots(
 ): { slots: MockSlot[]; groupCount: number } {
   let group = -1;
   let lastHead = "__none__";
+  let lastKey = "";
   const slots = items.map((it) => {
     const head = passageHead(it.passage_excerpt);
+    const pick = examTypeToOptionKey(it);
+    // 지문을 잘라 쓰는 문항(순서·삽입·무관)은 묶음에 넣지 않는다 — 같은 지문의 다른 문항이 원문을 한 번 더 찍어
+    // 순서 답이 보였다(호원고1 동형 실제 생성 2026-12-03 10번 순서 + 서술 3, 13번 무관 + 서술 4). 원래 시험이 묶었어도 따로 지문을 준다
+    const isCut = (k: string) => /^(order|sentence_insertion|irrelevant_sentence):/.test(k);
+    const afterCut = group >= 0 && (isCut(lastKey) || isCut(pick.key));
+    lastKey = pick.key;
     // 지문 앞부분이 같으면 같은 지문. 지문이 비어 있으면(서술형 등) 앞 문항 지문에 붙인다.
     // 앞에 지문 있는 문항이 아직 없으면 붙일 곳이 없으니 따로 — 지문 칸이 빈 분석(대원국제중 30문항)이 한 묶음이 됐다(2026-12-03)
-    if (group < 0 || (head && head !== lastHead) || (!head && lastHead === "__none__")) {
+    if (group < 0 || (head && head !== lastHead) || (!head && lastHead === "__none__") || afterCut) {
       group += 1;
       if (head) lastHead = head;
     }
-    const pick = examTypeToOptionKey(it);
     return {
       no: it.item_no,
       passageIndex: group,
@@ -575,6 +581,23 @@ export function nextRoundAssignment(
   for (let u = 0; u < unitCount; u++) {
     if (out[u]! >= 0) continue;
     out[u] = k < rest.length ? rest[k++]! : again[m++ % again.length]!;
+  }
+  return out;
+}
+
+/** 배점 합을 100점으로(인쇄 화면·동형 설계도 같이 씀) — 비율대로 0.1점 단위, 반올림 차이는 배점이 가장 큰 문항에 더한다 */
+export function scalePointsTo100<T extends { points?: number | null }>(qs: T[]): T[] {
+  const total = qs.reduce((a, q) => a + (typeof q.points === "number" ? q.points : 0), 0);
+  if (total <= 0) return qs;
+  const out = qs.map((q) => (typeof q.points === "number" ? { ...q, points: Math.round((q.points * 1000) / total) / 10 } : q));
+  const sum = out.reduce((a, q) => a + (typeof q.points === "number" ? q.points : 0), 0);
+  const diff = Math.round((100 - sum) * 10) / 10;
+  if (diff !== 0) {
+    let big = -1;
+    out.forEach((q, i) => {
+      if (typeof q.points === "number" && (big < 0 || q.points > (out[big]!.points as number))) big = i;
+    });
+    if (big >= 0) out[big] = { ...out[big]!, points: Math.round(((out[big]!.points as number) + diff) * 10) / 10 };
   }
   return out;
 }

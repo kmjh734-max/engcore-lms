@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Icon } from "@/components/layout/NavIcon";
-import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, regroupSlots, shortPassageFallback, widenWithReferences, type RefExam, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, regroupSlots, scalePointsTo100, shortPassageFallback, widenWithReferences, type RefExam, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
 import { passageKindFromLabel } from "@/lib/exam-analysis/passage-kind";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { recommendAssignment, type PassageFeatures } from "@/lib/exam-analysis/passage-fit";
@@ -550,7 +550,19 @@ export function ExamMockBuilder({
     }
   }
 
-  const total = slots.reduce((s, x) => s + (editedSlots.get(x.no)?.points ?? x.points ?? 0), 0);
+  // 뺀 번호는 총점에 넣지 않는다
+  const total = slots.reduce((s, x) => s + (slotEdit[x.no]?.removed ? 0 : (editedSlots.get(x.no)?.points ?? x.points ?? 0)), 0);
+  const totalR = Math.round(total * 10) / 10;
+  /** 배점을 비율대로 100점에 맞춘다(Jayden 선생님 2026-12-03 「총 배점 맞추는 것도」) — 인쇄 화면과 같은 함수 */
+  function fitTo100() {
+    const live = slots.filter((x) => !slotEdit[x.no]?.removed).map((x) => ({ no: x.no, points: editedSlots.get(x.no)?.points ?? x.points ?? null }));
+    const scaled = scalePointsTo100(live);
+    setSlotEdit((p) => {
+      const next = { ...p };
+      for (const q of scaled) if (typeof q.points === "number") next[q.no] = { ...next[q.no], points: q.points };
+      return next;
+    });
+  }
   const substituted = slots.filter((s) => s.substituted).length;
 
   return (
@@ -565,7 +577,22 @@ export function ExamMockBuilder({
           {examTitle}와 같은 번호·유형·난이도·배점으로 새 시험지를 만들어요. 시험 범위 지문만 골라 주세요.
         </p>
         <div className="mt-3 flex flex-wrap gap-2 text-xs">
-          <span className="rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-700">{slots.length}문항 · {Math.round(total * 10) / 10}점</span>
+          <span className={`rounded-full px-2.5 py-1 font-semibold ${totalR === 100 ? "bg-slate-100 text-slate-700" : "bg-amber-50 text-amber-800"}`}>
+            {makeCount}문항 · 총점 {totalR}점
+          </span>
+          {totalR !== 100 && totalR > 0 ? (
+            <button
+              type="button"
+              onClick={fitTo100}
+              title="배점을 지금 비율대로 늘리거나 줄여 합이 100점이 되게 해요(0.1점 단위)"
+              className="rounded-full border border-amber-300 bg-white px-2.5 py-1 font-semibold text-amber-800 hover:bg-amber-50"
+            >
+              지금 100점으로 맞춰 보기
+            </button>
+          ) : null}
+          {totalR !== 100 && totalR > 0 ? (
+            <span className="px-1 py-1 text-[11px] text-amber-800">만들 때 비율대로 100점에 맞춰 저장해요</span>
+          ) : null}
           <span className="rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-700">원래 시험 지문 {examGroupCount}개</span>
           {multiGroupCount > 0 ? (
             <span

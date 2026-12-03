@@ -4,7 +4,7 @@ import {
   MAX_TOTAL_QUESTIONS,
   MIN_PASSAGE_WORDS,
 } from "@/lib/question-generator/constants";
-import { passageInputProblem, resolvePassages, truncatedPassageEnd, wordCount } from "@/lib/question-generator/passages";
+import { MAX_MULTI_PASSAGE_WORDS, passageInputProblem, resolvePassages, truncatedPassageEnd, wordCount } from "@/lib/question-generator/passages";
 import { findOptionByKey, sanitizeCounts, sumCounts } from "@/lib/question-generator/question-types";
 import { passageSetCounts, passageSetProblem } from "@/lib/question-generator/passage-set";
 import type { GenerationRequestConfig } from "@/lib/question-generator/types";
@@ -56,7 +56,9 @@ export async function createJobFromConfig(
         status: 400,
       };
     }
-    const odd = passageInputProblem(passages[i]!.text);
+    // 동형모의고사·1지문 다문항은 긴 지문도 받는다(긴 교과서 본문에 문항 여럿, 2026-12-03)
+    const multi = Boolean(config.examAnalysisId) || Boolean(config.passageSet);
+    const odd = passageInputProblem(passages[i]!.text, multi ? MAX_MULTI_PASSAGE_WORDS : undefined);
     if (odd) return { error: `지문 ${i + 1}이(가) ${odd}`, status: 400 };
     const cut = truncatedPassageEnd(passages[i]!.text);
     if (cut) {

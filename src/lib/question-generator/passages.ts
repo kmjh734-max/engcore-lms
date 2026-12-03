@@ -89,15 +89,20 @@ export function truncatedPassageEnd(text: string): string | null {
 
 /** 이보다 긴 지문은 나눠 넣게 한다 — 지난 지문 5,893개 중 가장 긴 것이 346낱말(99%가 244낱말 이하, 2026-11-28) */
 export const MAX_PASSAGE_WORDS = 350;
+/**
+ * 동형모의고사·1지문 다문항은 긴 지문도 받는다 — 교과서 긴 본문에 문항을 여럿 다는 학교가 많다
+ * (선생님 2026-12-03 「다문항으로 하면 되잖니」, 합친 교과서 본문 357낱말이 막혔다). 긴 지문은 다문항 자리에 먼저 간다.
+ */
+export const MAX_MULTI_PASSAGE_WORDS = 700;
 
 /**
  * 만들기 전에 막는 지문 문제(선생님 2026-11-28 「이상한 지문이나 너무 긴 지문은 쪼개라고」). 잘못된 지문은 검수가 계속
  * 되돌려 호출만 쌓인다. 고칠 말을 돌려주고, 문제가 없으면 null.
  */
-export function passageInputProblem(text: string): string | null {
+export function passageInputProblem(text: string, maxWords: number = MAX_PASSAGE_WORDS): string | null {
   const words = wordCount(text);
-  if (words > MAX_PASSAGE_WORDS) {
-    return `${words}낱말로 너무 깁니다. ${MAX_PASSAGE_WORDS}낱말 이하가 되게 문단이 바뀌는 곳에서 두 지문으로 나눠 넣어 주세요.`;
+  if (words > maxWords) {
+    return `${words}낱말로 너무 깁니다. ${maxWords}낱말 이하가 되게 문단이 바뀌는 곳에서 두 지문으로 나눠 넣어 주세요.`;
   }
   const body = text
     .replace(/\r/g, "")
