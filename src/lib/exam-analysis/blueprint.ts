@@ -1,5 +1,4 @@
 import { findOptionByKey } from "@/lib/question-generator/question-types";
-import { showsPassageAsIs } from "@/lib/exam-analysis/passage-leak";
 import type { BlueprintSlot } from "@/lib/question-generator/types";
 import { typeNameFromKey, type ExamItemRow, type ExamLevel } from "@/lib/exam-analysis/types";
 
@@ -361,8 +360,9 @@ export function buildMockSlots(
   let lastHead = "__none__";
   const slots = items.map((it) => {
     const head = passageHead(it.passage_excerpt);
-    // 지문 앞부분이 같으면 같은 지문. 지문이 비어 있으면(서술형 등) 앞 문항 지문에 붙인다
-    if (group < 0 || (head && head !== lastHead)) {
+    // 지문 앞부분이 같으면 같은 지문. 지문이 비어 있으면(서술형 등) 앞 문항 지문에 붙인다.
+    // 앞에 지문 있는 문항이 아직 없으면 붙일 곳이 없으니 따로 — 지문 칸이 빈 분석(대원국제중 30문항)이 한 묶음이 됐다(2026-12-03)
+    if (group < 0 || (head && head !== lastHead) || (!head && lastHead === "__none__")) {
       group += 1;
       if (head) lastHead = head;
     }
@@ -400,6 +400,11 @@ export const MAX_MOCK_PASSAGES = 60;
  * 반드시 두 번 쓰였고(같은 지문이 2번·14번에 변형만 되어 나옴), 갈래 맞추기와 겹쳐 다섯 지문이 남았다
  * (윌링 신도림고2 2026-12-01). 이제는 고른 지문 수만큼만 묶음을 푼다 — 남은 묶음은 원래 시험처럼
  * 같은 지문 이어진 문항으로 나온다. 원문을 바꿔 보이는 문항끼리 묶인 것, 큰 묶음부터 푼다.
+ *
+ * 2026-12-03 선생님: 「원래 기출에 1지문 다문항이 있으면 동형도 다문항으로」(교과서 긴 지문에 많다, 윌링에서도).
+ * 시험 범위 지문은 거의 늘 기출 지문 수보다 많아 다문항 묶음이 먼저 풀려 사라졌다(호원고1 4묶음 → 0).
+ * 이제 묶음은 풀지 않는다 — 남는 지문은 여러 회차를 만들 때 다음 회차에 쓴다(서버가 안 쓴 지문부터 준다).
+ * passageCount 는 예전 호출과 맞추려고 남겨 둔다.
  * removed: 뺀 번호 — 세지 않고 자기 묶음 자리에 그대로 둔다.
  */
 export function mockUnitIndex(
@@ -412,20 +417,8 @@ export function mockUnitIndex(
   slots.forEach((s, i) => {
     if (!removed[i]) byGroup[s.group]?.push(i);
   });
-  let units = byGroup.filter((u) => u.length > 0);
-  const marks = (u: number[]) => u.filter((i) => !showsPassageAsIs(slots[i]!.optionKey)).length;
-  while (units.length < passageCount) {
-    let best = -1;
-    units.forEach((u, k) => {
-      if (u.length < 2) return;
-      if (best < 0) return void (best = k);
-      const b = units[best]!;
-      if (u.length > b.length || (u.length === b.length && marks(u) > marks(b))) best = k;
-    });
-    if (best < 0) break;
-    const u = units[best]!;
-    units = [...units.slice(0, best), u.slice(0, -1), [u[u.length - 1]!], ...units.slice(best + 1)];
-  }
+  void passageCount;
+  const units = byGroup.filter((u) => u.length > 0);
   const out = slots.map(() => -1);
   units.forEach((u, k) => u.forEach((i) => (out[i] = k)));
   // 뺀 번호는 같은 묶음의 살아 있는 문항 자리로, 없으면 뒤에 따로 자리를 둔다(지문은 배정하지 않는다)
@@ -452,7 +445,30 @@ export type MockSlotEdit = {
   points?: number | null;
   /** 이 번호를 만들지 않는다(윌링 2026-12-01 「이번 시험은 객관식만 — 서답형을 삭제」) */
   removed?: boolean;
+  /**
+   * 지문 묶기: prev = 앞 번호와 같은 지문(1지문 다문항으로 묶기), own = 앞 번호와 다른 지문(묶음에서 떼기).
+   * 없으면 원래 시험대로(선생님 2026-12-03 「동형에서도 손으로 다문항을 만들 수 있게」)
+   */
+  passageLink?: "prev" | "own";
 };
+
+/**
+ * 선생님이 묶거나 뗀 번호대로 지문 묶음(group)을 다시 매긴다 — 화면(ExamMockBuilder)과 서버(mock route)가 같이 쓴다.
+ * edits 는 원래 번호(slot.no)로 찾는다.
+ */
+export function regroupSlots<T extends { no: string; group: number }>(
+  slots: T[],
+  edits: Record<string, MockSlotEdit> | null | undefined
+): { slots: T[]; groupCount: number } {
+  let g = -1;
+  const out = slots.map((s, i) => {
+    const link = edits?.[s.no]?.passageLink;
+    const samePrev = i > 0 && (link === "prev" || (link !== "own" && s.group === slots[i - 1]!.group));
+    if (!samePrev) g += 1;
+    return { ...s, group: g };
+  });
+  return { slots: out, groupCount: g + 1 };
+}
 
 /**
  * 서답형 유형 → 가장 가까운 객관식 유형. 이번 시험에 서답형이 없는 학교에서 「모두 객관식으로」 할 때 쓴다
@@ -512,4 +528,53 @@ export function applySlotEdits(
     for (const r of rows) if (!r.removed) r.no = r.subj ? `${subjPrefix}${++q}` : String(++o);
   }
   return rows.map(({ subj: _s, ...r }) => r);
+}
+
+/**
+ * 동형 둘째 회차부터의 지문 배정(서버 mock route) — 앞 회차에 안 나온 지문부터 쓰고,
+ * 기출의 1지문 다문항 자리(문항 2개 이상)에는 고른 지문 가운데 긴 것을 준다(2026-12-03).
+ * 묶음을 풀지 않게 되어(mockUnitIndex) 한 회차에 다 못 들어간 지문은 다음 회차에서 먼저 나와야 회차를 거듭하면 모두 쓰인다.
+ * 예전엔 아무렇게나 섞어 짧은 지문이 다문항 자리에 오기도 했다.
+ * unitSizes: 자리마다 문항 수, passageSentences: 지문마다 문장 수
+ */
+export function nextRoundAssignment(
+  unitCount: number,
+  passageCount: number,
+  usedPassages: Set<number>,
+  unitSizes: number[],
+  passageSentences: number[],
+  random: () => number = Math.random
+): number[] {
+  const shuffle = <T>(a: T[]) => {
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [a[i], a[j]] = [a[j]!, a[i]!];
+    }
+    return a;
+  };
+  const all = Array.from({ length: passageCount }, (_, i) => i);
+  const out = Array.from({ length: unitCount }, () => -1);
+  const taken = new Set<number>();
+  // 1) 다문항 자리(문항 많은 자리부터): 긴 지문 먼저 — 앞 회차에 안 나온 지문은 문장 5개만큼 더 쳐 준다
+  const multi = shuffle(Array.from({ length: unitCount }, (_, u) => u).filter((u) => (unitSizes[u] ?? 0) >= 2)).sort(
+    (a, b) => (unitSizes[b] ?? 0) - (unitSizes[a] ?? 0)
+  );
+  const longScore = (p: number) => (passageSentences[p] ?? 0) + (usedPassages.has(p) ? 0 : 5) + random();
+  const byLong = [...all].sort((a, b) => longScore(b) - longScore(a));
+  for (const u of multi) {
+    const p = byLong.find((x) => !taken.has(x));
+    if (p === undefined) break;
+    out[u] = p;
+    taken.add(p);
+  }
+  // 2) 나머지 자리: 앞 회차에 안 나온 지문부터 섞어서 — 지문이 모자라면 돌려 쓴다
+  const rest = [...shuffle(all.filter((i) => !taken.has(i) && !usedPassages.has(i))), ...shuffle(all.filter((i) => !taken.has(i) && usedPassages.has(i)))];
+  const again = shuffle([...all]);
+  let k = 0;
+  let m = 0;
+  for (let u = 0; u < unitCount; u++) {
+    if (out[u]! >= 0) continue;
+    out[u] = k < rest.length ? rest[k++]! : again[m++ % again.length]!;
+  }
+  return out;
 }

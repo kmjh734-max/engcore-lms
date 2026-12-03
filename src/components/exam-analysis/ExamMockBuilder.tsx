@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Icon } from "@/components/layout/NavIcon";
-import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, shortPassageFallback, widenWithReferences, type RefExam, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, isSubjectiveOptionKey, MAX_MOCK_PASSAGES, mockUnitIndex, objectiveKeyFor, regroupSlots, shortPassageFallback, widenWithReferences, type RefExam, type MockSlot, type MockSlotEdit } from "@/lib/exam-analysis/blueprint";
 import { passageKindFromLabel } from "@/lib/exam-analysis/passage-kind";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { recommendAssignment, type PassageFeatures } from "@/lib/exam-analysis/passage-fit";
@@ -35,7 +35,7 @@ export function ExamMockBuilder({
   analysisId,
   examTitle,
   slots: baseSlots,
-  groupCount,
+  groupCount: examGroupCount,
   materials,
   backHref,
   generationsHref,
@@ -237,12 +237,20 @@ export function ExamMockBuilder({
     return sum;
   }, [slots, slotEdit]);
 
+  /** 선생님이 묶거나 뗀 지문 묶음(서버와 같은 regroupSlots) — 묶기만 바뀐 값으로 다시 센다 */
+  const linkKey = slots.map((s) => slotEdit[s.no]?.passageLink ?? "").join(",");
+  const linked = useMemo(
+    () => regroupSlots(slots, Object.fromEntries(slots.map((s) => [s.no, { passageLink: slotEdit[s.no]?.passageLink }]))),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [slots, linkKey]
+  );
+  const groupCount = linked.groupCount;
   const perSlot = chosen.length > groupCount;
   /** 문항마다 지문 자리 — 고른 지문 수만큼만 묶음을 푼다(서버와 같은 mockUnitIndex, 윌링 2026-12-01) */
   const removedKey = slots.map((s) => (slotEdit[s.no]?.removed ? 1 : 0)).join("");
   const unitIdx = useMemo(
-    () => mockUnitIndex(slots, groupCount, Math.min(chosen.length, MAX_MOCK_PASSAGES), removedKey.split("").map((c) => c === "1")),
-    [slots, groupCount, chosen.length, removedKey]
+    () => mockUnitIndex(linked.slots, groupCount, Math.min(chosen.length, MAX_MOCK_PASSAGES), removedKey.split("").map((c) => c === "1")),
+    [linked, groupCount, chosen.length, removedKey]
   );
   /*
    * 묶음이 풀리고 다시 묶이면 손으로 바꿔 둔 자리의 번호 뜻이 달라진다
@@ -257,6 +265,8 @@ export function ExamMockBuilder({
     slots.forEach((s, i) => (out[unitIdx[i]!] ??= []).push(s));
     return out.filter(Boolean);
   }, [slots, unitIdx]);
+  /** 원래 시험의 1지문 다문항 묶음 수(뺀 번호 빼고 2문항 이상) — 동형도 그대로 묶어 낸다(2026-12-03) */
+  const multiGroupCount = groups.filter((gs) => gs.filter((x) => !slotEdit[x.no]?.removed).length >= 2).length;
   /** 뺀 번호만 든 자리 — 지문을 주지 않는다 */
   const liveGroup = groups.map((gs) => gs.some((s) => !slotEdit[s.no]?.removed));
   /*
@@ -556,7 +566,15 @@ export function ExamMockBuilder({
         </p>
         <div className="mt-3 flex flex-wrap gap-2 text-xs">
           <span className="rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-700">{slots.length}문항 · {Math.round(total * 10) / 10}점</span>
-          <span className="rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-700">원래 시험 지문 {groupCount}개</span>
+          <span className="rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-700">원래 시험 지문 {examGroupCount}개</span>
+          {multiGroupCount > 0 ? (
+            <span
+              className="rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-700"
+              title="원래 시험처럼 한 지문에 여러 문항을 내요. 긴 지문을 이 자리에 먼저 줘요."
+            >
+              한 지문 여러 문항 {multiGroupCount}묶음
+            </span>
+          ) : null}
           {substituted ? (
             <span className="rounded-full bg-amber-50 px-2.5 py-1 font-semibold text-amber-800">비슷한 유형으로 만드는 문항 {substituted}</span>
           ) : null}
@@ -962,7 +980,12 @@ export function ExamMockBuilder({
             {groups.map((g, gi) => (
               <li key={gi} className="rounded-lg border border-slate-200 p-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xs font-bold text-slate-500">지문 {gi + 1}</span>
+                  <span className="text-xs font-bold text-slate-500">
+                    지문 {gi + 1}
+                    {g.filter((x) => !slotEdit[x.no]?.removed).length >= 2 ? (
+                      <span className="ml-1.5 font-semibold text-brand-700">한 지문 {g.filter((x) => !slotEdit[x.no]?.removed).length}문항</span>
+                    ) : null}
+                  </span>
                   <select
                     id={`assign-${gi}`}
                     className="ui-input h-8 max-w-[260px] py-0 text-[13px]"
@@ -978,6 +1001,18 @@ export function ExamMockBuilder({
                     ))}
                   </select>
                 </div>
+                {(() => {
+                  // 지문을 잘라 쓰는 유형(순서·삽입·무관)이 묶음에 끼면 그 문항은 지문을 따로 찍는다 — 같은 글이 두 번 보인다
+                  const live = g.filter((x) => !slotEdit[x.no]?.removed);
+                  const cut = live.filter((x) => /^(order|sentence_insertion|irrelevant_sentence):/.test(slotEdit[x.no]?.optionKey ?? x.optionKey));
+                  if (live.length < 2 || !cut.length) return null;
+                  return (
+                    <p className="mt-1 text-[11px] text-amber-700">
+                      {cut.map((x) => editedSlots.get(x.no)?.no ?? x.no).join("·")}번은 지문을 잘라 쓰는 유형이라 시험지에 지문이 따로 한 번 더 찍혀요. 한
+                      지문에 한 번만 찍으려면 다른 유형으로 바꾸거나 떼어 주세요.
+                    </p>
+                  );
+                })()}
                 {rec && rec.assignment[gi] === assignment[gi] && rec.reasons[gi] ? (
                   <p className="mt-1 text-[11px] text-brand-700">추천 · {rec.reasons[gi]}</p>
                 ) : null}
@@ -1047,6 +1082,29 @@ export function ExamMockBuilder({
                         />
                         점
                       </label>
+                      {(() => {
+                        // 지문 묶기·떼기 — 앞 번호와 같은 지문으로 묶어 1지문 다문항을 만들거나, 묶음에서 떼어 따로 지문을 준다(2026-12-03)
+                        const i = slots.findIndex((x) => x.no === s.no);
+                        if (i <= 0) return null;
+                        const origSame = slots[i]!.group === slots[i - 1]!.group;
+                        const nowSame = linked.slots[i]!.group === linked.slots[i - 1]!.group;
+                        const want = nowSame ? "own" : "prev";
+                        return (
+                          <button
+                            type="button"
+                            aria-label={nowSame ? `${s.no}번 지문 떼기` : `${s.no}번 위 지문에 묶기`}
+                            title={
+                              nowSame
+                                ? "위 번호와 다른 지문을 줘요(묶음에서 떼기)"
+                                : "위 번호와 같은 지문으로 내요 — 한 지문 여러 문항([n~m] 다음 글을 읽고)"
+                            }
+                            onClick={() => setEdit(s.no, { passageLink: (want === "prev") === origSame ? undefined : want })}
+                            className="h-7 shrink-0 rounded px-1.5 text-[11px] font-semibold text-slate-500 hover:bg-slate-100 hover:text-brand-700"
+                          >
+                            {nowSame ? "떼기" : "↑ 묶기"}
+                          </button>
+                        );
+                      })()}
                       <button
                         type="button"
                         aria-label={editOf(s.no).removed ? `${s.no}번 다시 넣기` : `${s.no}번 빼기`}

@@ -3,7 +3,7 @@ import { after, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { loadOwnAnalysis, requireExamStaff } from "@/lib/exam-analysis/access";
-import { applySlotEdits, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, shortPassageFallback, widenWithReferences, type MockSlotEdit, type RefExam } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, nextRoundAssignment, regroupSlots, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, shortPassageFallback, widenWithReferences, type MockSlotEdit, type RefExam } from "@/lib/exam-analysis/blueprint";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { levelBriefFor } from "@/lib/exam-analysis/reading-level";
 import { countExamMocks, loadExamAnalysis } from "@/lib/exam-analysis/load";
@@ -95,7 +95,6 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
     return NextResponse.json({ ok: false, message: "분석한 문항이 없어요." }, { status: 400 });
   }
   const built = buildMockSlots(data.items, { passageRewrite: body.paraphraseGrammarVocab === true });
-  const groupCount = built.groupCount;
   /*
    * 함께 볼 기출(화면에서 고른 같은 학년 다른 분석) — 서술형 꼴을 넓힌다. 화면과 같은 차례(최근 것부터)로 읽어야
    * widenWithReferences 가 화면에 보인 설계도와 같은 유형을 고른다(선생님 2026-12-02 「여러 기출」).
@@ -120,7 +119,10 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
       });
     }
   }
-  const slots = widenWithReferences(built.slots, refExams);
+  // 선생님이 묶거나 뗀 지문 묶음(화면과 같은 함수)
+  const linked = regroupSlots(widenWithReferences(built.slots, refExams), body.slotEdit);
+  const slots = linked.slots;
+  const groupCount = linked.groupCount;
   const firstRound = (await countExamMocks(id, profile.academy_id)) + 1;
   const rounds = Math.min(10, Math.max(1, Math.floor(Number(body.rounds) || 1)));
   // 지문마다 문장 수 — 순서·삽입·무관 문장을 낼 수 있는지 본다(shortPassageFallback)
@@ -179,16 +181,20 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
    */
   const typeBase = (key: string) => key.split(":")[0]!;
   const seenPairs = new Set<string>();
+  const usedPassages = new Set<number>();
   const remember = (bp: ReturnType<typeof buildBlueprint>) => {
-    for (const b of bp) seenPairs.add(`${b.passageIndex}|${typeBase(b.optionKey)}`);
-  };
-  function randomAssignment(): number[] {
-    const order = passages.map((_, i) => i);
-    for (let i = order.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [order[i], order[j]] = [order[j]!, order[i]!];
+    for (const b of bp) {
+      seenPairs.add(`${b.passageIndex}|${typeBase(b.optionKey)}`);
+      usedPassages.add(b.passageIndex);
     }
-    return Array.from({ length: unitCount }, (_, u) => order[u % order.length]!);
+  };
+  /*
+   * 다음 회차 배정 — 앞 회차에 안 나온 지문부터 쓰고, 기출의 1지문 다문항 자리에는 긴 지문을 준다(2026-12-03).
+   * 묶음을 풀지 않게 되어(mockUnitIndex) 한 회차에 다 못 들어간 지문은 다음 회차에서 먼저 나와야 회차를 거듭하면 모두 쓰인다.
+   * 예전엔 아무렇게나 섞어 짧은 지문이 다문항 자리에 오기도 했다.
+   */
+  function randomAssignment(): number[] {
+    return nextRoundAssignment(unitCount, passages.length, usedPassages, unitKeys.map((k) => k.length), passageSentences);
   }
   /*
    * 지문이 모자라 두 번 쓰는 지문은 원문을 그대로 보이는 유형끼리 나눠 쓰게 한다(2026-11-28 구현고1 동형 —
