@@ -458,11 +458,15 @@ export function LessonMaterialsLibrary({
   }
 
   function selectAllVisible(checked: boolean) {
-    if (!checked) {
-      setSelected(new Set());
-      return;
-    }
-    setSelected(new Set(orderedProjects.map((p) => p.id)));
+    // 보이는 지문만 담고 뺀다 — 다른 폴더에서 고른 지문은 그대로 둔다
+    setSelected((prev) => {
+      const next = new Set(prev);
+      for (const p of orderedProjects) {
+        if (checked) next.add(p.id);
+        else next.delete(p.id);
+      }
+      return next;
+    });
   }
 
   /**
@@ -539,6 +543,12 @@ export function LessonMaterialsLibrary({
     const expanded = expandedFolders.has(folder.id);
     const count = folderProjectCount(folder.id);
     const isActive = folderFilter === folder.id;
+    // 폴더 체크칸: 이 폴더(하위 폴더 포함) 지문을 한꺼번에 담고 뺀다 — 여러 하위 폴더를 골라 한 번에 만들기
+    // (최다빈 선생님 2026-12-03 「하위폴더에 있는 자료들을 한 번에 선택해서 변형문제」)
+    const subtree = new Set(collectDescendantIds(folder.id));
+    const subtreeIds = data.projects.filter((p) => p.folder_id && subtree.has(p.folder_id)).map((p) => p.id);
+    const pickedInSubtree = subtreeIds.filter((id) => selected.has(id)).length;
+    const subtreeAll = subtreeIds.length > 0 && pickedInSubtree === subtreeIds.length;
 
     return (
       <div key={folder.id}>
@@ -568,6 +578,27 @@ export function LessonMaterialsLibrary({
           ) : (
             <span className="inline-block h-4 w-4 shrink-0" />
           )}
+          {subtreeIds.length > 0 && !inTrash ? (
+            <input
+              type="checkbox"
+              className="h-3.5 w-3.5 shrink-0 accent-violet-600"
+              title="이 폴더(하위 폴더 포함) 지문을 모두 고릅니다"
+              checked={subtreeAll}
+              ref={(el) => {
+                if (el) el.indeterminate = pickedInSubtree > 0 && !subtreeAll;
+              }}
+              onChange={() =>
+                setSelected((prev) => {
+                  const next = new Set(prev);
+                  if (subtreeAll) subtreeIds.forEach((id) => next.delete(id));
+                  else subtreeIds.forEach((id) => next.add(id));
+                  return next;
+                })
+              }
+            />
+          ) : (
+            <span className="inline-block h-3.5 w-3.5 shrink-0" />
+          )}
           {renamingId === folder.id ? (
             <input
               className="min-w-0 flex-1 rounded border border-violet-300 px-1.5 py-0 text-[13px]"
@@ -586,7 +617,8 @@ export function LessonMaterialsLibrary({
               className="min-w-0 flex-1 truncate text-left"
               onClick={() => {
                 setFolderFilter(folder.id);
-                setSelected(new Set());
+                // 폴더를 옮겨도 고른 지문은 둔다(여러 폴더에서 골라 한 번에 만들기). 휴지통에서 온 것만 비운다.
+                if (inTrash) setSelected(new Set());
                 setMenuFolderId(null);
               }}
             >
@@ -736,7 +768,7 @@ export function LessonMaterialsLibrary({
             type="button"
             onClick={() => {
               setFolderFilter("all");
-              setSelected(new Set());
+              if (inTrash) setSelected(new Set());
             }}
             className={`flex w-full items-center justify-between rounded-md px-2 py-[3px] text-left text-[13px] ${
               folderScoped && folderChoice === "all"
@@ -752,7 +784,7 @@ export function LessonMaterialsLibrary({
             type="button"
             onClick={() => {
               setFolderFilter("unfiled");
-              setSelected(new Set());
+              if (inTrash) setSelected(new Set());
             }}
             className={`flex w-full items-center justify-between rounded-md px-2 py-[3px] text-left text-[13px] ${
               folderScoped && folderChoice === "unfiled"
