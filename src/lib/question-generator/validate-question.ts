@@ -853,6 +853,25 @@ export function validateGeneratedQuestion(opts: {
     }
   }
 
+  /*
+   * 요약문 빈칸 답이 요약문 다른 곳에 이미 보이면 답을 베끼기만 하면 된다 — 요약 규칙 실제 생성 점검(2026-12-03):
+   * 「A startup with productive and efficient individuals is not necessarily ⓐ___」의 답이 「productive and efficient」.
+   * 칸마다 내용어(4글자 이상)가 모두 요약문에 이미 있으면 걸린다.
+   */
+  if (option.type === "summary_short" && /^요약문빈칸/.test(code) && answerStr) {
+    const summaryText = plainText(String(q.questionText ?? "").split(/<요약문>/)[1] ?? "").toLowerCase();
+    const visible = new Set(summaryText.replace(/[ⓐ-ⓔ]\s*_{3,}/g, " ").match(/[a-z]+/g) ?? []);
+    const parts = answerStr.split(/\s*\/\s*/).map((p) => p.replace(/^[ⓐ-ⓔ]\s*[:：]?\s*/, "").toLowerCase().trim()).filter(Boolean);
+    const shown = parts.filter((p) => {
+      const content = (p.match(/[a-z]+/g) ?? []).filter((w) => w.length >= 4);
+      return content.length > 0 && content.every((w) => visible.has(w));
+    });
+    if (shown.length > 0) {
+      warnings.push(`요약문 빈칸 답 「${shown.join(", ")}」이 요약문 다른 곳에 그대로 보입니다. 답을 베끼면 풀립니다 — 요약문을 고치세요.`);
+      score -= 45;
+    }
+  }
+
   // 요약문 2·3단어: 구가 기능어·부사로 끝나면 요약문이 비문이 된다 (#95 「focus on what they actually」)
   if (option.type === "summary_short" && /요약문빈칸[23]단어$/.test(code) && answerStr) {
     const first = (answerStr.match(/ⓐ\s*[:：]?\s*([^/]+)/)?.[1] ?? answerStr.split("/")[0] ?? "").trim();
