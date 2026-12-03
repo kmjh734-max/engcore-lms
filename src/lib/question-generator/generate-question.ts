@@ -1704,6 +1704,7 @@ export function shuffleObjectiveChoices(
       const sep = run.includes("·") ? "·" : ", ";
       return [...run.matchAll(/[①-⑤]/g)].map((m) => m[0]).sort((a, b) => CIRCLED.indexOf(a) - CIRCLED.indexOf(b)).join(sep);
     });
+    nextExplanation = fixCircledParticles(nextExplanation);
   }
 
   return {
@@ -1711,6 +1712,19 @@ export function shuffleObjectiveChoices(
     correctAnswer: newCorrect,
     explanation: nextExplanation,
   };
+}
+
+/**
+ * 동그라미 번호 뒤 조사를 읽는 소리에 맞춘다 — ①일·③삼은 받침이 있어 은/이/을/과, ②이·④사·⑤오는 는/가/를/와.
+ * 번호만 바꾸고 조사를 두면 「⑤은 can으로 바꾸었고」「①는 낮은 압력을」이 된다(윌링 동형 정답 고르게 2026-12-03).
+ * 조사 뒤에 한글이 바로 이어지면(「①이다」 같은 말) 건드리지 않는다.
+ */
+export function fixCircledParticles(text: string): string {
+  const PAIRS: Record<string, [string, string]> = { 은: ["은", "는"], 는: ["은", "는"], 이: ["이", "가"], 가: ["이", "가"], 을: ["을", "를"], 를: ["을", "를"], 과: ["과", "와"], 와: ["과", "와"] };
+  return text.replace(/([①-⑤])(은|는|이|가|을|를|과|와)(?![가-힣])/g, (_w, num: string, josa: string) => {
+    const batchim = num === "①" || num === "③";
+    return num + PAIRS[josa]![batchim ? 0 : 1];
+  });
 }
 
 function hasHangul(text: string): boolean {

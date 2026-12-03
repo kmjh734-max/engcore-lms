@@ -913,6 +913,17 @@ export function normalizeWordOrderQuestionText(
     const finalCond = ["○ 주어진 단어를 모두 한 번씩만 사용할 것 (어형을 바꾸지 말 것)", ...rest].join("\n");
     return `<조건>\n${finalCond}\n\n<보기>\n${words}\n\n<해석>\n${translation}`.trim();
   }
+  /*
+   * 어형변화도 조건을 고정한다. 모델이 단어추가 조건(「필요한 영어 단어 한 개 추가」)을 써 와 직접 풀기에서 떨어지고
+   * 기본 배열로 바뀌어 나갔다(윌링 구로고1 동형 5차 서술 2, 2026-12-03). 「9단어로 작성할 것」 같은 다른 줄은 둔다.
+   */
+  if (mode === "inflect") {
+    const rest = condBlock
+      .split("\n")
+      .filter((l) => !/어형|형태|단어를\s*모두|한 번씩|추가|중복/.test(l));
+    const finalCond = ["○ 주어진 단어를 모두 한 번씩만 사용하되, 필요한 경우 동사의 형태를 바꿔 쓸 것", ...rest].join("\n");
+    return `<조건>\n${finalCond}\n\n<보기>\n${words}\n\n<해석>\n${translation}`.trim();
+  }
 
   return `<조건>\n${condBlock}\n\n<보기>\n${words}\n\n<해석>\n${translation}`.trim();
 }
