@@ -173,7 +173,8 @@ function schoolExamMetaOf(rc: Record<string, unknown> | null | undefined, create
   const school = sm ? `${sm[1]}${sm[2]!.startsWith("고") ? "고" : "중"}` : "";
   const grade = (String(rc.grade ?? "").match(/\d/) ?? title.match(/(\d)\s*학년/) ?? [])[0]?.replace(/\D/g, "") ?? "";
   const subject = (title.match(/(공통영어\s*\d|영어\s*(?:I{1,2}|Ⅰ|Ⅱ|\d)|영어독해와\s*작문|영어)/) ?? [])[1] ?? "영어";
-  const round = (title.match(/(\d+)\s*차\s*$/) ?? [])[1] ?? "";
+  // 「…1회」로 끝나는 제목도 회차로 — 대원국제중 동형 20회가 「제N회」 없이 찍혔다(선생님 2026-12-03)
+  const round = (title.match(/(\d+)\s*[차회]\s*$/) ?? [])[1] ?? "";
   const d = createdAt ? new Date(createdAt) : new Date();
   return { year: d.getFullYear(), semester: d.getMonth() >= 6 ? 2 : 1, grade: grade || "", school, subject: subject.replace(/\s+/g, ""), round };
 }
