@@ -100,7 +100,7 @@ export type BlindSolveResult = {
   /** 정답은 맞는데 이 오답들도 정답처럼 읽혀 버릴 때 — 문항 전체 대신 그 보기만 다시 쓸 수 있다(2026-11-12) */
   repairChoices?: number[];
   /** repairChoices를 왜 고치는가 — 기본은 「정답처럼 읽힘」, awkward면 「어색하거나 애매함」(고쳐 쓰는 지시가 다르다) */
-  repairWhy?: "awkward";
+  repairWhy?: "awkward" | "oneBlank";
   /** 내용일치·불일치·일치개수에서 이 보기·진술만 참·거짓이 지문으로 정해지지 않을 때 — 그것만 분명하게 고쳐 쓴다(2026-11-28) */
   clarifyChoices?: number[];
   /** 일치개수: 고칠 진술마다 출제 계획의 참·거짓 */
@@ -119,6 +119,8 @@ export async function blindSolveQuestion(opts: {
   const choices = mcq
     ? (payload.choices ?? []).map((c) => `${"①②③④⑤⑥⑦"[(c.number ?? 1) - 1] ?? c.number} ${c.text}`).join("\n")
     : "";
+  const qtext = String(payload.questionText ?? "");
+  const summaryAB = mcq && /\(\s*A\s*\)/.test(qtext) && /\(\s*B\s*\)/.test(qtext) && (payload.choices ?? []).every((c) => /…/.test(String(c.text)));
   const user = [
     `INSTRUCTION: ${compact(payload.instruction, 400)}`,
     `\nPASSAGE (<u>…</u> = underline, ___ = blank):\n${compact(shown)}`,
@@ -128,6 +130,13 @@ export async function blindSolveQuestion(opts: {
       : isEmbeddedSpotItem(payload)
         ? "\nCHOICES: the numbered spots in the passage (① … ⑤, or ⓐ … ⓔ where ⓐ=1 … ⓔ=5). Answer with the spot number 1-5."
         : "\n(No choices: write the count as the answer.)",
+    /*
+     * 요약완성AB: 한 칸만 알아도 답이 하나로 좁혀지면 쉽다(윌링 2026-12-03 「요약문이 쉽다」). 예상문제는 정답의 동의어를 틀린 짝과
+     * 묶어 두 칸을 다 알아야 풀린다. 코드로는 동의어를 못 세어 푸는 모델이 함께 본다(시스템 프롬프트는 그대로 — 캐시 유지).
+     */
+    summaryAB
+      ? '\nALSO: this is an (A)(B) summary item. Add "oneBlankEnough": true if a student who correctly fills ONLY (A), or ONLY (B), can already rule out every other choice (no other choice keeps a word that also fits that blank). Otherwise false.'
+      : "",
   ]
     .filter(Boolean)
     .join("\n");
@@ -176,8 +185,25 @@ export async function blindSolveQuestion(opts: {
     .filter((n) => Number.isInteger(n) && n > 0 && n !== key);
   if (!Number.isInteger(answer)) return { verdict: "pass", answer: null, reason: reason || "답을 못 읽어 통과" };
   if (answer !== key) return { verdict: "drop", answer, reason: `직접 풀면 ${answer}${unit} — ${reason}` };
-  if (also.length) return { verdict: "drop", answer, reason: `${also.join("·")}${unit}도 답이 될 수 있음 — ${reason}` };
+  if (also.length) {
+    /*
+     * 요약 (A)(B)는 동의어 함정 둘을 한 보기에 같이 넣으면 정답이 둘이 된다(실제 생성 점검 2026-12-03 「⑤ biological …… regulate도
+     * 답」). 그 보기만 고쳐 쓰고 다시 푼다 — 다른 유형은 지금처럼 다시 만든다.
+     */
+    const fix = summaryAB && also.length <= 2 ? { repairChoices: also } : {};
+    return { verdict: "drop", answer, reason: `${also.join("·")}${unit}도 답이 될 수 있음 — ${reason}`, ...fix };
+  }
   if (raw.debatable === true) return { verdict: "drop", answer, reason: `읽기에 따라 답이 갈림 — ${reason}` };
+  if (summaryAB && raw.oneBlankEnough === true) {
+    // 버리지 않고 오답 두 개만 동의어 함정으로 고쳐 쓴다(실제 생성 점검 2026-12-03: 통째로 세 번 다시 만들다 주제추론으로 바뀜)
+    const wrong = (payload.choices ?? []).map((c) => Number(c.number)).filter((n) => n !== key).slice(0, 2);
+    return {
+      verdict: "drop",
+      answer,
+      reason: `한 칸만 알아도 답이 하나로 좁혀짐(정답의 동의어를 틀린 짝과 묶을 것) — ${reason}`,
+      ...(wrong.length === 2 ? { repairChoices: wrong, repairWhy: "oneBlank" as const } : {}),
+    };
+  }
   // 보기가 어색하거나 참·거짓이 애매하게 바꿔 쓴 것이면 다시 만든다(선생님 기준: 객관식 보기가 어색하면 안 된다)
   const awkward = (Array.isArray(raw.awkward) ? raw.awkward : []).map(Number).filter((n) => Number.isInteger(n) && n >= 1);
   if (mcq && awkward.length) {
@@ -566,8 +592,8 @@ export async function repairDistractors(opts: {
   passage: string;
   payload: GeneratedQuestionPayload;
   numbers: number[];
-  /** awkward: 정답처럼 읽혀서가 아니라 어색하거나 애매해서 고친다 */
-  why?: "awkward";
+  /** awkward: 정답처럼 읽혀서가 아니라 어색하거나 애매해서 고친다. oneBlank: 요약 (A)(B)를 동의어 함정으로 */
+  why?: "awkward" | "oneBlank";
 }): Promise<boolean> {
   const { payload, numbers } = opts;
   const key = Number(payload.correctAnswer);
@@ -583,7 +609,10 @@ export async function repairDistractors(opts: {
     `\nWRONG CHOICES TO REWRITE: ${targets.join(", ")}`,
     ...(opts.why === "awkward"
       ? [`\nPROBLEM: a solver found these wrong choices unnatural, vague or ambiguous (not that they are correct). Rewrite each as natural, clear English that is plainly wrong for the passage in the same way the other wrong choices are; keep the item's format.`]
-      : []),
+      : opts.why === "oneBlank"
+        ? [`
+PROBLEM: this (A)(B) summary item can be solved by knowing only ONE blank. Rewrite the two listed wrong choices as synonym traps, keeping the "wordA …… wordB" form: the FIRST becomes [a near-synonym of the keyed (A) word that also fits (A) …… a (B) word that clearly fails], the SECOND becomes [an (A) word that clearly fails …… a near-synonym of the keyed (B) word that also fits (B)]. No word may repeat within a column. Each rewritten pair must still be wrong because of its failing blank. Update the explanation to say which blank fails for each.`]
+        : []),
     // 보기가 모두 한 낱말이면 고친 보기도 한 낱말(빈칸단어) — 여러 낱말로 고쳐 규칙 검사에 걸려 버려졌다(2026-11-28 시험)
     ...((payload.choices ?? []).every((c) => !/\s/.test(String(c.text ?? "").trim()))
       ? [`\nFORM: every choice is ONE English word with no space; each rewritten choice must also be exactly one word of the same part of speech and form.`]
