@@ -71,6 +71,8 @@ export function ExamMockBuilder({
    * 서버(mock route)도 refAnalysisIds 로 같은 widenWithReferences 를 돌려 화면과 같은 설계도로 만든다.
    */
   const [refOn, setRefOn] = useState<Set<string>>(() => new Set());
+  const [refMoreOpen, setRefMoreOpen] = useState(false);
+  const [refQuery, setRefQuery] = useState("");
   const refKey = [...refOn].sort().join(",");
   const slots = useMemo(
     () => widenWithReferences(baseSlots, refExams.filter((r) => refOn.has(r.id))),
@@ -962,33 +964,98 @@ export function ExamMockBuilder({
           <p className="mt-0.5 text-xs text-slate-500">
             원래 시험의 지문 묶음마다 새 지문이 들어가요. 문항마다 난이도와 유형도 바꿀 수 있어요.
           </p>
-          {refExams.length ? (
-            <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50/70 p-2.5">
-              <p className="text-xs font-bold text-slate-700">함께 볼 기출</p>
-              <p className="mt-0.5 text-[11px] text-slate-500">
-                번호·배점·난이도는 이 시험 그대로 두고, 같은 유형이 두 번 이상 나온 칸을 고른 기출에만 있는 유형으로 바꿔요(객관식은 객관식, 서술형은 서술형끼리). 여러 개 고를수록 다양해져요.
-              </p>
-              <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1">
-                {refExams.map((r) => (
-                  <label key={r.id} className="flex items-center gap-1.5 text-[12px] text-slate-700">
-                    <input
-                      type="checkbox"
-                      className="h-3.5 w-3.5 accent-brand-600"
-                      checked={refOn.has(r.id)}
-                      onChange={(e) => {
-                        const next = new Set(refOn);
-                        if (e.target.checked) next.add(r.id);
-                        else next.delete(r.id);
-                        setRefOn(next);
-                      }}
-                    />
-                    {r.label}
-                    <span className="text-slate-400">({r.slots.length}문항 · 서술형 {r.slots.filter((x) => isSubjectiveOptionKey(x.optionKey)).length})</span>
-                  </label>
-                ))}
+          {refExams.length ? (() => {
+            /*
+             * 함께 볼 기출 — 같은 학교를 먼저 보이고, 다른 학교는 「더 보기」로 접는다(선생님 2026-12-06 「너무 많아지면 목록이 길어지니」,
+             * 고른 방식 「추천 먼저 + 더 보기」). 같은 학교가 없으면 최근 4개를 먼저. 고른 기출은 위에 이름표로 남아 접혀 있어도 보인다.
+             */
+            const toggle = (rid: string, on: boolean) => {
+              const next = new Set(refOn);
+              if (on) next.add(rid);
+              else next.delete(rid);
+              setRefOn(next);
+            };
+            const same = refExams.filter((r) => r.sameSchool);
+            const first = same.length ? same : refExams.slice(0, 4);
+            const rest = refExams.filter((r) => !first.includes(r));
+            const q = refQuery.trim().toLowerCase();
+            const restShown = q ? rest.filter((r) => r.label.toLowerCase().includes(q)) : rest;
+            const picked = refExams.filter((r) => refOn.has(r.id));
+            const row = (r: (typeof refExams)[number]) => (
+              <label key={r.id} className="flex items-center gap-1.5 text-[12px] text-slate-700">
+                <input
+                  type="checkbox"
+                  className="h-3.5 w-3.5 accent-brand-600"
+                  checked={refOn.has(r.id)}
+                  onChange={(e) => toggle(r.id, e.target.checked)}
+                />
+                {r.label}
+                <span className="text-slate-400">({r.slots.length}문항 · 서술형 {r.slots.filter((x) => isSubjectiveOptionKey(x.optionKey)).length})</span>
+              </label>
+            );
+            return (
+              <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50/70 p-2.5">
+                <p className="text-xs font-bold text-slate-700">
+                  함께 볼 기출 <span className="font-normal text-slate-400">같은 학년 {refExams.length}개</span>
+                </p>
+                <p className="mt-0.5 text-[11px] text-slate-500">
+                  번호·배점·난이도는 이 시험 그대로 두고, 같은 유형이 두 번 이상 나온 칸을 고른 기출에만 있는 유형으로 바꿔요(객관식은 객관식, 서술형은 서술형끼리). 여러 개 고를수록 다양해져요.
+                </p>
+                {picked.length ? (
+                  <div className="mt-1.5 flex flex-wrap gap-1">
+                    {picked.map((r) => (
+                      <button
+                        key={r.id}
+                        type="button"
+                        onClick={() => toggle(r.id, false)}
+                        className="rounded-full border border-slate-300 bg-white px-2 py-0.5 text-[11px] text-slate-700 hover:bg-slate-100"
+                        title="빼기"
+                      >
+                        {r.label} ×
+                      </button>
+                    ))}
+                  </div>
+                ) : null}
+                <p className="mt-2 text-[11px] font-semibold text-slate-500">{same.length ? "같은 학교" : "최근 기출"}</p>
+                <div className="mt-0.5 space-y-0.5">{first.map(row)}</div>
+                {rest.length ? (
+                  refMoreOpen ? (
+                    <div className="mt-2">
+                      <div className="flex items-center gap-2">
+                        <p className="text-[11px] font-semibold text-slate-500">{same.length ? "다른 학교" : "그 밖의 기출"}</p>
+                        {rest.length > 6 ? (
+                          <input
+                            value={refQuery}
+                            onChange={(e) => setRefQuery(e.target.value)}
+                            placeholder="학교·시험 이름으로 찾기"
+                            className="ui-input h-7 flex-1 text-[11px]"
+                          />
+                        ) : null}
+                        <button
+                          type="button"
+                          onClick={() => setRefMoreOpen(false)}
+                          className="text-[11px] font-semibold text-slate-500 hover:text-slate-800"
+                        >
+                          접기
+                        </button>
+                      </div>
+                      <div className="mt-0.5 max-h-56 space-y-0.5 overflow-y-auto">
+                        {restShown.length ? restShown.map(row) : <p className="text-[11px] text-slate-400">맞는 기출이 없어요.</p>}
+                      </div>
+                    </div>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setRefMoreOpen(true)}
+                      className="mt-1.5 text-[11px] font-semibold text-slate-600 hover:text-slate-900"
+                    >
+                      ▸ {same.length ? "다른 학교" : "그 밖의"} 기출 {rest.length}개 더 보기
+                    </button>
+                  )
+                ) : null}
               </div>
-            </div>
-          ) : null}
+            );
+          })() : null}
           {slots.some((s) => /^(sentence_insertion|irrelevant_sentence):/.test(s.optionKey)) ? (
             <p className="mt-1 text-xs text-slate-500">
               문장 삽입·무관한 문장은 6문장, 순서 배열은 5문장 이상인 지문에서 만들어요. 배정한 지문이 짧으면 지문은 그대로 두고 같은 난이도의 순서 배열·빈칸으로 바꿔 만들어요.
