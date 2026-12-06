@@ -887,6 +887,27 @@ export function validateGeneratedQuestion(opts: {
         warnings.push("같은 낱말 쌍 보기가 둘 있습니다.");
         score -= 80;
       }
+      /*
+       * 한 칸만 알아도 풀리면 안 된다 — 정답 낱말은 각 열에 두 번(수능 40번 꼴). 윌링 동형 요약완성AB 11문항 중 6개가
+       * 정답 낱말이 한 열에 한 번뿐이라 한 칸만 보고 골랐다(2026-12-03 「요약문이 쉽다」).
+       */
+      const key = pairs[Number(q.correctAnswer) - 1];
+      if (key) {
+        const low = (w: string) => w.toLowerCase();
+        const aKey = pairs.filter((p) => low(p[0]!) === low(key[0]!)).length;
+        const bKey = pairs.filter((p) => low(p[1]!) === low(key[1]!)).length;
+        if (aKey < 2 || bKey < 2) {
+          warnings.push(`정답 낱말이 ${aKey < 2 ? "(A)" : "(B)"} 열에 한 번뿐입니다. 한 칸만 알아도 답이 나옵니다 — 각 열에 정답 낱말을 두 번 넣으세요.`);
+          score -= 45;
+        }
+        // 두 칸 정답이 모두 지문에 그대로 있으면 찾기만 하면 된다(신도림고1 15번 systemic·cope with). 한 칸은 수능에도 있다
+        const passageWords = new Set(plainText(opts.passage).toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g) ?? []);
+        const copied = key.filter((w) => w.split(/\s+/).every((t) => t.length >= 4 && passageWords.has(low(t))));
+        if (copied.length === 2) {
+          warnings.push(`정답 낱말 「${copied.join(", ")}」이 지문에 그대로 있습니다. 같은 뜻의 다른 말로 바꾸세요.`);
+          score -= 45;
+        }
+      }
     }
     // 요약문이 지문 문장을 그대로 베끼면 풀 것이 없다
     if (summary.length > 40 && plainText(opts.passage).toLowerCase().includes(summary.replace(/\(\s*[AB]\s*\)/g, "").slice(0, 40).toLowerCase())) {

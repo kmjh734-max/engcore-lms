@@ -325,10 +325,13 @@ ${choiceExplanationRules()}
         return `요약문 완성 (A)(B) — 수능 40번형:
 - Do NOT change the passage at all (omit passageModified).
 - questionText = ONE English summary sentence (18~32 words) of the WHOLE passage's main point, with two blanks written exactly as "(A)" and "(B)" (one word each, or a two-word phrase at most). Do not copy a passage sentence; paraphrase the gist.
+${SUMMARY_SCOPE_RULE_EN}
 - With the right words filled in, the summary must read as a natural sentence that the passage itself would agree with clause by clause. Do not invent a link the passage does not make (e.g. "X's inefficiency makes Y sustainable" when the passage never says X causes Y) — use the passage's own relation (contrast, cause, sequence) between the two ideas. Each blank fills a plain role (an adjective describing a thing, a verb for what someone does), not an odd collocation like "energy that is (B) by harmful effects".
 - The words for (A) and (B) are NOT copied from the passage: use a synonym or another form (e.g. passage "led baby turtles home" → (A) reliable). Each blank word must be supported by the passage: the correct answer restates something the passage actually says, not a general benefit it never mentions (e.g. "broadens horizons" when the passage only says the experiences themselves bring happiness).
 - 5 choices, each written "wordA …… wordB" (A first, then B, separated by " …… "). Exactly one pair fits BOTH blanks.
-- Every wrong pair must fail on at least one blank for a reason you can point to in the passage (opposite meaning, wrong relation, not stated). Use each correct word once or twice among the wrong pairs so a student cannot pick by one blank alone — but never make a wrong pair where both words also fit.
+- CHOICE GRID (수능 40번 꼴 — a student must know BOTH blanks): each column uses exactly THREE different words — the key word twice and two wrong words. Write the five pairs in this pattern (positions are shuffled later): [a …… b], [a …… b1], [a1 …… b], [a1 …… b2], [a2 …… b1], where a/b are the keys, a1/a2 are wrong for (A), b1/b2 are wrong for (B).
+- Each wrong word must be wrong ON ITS OWN — it must not fit its blank even next to the correct partner (never a synonym of the key).
+- Wrong words must be TEMPTING, not absurd: a word that fits the sentence's grammar and topic and that a student would choose after reading only one part of the passage, or after mixing up its relation (the earlier/opposing view the passage rejects, a detail mistaken for the point, cause and effect reversed). Never a word ruled out by common sense alone without reading (e.g. exploit, neglect, conceal, harmful, ignore) unless the passage itself raises that idea.
 - Choices are single words (or two-word phrases), same part of speech within each column, similar length.
 - Never put "a" or "an" right before a blank — it gives away whether the answer starts with a vowel and makes some choices ungrammatical ("an (A)" with "universal"). Use "the", a plural, or rephrase.
 - correctAnswer = the number of the right pair.${option.difficulty === "high" ? "\n- HIGH (상): the right words are less obvious paraphrases; distractor words are near in meaning but wrong in this context." : ""}
@@ -1123,6 +1126,7 @@ ${focusBlock}${mode === "basic" || unitFocus ? "" : `\n(정답 예: ${c.example}
 - 난이도: 중학 고급~고교 기본. 요약문은 지문 표현을 최대한 살려 paraphrase. 지나치게 추상적이거나 새 단어를 지어내지 말 것.
 - 빈칸 ⓐ, ⓑ는 각각 2~4단어로 제한 (너무 길면 학생이 쓸 수 없음).
 - 빈칸 자리는 요약문의 핵심 서술어·목적어. 지문에서 그대로 또는 약간 변형된 표현 사용.
+${SUMMARY_SCOPE_RULE_KO}
 - questionText 형식(필수) — 섹션 태그는 반드시 줄 단독. 조건 문장 안에 <보기> 태그를 넣지 말 것:
 <조건>
 ○ 보기의 단어를 모두 한 번씩만 사용할 것
@@ -1142,7 +1146,7 @@ word1 / word2 / … (6~10개, 정답 ⓐ+ⓑ를 섞은 핵심 단어. 동사는 
   · 보기의 낱말 하나하나가 한쪽 칸에만 들어갈 수 있게 고른다.
   · 빈칸 안의 동사는 그 목적어·보어까지 같은 빈칸에 담는다. 타동사로 끝나 목적어가 빠지거나 다른 빈칸으로 떨어지면 안 된다(× ⓐ가 「how X serve」로 끝나고 serve의 목적어는 ⓑ 뒤에 따로 있음). 두 칸을 채운 요약문이 그대로 완전한 문장이어야 한다.
   · 어형변화는 동사만 한다. 보기에서 동사는 원형으로 준다(be동사는 be. 학생이 시제·분사·-ing·3인칭을 맞춘다). 명사·형용사·부사·대명사는 정답에 쓰인 꼴 그대로 준다 — 복수는 복수로(apples는 apples, 절대 apple이 아니다), 비교급·최상급도 그대로(better는 better).
-- 요약문은 지문 핵심 문장을 거의 그대로 활용. 새 단어 지어내기 금지.
+- 요약문은 지문 표현을 살려 쓰되 한 문장만 옮기지 않고 글 전체(화제+결론)를 묶는다. 새 단어 지어내기 금지.
 - 요약문의 주체·인과는 지문에 있는 그대로(10-14 점검: 기록을 남긴 쪽을 바꿈, 지문에 없는 원인을 붙임, 특정 집단을 사람 전체로 넓힘). 요약문만 읽어도 뜻이 통해야 한다 — this·such 같은 지시어가 가리킬 말을 요약문 안에 둔다. "The ⓐ in the passage are ⓑ"처럼 내용 없는 틀 금지.
 - choices 없음. explanation 한글: 정답 + 지문 어디에 근거하는지.
 - 금지: 조건 줄에 "<보기>의"처럼 태그 형태로 쓰기. "보기의"로 쓸 것.`;
@@ -1220,6 +1224,16 @@ word1 / word2 / … (6~10개, 정답 ⓐ+ⓑ를 섞은 핵심 단어. 동사는 
  * 찾아 쓰되 형태를 변형하는 식으로」(모든 학교·모든 작업). 예전에는 「본문 그대로, 형태 변형 금지」라
  * 본문을 훑기만 해도 답이 보였다(윌링 신도림고2 서술 4·5, 2026-12-01).
  */
+/**
+ * 요약문은 글 전체를 묶는다 — 윌링 2026-12-03 「요약문이 쉽다, 전체 흐름이 아니고 일부분」. 구로 동형 11번은 뒷단락만,
+ * 구현 서술 2는 「브레이크가 속도를 줄인다」는 세부 하나만 빈칸이었다. 기출 요약문은 「두 단계 인과로 압축」「복합 주장」이라
+ * 분석이 상으로 매겼다. 두 빈칸의 근거가 글의 앞·뒤에 따로 있어야 한 단락만 읽고는 못 푼다.
+ */
+const SUMMARY_SCOPE_RULE_KO = `- 요약문 범위(가장 중요): 글 전체를 한 줄로 묶는다. 글의 화제(무엇에 대해)와 글쓴이의 결론·주장(그래서 어떻다)을 함께 담는다.
+  · 두 빈칸은 글의 서로 다른 부분에서 근거를 찾아야 채워진다 — 하나는 앞부분(화제·문제·원인·통념·비교 대상), 다른 하나는 뒷부분(주장·해결·결과·결론).
+  · 한 문장·한 단락만 바꿔 쓴 요약, 예시·세부 사실·수치를 빈칸으로 둔 요약은 안 된다. 지문 한 문장을 거의 그대로 옮기지 않는다.`;
+const SUMMARY_SCOPE_RULE_EN = `- SCOPE (most important): the summary ties the WHOLE passage together — its topic (what it is about) AND the writer's conclusion or claim (so what). The evidence for (A) and for (B) must come from DIFFERENT parts of the passage: one from the earlier part (topic, problem, cause, common belief, the thing compared), the other from the later part (claim, solution, result, conclusion). Never summarize just one sentence or one paragraph, and never blank an example, a minor detail or a number.`;
+
 function summaryFindTransformRules(n: 2 | 3): string {
   const nKo = n === 2 ? "두" : "세";
   return `서술형 · 요약문 빈칸 · 본문 낱말을 찾아 형태를 바꿔 쓰기 (ⓐ ${n}단어 · ⓑ 한 단어):
@@ -1232,6 +1246,7 @@ function summaryFindTransformRules(n: 2 | 3): string {
 <요약문>
 (영어 paraphrase 요약 1~2문장. ⓐ__________ 는 ${n}단어 자리, ⓑ__________ 는 1단어. 필요하면 ⓒ도 1단어)
 
+${SUMMARY_SCOPE_RULE_KO}
 - 첫 철자·글자 수 힌트를 주지 않는다.
 - 빈칸마다 답은 본문 낱말을 찾아 형태를 바꾼 꼴이다. 본문 꼴 그대로 들어가는 칸은 만들지 않는다.
   · ⓑ(와 ⓒ)는 품사를 바꾼다: 동사→명사, 형용사→명사·부사, 명사→형용사 등. 예: 본문 depend → dependence, effective → effectively, grow → growth, able → ability, analyze → analysis.
@@ -1261,7 +1276,8 @@ function summaryOneWordRules(): string {
 - 본문 꼴 그대로 들어가는 칸은 만들지 않는다. 본문에 그 바뀐 꼴이 이미 있는 낱말도 고르지 않는다.
 - 바꾼 꼴은 빈칸 자리 문법이 강제해야 한다(관사·전치사 뒤 = 명사, be 뒤 = 형용사, 동사를 꾸밈 = 부사). 그래야 답이 하나로 정해진다.
 - ⓐ와 ⓑ는 요약문에서 맡는 역할이 달라야 한다(서로 바꿔 넣어도 말이 되면 안 된다). 대명사·관사·전치사·be동사 답 금지.
-- 요약문은 글 전체의 핵심(주장·인과·대비)을 담는다. 빈칸 두 개가 그 핵심 낱말이어야 한다.
+${SUMMARY_SCOPE_RULE_KO}
+- 빈칸 두 개가 그 화제·결론의 핵심 낱말이어야 한다.
 - correctAnswer: "ⓐ: dependence / ⓑ: effectively" 형식
 - choices 없음. explanation 한글: 칸마다 「본문 depend → dependence(전치사 뒤 명사)」처럼 무엇을 어떻게 바꿨는지와 근거 문장.`;
 }

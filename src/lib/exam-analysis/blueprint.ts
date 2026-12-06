@@ -38,6 +38,15 @@ export function shortPassageFallback(optionKey: string, sentences: number, level
     return sentences >= 5 ? `order:na:${tier}:순서추론` : `sentence_blank:en:${tier}:빈칸추론`;
   }
   if (/^order:/.test(optionKey) && sentences < 5) return `sentence_blank:en:${tier}:빈칸추론`;
+  /*
+   * 요약은 글 전체를 묶어야 하는데 5문장짜리 조각이면 일부분 요약이 된다(윌링 신도림고1 동형 2번, 64낱말 마무리 단락
+   * 2026-12-03 「요약문이 일부분」). 6문장이 안 되면 객관식은 빈칸추론, 서술형은 제시어 배열로.
+   */
+  if (/요약/.test(optionKey) && !/^summary_mcq:/.test(optionKey) && sentences < 6) {
+    return /^summary_short:|^writing:/.test(optionKey)
+      ? level === "하" ? "writing:na:default:제시어배열기본" : "writing:na:default:제시어배열어형변화"
+      : `sentence_blank:en:${tier}:빈칸추론`;
+  }
   return null;
 }
 
