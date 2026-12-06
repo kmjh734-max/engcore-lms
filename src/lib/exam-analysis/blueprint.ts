@@ -54,37 +54,57 @@ export function shortPassageFallback(optionKey: string, sentences: number, level
 export type RefExam = { id: string; label: string; slots: MockSlot[] };
 
 /**
- * 틀은 이번(최신) 기출, 서술형 꼴은 여러 기출에서 — 선생님 2026-12-02 「여러 기출을 입력할 수 있게」, 고른 방식
- * 「틀은 최신, 유형은 여러 기출」. 번호·배점·난이도·지문 묶음은 이번 시험 그대로 두고, 서술형 칸의 유형이 앞 칸과
- * 겹치면 함께 본 기출에 나왔는데 아직 안 쓴 서술형 꼴(조건·발문 메모까지)로 바꾼다. 여러 기출에 자주 나온 꼴부터.
- * 신도림고2처럼 「배열 두 번·어법 두 번·요약 두 번」이 다른 학기 꼴로 넓어진다. 화면과 서버가 같은 함수를 쓴다.
+ * 틀은 이번(최신) 기출, 유형 꼴은 여러 기출에서 — 선생님 2026-12-02 「여러 기출을 입력할 수 있게」, 고른 방식
+ * 「틀은 최신, 유형은 여러 기출」, 2026-12-06 「여러 기출을 반영해서 동형을 할 수 있도록」(객관식까지).
+ * 번호·배점·난이도·지문 묶음은 이번 시험 그대로 두고, 앞 칸과 유형이 겹치는 칸만 함께 본 기출에 나왔는데 이번 시험에
+ * 없는 꼴(조건·발문 메모까지)로 바꾼다 — 객관식은 객관식으로, 서술형은 서술형으로, 꼴마다 한 번, 여러 기출에 자주 나온 꼴부터.
+ * 이번 시험 유형은 하나씩은 꼭 남는다(겹친 둘째 칸부터 바꾼다). 순서·삽입·무관은 지문 길이·묶음 규칙이 있어 바꾸지도, 넣지도 않는다.
+ * 객관식 꼴은 칸 난이도에 맞는 상·하 버전으로 넣는다. 화면과 서버가 같은 함수를 쓴다.
  */
 export function widenWithReferences(main: MockSlot[], refs: RefExam[]): MockSlot[] {
   if (!refs.length) return main;
   const subj = (k: string) => isSubjectiveOptionKey(k);
+  const structural = (k: string) => /^(order|sentence_insertion|irrelevant_sentence):/.test(k);
+  // 난이도 버전(low·high)을 뺀 유형 이름 — 「주제 하」와 「주제 상」은 같은 꼴
+  const idOf = (k: string) => {
+    const [b, l, , c] = k.split(":");
+    return `${b}:${l}:${c}`;
+  };
+  const swappable = (k: string) => subj(k) || !structural(k);
+  const mainIds = new Set(main.map((m) => idOf(m.optionKey)));
   const pool: { slot: MockSlot; label: string; freq: number }[] = [];
   const freq = new Map<string, number>();
-  for (const r of refs) for (const x of r.slots) if (subj(x.optionKey)) freq.set(x.optionKey, (freq.get(x.optionKey) ?? 0) + 1);
+  for (const r of refs) {
+    for (const id of new Set(r.slots.map((x) => idOf(x.optionKey)))) freq.set(id, (freq.get(id) ?? 0) + 1);
+  }
   for (const r of refs) {
     for (const x of r.slots) {
-      if (!subj(x.optionKey) || pool.some((p) => p.slot.optionKey === x.optionKey)) continue;
-      pool.push({ slot: x, label: `${r.label} ${x.no}`.trim(), freq: freq.get(x.optionKey) ?? 0 });
+      const id = idOf(x.optionKey);
+      if (!swappable(x.optionKey) || mainIds.has(id) || pool.some((p) => idOf(p.slot.optionKey) === id)) continue;
+      pool.push({ slot: x, label: `${r.label} ${x.no}`.trim(), freq: freq.get(id) ?? 0 });
     }
   }
   pool.sort((a, b) => b.freq - a.freq);
-  const used = new Set<string>();
+  const seen = new Set<string>();
+  const usedRef = new Set<string>();
   return main.map((s) => {
-    if (!subj(s.optionKey)) return s;
-    if (!used.has(s.optionKey)) {
-      used.add(s.optionKey);
+    const id = idOf(s.optionKey);
+    if (!swappable(s.optionKey) || !seen.has(id)) {
+      seen.add(id);
       return s;
     }
-    const cand = pool.find((p) => !used.has(p.slot.optionKey) && !main.some((m) => m.optionKey === p.slot.optionKey));
+    const sameGroup = new Set(main.filter((m) => m.group === s.group && m.no !== s.no).map((m) => idOf(m.optionKey)));
+    const cand = pool.find(
+      (p) => subj(p.slot.optionKey) === subj(s.optionKey) && !usedRef.has(idOf(p.slot.optionKey)) && !sameGroup.has(idOf(p.slot.optionKey))
+    );
     if (!cand) return s;
-    used.add(cand.slot.optionKey);
+    usedRef.add(idOf(cand.slot.optionKey));
+    const [b, l, d, c] = cand.slot.optionKey.split(":");
+    const optionKey =
+      !subj(cand.slot.optionKey) && (d === "low" || d === "high") ? `${b}:${l}:${s.level === "상" ? "high" : "low"}:${c}` : cand.slot.optionKey;
     return {
       ...s,
-      optionKey: cand.slot.optionKey,
+      optionKey,
       typeLabel: cand.slot.typeLabel,
       sourceType: cand.slot.sourceType,
       substituted: cand.slot.substituted,

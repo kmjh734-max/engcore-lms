@@ -62,12 +62,12 @@ export function ExamMockBuilder({
   examVocabLevel?: string | null;
   /** 수업자료에서 골라 들어온 지문(수업자료 id) — 고른 순서대로 미리 넣어 둔다 */
   initialPassageIds?: string[];
-  /** 함께 볼 기출(같은 학년 다른 분석) — 서술형 꼴을 넓힌다 */
+  /** 함께 볼 기출(같은 학년 다른 분석) — 객관식·서술형 꼴을 넓힌다 */
   refExams?: (RefExam & { sameSchool: boolean })[];
 }) {
   const router = useRouter();
   /*
-   * 함께 볼 기출: 틀(번호·배점)은 이 시험, 서술형 꼴은 여러 기출에서(선생님 2026-12-02). 같은 학교 것은 처음부터 켠다.
+   * 함께 볼 기출: 틀(번호·배점)은 이 시험, 유형 꼴은 여러 기출에서(선생님 2026-12-02, 12-06 객관식까지). 같은 학교 것은 처음부터 켠다.
    * 서버(mock route)도 refAnalysisIds 로 같은 widenWithReferences 를 돌려 화면과 같은 설계도로 만든다.
    */
   const [refOn, setRefOn] = useState<Set<string>>(() => new Set(refExams.filter((r) => r.sameSchool).map((r) => r.id)));
@@ -117,7 +117,8 @@ export function ExamMockBuilder({
    * 선생님 요청(2026-09-30): 동형모의고사 문항설계도에도 난이도·재진술 같은
    * 설정을 넣어 달라. 지금까지는 난이도가 「내신」으로 박혀 있었다.
    */
-  const [overallDifficulty, setOverallDifficulty] = useState("내신");
+  // 동형은 문항별 난이도(아래 「문항 난이도」)가 정한다 — 작업 전체 난이도는 예전 값 그대로 보낸다
+  const overallDifficulty = "내신";
   /*
    * 원래 시험지가 지문을 바꿔 써서 냈으면 바꿔 쓰기를 켠 채로 연다 — 선생님 지적(2026-11-25)
    * 「패러프레이징한 게 있으면 동형 만들 때도 그렇게 해야 해」. 셋에 하나 이상이면 켠다.
@@ -216,6 +217,31 @@ export function ExamMockBuilder({
   const [slotEdit, setSlotEdit] = useState<Record<string, MockSlotEdit>>({});
   const editOf = (no: string) => slotEdit[no] ?? {};
   const setEdit = (no: string, patch: MockSlotEdit) => setSlotEdit((p) => ({ ...p, [no]: { ...p[no], ...patch } }));
+  /** 문항 난이도 일괄: -1 한 단계 쉽게 · 0 기출 그대로 · 1 한 단계 어렵게 · 2 모두 상 */
+  const [levelShift, setLevelShift] = useState(0);
+  const shiftAllLevels = (shift: number) => {
+    setLevelShift(shift);
+    const order = ["하", "중", "상"] as const;
+    setSlotEdit((p) => {
+      const next = { ...p };
+      for (const s of slots) {
+        const e = p[s.no] ?? {};
+        if (e.removed) continue;
+        const i = order.indexOf(s.level as (typeof order)[number]);
+        const level = shift >= 2 ? "상" : order[Math.max(0, Math.min(2, (i < 0 ? 1 : i) + shift))]!;
+        // 다른 갈래로 바꾼 유형(서답형 바꾸기 등)은 그대로, 같은 갈래면 원래 유형에서 상·하 버전만 고른다(칸 하나 고칠 때와 같은 규칙)
+        const changedFamily = !!e.optionKey && e.optionKey.split(":")[0] !== s.optionKey.split(":")[0];
+        const [b, l, d, c] = (changedFamily ? e.optionKey! : s.optionKey).split(":");
+        let optionKey: string | undefined = changedFamily ? e.optionKey : undefined;
+        if ((d === "low" || d === "high" || d === "mid") && level !== "중") {
+          const want = `${b}:${l}:${level === "상" ? "high" : "low"}:${c}`;
+          if (typeChoices.some((t) => t.key === want) && want !== s.optionKey) optionKey = want;
+        }
+        next[s.no] = { ...e, level: level === s.level ? undefined : level, optionKey };
+      }
+      return next;
+    });
+  };
   /** 바꾼 유형·배점을 입힌 번호·배점 — 서버와 같은 함수(객관식↔서술형이 바뀌면 번호를 다시 매김) */
   const editedSlots = useMemo(() => {
     const valid = new Set(typeChoices.map((t) => t.key));
@@ -621,19 +647,38 @@ export function ExamMockBuilder({
           </p>
           <div className="mt-3 space-y-2 rounded-lg border border-slate-200 bg-slate-50/70 p-3">
             <p className="text-xs font-bold text-slate-700">만들기 설정</p>
-            <label className="flex items-center gap-2 text-xs text-slate-700">
-              <span className="w-20 shrink-0 font-semibold">전체 난이도</span>
-              <select
-                value={overallDifficulty}
-                onChange={(e) => setOverallDifficulty(e.target.value)}
-                className="ui-input h-8 flex-1 text-xs"
-              >
-                <option value="내신">내신</option>
-                <option value="기본">기본</option>
-                <option value="심화">심화</option>
-                <option value="수능">수능</option>
-              </select>
-            </label>
+{(() => {
+              /*
+               * 문항 난이도 — 기출에서 읽은 문항별 상·중·하를 한꺼번에 옮긴다(선생님 2026-12-06 「여기에서 난이도 조절이 되면 좋을 듯」,
+               * 윌링 2026-12-03 「동형이 쉽다」). 예전 「전체 난이도」(내신·기본·심화·수능)는 동형에서 문항별 난이도에 가려 효과가 없었다.
+               * 고른 뒤에도 아래 칸에서 문항마다 다시 고칠 수 있다.
+               */
+              const live = slots.filter((s) => !editOf(s.no).removed);
+              const count = (lv: string) => live.filter((s) => (editOf(s.no).level ?? s.level) === lv).length;
+              return (
+                <div className="space-y-1">
+                  <label className="flex items-center gap-2 text-xs text-slate-700">
+                    <span className="w-20 shrink-0 font-semibold">문항 난이도</span>
+                    <select
+                      value={String(levelShift)}
+                      onChange={(e) => shiftAllLevels(Number(e.target.value))}
+                      className="ui-input h-8 flex-1 text-xs"
+                    >
+                      <option value="-1">기출보다 한 단계 쉽게</option>
+                      <option value="0">기출 그대로</option>
+                      <option value="1">기출보다 한 단계 어렵게</option>
+                      <option value="2">모두 상</option>
+                    </select>
+                  </label>
+                  {live.length ? (
+                    <p className="pl-[5.5rem] text-[11px] text-slate-500">
+                      지금 상 <b className="text-slate-700">{count("상")}</b> · 중 <b className="text-slate-700">{count("중")}</b> · 하{" "}
+                      <b className="text-slate-700">{count("하")}</b>문항 — 아래 칸에서 문항마다 다시 고칠 수 있어요.
+                    </p>
+                  ) : null}
+                </div>
+              );
+            })()}
             <label className="flex items-start gap-2 text-[11px] text-slate-700">
               <input
                 type="checkbox"
@@ -909,7 +954,7 @@ export function ExamMockBuilder({
             <div className="mt-2 rounded-lg border border-slate-200 bg-slate-50/70 p-2.5">
               <p className="text-xs font-bold text-slate-700">함께 볼 기출</p>
               <p className="mt-0.5 text-[11px] text-slate-500">
-                번호·배점은 이 시험 그대로, 서술형이 겹치면 고른 기출에 나온 다른 서술형 꼴로 바꿔요.
+                번호·배점·난이도는 이 시험 그대로 두고, 같은 유형이 두 번 이상 나온 칸을 고른 기출에만 있는 유형으로 바꿔요(객관식은 객관식, 서술형은 서술형끼리). 여러 개 고를수록 다양해져요.
               </p>
               <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1">
                 {refExams.map((r) => (
@@ -926,7 +971,7 @@ export function ExamMockBuilder({
                       }}
                     />
                     {r.label}
-                    <span className="text-slate-400">(서술형 {r.slots.filter((x) => isSubjectiveOptionKey(x.optionKey)).length})</span>
+                    <span className="text-slate-400">({r.slots.length}문항 · 서술형 {r.slots.filter((x) => isSubjectiveOptionKey(x.optionKey)).length})</span>
                   </label>
                 ))}
               </div>

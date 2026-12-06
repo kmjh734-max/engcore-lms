@@ -3867,13 +3867,19 @@ export async function generateOneQuestion(opts: {
      * 전에는 작업 난이도(실제 작업은 거의 다 「내신」→중)가 덮어써서 상·하 문항이 같은 「중」 지시를 받았고,
      * 「기본」이면 규칙이 통째로 빠졌다(4차 40문항 시험·작업 설정 대조 2026-10-04).
      */
+    /*
+     * 문항마다 정한 난이도(동형 설계도의 칸 상·중·하)가 있으면 그것이 먼저다(2026-12-06). 동형 설계도는 기출의 「중」 문항에
+     * 하 버전 유형을 고르는데(blueprint pickByName), 유형 이름의 하가 이겨서 「중」 객관식이 하 규칙으로 만들어졌고
+     * 칸에서 난이도를 올려도 상이 아니면 바뀌지 않았다. 변형문제 작업은 칸 난이도가 없어 예전과 같다.
+     */
     difficultyRule(
       option,
-      option.isObjective && (option.difficulty === "high" || option.difficulty === "low")
-        ? option.difficulty === "high"
-          ? "상"
-          : "하"
-        : opts.targetLevel ?? targetLevelFromOverall(opts.overallDifficulty)
+      opts.targetLevel ??
+        (option.isObjective && (option.difficulty === "high" || option.difficulty === "low")
+          ? option.difficulty === "high"
+            ? "상"
+            : "하"
+          : targetLevelFromOverall(opts.overallDifficulty))
     ),
     opts.levelBrief ? `\n[원래 시험지의 수준]\n${opts.levelBrief}` : "",
     typeRulesStatic,
