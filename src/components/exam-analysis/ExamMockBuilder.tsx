@@ -217,18 +217,16 @@ export function ExamMockBuilder({
   const [slotEdit, setSlotEdit] = useState<Record<string, MockSlotEdit>>({});
   const editOf = (no: string) => slotEdit[no] ?? {};
   const setEdit = (no: string, patch: MockSlotEdit) => setSlotEdit((p) => ({ ...p, [no]: { ...p[no], ...patch } }));
-  /** 문항 난이도 일괄: -1 한 단계 쉽게 · 0 기출 그대로 · 1 한 단계 어렵게 · 2 모두 상 */
-  const [levelShift, setLevelShift] = useState(0);
-  const shiftAllLevels = (shift: number) => {
-    setLevelShift(shift);
-    const order = ["하", "중", "상"] as const;
+  /** 문항 난이도 일괄: 「school」 학교 기출 그대로(문항마다 기출 난이도) · 상 · 중 · 하 */
+  const [levelMode, setLevelMode] = useState<"school" | "상" | "중" | "하">("school");
+  const setAllLevels = (mode: "school" | "상" | "중" | "하") => {
+    setLevelMode(mode);
     setSlotEdit((p) => {
       const next = { ...p };
       for (const s of slots) {
         const e = p[s.no] ?? {};
         if (e.removed) continue;
-        const i = order.indexOf(s.level as (typeof order)[number]);
-        const level = shift >= 2 ? "상" : order[Math.max(0, Math.min(2, (i < 0 ? 1 : i) + shift))]!;
+        const level = mode === "school" ? s.level : mode;
         // 다른 갈래로 바꾼 유형(서답형 바꾸기 등)은 그대로, 같은 갈래면 원래 유형에서 상·하 버전만 고른다(칸 하나 고칠 때와 같은 규칙)
         const changedFamily = !!e.optionKey && e.optionKey.split(":")[0] !== s.optionKey.split(":")[0];
         const [b, l, d, c] = (changedFamily ? e.optionKey! : s.optionKey).split(":");
@@ -649,25 +647,31 @@ export function ExamMockBuilder({
             <p className="text-xs font-bold text-slate-700">만들기 설정</p>
 {(() => {
               /*
-               * 문항 난이도 — 기출에서 읽은 문항별 상·중·하를 한꺼번에 옮긴다(선생님 2026-12-06 「여기에서 난이도 조절이 되면 좋을 듯」,
-               * 윌링 2026-12-03 「동형이 쉽다」). 예전 「전체 난이도」(내신·기본·심화·수능)는 동형에서 문항별 난이도에 가려 효과가 없었다.
-               * 고른 뒤에도 아래 칸에서 문항마다 다시 고칠 수 있다.
+               * 문항 난이도 — 기본은 학교 기출 그대로(문항마다 기출에서 읽은 상·중·하), 바꾸고 싶으면 모두 상·중·하로
+               * (선생님 2026-12-06 「상중하가 낫지 않나, 상중하가 뭔지를 해 주면 좋겠고, 학교 기출을 반영하되 사용자가 조정 가능하게」).
+               * 예전 「전체 난이도」(내신·기본·심화·수능)는 동형에서 문항별 난이도에 가려 효과가 없었다. 고른 뒤에도 칸마다 다시 고칠 수 있다.
+               * 설명은 difficulty.ts 규칙(윌링 하·중·상 기준)을 선생님 말로 줄인 것 — 규칙을 바꾸면 같이 고친다.
                */
               const live = slots.filter((s) => !editOf(s.no).removed);
               const count = (lv: string) => live.filter((s) => (editOf(s.no).level ?? s.level) === lv).length;
+              const LEVEL_HELP: [string, string][] = [
+                ["상", "상위권 변별 — 선지가 길고(영어 18~28낱말) 오답 넷이 모두 그럴듯해요. 오답은 핵심어를 다 쓰고 인과·범위 하나만 틀려요. 빈칸 단서는 지문 다른 곳에 다른 말로 있어요."],
+                ["중", "내신 평균 — 본문 표현을 바꿔 말한 선지(16~23낱말), 그럴듯한 오답 2~3개. 지문 일부만 알면 헷갈려요."],
+                ["하", "기본 — 본문 표현에 가까운 선지(12~18낱말), 그럴듯한 오답 1개. 그래도 낱말 맞추기만으로는 안 풀려요."],
+              ];
               return (
                 <div className="space-y-1">
                   <label className="flex items-center gap-2 text-xs text-slate-700">
                     <span className="w-20 shrink-0 font-semibold">문항 난이도</span>
                     <select
-                      value={String(levelShift)}
-                      onChange={(e) => shiftAllLevels(Number(e.target.value))}
+                      value={levelMode}
+                      onChange={(e) => setAllLevels(e.target.value as "school" | "상" | "중" | "하")}
                       className="ui-input h-8 flex-1 text-xs"
                     >
-                      <option value="-1">기출보다 한 단계 쉽게</option>
-                      <option value="0">기출 그대로</option>
-                      <option value="1">기출보다 한 단계 어렵게</option>
-                      <option value="2">모두 상</option>
+                      <option value="school">학교 기출 그대로 (문항마다)</option>
+                      <option value="상">모두 상</option>
+                      <option value="중">모두 중</option>
+                      <option value="하">모두 하</option>
                     </select>
                   </label>
                   {live.length ? (
@@ -676,6 +680,14 @@ export function ExamMockBuilder({
                       <b className="text-slate-700">{count("하")}</b>문항 — 아래 칸에서 문항마다 다시 고칠 수 있어요.
                     </p>
                   ) : null}
+                  <dl className="space-y-0.5 pl-[5.5rem] text-[11px] leading-snug text-slate-500">
+                    {LEVEL_HELP.map(([lv, text]) => (
+                      <div key={lv} className="flex gap-1.5">
+                        <dt className="shrink-0 font-bold text-slate-700">{lv}</dt>
+                        <dd>{text}</dd>
+                      </div>
+                    ))}
+                  </dl>
                 </div>
               );
             })()}
