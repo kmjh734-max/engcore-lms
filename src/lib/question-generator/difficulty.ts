@@ -130,8 +130,8 @@ export const GIST_WORDS: Record<TargetLevel, [number, number]> = { 하: [12, 18]
 function gistChoiceLength(option: QuestionTypeOption, level: TargetLevel): string {
   if (option.type === "title") return "LENGTH: titles keep a normal title length at every level — the level shows in the distractors, not in longer titles.";
   if (option.choiceLanguage !== "english") {
-    return "LENGTH: Korean choices grow with the level — 하 short and plain, 중 a bit longer with the relation spelled out, 상 the longest, carrying two linked ideas; all five of similar length. If [원래 시험지의 수준] below gives the original exam's choice length, follow that instead.";
+    return "LENGTH: Korean choices grow with the level — 하 short and plain, 중 a bit longer with the relation spelled out, 상 the longest, carrying two linked ideas; all five of similar length. The exam-wide average choice length in [원래 시험지의 수준] mixes every type (word choices, titles) — do NOT shorten these choices to it; only THIS SCHOOL'S ORIGINAL ITEM note, when it gives this item's own choice length, overrides the range.";
   }
   const [lo, hi] = GIST_WORDS[level];
-  return `LENGTH: every choice ${lo}–${hi} English words, all five of similar length (the key must not be the longest). If [원래 시험지의 수준] below gives the original exam's choice length, follow that instead.`;
+  return `LENGTH: every choice ${lo}–${hi} English words, all five of similar length (the key must not be the longest). The exam-wide average choice length in [원래 시험지의 수준] mixes every type (word choices, titles) — do NOT shorten these choices to it; only THIS SCHOOL'S ORIGINAL ITEM note, when it gives this item's own choice length, overrides the range.`;
 }

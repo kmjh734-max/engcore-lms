@@ -736,11 +736,23 @@ export async function clarifyFactChoices(opts: {
  * 그때마다 문항 전체를 다시 만들어 원가가 1.3배까지 떨어졌다). 보기·진술의 그 낱말만 바꾸고 뜻·참거짓·정답은 그대로 둔다.
  * 바꾼 뒤에는 부른 쪽이 같은 검수를 한 번 더 돌린다.
  */
-export async function rewriteRareWords(opts: { payload: GeneratedQuestionPayload; words: string[] }): Promise<boolean> {
+export async function rewriteRareWords(opts: {
+  payload: GeneratedQuestionPayload;
+  words: string[];
+  /** 학년(고1 이하면 고교필수까지) */
+  grade?: string;
+  /**
+   * 보기가 들어갈 문장(요약 (A)(B)). 있으면 바꾼 낱말도 그 빈칸에 자연스럽게 어울리고 정답·함정·오답 구실을 그대로 지키게 한다
+   * (2026-12-06 발곡고1 요약 상 「municipal water」).
+   */
+  context?: string;
+}): Promise<boolean> {
   const { payload, words } = opts;
   const hasChoices = Array.isArray(payload.choices) && payload.choices.length > 0;
+  const lowGrade = /고\s*1|중|초/.test(opts.grade ?? "");
   const user = [
     `WORDS TO REPLACE: ${words.join(", ")}`,
+    opts.context ? `\n${opts.context}` : "",
     hasChoices ? `\nCHOICES:\n${(payload.choices ?? []).map((c) => `${c.number}. ${c.text}`).join("\n")}` : "",
     !hasChoices && payload.questionText ? `\nSTATEMENTS:\n${payload.questionText}` : "",
   ]
@@ -749,7 +761,11 @@ export async function rewriteRareWords(opts: { payload: GeneratedQuestionPayload
   let raw: Record<string, unknown>;
   try {
     raw = (await questionGeneratorChatJsonWithRetry({
-      system: `You edit exam choices for Korean high-school students. Replace ONLY the listed words with common words a 고등학생 knows (고교 수준), keeping each sentence's meaning, truth value, grammar and length. Do not change anything else.
+      system: `You edit exam choices for Korean high-school students. Replace ONLY the listed words with common words ${lowGrade ? "a 고1 student knows (중학~고교필수 수준)" : "a 고등학생 knows (고교 수준)"}, keeping each sentence's meaning, truth value, grammar and length. Do not change anything else.${
+        opts.context
+          ? " The choices fill the blanks of the sentence given: each new word must fit its blank naturally (a real collocation) and keep its role — a right word stays right for its blank, a wrong word stays clearly wrong for the passage, a near-synonym trap stays a near-synonym of the answer word. Every word in a column stays different from the others."
+          : ""
+      }
 Return ONE JSON object: ${hasChoices ? '{"choices":[{"number":1,"text":"..."}]}' : '{"statements":"the full statements block with the same numbering and line breaks"}'}`,
       user,
       temperature: 0,

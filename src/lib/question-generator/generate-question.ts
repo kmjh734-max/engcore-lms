@@ -306,7 +306,7 @@ ${choiceExplanationRules()}
          */
         return `요약문 완성 (A)(B) — 수능 40번형:
 - Do NOT change the passage at all (omit passageModified).
-- questionText = ONE English summary sentence (18~32 words) of the WHOLE passage's main point, with two blanks written exactly as "(A)" and "(B)" (one word each, or a two-word phrase at most). Do not copy a passage sentence; paraphrase the gist.
+- questionText = ONE English summary sentence of the WHOLE passage's main point (고1 and below: 15~25 words, one main clause plus at most one more clause, no dense noun stacks; 고2·고3: 18~30 words), with two blanks written exactly as "(A)" and "(B)" (one word each, or a two-word phrase at most). Do not copy a passage sentence; paraphrase the gist.
 ${SUMMARY_SCOPE_RULE_EN}
 - With the right words filled in, the summary must read as a natural sentence that the passage itself would agree with clause by clause. Do not invent a link the passage does not make (e.g. "X's inefficiency makes Y sustainable" when the passage never says X causes Y) — use the passage's own relation (contrast, cause, sequence) between the two ideas. Each blank fills a plain role (an adjective describing a thing, a verb for what someone does), not an odd collocation like "energy that is (B) by harmful effects".
 - The words for (A) and (B) are NOT copied from the passage: use a synonym or another form (e.g. passage "led baby turtles home" → (A) reliable). Each blank word must be supported by the passage: the correct answer restates something the passage actually says, not a general benefit it never mentions (e.g. "broadens horizons" when the passage only says the experiences themselves bring happiness).
@@ -319,9 +319,11 @@ ${SUMMARY_SCOPE_RULE_EN}
   Example (passage: Karen asks the company to pay part of her training fee so her team can draw more customers online): ① technical …… attract ② financial …… draw ③ logistical …… repel ④ administrative …… mislead ⑤ monetary …… discourage — key ②; monetary (=financial) sits with discourage, attract (=draw) sits with technical.
 - Every wrong word must be TEMPTING, not absurd: it fits the sentence's grammar and topic, and a student would choose it after reading only part of the passage or after mixing up its relation (the view the passage rejects, a detail mistaken for the point, cause and effect reversed, the opposite direction). Never a word ruled out by common sense alone without reading.
 - In the explanation, say for each wrong pair which blank fails and why (for the synonym traps: "(A) monetary는 맞지만 (B) discourage가 반대").
+- VOCABULARY by the item's grade (2026-12-06 고1 students found 상 choices too hard: pervasive …… inept, punitive …… bolster, potable …… commercialized): every word in the summary and in the choices is one a student of that grade knows — 고1 and below: 중학~고교필수 words (widespread, protect, reliable, constant, harmful, temporary); 고2·고3: up to 수능필수. Even at 상, difficulty comes from words being close in meaning, never from rare words. Never words like pervasive, inept, shrewd, ornamental, buffering, procure, punitive, corrosive, bolster, potable, municipal, privatized, rationalize, catalogue (verb), nuanced.
+- FIT: read every pair inside the sentence. Each wrong word must make a natural, grammatical phrase with the words around its blank — a real collocation (wastewater turned into ___ water takes clean / safe / drinkable, never municipal; "can ___ appropriately to odors" takes respond / react, never classify). A wrong word is wrong because the passage rules it out, not because the phrase is odd English or nonsense ("work in darkness / haste / secret").
 - Choices are single words (or two-word phrases), same part of speech within each column, similar length.
 - Never put "a" or "an" right before a blank — it gives away whether the answer starts with a vowel and makes some choices ungrammatical ("an (A)" with "universal"). Use "the", a plural, or rephrase.
-- correctAnswer = the number of the right pair.${option.difficulty === "high" ? "\n- HIGH (상): the right words are less obvious paraphrases; distractor words are near in meaning but wrong in this context." : ""}
+- correctAnswer = the number of the right pair.${option.difficulty === "high" ? "\n- HIGH (상): the right words are less obvious paraphrases; distractor words are near in meaning but wrong in this context — still common words of the grade (see VOCABULARY)." : ""}
 ${choiceExplanationRules()}
 LANGUAGE: questionText + choices ENGLISH only. explanation Korean.`;
       }
@@ -1218,8 +1220,12 @@ word1 / word2 / … (6~10개, 정답 ⓐ+ⓑ를 섞은 핵심 단어. 동사는 
  */
 const SUMMARY_SCOPE_RULE_KO = `- 요약문 범위(가장 중요): 글 전체를 한 줄로 묶는다. 글의 화제(무엇에 대해)와 글쓴이의 결론·주장(그래서 어떻다)을 함께 담는다.
   · 두 빈칸은 글의 서로 다른 부분에서 근거를 찾아야 채워진다 — 하나는 앞부분(화제·문제·원인·통념·비교 대상), 다른 하나는 뒷부분(주장·해결·결과·결론).
-  · 한 문장·한 단락만 바꿔 쓴 요약, 예시·세부 사실·수치를 빈칸으로 둔 요약은 안 된다. 지문 한 문장을 거의 그대로 옮기지 않는다.`;
-const SUMMARY_SCOPE_RULE_EN = `- SCOPE (most important): the summary ties the WHOLE passage together — its topic (what it is about) AND the writer's conclusion or claim (so what). The evidence for (A) and for (B) must come from DIFFERENT parts of the passage: one from the earlier part (topic, problem, cause, common belief, the thing compared), the other from the later part (claim, solution, result, conclusion). Never summarize just one sentence or one paragraph, and never blank an example, a minor detail or a number.`;
+  · 한 문장·한 단락만 바꿔 쓴 요약, 예시·세부 사실·수치를 빈칸으로 둔 요약은 안 된다. 지문 한 문장을 거의 그대로 옮기지 않는다.
+- 합당한 빈칸(선생님 2026-12-06 「합당한 빈칸이 나와야지」): 빈칸은 글의 요점을 싣는 낱말 — 핵심 개념이나 핵심 관계(무엇이 무엇을 일으키는지·바꾸는지·대신하는지, 글쓴이가 하라는 것)에 둔다.
+  · 안 되는 자리: 명사 앞 꾸밈 형용사(the ⓐ arrangement → ingenious, a ⓐ place → prominent), 꾸밈 부사(particularly effectively, mildly), 세부 사실(어떤 물, 어느 나라 종이, 무슨 재료), 세부 덩어리(both horizontal and vertical fibers, impossible to load a sufficient amount), 부속 덩어리(looks inviting, players interested).
+  · 미리 맞히기: 학생이 글을 이해했다면 답(또는 그 동의어)을 떠올릴 수 있어야 한다. 아무 낱말이나 들어가거나 세부를 외운 학생만 채울 수 있으면 빈칸 자리를 옮긴다.`;
+const SUMMARY_SCOPE_RULE_EN = `- SCOPE (most important): the summary ties the WHOLE passage together — its topic (what it is about) AND the writer's conclusion or claim (so what). The evidence for (A) and for (B) must come from DIFFERENT parts of the passage: one from the earlier part (topic, problem, cause, common belief, the thing compared), the other from the later part (claim, solution, result, conclusion). Never summarize just one sentence or one paragraph, and never blank an example, a minor detail or a number.
+- BLANK SPOTS (선생님 2026-12-06 「합당한 빈칸이 나와야지」): each blank is a word that carries the passage's point — the key concept or the key relation (what causes, changes or replaces what; what the writer says people should do). Never a decorative adjective in front of a noun (the (A) arrangement → ingenious, a(n) (A) place → prominent, (A) pleasure → fleeting), never a factual detail (which water, which country's paper, what material). PREDICT TEST before writing the choices: cover them — a student who understood the passage should name this word, or a near synonym, for each blank. If many unrelated words would fit, or only a student who memorized a detail could fill it, move the blank. The answer is a plain word restating the passage's idea (reshape, replace, rely, weaken, shape, harmful), not a fancy word (exclusive, enlisted, indispensable, multifaceted).`;
 
 function summaryFindTransformRules(n: 2 | 3): string {
   const nKo = n === 2 ? "두" : "세";
@@ -2063,7 +2069,24 @@ export function formChangeClaims(explanation: string): Array<[string, string]> {
 }
 
 /** 단어장에도 지문에도 없는 보기 낱말이 하 3개·상 4개 이상이면 그 낱말들(제목·주제·내용일치·불일치·일치개수·요지, 영어 보기) */
-function overLevelWords(q: GeneratedQuestionPayload, option: QuestionTypeOption): string[] | null {
+export function overLevelWords(q: GeneratedQuestionPayload, option: QuestionTypeOption, grade?: string): string[] | null {
+  /*
+   * 요약 (A)(B) 보기는 낱말 열 개뿐이라 하나만 어려워도 문항이 어려워진다(2026-12-06 발곡고1 요약 상: pervasive …… inept,
+   * punitive …… bolster, potable …… municipal — 최근 요약AB 상 140문항 중 70문항에 단어장 밖 낱말). 지문에 없고 단어장 밖이거나,
+   * 고1 이하인데 수능필수(9단계)면 하나라도 고친다. 문항은 버리지 않고 그 낱말만 바꾼다.
+   */
+  if (option.aingkaCode === "요약완성AB") {
+    const passageWords = new Set((String(q.passageOriginal ?? "").match(/[A-Za-z][A-Za-z'-]*/g) ?? []).map((w) => w.toLowerCase()));
+    const ceiling = /고\s*[23]|고2|고3/.test(String(grade ?? "")) ? 9 : 8;
+    const hard = new Set<string>();
+    for (const w of (q.choices ?? []).map((c) => c.text).join(" ").match(/[A-Za-z][A-Za-z'-]*/g) ?? []) {
+      const l = w.toLowerCase();
+      if (l.length <= 3 || passageWords.has(l) || isFunctionWord(l)) continue;
+      const lv = engcoreLevelOf(l);
+      if (lv === null || lv > ceiling) hard.add(l);
+    }
+    return hard.size ? [...hard] : null;
+  }
   const wordLevelTypes = /^(title|topic|content_true|content_false|content_count|summary_mcq)$/;
   if (!wordLevelTypes.test(option.type) || option.choiceLanguage === "korean" || (option.difficulty !== "low" && option.difficulty !== "high")) return null;
   const passageWords = new Set((String(q.passageOriginal ?? "").match(/[A-Za-z][A-Za-z'-]*/g) ?? []).map((w) => w.toLowerCase()));
@@ -4656,8 +4679,15 @@ ${opts.schoolItemNote.slice(0, 1500)}`]
    * 보기 낱말이 단어장 수준을 넘으면 문항 전체를 다시 만들지 않고 그 낱말만 쉬운 말로 바꾼 뒤 같은 검사를 거친다
    * (2026-11-28 전 유형 시험: 일치개수 상이 nine-tenths·replenishes 때문에 다시 만들어 94원, 1.17배).
    */
-  const overLevel = opts.offlineRaw ? null : overLevelWords(payload, option);
-  if (overLevel) await rewriteRareWords({ payload, words: overLevel });
+  const overLevel = opts.offlineRaw ? null : overLevelWords(payload, option, opts.grade);
+  if (overLevel) {
+    await rewriteRareWords({
+      payload,
+      words: overLevel,
+      grade: opts.grade,
+      ...(option.aingkaCode === "요약완성AB" ? { context: `SUMMARY SENTENCE (each choice is "word for (A) …… word for (B)"): ${payload.questionText ?? ""}` } : {}),
+    });
+  }
   const shapeError = assertBasicQuestionShape(
     payload,
     option,
