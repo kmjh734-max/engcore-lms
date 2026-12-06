@@ -65,10 +65,16 @@ export function widenWithReferences(main: MockSlot[], refs: RefExam[]): MockSlot
   if (!refs.length) return main;
   const subj = (k: string) => isSubjectiveOptionKey(k);
   const structural = (k: string) => /^(order|sentence_insertion|irrelevant_sentence):/.test(k);
-  // 난이도 버전(low·high)을 뺀 유형 이름 — 「주제 하」와 「주제 상」은 같은 꼴
+  // 난이도 버전(low·high)과 선지 말(영어·한글)을 뺀 유형 이름 — 「주제 하」와 「주제 상」, 「내용 불일치 영어」와 「한글」은 같은 꼴
   const idOf = (k: string) => {
-    const [b, l, , c] = k.split(":");
-    return `${b}:${l}:${c}`;
+    const [b, , , c] = k.split(":");
+    return `${b}:${c}`;
+  };
+  // 다른 기출에서 가져온 객관식은 되도록 영어 선지로(선생님 2026-12-06 「웬만하면 영어로 다 나오게」)
+  const toEnglish = (k: string) => {
+    const [b, l, d, c] = k.split(":");
+    if (l !== "ko" || !/^(topic|title|content_true|content_false|content_count|summary_mcq)$/.test(b!)) return k;
+    return b === "summary_mcq" ? `summary_mcq:en:default:${c}` : `${b}:en:${d}:${c}`;
   };
   const swappable = (k: string) => subj(k) || !structural(k);
   const mainIds = new Set(main.map((m) => idOf(m.optionKey)));
@@ -99,9 +105,8 @@ export function widenWithReferences(main: MockSlot[], refs: RefExam[]): MockSlot
     );
     if (!cand) return s;
     usedRef.add(idOf(cand.slot.optionKey));
-    const [b, l, d, c] = cand.slot.optionKey.split(":");
-    const optionKey =
-      !subj(cand.slot.optionKey) && (d === "low" || d === "high") ? `${b}:${l}:${s.level === "상" ? "high" : "low"}:${c}` : cand.slot.optionKey;
+    const [b, l, d, c] = (subj(cand.slot.optionKey) ? cand.slot.optionKey : toEnglish(cand.slot.optionKey)).split(":");
+    const optionKey = !subj(cand.slot.optionKey) && (d === "low" || d === "high") ? `${b}:${l}:${s.level === "상" ? "high" : "low"}:${c}` : `${b}:${l}:${d}:${c}`;
     return {
       ...s,
       optionKey,

@@ -67,10 +67,10 @@ export function ExamMockBuilder({
 }) {
   const router = useRouter();
   /*
-   * 함께 볼 기출: 틀(번호·배점)은 이 시험, 유형 꼴은 여러 기출에서(선생님 2026-12-02, 12-06 객관식까지). 같은 학교 것은 처음부터 켠다.
+   * 함께 볼 기출: 틀(번호·배점)은 이 시험, 유형 꼴은 여러 기출에서(선생님 2026-12-02, 12-06 객관식까지). 처음엔 아무것도 켜지 않는다(선생님 2026-12-06 「같은 학교 기출을 처음부터 체크하지는 말고」) — 기본은 이 시험 그대로.
    * 서버(mock route)도 refAnalysisIds 로 같은 widenWithReferences 를 돌려 화면과 같은 설계도로 만든다.
    */
-  const [refOn, setRefOn] = useState<Set<string>>(() => new Set(refExams.filter((r) => r.sameSchool).map((r) => r.id)));
+  const [refOn, setRefOn] = useState<Set<string>>(() => new Set());
   const refKey = [...refOn].sort().join(",");
   const slots = useMemo(
     () => widenWithReferences(baseSlots, refExams.filter((r) => refOn.has(r.id))),
