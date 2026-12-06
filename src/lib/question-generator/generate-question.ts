@@ -2136,7 +2136,8 @@ export function assertBasicQuestionShape(
    * 10차 시험에서 상 25문항 중 9문항이 4개 이상이었다(rapport, affinity, vulnerability, arable …).
    */
   {
-    const hard = overLevelWords(q, option);
+    // 요약 (A)(B)는 만들 때 그 낱말만 바꿔 썼다 — 남아도 문항을 버리지 않는다(학년을 모르는 여기서 다시 거르면 고2·3도 고1 기준으로 걸린다)
+    const hard = option.aingkaCode === "요약완성AB" ? null : overLevelWords(q, option);
     if (hard) {
       return `보기 낱말이 우리 단어장 수준을 넘습니다(${hard.slice(0, 6).join(", ")}). ${option.difficulty === "low" ? "하 난이도라 중학~고1 기본 어휘로" : "고교필수~수능필수 단어장 안의 낱말로"} 바꿔 씁니다.`;
     }
