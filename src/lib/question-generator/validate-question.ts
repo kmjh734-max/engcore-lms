@@ -1099,10 +1099,6 @@ export function validateGeneratedQuestion(opts: {
     const proper = new Set(
       [...plainText(opts.passage).matchAll(/(?<=[a-z,;]\s)([A-Z][a-z]+)/g)].map((m) => m[1]!.toLowerCase())
     );
-    const wordsOf = (t: string) =>
-      t
-        .toLowerCase()
-        .replace(/[’‘]/g, "'")
     /*
      * 글감 핵심어(지문에 두 번 이상 나오거나, 지문에 있고 정답 보기도 쓴 내용어 — self-esteem, attraction)는 보기마다 들어가는 게 당연하다(선생님 2026-12-06
      * 「핵심단어면 당연히 넣어야지, 그런 단어 말고 중복되는 게 문제」). 그 밖의 낱말과 같은 시작·끝 틀만 센다.
@@ -1112,6 +1108,10 @@ export function validateGeneratedQuestion(opts: {
     for (const w of plainText(opts.passage).toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z' ]/g, " ").split(/\s+/)) {
       if (w.length > 2) passageCount.set(stem(w), (passageCount.get(stem(w)) ?? 0) + 1);
     }
+    const wordsOf = (t: string) =>
+      t
+        .toLowerCase()
+        .replace(/[’‘]/g, "'")
         .replace(/[^a-z' ]/g, " ")
         .split(/\s+/)
         .filter((w) => w.length > 2 && !REPEAT_STOP.has(w) && !proper.has(w))
