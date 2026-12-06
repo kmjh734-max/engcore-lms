@@ -13,7 +13,9 @@ export function targetLevelFromOverall(overall: string | null | undefined): Targ
   return null;
 }
 
-export function difficultyRule(option: QuestionTypeOption, level: TargetLevel | null | undefined): string {
+export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel | null | undefined): string {
+  // 대의 파악은 유형 지시가 이 규칙을 가리키므로 작업 난이도 「기본」이어도 중으로 준다
+  const level = levelIn ?? (option.isObjective && isGistChoiceType(option) ? "중" : null);
   if (!level) return "";
   const t = option.type;
   const common: Record<TargetLevel, string> = {
@@ -58,6 +60,20 @@ export function difficultyRule(option: QuestionTypeOption, level: TargetLevel | 
     },
   };
   /*
+   * 대의 파악(주제·제목·요지·함축) 선지의 하·중·상 — 윌링어학원 피드백(2026-12-06 「선지 난이도를 결정하는 5가지 기준」:
+   * 어휘·구문·바꿔 쓰기·논리 판단·오답 매력도)을 그대로 옮긴다. 예전 하는 「오답은 분명히 틀리거나 주제 밖」이라
+   * 본문 대조만으로 풀렸고, 하·상 선지 길이가 같았다(최근 주제 영어 하·상 모두 중간값 10낱말).
+   * 개념 쌍(실제↔인식, 원인↔결과 …)을 먼저 뽑고 오답마다 하나만 뒤집게 해, 해설의 [왜곡] 줄로 남긴다.
+   * 상의 「추상적·애매하게 금지」(선생님 2026-10-04)는 그대로 둔다 — 어렵게 하는 곳은 논리이지 낱말이 아니다.
+   */
+  const pairStep =
+    "CONCEPT PAIRS FIRST: before writing choices, find 2–4 pairs of ideas the passage keeps apart (e.g. actual support ↔ perceived support, cause ↔ effect, personal belief ↔ public expression, action ↔ attitude, part ↔ whole). Build each attractive distractor by flipping or distorting exactly ONE of them, so every wrong choice fails for one nameable reason and only the key survives. In the explanation, give each wrong choice one line that starts 「[왜곡]」 and names the passage's idea and what the choice turned it into (예: [왜곡] 실제 지지도 → 인식된 지지도).";
+  byType.gist = {
+    상: `${pairStep} 상 (고2·3 상위권·수능 고난도): restate the passage's WHOLE logic from a different angle, combining two or more pieces of information in one choice — not single expressions. The key AND all four distractors use the passage's core concepts (the passage's key topic words belong in every choice; vary everything else — the other words and the sentence frame) — so spotting repeated key words cannot find the answer; all four distractors are attractive — mostly sound, but each has ONE decisive logic error (cause and effect distorted or reversed, a premise changed, the scope widened or narrowed). The difference lies in logic, not in vocabulary. The key still names the passage's subject in plain words; never two choices that both state the whole main point; no overly academic, abstract or metaphorical wording, no rare words.`,
+    중: `${pairStep} 중 (고1 심화~고2 내신): paraphrase key expressions with common 수능 synonyms at the phrase level (not one-word swaps); 2–3 attractive distractors, each mixing up one concept pair (cause ↔ effect, actual ↔ perceived, belief ↔ expression, action ↔ attitude), so understanding only part of the passage is not enough.`,
+    하: `${pairStep} 하 (고1 기본): one core concept carries the set; keep some of the passage's key words, simple sentences (one relative or adverb clause at most). At least ONE attractive distractor reuses the passage's key words but gets that core concept wrong; the others may be plainer but never off-topic or absurd. Matching words against the passage alone must NOT find the key — the key restates the idea, the trap copies words.`,
+  };
+  /*
    * 내용일치·불일치는 「추상적으로 바꿔 쓰고 일부만 맞는 오답」(mcq 상)을 쓰면 판단 불가 보기가 나왔다
    * (2026-10-04 전수조사). 사실을 잇고 가려내는 것으로 어렵게 한다.
    */
@@ -80,8 +96,11 @@ export function difficultyRule(option: QuestionTypeOption, level: TargetLevel | 
     중: "Keep the passage wording; exactly one order must work.",
     하: "Keep the passage wording; exactly one order must work.",
   };
+  const gist = option.isObjective && isGistChoiceType(option);
   const group = !option.isObjective
     ? "subjective"
+    : gist
+      ? "gist"
     : t === "order"
       ? "order"
     : t === "content_true" || t === "content_false"
@@ -95,5 +114,24 @@ export function difficultyRule(option: QuestionTypeOption, level: TargetLevel | 
           : t === "vocabulary"
             ? "vocabulary"
             : "mcq";
-  return `- ${common[level]} ${byType[group]![level]}`;
+  const length = gist ? gistChoiceLength(option, level) : "";
+  return `- ${common[level]} ${byType[group]![level]}${length ? `\n- ${length}` : ""}`;
+}
+
+/** 하·중·상 설계를 받는 대의 파악 유형: 주제·제목·요지 + 함축 의미(영어·한글 문장 보기) */
+export function isGistChoiceType(option: QuestionTypeOption): boolean {
+  const code = (option as { aingkaCode?: string }).aingkaCode;
+  return option.type === "topic" || option.type === "title" || option.type === "summary_mcq" || code === "함축의미추론";
+}
+
+/** 선지 길이(영어 낱말) — 피드백 표: 하 12~18 · 중 16~23 · 상 18~28. 제목은 제목 길이 그대로. */
+export const GIST_WORDS: Record<TargetLevel, [number, number]> = { 하: [12, 18], 중: [16, 23], 상: [18, 28] };
+
+function gistChoiceLength(option: QuestionTypeOption, level: TargetLevel): string {
+  if (option.type === "title") return "LENGTH: titles keep a normal title length at every level — the level shows in the distractors, not in longer titles.";
+  if (option.choiceLanguage !== "english") {
+    return "LENGTH: Korean choices grow with the level — 하 short and plain, 중 a bit longer with the relation spelled out, 상 the longest, carrying two linked ideas; all five of similar length. If [원래 시험지의 수준] below gives the original exam's choice length, follow that instead.";
+  }
+  const [lo, hi] = GIST_WORDS[level];
+  return `LENGTH: every choice ${lo}–${hi} English words, all five of similar length (the key must not be the longest). If [원래 시험지의 수준] below gives the original exam's choice length, follow that instead.`;
 }

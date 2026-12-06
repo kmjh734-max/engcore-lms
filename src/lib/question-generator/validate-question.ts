@@ -1103,11 +1103,24 @@ export function validateGeneratedQuestion(opts: {
       t
         .toLowerCase()
         .replace(/[’‘]/g, "'")
+    /*
+     * 글감 핵심어(지문에 두 번 이상 나오거나, 지문에 있고 정답 보기도 쓴 내용어 — self-esteem, attraction)는 보기마다 들어가는 게 당연하다(선생님 2026-12-06
+     * 「핵심단어면 당연히 넣어야지, 그런 단어 말고 중복되는 게 문제」). 그 밖의 낱말과 같은 시작·끝 틀만 센다.
+     */
+    const stem = (w: string) => w.replace(/'s$/, "").replace(/(?<=.{3})(?:es|s)$/, "");
+    const passageCount = new Map<string, number>();
+    for (const w of plainText(opts.passage).toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z' ]/g, " ").split(/\s+/)) {
+      if (w.length > 2) passageCount.set(stem(w), (passageCount.get(stem(w)) ?? 0) + 1);
+    }
         .replace(/[^a-z' ]/g, " ")
         .split(/\s+/)
-        .filter((w) => w.length > 2 && !REPEAT_STOP.has(w) && !proper.has(w));
+        .filter((w) => w.length > 2 && !REPEAT_STOP.has(w) && !proper.has(w))
+        .map(stem);
+    const keyText = choiceTexts[Number(q.correctAnswer) - 1] ?? "";
+    const keyStems = new Set(wordsOf(keyText));
+    const isCore = (w: string) => (passageCount.get(w) ?? 0) >= 2 || ((passageCount.get(w) ?? 0) >= 1 && keyStems.has(w));
     const cnt = new Map<string, number>();
-    for (const t of choiceTexts) for (const w of new Set(wordsOf(t))) cnt.set(w, (cnt.get(w) ?? 0) + 1);
+    for (const t of choiceTexts) for (const w of new Set(wordsOf(t))) if (!isCore(w)) cnt.set(w, (cnt.get(w) ?? 0) + 1);
     const inAll = [...cnt].filter(([, n]) => n === 5).map(([w]) => w);
     const inFour = [...cnt].filter(([, n]) => n >= 4).map(([w]) => w);
     const edge = (pick: (ws: string[]) => string[]) => {
@@ -1127,7 +1140,7 @@ export function validateGeneratedQuestion(opts: {
       sameEnd ? `네 보기 이상이 「… ${sameEnd}」로 끝남` : "",
     ].filter(Boolean);
     if (why.length) {
-      warnings.push(`보기끼리 같은 말을 되풀이합니다(${why.join(" · ")}). 글감 낱말은 셋까지만 그대로 쓰고 문장 틀을 달리 써 주세요.`);
+      warnings.push(`보기끼리 같은 말을 되풀이합니다(${why.join(" · ")}). 글감 핵심어 말고는 보기마다 낱말과 문장 틀을 달리 써 주세요.`);
       /*
        * 기록만 하고 다시 만들지는 않는다. 보기 규칙만으로 반복이 70%대 → 10~20%대로 줄었고, 다시 만들게 하니
        * 원가가 문항당 49원 → 59원(110크레딧의 1.88배)으로 올라 2배를 밑돌고 유형 대체도 났다(2026-11-24 시험 23문항).

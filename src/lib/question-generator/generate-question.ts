@@ -274,13 +274,7 @@ ${topicChoiceCraft(en)}
 ${balancedGistRule()}
 ${paraphrase}
 ${choiceExplanationRules()}
-Difficulty: ${
-        option.difficulty === "low"
-          ? "LOW (하) — clearer correct answer, weaker distractors"
-          : option.difficulty === "high"
-            ? "HIGH (상) — competitive distractors, but each wrong choice is clearly worse for one nameable reason (too narrow, too broad, adds a claim, reverses a relation); never two choices that both capture the whole main point"
-            : "standard"
-      }.`;
+Difficulty: follow the TARGET DIFFICULTY rule (하·중·상 choice design, concept pairs, length). Never two choices that both capture the whole main point.`;
     case "title":
       // 꼴 맞추기 줄: 「정답만 …: … 꼴」로 한 작업에서 세 번 버려졌다(2026-11-28 시험)
       return `${en ? "5 ENGLISH Title Case titles" : "5 Korean titles"}. Exactly one correct.
@@ -290,13 +284,7 @@ ${titleChoiceCraft(en)}
 ${balancedGistRule()}
 ${paraphrase}
 ${choiceExplanationRules()}
-Difficulty: ${
-        option.difficulty === "low"
-          ? "LOW (하) — clearer correct answer, weaker distractors"
-          : option.difficulty === "high"
-            ? "HIGH (상) — competitive distractors, but each wrong choice is clearly worse for one nameable reason (too narrow, too broad, adds a claim, reverses a relation); never two choices that both capture the whole main point"
-            : "standard"
-      }.`;
+Difficulty: follow the TARGET DIFFICULTY rule (하·중·상 choice design, concept pairs, length). Never two choices that both capture the whole main point.`;
     case "summary_mcq":
       // 요약문완성(빈칸 (A)(B) · …… 쌍)은 폐기됨. 요지 객관식만 허용.
       return `요지 MCQ only (NOT 요약문완성).
@@ -309,13 +297,7 @@ ${summaryChoiceCraft(en)}
 ${balancedGistRule()}
 ${paraphrase}
 ${choiceExplanationRules()}
-- Exactly one correct. Difficulty: ${
-        option.difficulty === "low"
-          ? "LOW (하)"
-          : option.difficulty === "high"
-            ? "HIGH (상)"
-            : "standard"
-      }.`;
+- Exactly one correct. Difficulty: follow the TARGET DIFFICULTY rule (하·중·상 choice design, concept pairs, length).`;
     case "sentence_blank": {
       if (code === "요약완성AB") {
         /*
