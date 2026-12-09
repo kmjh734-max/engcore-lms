@@ -21,15 +21,36 @@ function words(s: string): string[] {
     .filter(Boolean);
 }
 
+// 보기는 원형, 정답은 바뀐 꼴(be → is, will → would)
+const IRREG: Record<string, string[]> = {
+  be: ["is", "are", "was", "were", "been", "being", "am"], have: ["has", "had", "having"], do: ["does", "did", "done", "doing"],
+  will: ["would"], can: ["could"], may: ["might"], shall: ["should"], get: ["got", "gotten"], make: ["made"], take: ["took", "taken"],
+  give: ["gave", "given"], find: ["found"], think: ["thought"], bring: ["brought"], keep: ["kept"], lead: ["led"], leave: ["left"],
+  feel: ["felt"], hold: ["held"], know: ["knew", "known"], grow: ["grew", "grown"], show: ["shown"], see: ["saw", "seen"],
+  go: ["went", "gone"], come: ["came"], become: ["became"], begin: ["began", "begun"], choose: ["chose", "chosen"], win: ["won"],
+  lose: ["lost"], tell: ["told"], say: ["said"], pay: ["paid"], build: ["built"], spend: ["spent"], send: ["sent"], teach: ["taught"],
+  buy: ["bought"], catch: ["caught"], fall: ["fell", "fallen"], write: ["wrote", "written"], speak: ["spoke", "spoken"], drive: ["drove", "driven"],
+};
+
 /** 보기 조각 차례가 정답 속 차례와 얼마나 같은가(이웃한 두 조각이 정답에서도 앞뒤인 비율) */
 export function bankOrderRatio(bank: string[], answer: string): number {
   const ans = words(answer);
   const used = new Array(ans.length).fill(false);
   const pos = bank.map((chunk) => {
-    const first = words(chunk)[0];
+    const cw = words(chunk);
+    const first = cw[0];
     if (!first) return -1;
+    // 여러 낱말 조각은 조각 전체가 이어서 나오는 자리부터(「the votes」를 첫 「the」에 붙이지 않게)
+    if (cw.length > 1) {
+      const at = ans.findIndex((_, i) => cw.every((w, j) => !used[i + j] && ans[i + j] === w));
+      if (at >= 0) {
+        for (let j = 0; j < cw.length; j++) used[at + j] = true;
+        return at;
+      }
+    }
     // 어형이 바뀐 보기(decide→decided, do→doing, simple→simplest)도 짝을 찾는다
     let k = ans.findIndex((a, i) => !used[i] && a === first);
+    if (k < 0 && IRREG[first]) k = ans.findIndex((a, i) => !used[i] && IRREG[first]!.includes(a));
     if (k < 0) {
       const stem = first.length > 4 ? first.slice(0, -1) : first;
       k = ans.findIndex((a, i) => !used[i] && a.startsWith(stem));
@@ -44,8 +65,9 @@ export function bankOrderRatio(bank: string[], answer: string): number {
     pairs++;
     if (pos[i]! > pos[i - 1]!) good++;
   }
-  // 맞춰 볼 이웃이 셋도 안 되면(어형 보기 「bring / let / start …」처럼 낱말 꼴이 다른 것) 보지 않는다
-  return pairs >= 3 ? good / pairs : 0;
+  // 맞춰 볼 이웃이 둘도 안 되면(어형 보기 「bring / let / start …」처럼 낱말 꼴이 다른 것) 보지 않는다.
+  // 12-09: 셋으로 두었더니 「the FPTP method / be / the / simple / of the three methods」 같은 짧은 보기가 정답 차례 그대로 남았다
+  return pairs >= 2 ? good / pairs : 0;
 }
 
 /** 정답 글에서 그 소문항(1-2 등)의 답만 */
@@ -71,7 +93,7 @@ function shuffle<T>(arr: T[], rnd: () => number): T[] {
 
 /** 아무렇게나 섞어도 이웃 절반은 앞뒤가 맞는다(0.5). 넷 중 셋 넘게 맞으면 정답 차례를 따른 것 */
 // 0.75에선 「whichever option / be / prefer / to both … / would / be / consider / the winner」(0.71)처럼 거의 정답 차례가 빠져 0.65로(12-09)
-export const BANK_ORDER_LIMIT = 0.65;
+export const BANK_ORDER_LIMIT = 0.6;
 
 /**
  * 문항 글의 보기 줄 가운데 정답 차례를 따르는 것을 섞은 글. 바꿀 것이 없으면 null.
@@ -97,22 +119,23 @@ export function unscrambleWordBanks(
     const line = rows.join(" / ");
     if (!line.includes(" / ")) continue;
     const bank = line.split(/\s*\/\s*/).map((w) => w.trim()).filter(Boolean);
-    if (bank.length < 4) continue;
+    if (bank.length < 3) continue;
     const ans = answerPart(String(correctAnswer ?? ""), head[2]);
     if (bankOrderRatio(bank, ans) < BANK_ORDER_LIMIT) continue;
     const firstAns = words(ans)[0];
+    // 정답과 같은 앞뒤 짝이 절반 이하이고 첫 조각이 정답 첫 낱말이 아닐 때까지(12-09 「영작 보기 순서가 똑같다」 — 짧은 보기도 끝까지)
     let best = bank;
     let bestR = Infinity;
-    for (let t = 0; t < 60; t++) {
+    for (let t = 0; t < 400; t++) {
       const cand = shuffle(bank, rnd);
       const r = bankOrderRatio(cand, ans);
       const firstSame = words(cand[0]!)[0] === firstAns;
-      const score = Math.abs(r - 0.45) + (firstSame ? 0.3 : 0);
+      const score = (r > 0.5 ? r : 0) + (firstSame ? 0.6 : 0) + Math.abs(r - 0.35) * 0.1;
       if (score < bestR) {
         bestR = score;
         best = cand;
       }
-      if (r >= 0.25 && r <= 0.6 && !firstSame) break;
+      if (r <= 0.5 && r >= 0.2 && !firstSame) break;
     }
     // 줄 수는 그대로 두고 조각을 고르게 나눠 담는다
     const n = rows.length;
