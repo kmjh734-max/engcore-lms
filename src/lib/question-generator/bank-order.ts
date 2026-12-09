@@ -9,7 +9,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
  * 정답 차례와 절반 넘게 같으면 다시 섞는다. 모델을 부르지 않는다.
  */
 
-const BANK_HEAD = /^(<(?:(\d+-\d+)\s*)?보기>)\s*(.*)$/;
+// <보기> · <1-2 보기> · <A 보기> · <가 보기> (2026-12-09 의정부고2 11~20회 <A 보기>·<가 보기>가 그대로 나감)
+const BANK_HEAD = /^(<(?:(\d+-\d+|[A-Z]|[가-힣])\s*)?보기>)\s*(.*)$/;
 
 function words(s: string): string[] {
   return s
@@ -27,7 +28,12 @@ export function bankOrderRatio(bank: string[], answer: string): number {
   const pos = bank.map((chunk) => {
     const first = words(chunk)[0];
     if (!first) return -1;
-    const k = ans.findIndex((a, i) => !used[i] && a === first);
+    // 어형이 바뀐 보기(decide→decided, do→doing, simple→simplest)도 짝을 찾는다
+    let k = ans.findIndex((a, i) => !used[i] && a === first);
+    if (k < 0) {
+      const stem = first.length > 4 ? first.slice(0, -1) : first;
+      k = ans.findIndex((a, i) => !used[i] && a.startsWith(stem));
+    }
     if (k >= 0) used[k] = true;
     return k;
   });
@@ -45,6 +51,11 @@ export function bankOrderRatio(bank: string[], answer: string): number {
 /** 정답 글에서 그 소문항(1-2 등)의 답만 */
 function answerPart(answer: string, label: string | undefined): string {
   if (!label) return answer;
+  if (!/-/.test(label)) {
+    // (A) … (B) … / (가) … (나) …
+    const m = answer.match(new RegExp(`\\(${label}\\)\\s*([\\s\\S]*?)(?=\\s*\\([A-Z가-힣]\\)|\\s*/\\s*\\d+-\\d+\\s|$)`));
+    return m?.[1] ?? answer;
+  }
   const re = new RegExp(`${label.replace("-", "\\-")}\\s*([\\s\\S]*?)(?=\\s*/\\s*\\d+-\\d+\\s|$)`);
   return answer.match(re)?.[1] ?? answer;
 }
@@ -59,7 +70,8 @@ function shuffle<T>(arr: T[], rnd: () => number): T[] {
 }
 
 /** 아무렇게나 섞어도 이웃 절반은 앞뒤가 맞는다(0.5). 넷 중 셋 넘게 맞으면 정답 차례를 따른 것 */
-export const BANK_ORDER_LIMIT = 0.75;
+// 0.75에선 「whichever option / be / prefer / to both … / would / be / consider / the winner」(0.71)처럼 거의 정답 차례가 빠져 0.65로(12-09)
+export const BANK_ORDER_LIMIT = 0.65;
 
 /**
  * 문항 글의 보기 줄 가운데 정답 차례를 따르는 것을 섞은 글. 바꿀 것이 없으면 null.
@@ -75,11 +87,14 @@ export function unscrambleWordBanks(
   for (let i = 0; i < lines.length; i++) {
     const head = lines[i]!.trim().match(BANK_HEAD);
     if (!head) continue;
-    // 보기가 태그와 같은 줄에 있으면 그 줄, 아니면 다음 줄
+    // 보기가 태그와 같은 줄에 있으면 그 줄부터, 아니면 다음 줄부터. 여러 줄로 이어지면 다음 < 태그·빈 줄 앞까지 모두
     const sameLine = head[3]!.trim() !== "";
     const at = sameLine ? i : i + 1;
     if (at >= lines.length) continue;
-    const line = sameLine ? head[3]! : lines[at]!;
+    let end = at + 1;
+    while (end < lines.length && lines[end]!.trim() !== "" && !lines[end]!.trim().startsWith("<")) end++;
+    const rows = [sameLine ? head[3]! : lines[at]!, ...lines.slice(at + 1, end)];
+    const line = rows.join(" / ");
     if (!line.includes(" / ")) continue;
     const bank = line.split(/\s*\/\s*/).map((w) => w.trim()).filter(Boolean);
     if (bank.length < 4) continue;
@@ -99,7 +114,15 @@ export function unscrambleWordBanks(
       }
       if (r >= 0.25 && r <= 0.6 && !firstSame) break;
     }
-    lines[at] = sameLine ? `${head[1]} ${best.join(" / ")}` : best.join(" / ");
+    // 줄 수는 그대로 두고 조각을 고르게 나눠 담는다
+    const n = rows.length;
+    const per = Math.ceil(best.length / n);
+    const out: string[] = [];
+    for (let r = 0; r < n; r++) out.push(best.slice(r * per, (r + 1) * per).join(" / ") + (r < n - 1 && (r + 1) * per < best.length ? " /" : ""));
+    const kept = out.filter((x) => x.trim() !== "");
+    if (sameLine) kept[0] = `${head[1]} ${kept[0]}`;
+    lines.splice(at, end - at, ...kept);
+    i = at + kept.length - 1;
     changed = true;
   }
   return changed ? lines.join("\n") : null;
