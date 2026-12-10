@@ -1,4 +1,5 @@
 import { DOMAIN_LABEL } from "@/lib/nelt/compare/build-growth";
+import { withEulReul } from "@/lib/nelt/korean-name";
 import type {
   NeltAttemptBundle,
   NeltGrowthAnalysis,
@@ -193,12 +194,12 @@ function parentDomainExplanation(
   }
 
   if (domain === "grammar") {
-    const newly = analysis.newlyCorrectGrammar
-      .slice(0, 3)
-      .map((g) => g.category || g.detail.slice(0, 12));
-    const focus = analysis.focusGrammar
-      .slice(0, 3)
-      .map((g) => g.category || g.detail.slice(0, 12));
+    const newly = [
+      ...new Set(analysis.newlyCorrectGrammar.map((g) => g.category || g.detail.slice(0, 12))),
+    ].slice(0, 3);
+    const focus = [
+      ...new Set(analysis.focusGrammar.map((g) => g.category || g.detail.slice(0, 12))),
+    ].slice(0, 3);
     const codes = attempts
       .map((a) => a.domains.find((d) => d.domain === "grammar")?.difficultyCode)
       .filter(Boolean)
@@ -213,7 +214,7 @@ function parentDomainExplanation(
         ? `최근에는 ${newly.join("·")} 같은 항목을 잘 이해하고 있습니다.`
         : "",
       focus.length
-        ? `앞으로는 ${focus.join("·")}을(를) 문장 속에서 쓰는 연습을 수업에서 이어가겠습니다.`
+        ? `앞으로는 ${focus.join("·")}${withEulReul(focus.join("·"))} 문장 속에서 쓰는 연습을 수업에서 이어가겠습니다.`
         : plan.nextGoal,
     ]
       .filter(Boolean)

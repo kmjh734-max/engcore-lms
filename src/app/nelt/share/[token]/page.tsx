@@ -65,7 +65,8 @@ export default async function NeltSharePage({ params }: PageProps) {
     );
   }
 
-  const academyName = data.academy_id ? (await getAcademyBranding(data.academy_id)).name : "";
+  const branding = data.academy_id ? await getAcademyBranding(data.academy_id) : null;
+  const academyName = branding?.name ?? "";
   let analysis = data.report_snapshot as unknown as NeltGrowthAnalysis;
   if (!analysis?.attempts || analysis.attempts.length < 2) notFound();
   if (!analysis.attemptSteps || !analysis.trendPoints) {
@@ -84,6 +85,8 @@ export default async function NeltSharePage({ params }: PageProps) {
         role="admin"
         analysis={analysis}
         parentView
+        academyName={academyName}
+        logoUrl={branding?.logoUrl}
       />
     </main>
   );

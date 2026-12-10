@@ -161,3 +161,13 @@ export function joinKoreanList(items: string[]): string {
   }
   return list.join("·");
 }
+
+/** 을/를 (마지막 글자 받침 기준) */
+export function withEulReul(word: string): string {
+  return hasBatchim(word) ? "을" : "를";
+}
+
+/** 은/는 (마지막 글자 받침 기준) */
+export function withEunNeun(word: string): string {
+  return hasBatchim(word) ? "은" : "는";
+}

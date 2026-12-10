@@ -21,6 +21,8 @@ interface NeltStudentPageContentProps {
   attempts: NeltAttemptBundle[];
   /** DB에 저장된 AI 서술 — 있으면 재생성 없이 표시 */
   storedNarratives?: NeltGrowthAnalysis["aiNarratives"] | null;
+  academyName?: string;
+  logoUrl?: string;
 }
 
 export function NeltStudentPageContent({
@@ -28,6 +30,8 @@ export function NeltStudentPageContent({
   studentName,
   attempts,
   storedNarratives = null,
+  academyName,
+  logoUrl,
 }: NeltStudentPageContentProps) {
   const base = role === "admin" ? "/admin/nelt" : "/teacher/nelt";
   const router = useRouter();
@@ -127,7 +131,12 @@ export function NeltStudentPageContent({
           <SingleAttemptDetail attempt={attempts[0]} />
         </>
       ) : analysis ? (
-        <NeltGrowthReportView role={role} analysis={analysis} />
+        <NeltGrowthReportView
+          role={role}
+          analysis={analysis}
+          academyName={academyName}
+          logoUrl={logoUrl}
+        />
       ) : (
         <Alert variant="error">성장 비교를 만들지 못했어요.</Alert>
       )}

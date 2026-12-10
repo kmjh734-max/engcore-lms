@@ -83,14 +83,36 @@ export function NeltShareActions({
     ]
   );
 
+  /** 기본 초안 꼴(값 안 듦) — 「다른 말투로」마다 바뀜 */
+  const [draftVersion, setDraftVersion] = useState(0);
+  /** 손으로 고치거나 새로 쓴 뒤에는 초안을 덮어쓰지 않는다 */
+  const [isDraft, setIsDraft] = useState(true);
+
   const [parentMessage, setParentMessage] = useState(() =>
     buildNeltParentMessageFallback(analysis, {
       academyName,
       parentTitle: "어머님",
       senderRole: "영어원장",
       senderName: "",
+      messageVersion: 0,
     })
   );
+
+  useEffect(() => {
+    if (!isDraft) return;
+    setParentMessage(
+      buildNeltParentMessageFallback(
+        analysis,
+        { ...meta, messageVersion: draftVersion },
+        tone
+      )
+    );
+  }, [analysis, meta, tone, draftVersion, isDraft]);
+
+  function nextDraftStyle() {
+    setIsDraft(true);
+    setDraftVersion((v) => (v + 1) % NELT_MESSAGE_VERSION_COUNT);
+  }
 
   const periodLabel =
     analysis.start.testDate && analysis.end.testDate
@@ -177,6 +199,7 @@ export function NeltShareActions({
       }
       let message = json.message as string;
       if (shareUrl) message = attachReportUrlToMessage(message, shareUrl);
+      setIsDraft(false);
       setParentMessage(message);
       setMessageVersion(
         typeof json.versionIndex === "number" ? json.versionIndex : nextVersion
@@ -406,6 +429,18 @@ export function NeltShareActions({
         >
           안내 문구
         </label>
+        <span className="flex items-center gap-1">
+        <Button
+          type="button"
+          variant="ghost"
+          size="sm"
+          disabled={msgLoading}
+          onClick={nextDraftStyle}
+          title="크레딧 없이 문장 꼴만 바꿔요"
+        >
+          <Icon name="rotate" size={14} />
+          다른 말투로
+        </Button>
         <Button
           type="button"
           variant="ghost"
@@ -419,20 +454,40 @@ export function NeltShareActions({
             size={14}
             className={msgLoading ? "animate-spin" : ""}
           />
-          {msgLoading ? "쓰는 중…" : "다시 쓰기"}
+          {msgLoading ? "쓰는 중…" : "새로 쓰기"}
         </Button>
+        </span>
       </div>
-      <textarea
-        id="nelt-parent-message"
-        className="ui-input mt-1 min-h-[260px] w-full resize-y text-sm leading-relaxed"
-        value={parentMessage}
-        onChange={(e) => setParentMessage(e.target.value)}
-        disabled={msgLoading}
-      />
+      <div className="mt-1 grid gap-3 lg:grid-cols-[minmax(0,1fr)_340px]">
+        <textarea
+          id="nelt-parent-message"
+          className="ui-input min-h-[460px] w-full resize-y text-sm leading-relaxed"
+          value={parentMessage}
+          onChange={(e) => {
+            setIsDraft(false);
+            setParentMessage(e.target.value);
+          }}
+          disabled={msgLoading}
+        />
+        <div className="hidden rounded-xl bg-[#b2c7da] p-3 lg:block">
+          <p className="m-0 mb-2 text-center text-[11px] font-bold text-[#4b5d70]">
+            카톡에서 이렇게 보여요
+          </p>
+          <div className="flex gap-2">
+            <div className="h-9 w-9 shrink-0 rounded-[14px] bg-white/80" />
+            <div className="min-w-0">
+              <p className="m-0 mb-1 text-[11px] text-[#3d4b59]">{academyName || "학원"}</p>
+              <div className="max-h-[400px] overflow-y-auto whitespace-pre-wrap break-words rounded-[4px_14px_14px_14px] bg-white px-3 py-2.5 text-[12.5px] leading-[1.6] text-[#191919] shadow-sm">
+                {parentMessage.trim()}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
       <p className="mt-1.5 text-xs text-slate-400">
         {msgLoading
           ? "안내 문구를 쓰고 있어요…"
-          : "성장 리포트로 초안을 만들었어요. 고쳐서 보내세요."}
+          : "성장 리포트로 초안을 만들었어요. 고쳐서 보내세요. 「다른 말투로」는 크레딧이 들지 않아요."}
       </p>
 
       {status && (

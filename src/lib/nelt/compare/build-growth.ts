@@ -1,4 +1,5 @@
 import { resolveLevelOrder } from "@/lib/nelt/level-order";
+import { withEulReul } from "@/lib/nelt/korean-name";
 import { buildNeltParentMessageFallback } from "@/lib/nelt/generate-parent-message";
 import type { NeltDomain, NeltGrowthStatus } from "@/types/nelt";
 import type {
@@ -500,9 +501,10 @@ function buildLearningPlan(
       classFocus = "어휘 + 짧은 예문 확인, 유의어·반의어 묶음 학습";
       homework = "하루 10~15개 어휘를 뜻·철자·예문으로 복습";
     } else if (domain === "grammar") {
-      const focus = focusGrammar
+      const focus = [
+        ...new Set(focusGrammar.map((i) => i.category || i.detail.slice(0, 20))),
+      ]
         .slice(0, 3)
-        .map((i) => i.category || i.detail.slice(0, 20))
         .join(", ");
       nextGoal = focus
         ? `${focus} 등 기초 문법을 패턴 문장으로 반복 학습합니다.`
@@ -621,10 +623,16 @@ function buildCopy(analysis: Omit<
   const focusLines = focus.map((d) => analysis.learningPlan[d.domain].nextGoal);
   if (analysis.focusGrammar.length > 0) {
     focusLines.push(
-      `문법에서는 ${analysis.focusGrammar
-        .slice(0, 4)
-        .map((g) => g.category || g.detail.slice(0, 18))
-        .join(", ")}을(를) 수업에서 다시 정리하겠습니다.`
+      (() => {
+        const list = [
+          ...new Set(
+            analysis.focusGrammar.map((g) => g.category || g.detail.slice(0, 18))
+          ),
+        ]
+          .slice(0, 4)
+          .join(", ");
+        return `문법에서는 ${list}${withEulReul(list)} 수업에서 다시 정리하겠습니다.`;
+      })()
     );
   }
   const nextGoalsNarrative =
