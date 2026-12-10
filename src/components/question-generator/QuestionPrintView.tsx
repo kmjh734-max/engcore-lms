@@ -964,7 +964,10 @@ function AnswerBlock({
   const { cardClass, range, head, tail } = pieceProps(part);
   // 해설이 한 단보다 길면 문장 단위로 나눠 다음 단에 잇는다.
   // (white-space: normal이라 줄바꿈은 원래도 한 칸으로 보였다)
-  const explanation = String(q.explanation ?? "").replace(/\s+/g, " ").trim();
+  // 「▶ 보기 어휘」 줄은 해설 끝에 따로 한 줄(선생님 2026-12-10 「보기에 쓰인 단어를 해설지에도」)
+  const [explRaw, choiceVocabRaw] = String(q.explanation ?? "").split("▶ 보기 어휘");
+  const explanation = explRaw.replace(/\s+/g, " ").trim();
+  const choiceVocab = (choiceVocabRaw ?? "").replace(/\s+/g, " ").trim();
   const units = splitPrintUnits(explanation ? [explanation] : []);
   const hardWords = !school && questionNeedsVocabGloss({
     choices: q.choices,
@@ -996,6 +999,11 @@ function AnswerBlock({
       ) : (
         <p className="qg-print-answer-body" />
       )}
+      {tail && choiceVocab ? (
+        <p className="qg-print-answer-body qg-print-answer-vocab" data-qg-tail="">
+          <b>▶ 보기 어휘</b> {choiceVocab}
+        </p>
+      ) : null}
       {tail && hardWords.length > 0 ? (
         <div className="qg-print-hard-words" data-qg-tail="">
           <p className="qg-print-hard-words-label">보기 단어</p>

@@ -822,3 +822,14 @@
   font-size: 9pt;
   line-height: 1.55;
 }
+
+/* 해설 끝 「▶ 보기 어휘」 한 줄(2026-12-10) */
+.qg-print-answer-vocab {
+  margin-top: 1.2mm;
+  font-size: 0.92em;
+  color: #333;
+}
+.qg-print-answer-vocab b {
+  font-weight: 700;
+  color: #111;
+}
