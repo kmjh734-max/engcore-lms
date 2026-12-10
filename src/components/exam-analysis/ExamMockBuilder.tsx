@@ -202,7 +202,7 @@ export function ExamMockBuilder({
       어법문장오류수정: "어법 수정 · 틀린 문장 찾아 고쳐 쓰기",
     };
     const lv = (o: { choiceLanguage?: string | null; difficulty?: string }) =>
-      [o.choiceLanguage === "english" ? "영어 선택지" : o.choiceLanguage === "korean" ? "한글 선택지" : "", o.difficulty === "high" ? "난이도 상" : o.difficulty === "low" ? "난이도 하" : ""]
+      [o.choiceLanguage === "english" ? "영어 선택지" : o.choiceLanguage === "korean" ? "한글 선택지" : "", o.difficulty === "high" ? "난이도 상" : o.difficulty === "low" ? "난이도 중" : ""]
         .filter(Boolean)
         .join(" · ");
     return QUESTION_TYPE_GROUPS.flatMap((g) =>
@@ -233,7 +233,8 @@ export function ExamMockBuilder({
         const changedFamily = !!e.optionKey && e.optionKey.split(":")[0] !== s.optionKey.split(":")[0];
         const [b, l, d, c] = (changedFamily ? e.optionKey! : s.optionKey).split(":");
         let optionKey: string | undefined = changedFamily ? e.optionKey : undefined;
-        if ((d === "low" || d === "high" || d === "mid") && level !== "중") {
+        // 하는 없앴다(2026-12-10): 중 = low 판(학교 기출 수준), 상 = high 판
+        if (d === "low" || d === "high" || d === "mid") {
           const want = `${b}:${l}:${level === "상" ? "high" : "low"}:${c}`;
           if (typeChoices.some((t) => t.key === want) && want !== s.optionKey) optionKey = want;
         }
@@ -657,9 +658,8 @@ export function ExamMockBuilder({
               const live = slots.filter((s) => !editOf(s.no).removed);
               const count = (lv: string) => live.filter((s) => (editOf(s.no).level ?? s.level) === lv).length;
               const LEVEL_HELP: [string, string][] = [
-                ["상", "상위권 변별 — 선지가 길고(영어 18~28낱말) 오답 넷이 모두 그럴듯해요. 오답은 핵심어를 다 쓰고 인과·범위 하나만 틀려요. 빈칸 단서는 지문 다른 곳에 다른 말로 있어요."],
-                ["중", "내신 평균 — 본문 표현을 바꿔 말한 선지(16~23낱말), 그럴듯한 오답 2~3개. 지문 일부만 알면 헷갈려요."],
-                ["하", "기본 — 본문 표현에 가까운 선지(12~18낱말), 그럴듯한 오답 1개. 그래도 낱말 맞추기만으로는 안 풀려요."],
+                ["상", "학교 기출보다 한 단계 어렵게 — 선지가 길고(영어 15~22낱말) 더 추상적인 수능 어휘로, 오답 넷이 모두 그럴듯해요. 오답은 핵심어를 다 쓰고 인과·범위 하나만 틀려요. 빈칸 단서는 지문 다른 곳에 다른 말로 있어요."],
+                ["중", "학교 기출 수준 — 수능 필수 어휘·추상 명사구로 본문을 바꿔 말한 선지(주제 12~16·일치 14~18낱말), 첫 문장·입장 뒤집기 같은 그럴듯한 오답 2~3개. 지문 일부만 알면 헷갈려요."],
               ];
               return (
                 <div className="space-y-1">
@@ -673,13 +673,12 @@ export function ExamMockBuilder({
                       <option value="school">학교 기출 그대로 (문항마다)</option>
                       <option value="상">모두 상</option>
                       <option value="중">모두 중</option>
-                      <option value="하">모두 하</option>
                     </select>
                   </label>
                   {live.length ? (
                     <p className="pl-[5.5rem] text-[11px] text-slate-500">
-                      지금 상 <b className="text-slate-700">{count("상")}</b> · 중 <b className="text-slate-700">{count("중")}</b> · 하{" "}
-                      <b className="text-slate-700">{count("하")}</b>문항 — 아래 칸에서 문항마다 다시 고칠 수 있어요.
+                      지금 상 <b className="text-slate-700">{count("상")}</b> · 중{" "}
+                      <b className="text-slate-700">{count("중") + count("하")}</b>문항 — 아래 칸에서 문항마다 다시 고칠 수 있어요.
                     </p>
                   ) : null}
                   <dl className="space-y-0.5 pl-[5.5rem] text-[11px] leading-snug text-slate-500">
@@ -1175,15 +1174,15 @@ export function ExamMockBuilder({
                       </b>
                       <select
                         aria-label={`${s.no}번 난이도`}
-                        className={`h-7 shrink-0 rounded border px-1 text-[11px] font-bold ${LV[editOf(s.no).level ?? s.level]}`}
-                        value={editOf(s.no).level ?? s.level}
+                        className={`h-7 shrink-0 rounded border px-1 text-[11px] font-bold ${LV[(editOf(s.no).level ?? s.level) === "하" ? "중" : (editOf(s.no).level ?? s.level)]}`}
+                        value={(editOf(s.no).level ?? s.level) === "하" ? "중" : (editOf(s.no).level ?? s.level)}
                         onChange={(e) => {
                           // 난이도를 바꾸면 상·하 버전이 있는 유형은 그 버전으로 같이 바꾼다(유형 이름의 「난이도 상/하」와 어긋나지 않게)
                           const level = e.target.value as "상" | "중" | "하";
                           const cur = editOf(s.no).optionKey ?? s.optionKey;
                           const [b, l, d, c] = cur.split(":");
                           let optionKey: string | undefined;
-                          if ((d === "low" || d === "high" || d === "mid") && level !== "중") {
+                          if (d === "low" || d === "high" || d === "mid") {
                             const want = `${b}:${l}:${level === "상" ? "high" : "low"}:${c}`;
                             if (typeChoices.some((t) => t.key === want)) optionKey = want;
                           }
@@ -1192,7 +1191,6 @@ export function ExamMockBuilder({
                       >
                         <option value="상">상</option>
                         <option value="중">중</option>
-                        <option value="하">하</option>
                       </select>
                       <select
                         aria-label={`${s.no}번 유형`}

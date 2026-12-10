@@ -119,11 +119,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "content_true",
         "details",
-        "(영) 하",
+        "(영) 중",
         "low",
         "english",
         true,
-        "내용 일치 · 영어 선택지 · 난이도 하",
+        "내용 일치 · 영어 선택지 · 난이도 중",
         "내용일치",
         "윗글의 내용과 일치하는 것은?"
       ),
@@ -141,11 +141,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "content_true",
         "details",
-        "(한) 하",
+        "(한) 중",
         "low",
         "korean",
         true,
-        "내용 일치 · 한글 선택지 · 난이도 하",
+        "내용 일치 · 한글 선택지 · 난이도 중",
         "내용일치",
         "윗글의 내용과 일치하는 것은?"
       ),
@@ -163,11 +163,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "content_false",
         "details",
-        "(영) 하",
+        "(영) 중",
         "low",
         "english",
         true,
-        "내용 불일치 · 영어 선택지 · 난이도 하",
+        "내용 불일치 · 영어 선택지 · 난이도 중",
         "내용불일치",
         "윗글의 내용과 일치하지 않는 것은?"
       ),
@@ -185,11 +185,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "content_false",
         "details",
-        "(한) 하",
+        "(한) 중",
         "low",
         "korean",
         true,
-        "내용 불일치 · 한글 선택지 · 난이도 하",
+        "내용 불일치 · 한글 선택지 · 난이도 중",
         "내용불일치",
         "윗글의 내용과 일치하지 않는 것은?"
       ),
@@ -207,11 +207,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "content_count",
         "details",
-        "(영) 하",
+        "(영) 중",
         "low",
         "english",
         false,
-        "<보기> 영어 진술 · 불일치 개수 기입 · 난이도 하",
+        "<보기> 영어 진술 · 불일치 개수 기입 · 난이도 중",
         "일치개수",
         "다음 글을 읽고 <보기> 중 글의 내용과 일치하지 않는 것의 개수를 적으시오."
       ),
@@ -229,11 +229,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "content_count",
         "details",
-        "(한) 하",
+        "(한) 중",
         "low",
         "korean",
         false,
-        "<보기> 한글 진술 · 불일치 개수 기입 · 난이도 하",
+        "<보기> 한글 진술 · 불일치 개수 기입 · 난이도 중",
         "일치개수",
         "다음 글을 읽고 <보기> 중 글의 내용과 일치하지 않는 것의 개수를 적으시오."
       ),
@@ -254,11 +254,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
     category: "inference",
     label: "Section · 추론 능력",
     options: [
-      // 순서: 하/상
+      // 순서: 중/상 (하는 없앰 2026-12-10 — low 가 학교 기출 수준 중)
       opt(
         "order",
         "inference",
-        "하",
+        "중",
         "low",
         null,
         true,
@@ -281,7 +281,7 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "sentence_blank",
         "inference",
-        "하",
+        "중",
         "low",
         "english",
         true,
@@ -304,7 +304,7 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "sentence_insertion",
         "inference",
-        "하",
+        "중",
         "low",
         null,
         true,
@@ -327,7 +327,7 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "irrelevant_sentence",
         "inference",
-        "하",
+        "중",
         "low",
         null,
         true,
@@ -402,11 +402,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "title",
         "main_idea",
-        "(영) 하",
+        "(영) 중",
         "low",
         "english",
         true,
-        "제목 · 영어 선택지 · 난이도 하",
+        "제목 · 영어 선택지 · 난이도 중",
         "제목추론",
         "다음 글의 제목으로 가장 적절한 것을 고르시오."
       ),
@@ -424,11 +424,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "title",
         "main_idea",
-        "(한) 하",
+        "(한) 중",
         "low",
         "korean",
         true,
-        "제목 · 한글 선택지 · 난이도 하",
+        "제목 · 한글 선택지 · 난이도 중",
         "제목추론",
         "다음 글의 제목으로 가장 적절한 것을 고르시오."
       ),
@@ -447,11 +447,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "topic",
         "main_idea",
-        "(영) 하",
+        "(영) 중",
         "low",
         "english",
         true,
-        "주제 · 영어 선택지 · 난이도 하",
+        "주제 · 영어 선택지 · 난이도 중",
         "주제추론",
         "다음 글의 주제로 가장 적절한 것을 고르시오."
       ),
@@ -469,11 +469,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "topic",
         "main_idea",
-        "(한) 하",
+        "(한) 중",
         "low",
         "korean",
         true,
-        "주제 · 한글 선택지 · 난이도 하",
+        "주제 · 한글 선택지 · 난이도 중",
         "주제추론",
         "다음 글의 주제로 가장 적절한 것을 고르시오."
       ),
@@ -491,11 +491,11 @@ export const QUESTION_TYPE_GROUPS: QuestionTypeGroup[] = [
       opt(
         "summary_mcq",
         "main_idea",
-        "요지 (하)",
+        "요지 (중)",
         "low",
         "korean",
         true,
-        "요지 · 난이도 하",
+        "요지 · 난이도 중",
         "요지추론",
         "다음 글의 요지로 가장 적절한 것을 고르시오."
       ),

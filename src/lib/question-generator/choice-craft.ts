@@ -98,7 +98,8 @@ export function topicChoiceCraft(en: boolean): string {
   · 정답은 글의 논리 모양을 통째로 담는다. 글이 장점을 인정하고 문제를 짚으면 「… despite its potential benefits」, 통념을 뒤집으면 「A rather than B」처럼 양보·대조까지 한 구에 넣는다(예: the economic and environmental problems of subsidizing electricity producers despite its potential benefits). 글이 구조와 작동을 함께 설명하면 둘을 묶는다(the unique structure and operating principle of …).
   · 오답 하나는 「첫 문장 함정」: 글이 뒤에서 뒤집거나 좁히는 첫 문장(도입·양보)을 바꿔 말해 주제처럼 쓴다(예: the importance of reducing coal consumption through a combination of subsidies, taxation, and regulation).
   · 오답 하나는 같은 개념어로 필자 입장을 뒤집는다(the superiority of subsidies …, the necessity of increasing subsidies …).
-  · 오답 하나는 지문에 스치듯 나온 낱말(부엌·돌·다른 나라)에서 출발한 같은 분야 이웃 화제로, 그 자체로는 그럴듯한 글 주제처럼 쓴다(the historical development of traditional Korean kitchens …). 지문에 없는 낱말로 시작하지 않는다.${en ? "\n  · 영어 주제는 소문자 the로 시작하는 명사구, 다섯 모두 11~16낱말 안에서 길이를 맞춘다(난이도 LENGTH 줄이 따로 있으면 그것이 먼저)." : ""}`;
+  · 오답은 사실 하나를 틀리게 바꾼 문장(내용 불일치 보기 꼴: 「돌이 공기 없이 바닥을 데운다」)이 아니라, 그 자체로 한 편의 글 주제처럼 읽히는 말이다 — 틀린 까닭은 「글이 다루지 않는 쪽·글과 반대 입장·도입만」이어야 한다(2026-12-10 실제 생성: 주제 하 오답 셋이 사실 뒤집기였다).
+  · 오답 하나는 지문에 스치듯 나온 낱말(부엌·돌·다른 나라)에서 출발한 같은 분야 이웃 화제로, 그 자체로는 그럴듯한 글 주제처럼 쓴다(the historical development of traditional Korean kitchens …). 지문에 없는 낱말로 시작하지 않는다.${en ? "\n  · 영어 주제는 소문자 the로 시작하는 명사구로 다섯 모두 같은 꼴, 길이는 LENGTH 줄을 따른다." : ""}`;
 }
 
 export function titleChoiceCraft(en: boolean): string {
@@ -114,7 +115,7 @@ export function titleChoiceCraft(en: boolean): string {
   (c) 글감 낱말을 쓴 이웃 개념(One World, One Clock: The Standardization of Time),
   (d) 글이 말하지 않은 효과·가치(The Role of Time in Promoting Greater Social Equality).
   정답은 글의 반전을 한 번에 담는다(예: 우리가 당연하게 여기는 시간 틀이 실은 사회가 만든 것임을 드러내는 제목 — taken-for-granted처럼 통념을 가리키는 말을 쓴다).
-  다섯 가운데 둘~셋은 「짧은 머리: 풀이」 콜론 꼴, 나머지는 한 줄 꼴로 섞고, 길이는 6~10낱말로 맞춘다.
+  다섯 가운데 <b>정확히 둘 또는 셋</b>은 「짧은 머리: 풀이」 콜론 꼴(One World, One Clock: …), 나머지는 한 줄 꼴로 섞고, 길이는 6~10낱말로 맞춘다. 콜론 꼴이 하나도 없거나 넷 이상이면 다시 쓴다. 「X as Y」「X Shaping Y」처럼 같은 문장 틀은 다섯 가운데 하나까지만 쓴다(2026-12-10 실제 생성: 「Time as …」 틀이 넷).
 - 다섯 보기가 같은 틀(「… That Organize Everyday Time」)을 되풀이하지 않는다. 글감 핵심어(지문에 거듭 나오는 화제어)는 보기마다 써도 되지만, 그 밖의 낱말과 제목 틀은 보기마다 달리 쓴다(2026-11-23 「선지의 단어가 반복된다」, 12-06 「핵심단어면 당연히 넣어야지, 그런 단어 말고 중복되는 게 문제」).
 ${
     en
@@ -181,13 +182,13 @@ export function factChoiceCraft(isFalseType: boolean, en: boolean): string {
   「이 과정에서」「이러한 시도는」「그들은」「다른 일부 종은」처럼 가리키는 대상이 보기 밖에 있는 말로 시작하지 않고 대상을 이름으로 쓴다.
 - 정답이 표시 나지 않게: 정답만 극단어·정답만 글의 요지·정답만 유난히 길거나 짧음 금지.
 - 학교 기출 꼴(호원고1 2026 기말 9·12·21번, 선생님 「일치불일치 문장 스타일과 난이도가 너무 좋아」):
-  · 참 보기도 낱말 대조로는 안 풀리게 서술어를 쉬운 다른 말로 바꾼다(load → carry, heat that is created outside → heat generated outside, A fire is lit in an agungi → an agungi serves as a place where a fire is lit). 이름·수치·글감 명사는 그대로 둔다. 다섯 가운데 셋 이상을 이렇게 쓴다.
+  · 참 보기도 낱말 대조로는 안 풀리게 서술어를 고교필수~수능필수 어휘의 다른 말로 바꾼다(load → carry, heat that is created outside → heat generated outside, A fire is lit in an agungi → an agungi serves as a place where a fire is lit). 이름·수치·글감 명사는 그대로 둔다. 다섯 가운데 셋 이상을 이렇게 쓴다.
   · 거짓 보기 하나는 바꿔 쓴 문장 속에 관계 낱말 <b>하나</b>만 뒤집어 숨긴다 — 위치(under ↔ above, 안 ↔ 밖), 순서(before ↔ after), 상태(이미 ↔ 아직: has been marketed → has not yet been integrated), 누가 누구에게. 예: 「돌 아래 통로」 → "The hot air moves through a passage located above the flat stones".${
     en
       ? "\n  · 참 보기 하나는 지문 사실을 부정 꼴로 다시 말해도 된다(not entirely independent of, is not limited to, did not always include) — 뜻은 지문과 같고 참·거짓은 분명해야 한다."
       : ""
   }
-- 길이(학교 기출 2026-11-24): 영어 보기는 10~16낱말, 한국어 보기는 한 줄 안. 가장 긴 보기와 가장 짧은 보기 차이는 6낱말 이내. 다른 보기를 그대로 뒤집은 보기 금지.
+- 길이: 난이도 줄(TARGET DIFFICULTY)의 낱말 수를 따른다(호원고1 기말 보기 평균 16낱말 — 예전 「10~16낱말」은 중을 짧고 쉽게 끌어내렸다, 2026-12-10). 한국어 보기는 한 줄 안. 가장 긴 보기와 가장 짧은 보기 차이는 6낱말 이내. 다른 보기를 그대로 뒤집은 보기 금지.
 - ${en ? "자연스러운 영어 시험체" : "자연스러운 한국어 시험체"}.`;
 }
 

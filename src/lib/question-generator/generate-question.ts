@@ -125,20 +125,22 @@ export class SkipQuestionError extends Error {
  *   상: 수능 수준 어휘까지. 자연스러운 말만(희귀어·고어·전문어 금지).
  */
 function vocabularyLevelRule(difficulty: string | null | undefined): string {
-  if (difficulty === "low") {
-    return "VOCABULARY 하: use basic words a 중3~고1 student knows from textbooks (the common core of English plus words that appear in the passage). Easy passage words may be reused as they are — never swap an easy word for a rarer synonym (not customary, frigid, adverse, catalyst, assortment).";
-  }
+  /*
+   * 2026-12-10 선생님: 「변형문제·동형 모두 중·상만, 문장 난이도와 단어 수준을 학교에 맞춰라」. 예전 하(중3~고1 교과서 낱말·쉬운 지문 낱말 그대로)가
+   * 「(영) 하」 유형에 걸려 학교 기출(호원고1 기말)보다 한참 쉬웠다 — 주제 보기 낱말 평균 7.6자 vs 학교 9.0자, 추상 명사 2.0 vs 3.2개/보기.
+   * 이제 low = 중(학교 기출 수준), high = 상(그보다 어렵게).
+   */
   if (difficulty === "high") {
-    return "VOCABULARY 상: use words from a Korean high-school 고교필수~수능필수 wordbook (e.g. undermine, inherent, sustain, adverse, consequence). Do NOT go beyond that: no GRE-style or specialist words that are not in the passage (not rapport, affinity, vulnerability, receptivity, necessitate, substantive, remnants, toil, arable, acreage, autobiographical). Difficulty comes from subtle meaning, not rare words.";
+    return "VOCABULARY 상 (학교 기출보다 어렵게): 수능필수~수능 고난도 wordbook words in dense abstract academic noun phrases (the inherent tension between …, an unintended consequence of …, the extent to which … is contingent on …). No GRE-style or specialist words that are not in the passage. Difficulty comes from abstraction and logic, not rare words.";
   }
-  return "VOCABULARY 중: 고1~고2 level; paraphrase with common words, not rare synonyms.";
+  return "VOCABULARY 중 (학교 기출 수준 = 호원고1 2026 기말): 고교필수~수능필수 wordbook words used densely, in abstract academic noun phrases (the superiority of A over B in C, the necessity of …, the inherent limitation of …, an unintended consequence of …). Never plain middle-school wording when a 수능 word states it more exactly. No GRE-style or specialist words that are not in the passage (not rapport, affinity, receptivity, substantive, remnants, toil, arable).";
 }
 
 function paraphraseChoiceRules(
   lang: "english" | "korean" | null | undefined,
   difficulty?: string | null
 ): string {
-  const easy = difficulty === "low";
+  const easy = false; // 하 없앰(2026-12-10): low 도 학교 수준으로 바꿔 쓴다
   const langHint =
     lang === "korean"
       ? // 고유명사를 정답에만 영어로 써서(Monuments Men) 「정답만 꼴이 다르다」로 세 번 버려졌다(2026-11-28)
@@ -164,9 +166,9 @@ function paraphraseChoiceRules(
  */
 function factWordingRule(lang: "english" | "korean" | null | undefined, difficulty?: string | null): string {
   return `WORDING (사실 보기):
-- Reword sentence structure naturally so the item tests understanding, not word matching — but keep the passage's names, numbers, units and key nouns as they are. Plain everyday verb rewording is good (load → carry, is created outside → is generated outside); do not hunt for rare synonyms or rotate synonym sets; do not lift long chunks either.
+- Reword sentence structure naturally so the item tests understanding, not word matching — but keep the passage's names, numbers, units and key nouns as they are. Reword predicates with 고교필수~수능필수 words (load → carry, is created outside → is generated outside, A fire is lit → serves as a place where a fire is lit); no GRE-style rare synonyms, no rotating synonym sets, and never lift long chunks.
 - ${vocabularyLevelRule(difficulty)}
-- ${lang === "korean" ? "Korean choices: translate each fact faithfully into natural Korean (no English phrases)." : "English choices: plain exam English."}
+- ${lang === "korean" ? "Korean choices: translate each fact faithfully into natural Korean (no English phrases)." : "English choices: Korean high-school exam English at the TARGET DIFFICULTY line (length and frames there win over any shorter habit)."}
 - Keep the passage's hedges: if the passage says think/believe/may/can/might/seem (「~라고 생각할 수 있다」「~일 수 있다」), the choice keeps them — dropping them turns an opinion or possibility into a flat fact and can flip true/false (× 「A라고 생각할 수 있다」 → 「A이다」).`;
 }
 
@@ -256,7 +258,7 @@ ${contentFalseChoiceCraft(en)}
 ${paraphrase}
 Difficulty: ${
         option.difficulty === "low"
-          ? "LOW (하) — clearer true/false"
+          ? "중 (school level) — clear true/false, reworded"
           : option.difficulty === "high"
             ? "HIGH (상) — subtler distinctions"
             : "standard"
@@ -399,7 +401,7 @@ LANGUAGE: passageModified + choices MUST be ENGLISH only (no Korean).`;
 - 빈칸으로 지운 문장에만 나오는 고유명사(사람·곳 이름)·연도는 바꿔 쓴 정답에 넣지 않는다. 학생 지문에 없는 정보다 — 그 문장이 글의 흐름에서 하는 말로 쓴다.
 - 다섯 보기 모두 빈칸 앞뒤에 그대로 이어 붙여 문법이 맞는 꼴로 쓴다: 지운 글귀가 to+동사로 시작하면 보기도 모두 to+동사, 명사구면 모두 명사구 — 「empowered the police ____」에 절(police would …)을 넣어 다섯 보기 모두 어색하다며 버렸다(2026-11-28).
 - 오답은 지문이 말한 사실과 어긋나거나 글의 논리를 뒤집는 말로 쓴다. 지문이 다루지 않은 말(「~는 영향이 없었다」처럼 언급만 없는 것)은 오답이 되지 못한다 — 「지문에 모순되지 않아 5번도 답」으로 버렸다(2026-11-28).
-- 보기에는 고1이 아는 쉬운 낱말만 쓴다(levy·tally처럼 드문 말 금지).`;
+- 보기 낱말은 고교필수~수능필수 단어장 안에서 학교 기출처럼 추상 명사구로 쓴다(the underlying problem, institutional responsibility). levy·tally처럼 단어장 밖 드문 말은 금지. 길이는 난이도 줄을 따르고 중도 10~14낱말(2026-12-10 선생님 「단어 수준도 길이도 좀 길어야」).`;
       if (option.difficulty === "high") {
         return `문장빈칸 HIGH (상) — 효자 기출동형:
 ${paraphraseOn ? "- In passageModified, blank ONE important sentence (or key clause) with ____________________________________." : blankSpotFormatLine(false)}
@@ -412,11 +414,11 @@ ${blankLengthRule}
 ${choiceExplanationRules()}
 LANGUAGE: passageModified + ALL choices MUST be ENGLISH only. Never write Korean in passage or choices.`;
       }
-      return `문장빈칸 LOW (하) — 효자 기출동형:
+      return `문장빈칸 중 (학교 기출 수준) — 효자 기출동형:
 ${paraphraseOn ? "- In passageModified, blank ONE important sentence (or key clause) with ____________________________________." : blankSpotFormatLine(false)}
 - The blanked content must be a flow-critical sentence from the passage (like mock-exam sentence blanks).
 - What to blank (학교 기출 2026-11-24): the claim/topic sentence or its key clause — most often the LAST sentence or a MIDDLE claim sentence, rarely an example detail. Blank a span of about 6~14 words of the original. Never blank the FIRST sentence. In a claim → example → conclusion passage (모의고사 빈칸 지문의 모양), good targets are the sentence right before "For example" or a sentence starting with Thus/Therefore/In short.
-- 5 ENGLISH full-sentence/phrase choices that fit the blank. The correct answer keeps the original MEANING but rewords it with COMMON words (학교 기출 빈칸 정답의 68%가 원문 낱말 30% 미만, 원문 그대로는 7%) — do not copy the blanked words; keep it easy by using everyday vocabulary, not by copying.
+- 5 ENGLISH full-sentence/phrase choices that fit the blank. The correct answer keeps the original MEANING but rewords it in school-exam register — 수능 words, abstract noun phrases (학교 기출 빈칸 정답의 68%가 원문 낱말 30% 미만, 원문 그대로는 7%) — do not copy the blanked words. Never plain if-you-do-X-you-get-Y sentences in everyday words.
 ${blankLengthRule}
 - Exactly one correct. questionText empty.
 ${choiceExplanationRules()}
@@ -2141,7 +2143,7 @@ export function assertBasicQuestionShape(
     // 요약 (A)(B)는 만들 때 그 낱말만 바꿔 썼다 — 남아도 문항을 버리지 않는다(학년을 모르는 여기서 다시 거르면 고2·3도 고1 기준으로 걸린다)
     const hard = option.aingkaCode === "요약완성AB" ? null : overLevelWords(q, option);
     if (hard) {
-      return `보기 낱말이 우리 단어장 수준을 넘습니다(${hard.slice(0, 6).join(", ")}). ${option.difficulty === "low" ? "하 난이도라 중학~고1 기본 어휘로" : "고교필수~수능필수 단어장 안의 낱말로"} 바꿔 씁니다.`;
+      return `보기 낱말이 우리 단어장 수준을 넘습니다(${hard.slice(0, 6).join(", ")}). 고교필수~수능필수 단어장 안의 낱말로 바꿔 씁니다.`;
     }
   }
   // 칸 제목이 두 번 나오면 학생에게 보기가 두 벌로 보인다(4차 시험 2026-10-04: <보기>·<해석>이 두 번, 조건 문구가 <해석>에 섞임)
@@ -3527,7 +3529,7 @@ export async function generateOneQuestion(opts: {
     ? ""
     : paraphraseTypes.has(option.type)
     ? option.difficulty === "low"
-      ? "- Choices/<보기> reword the passage with COMMON, easy words (하 level). Do NOT copy long passage phrases, but do not replace easy words with rare synonyms either. Use antonyms mainly in distractors."
+      ? "- Choices/<보기> reword the passage at school-exam level (중): 수능 words and abstract noun phrases, few passage words beyond the subject noun. Use antonyms mainly in distractors."
       : "- Choices/<보기> MUST paraphrase with ROTATING synonyms/near-synonyms (동의어·유의어). Do NOT copy passage phrases. Across same-passage items, avoid reusing the same theme-word set every time; vary wording and use antonyms mainly in distractors. Title/topic: keep the passage's subject noun itself; vary only the rest."
     : "";
   /*
@@ -3878,7 +3880,7 @@ export async function generateOneQuestion(opts: {
         (option.isObjective && (option.difficulty === "high" || option.difficulty === "low")
           ? option.difficulty === "high"
             ? "상"
-            : "하"
+            : "중"
           : targetLevelFromOverall(opts.overallDifficulty))
     ),
     opts.levelBrief ? `\n[원래 시험지의 수준]\n${opts.levelBrief}` : "",
@@ -4235,7 +4237,7 @@ ANSWER SPOT: 이번 문항의 정답은 <b>${no}번</b>이다. ${how}`;
                           choicePlan: [
                             {
                               n: "integer — the choice number (or statement number for 일치개수)",
-                              quote: "EXACT words copied from the passage sentence that decides this choice (6-25 words)",
+                              quote: "EXACT words copied from the passage sentence that decides this choice (6-25 words); when the choice joins facts from two sentences, both quotes joined with \" / \"",
                               // 일치개수는 진술이 6~8개라 이 칸이 출력의 큰 몫이었다 — 코드 대조에 안 쓰여 뺀다(2026-11-28, 원가 2.5배)
                               ...(option.type === "content_count"
                                 ? {}

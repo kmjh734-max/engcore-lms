@@ -15,12 +15,13 @@ export function targetLevelFromOverall(overall: string | null | undefined): Targ
 
 export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel | null | undefined): string {
   // 대의 파악은 유형 지시가 이 규칙을 가리키므로 작업 난이도 「기본」이어도 중으로 준다
-  const level = levelIn ?? (option.isObjective && isGistChoiceType(option) ? "중" : null);
+  // 하는 없앴다(2026-12-10 선생님 「변형문제·동형 모두 중·상만」) — 예전 작업·기출 칸의 하도 중으로 만든다
+  const level = (levelIn === "하" ? "중" : levelIn) ?? (option.isObjective && isGistChoiceType(option) ? "중" : null);
   if (!level) return "";
   const t = option.type;
   const common: Record<TargetLevel, string> = {
-    상: "TARGET DIFFICULTY 상 (top 20% students separate here).",
-    중: "TARGET DIFFICULTY 중 (average 내신 level).",
+    상: "TARGET DIFFICULTY 상 (harder than the school exam: only top 10% students get it).",
+    중: "TARGET DIFFICULTY 중 (school-exam level: a 고1 내신 exam at a competitive high school — NOT easy; average students miss some).",
     하: "TARGET DIFFICULTY 하 (most students should get it right, still not trivial).",
   };
   const byType: Record<string, Record<TargetLevel, string>> = {
@@ -33,10 +34,15 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
       중: "Correct choice paraphrased; 2 strong distractors that reuse passage words with a meaning shift.",
       하: "Correct choice close to the passage wording; distractors clearly contradict or are off-topic (but not absurd).",
     },
+    /*
+     * 2026-12-10 선생님: 「빈칸도 너무 괜찮게 패러프레이징됐다」 — 호원고1 기말 5·16번이 중(학교 수준), 그보다 어려운 것이 상.
+     * 5번: 원문 비유(keep playing the same game)를 비운 뒤 정답을 비유의 뜻(change your environment without addressing the underlying problem)으로.
+     * 16번: 정답이 글 뒷부분 논지를 추상적으로 바꿔 말한 것(a matter of institutional responsibility rather than merely an individual concern).
+     */
     blank: {
-      상: "Blank a key phrase tied to the passage's main point; its clues are elsewhere in the passage in different words (not a repeated word), so the student must read the whole passage. Exactly one choice fits; each distractor is clearly wrong for one nameable reason (opposite, only one part, unrelated detail). Longer choices are fine; no riddles or abstract wording that could fit two ways.",
-      중: "Blank a key phrase supported by 1–2 clues elsewhere in the passage.",
-      하: "Blank a phrase whose meaning is restated nearby; clue is direct.",
+      상: "상 (학교 기출보다 어렵게): blank the passage's abstract central claim, the one the whole passage builds toward, whose support is spread over three or more places in different words. The key states it TWO levels more abstractly as a dense noun phrase or clause (12-18 words) and shares no content word with the passage except the subject noun. ALL FOUR distractors are in the same academic register and use the passage's concepts; at least THREE point the same way as the key and fail only in scope, condition or the direction of one relation (cause↔effect, means↔end, necessary↔sufficient); one fits the sentence right before the blank but contradicts the passage as a whole. A reader who catches only the general direction is left with two or three; exactly one fits; no riddles.",
+      중: "중 (학교 기출 수준 = 호원고1 2026 기말 5·16번): blank the passage's abstract central claim whose support is spread over two or more places, each in different words. The key restates it one level more abstractly and shares no content word with the passage except the subject noun (10-15 words). ALL FOUR distractors are attractive: each uses the passage's core concepts and is partly supported, with ONE logic error (cause and effect reversed, scope widened or narrowed, the side the passage rejects); one of them fits the sentence right before the blank but contradicts the passage as a whole. At least TWO distractors point the SAME way as the key and fail only in scope, cause or condition — if all four point the opposite way, the key is found by direction alone (2026-12-10 실제 생성). Exactly one choice fits; no riddles. If the blanked words are a metaphor or idiom, the key is its plain INTERPRETATION in abstract words (keep playing the same game → change your environment without addressing the underlying problem). Distractors are school register too: each is an abstract, reasonable-sounding POSITION someone could seriously hold (a workplace challenge best addressed through improved communication; a psychological condition demanding greater attention to emotional well-being), written as a noun phrase or a clause of the same length and shape as the key — never a plain common-sense or obviously silly statement (not \"If you search longer, the right job will appear\", \"waiting for luck\", \"avoid all future dissatisfaction\") (2026-12-10 실제 생성에서 중 빈칸 오답이 이렇게 쉬웠다).",
+      하: "",
     },
     structure: {
       상: "Choose a spot where the decisive cue is the content flow (what is said before and after) rather than an obvious 'However/For example' giveaway — but exactly one position/order must remain coherent; a second plausible place makes the item defective. Never add a connector or phrase that is not in the passage (e.g. a new 'For that reason') to the given sentence or chunks.",
@@ -68,25 +74,38 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
    */
   const pairStep =
     "CONCEPT PAIRS FIRST: before writing choices, find 2–4 pairs of ideas the passage keeps apart (e.g. actual support ↔ perceived support, cause ↔ effect, personal belief ↔ public expression, action ↔ attitude, part ↔ whole). Build each attractive distractor by flipping or distorting exactly ONE of them, so every wrong choice fails for one nameable reason and only the key survives. In the explanation, give each wrong choice one line that starts 「[왜곡]」 and names the passage's idea and what the choice turned it into (예: [왜곡] 실제 지지도 → 인식된 지지도).";
+  /*
+   * 2026-12-10 선생님: 「학교 수준(호원고1 2026 기말 주제·제목·일치)을 중으로, 이보다 어려운 걸 상으로」.
+   * 중 = 호원고 기말 그대로(주제 11~16낱말 명사구·논리 모양을 담은 정답·첫 문장 함정/입장 뒤집기/이웃 화제 오답),
+   * 상 = 그보다 한 단계(오답 넷 모두 핵심 개념을 쓰고 논리 하나만 틀림), 하 = 그보다 쉽게.
+   */
+  /*
+   * 2026-12-10 오후 선생님: 「아직도 중이 너무 쉽고 상이 학교 수준이랑 비슷하다」 — 앞 판의 상(오답 넷 모두 핵심 개념·논리 하나만 틀림·추상 명사구)을 중으로 내리고,
+   * 상은 그보다 한 단계 더(두 단계 추상·오답이 정답과 같은 방향에서 범위·조건만 틀림·문장 구조 복잡). 하는 없다(중으로 처리).
+   */
   byType.gist = {
-    상: `${pairStep} 상 (고2·3 상위권·수능 고난도): restate the passage's WHOLE logic from a different angle, combining two or more pieces of information in one choice — not single expressions. The key AND all four distractors use the passage's core concepts (the passage's key topic words belong in every choice; vary everything else — the other words and the sentence frame) — so spotting repeated key words cannot find the answer; all four distractors are attractive — mostly sound, but each has ONE decisive logic error (cause and effect distorted or reversed, a premise changed, the scope widened or narrowed). The difference lies in logic, not in vocabulary. The key still names the passage's subject in plain words; never two choices that both state the whole main point; no overly academic, abstract or metaphorical wording, no rare words.`,
-    중: `${pairStep} 중 (고1 심화~고2 내신): paraphrase key expressions with common 수능 synonyms at the phrase level (not one-word swaps); 2–3 attractive distractors, each mixing up one concept pair (cause ↔ effect, actual ↔ perceived, belief ↔ expression, action ↔ attitude), so understanding only part of the passage is not enough.`,
-    하: `${pairStep} 하 (고1 기본): one core concept carries the set; keep some of the passage's key words, simple sentences (one relative or adverb clause at most). At least ONE attractive distractor reuses the passage's key words but gets that core concept wrong; the others may be plainer but never off-topic or absurd. Matching words against the passage alone must NOT find the key — the key restates the idea, the trap copies words.`,
+    상: `${pairStep} 상 (학교 기출보다 확실히 어렵게 — 1등급 변별): the key restates the passage's whole logic TWO levels more abstractly — it names the underlying principle or tension behind the case, not the case itself, as one dense noun phrase with an embedded relation (… of A in B rather than C; … as a means of … at the expense of …), sharing almost no content words with the passage beyond the subject noun. ALL FOUR distractors use the passage's core concepts in the same academic register; at least TWO point the SAME way as the key and fail only in scope, condition or the direction of one relation, one is the opening-sentence trap restated abstractly, one flips the writer's stance with the same concept words. A student who only grasps the general direction must be left with two or three choices; only one survives a precise reading. No metaphors, no rare GRE words; never two choices that both state the whole point. REGISTER: abstract nouns dense (four or more per choice), embedded of-phrases and participles, at most a fifth of content words from the passage.`,
+    중: `${pairStep} 중 (학교 기출 수준 = 호원고1 2026 기말 8·15·19번): the key restates the passage's WHOLE logic one level more abstractly than the passage words (cause + result, or concession + claim, in one choice), sharing few words with the passage beyond the subject noun. ALL FOUR distractors are attractive: each uses the passage's core concepts and is mostly right, with ONE decisive logic error (cause and effect reversed, a premise changed, the scope widened or narrowed, the writer's stance flipped). One of them must be the opening-sentence trap (the intro/concession the writer later qualifies, stated as if it were the point). The difference lies in logic; the key still names the subject; never two choices that both state the whole point; no metaphors. REGISTER: the school items' register — abstract academic noun phrases (three or more abstract nouns per choice), at most a quarter of content words shared with the passage.`,
+    하: "",
   };
+
+
   /*
    * 내용일치·불일치는 「추상적으로 바꿔 쓰고 일부만 맞는 오답」(mcq 상)을 쓰면 판단 불가 보기가 나왔다
    * (2026-10-04 전수조사). 사실을 잇고 가려내는 것으로 어렵게 한다.
    */
   byType.fact = {
     /*
-     * 선생님 결정(2026-10-04): 상·하는 문장 길이와 담는 세부로 나눈다. 「두 문장 잇기·누가 말했나」로
-     * 어렵게 하려다 보니 애매한 보기가 나왔다. 상도 사실 하나만 담되, 그 문장의 조건·수치·이유·대상을
-     * 함께 담아 길게 쓰고 문장 구조를 더 바꾼다. 참·거짓은 하와 똑같이 분명해야 한다.
+     * 2026-12-10 저녁 선생님 「내용불일치도 너무 쉽다」 — 보기가 지문 문장 하나씩 차례로 바꿔 쓴 꼴이라 문장 하나만 찾으면 풀렸다.
+     * 앞 판 상(두 사실 잇기·부정/범위 틀)을 중으로, 상은 21번(추론할 수 없는 것)처럼 지문이 직접 말하지 않은 귀결까지.
      */
-    상: "LONGER choices (roughly 15-22 words in English; Korean about 30-50 characters). Still ONE fact from the passage, but carry that sentence's details with it (the condition, number, reason, place or person the same sentence states), and restructure the sentence somewhat (clause order, active/passive). When false, the one changed element may sit inside those details. Do not link separate sentences or add anything the passage lacks; every choice is as clearly true or false as at 하. A natural, grammatical sentence comes first — never pad, never translate word for word (Korean must read like a native exam sentence, with people or things — not sounds or lines — as the ones who perceive or act).",
-    중: "Each choice checks one explicit fact, plainly reworded (roughly 12-16 words in English).",
-    하: "SHORTER choices (roughly 8-13 words in English; Korean about 15-30 characters). One explicit fact from one sentence, wording close to the passage; who and what are obvious; a false choice has one clear change. A complete, grammatical sentence comes first — never drop articles or prepositions to make it short.",
+    상: "상 (학교 기출보다 어렵게 — 호원고1 21번 「추론」 수준): 24-32 English words (Korean 55-75 characters), at most about 40% of a choice's content words from the passage, no run of 4+ consecutive passage words except names/numbers. TRUE choices are not restatements but what the passage IMPLIES — a general principle, a consequence or a comparison the reader must draw from two or more sentences (\"is not entirely independent of\", \"did not always include\", \"would not work if …\"); at least two use a negative or scope frame. The false choice sounds like the most natural conclusion of the passage but reverses ONE relation the passage depends on (cause↔effect, necessary↔optional, above↔below, already↔not yet, strengthening↔weakening). A student who reads each sentence separately must NOT be able to decide; only a reader who connects the facts can. Still exactly one false choice, decidable from the passage. Never shorter than 24 words — COUNT them (2026-12-10 선생님 「상도 더 길게」).",
+    중: "중 (학교 기출 수준 = 호원고1 2026 기말 9·12·21번): 20-26 English words (Korean 45-60 characters), at most about 40% of a choice's content words from the passage, no run of 4+ consecutive passage words except names/numbers. Each choice JOINS two facts from different sentences of the passage into one statement (with while / before / unlike / which / so that), so it must be checked against two places. Two TRUE choices use a negative or scope frame that keeps the meaning (\"is not entirely independent of\", \"is not limited to\"). The false choice is accurate in one half and flips ONE relation in the other half (position, order, cause↔effect, already/not yet, who-to-whom, a necessarily/perfectly-type absolute). Every choice still clearly true or false; position and order words name both things. The false choice must be PLAUSIBLE — it sounds like something the passage would say, consistent with common sense, and is wrong only in that one relation; never an obviously odd statement. Do not write the five choices in passage order, one sentence each.",
+    하: "",
   };
+
+
+
   /*
    * 순서추론의 상·하는 지시문(첫 문단)을 바꿔 쓰느냐뿐이다(선생님 말씀 2026-10-04). 유형 규칙에 이미 있으니
    * 단서·자르는 자리는 상·하 같게 둔다 — 「단서를 덜 드러나게」는 순서가 둘이 되는 위험만 키운다.
@@ -96,6 +115,22 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
     중: "Keep the passage wording; exactly one order must work.",
     하: "Keep the passage wording; exactly one order must work.",
   };
+  /*
+   * 2026-12-10 오후 선생님 「중이 너무 쉽다」 — 규칙 글만으로는 모델이 늘 쉬운 꼴로 돌아갔다(세 번 고쳐도 같음). 실제 학교 보기를 본보기로 붙인다.
+   * 값은 늘리지 않는다(다시 만들기 없이 입력 몇 줄). 본보기 지문은 다른 지문이라 내용은 베끼지 말고 수준만 맞추게 한다.
+   */
+  const SCHOOL_EX: Record<"gist" | "fact" | "blank", string> = {
+    gist: "SCHOOL EXAMPLE (real 고1 exam, another passage — match this register and length, never its content): ① the historical development of traditional Korean kitchens and their role in modern housing ② the unique structure and operating principle of a traditional Korean floor-heating system (key) ③ the differences in the materials used to construct traditional houses in Korea and other countries ④ the environmental problems caused by traditional heating systems and possible ways to solve them ⑤ the cultural significance of cooking practices and heating devices in traditional Korean households. Every choice is a 12-15 word noun phrase (the + abstract noun + of …), no how/why clause.",
+    fact: "SCHOOL EXAMPLE (real 고1 exam, another passage — match this register and length, never its content): People's understanding of who they are is not entirely independent of the conditions in which they live. / People's identities did not always include a sense of being citizens of nation-states. / The scope of our responsibilities to others is not limited to our immediate communities. / Water purification technology for space is now being developed continuously and has not yet been integrated into our daily lives. / The first water purification system was equipped with cartridges that worked perfectly for all kinds of missions. — 14-20 words, the passage's facts restated with new verbs and frames.",
+    blank: "SCHOOL EXAMPLE (real 고1 exam, another passage — match this register and length, never its content): ① an inevitable consequence of modern working conditions ② a clinical matter requiring treatment before organizational reform ③ a workplace challenge best addressed through improved communication ④ a psychological condition demanding greater attention to emotional well-being ⑤ a matter of institutional responsibility rather than merely an individual concern (key). Every distractor is an abstract, reasonable-sounding position someone could hold — never a plain common-sense statement.",
+  };
+  /*
+   * 2026-12-10 모의고사 지문 시험: 거짓 보기의 사실을 참 보기가 그대로 다시 말해(「소수만 로마 태생」 참 + 「다수가 로마 태생」 거짓,
+   * 「돌이 통로 위」 참 + 「돌이 통로 아래」 거짓) 두 보기만 견주면 답이 나왔다. 주제는 정답만 how 절이고 나머지는 명사구였다.
+   */
+  const NO_TWIN = " TWIN CHECK: the fact you flipped in the false choice must NOT appear (true or flipped) in any other choice — no other choice may mention the same pair of things (the same kings, the same stones-and-passage); otherwise comparing two choices gives the answer away.";
+  const SAME_FORM = " FORM CHECK: all five choices in ONE grammatical form — all \"the … of …\" noun phrases, or all how/why clauses; never only the key (or only one choice) in a different form.";
+  const HARDER = " 상 must be clearly HARDER than that school example: longer, more abstract, and more distractors that are almost right.";
   const gist = option.isObjective && isGistChoiceType(option);
   const group = !option.isObjective
     ? "subjective"
@@ -115,7 +150,11 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
             ? "vocabulary"
             : "mcq";
   const length = gist ? gistChoiceLength(option, level) : "";
-  return `- ${common[level]} ${byType[group]![level]}${length ? `\n- ${length}` : ""}`;
+  // 제목은 학교 본보기가 시험 지문 하나(19번)뿐이라 붙이지 않는다(주제 본보기를 제목에 쓰면 명사구 제목만 나온다)
+  const exKey = group === "gist" ? (t === "title" || option.choiceLanguage !== "english" ? null : "gist") : group === "fact" || group === "blank" ? (option.choiceLanguage === "korean" && group === "fact" ? null : group) : null;
+  const example = exKey ? `\n- ${SCHOOL_EX[exKey]}${level === "상" ? HARDER : " 중 = at least this level (longer is fine)."}` : "";
+  const check = group === "fact" ? `\n-${NO_TWIN}` : group === "gist" && t !== "title" ? `\n-${SAME_FORM}` : "";
+  return `- ${common[level]} ${byType[group]![level]}${length ? `\n- ${length}` : ""}${example}${check}`;
 }
 
 /** 하·중·상 설계를 받는 대의 파악 유형: 주제·제목·요지 + 함축 의미(영어·한글 문장 보기) */
@@ -124,11 +163,11 @@ export function isGistChoiceType(option: QuestionTypeOption): boolean {
   return option.type === "topic" || option.type === "title" || option.type === "summary_mcq" || code === "함축의미추론";
 }
 
-/** 선지 길이(영어 낱말) — 피드백 표: 하 12~18 · 중 16~23 · 상 18~28. 제목은 제목 길이 그대로. */
-export const GIST_WORDS: Record<TargetLevel, [number, number]> = { 하: [12, 18], 중: [16, 23], 상: [18, 28] };
+/** 선지 길이(영어 낱말) — 2026-12-10 저녁: 중 15~20(학교 기출 12.8낱말보다 길게 — 「연습이 어려워야 실전이 쉽다」) · 상 18~24. 하는 없앰(중과 같게). 제목은 7~10낱말. */
+export const GIST_WORDS: Record<TargetLevel, [number, number]> = { 하: [15, 20], 중: [15, 20], 상: [18, 24] };
 
 function gistChoiceLength(option: QuestionTypeOption, level: TargetLevel): string {
-  if (option.type === "title") return "LENGTH: titles keep a normal title length at every level — the level shows in the distractors, not in longer titles.";
+  if (option.type === "title") return "LENGTH: titles 7–10 words at every level (2 or 3 of the five in the \"Short Head: explanation\" colon form) — the level shows in the distractors, not in longer titles.";
   if (option.choiceLanguage !== "english") {
     return "LENGTH: Korean choices grow with the level — 하 short and plain, 중 a bit longer with the relation spelled out, 상 the longest, carrying two linked ideas; all five of similar length. The exam-wide average choice length in [원래 시험지의 수준] mixes every type (word choices, titles) — do NOT shorten these choices to it; only THIS SCHOOL'S ORIGINAL ITEM note, when it gives this item's own choice length, overrides the range.";
   }
