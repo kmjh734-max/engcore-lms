@@ -370,10 +370,10 @@ export function schoolItemNote(it: ExamItemRow, opts: { passageRewrite?: boolean
   if (it.choice_lang === "en") choice.push("영어");
   else if (it.choice_lang === "ko") choice.push("한글");
   else if (it.choice_lang === "mixed") choice.push("영어·한글 섞임");
-  if (typeof it.choice_avg_words === "number" && it.choice_avg_words > 0) choice.push(`평균 ${it.choice_avg_words}낱말(±3 안으로 맞춘다)`);
+  if (typeof it.choice_avg_words === "number" && it.choice_avg_words > 0) choice.push(`평균 ${it.choice_avg_words}낱말 — 동형은 이보다 2~4낱말 길게(같으면 쉽다: 호원고 2026 2학기 기말 대조, 선생님 12-10 「항상 어려운 수준으로」)`);
   if (it.vocab_level?.trim()) choice.push(`어휘 수준 ${it.vocab_level.trim()}`);
   if (choice.length) lines.push(`- 선택지: ${choice.join(", ")}`);
-  if (it.level_reason?.trim()) lines.push(`- 선택지 난이도: ${it.level_reason.trim().slice(0, 200)}`);
+  if (it.level_reason?.trim()) lines.push(`- 선택지 난이도: ${it.level_reason.trim().slice(0, 200)} — 이 수준 이상으로(매력 오답을 더 많이, 낱말을 더 어렵게).`);
   if (it.distractor_method?.trim()) lines.push(`- 오답 만드는 법: ${it.distractor_method.trim().slice(0, 120)}`);
   if (it.passage_change?.trim()) {
     const pc = it.passage_change.trim();
