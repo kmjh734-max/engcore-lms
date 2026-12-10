@@ -826,6 +826,8 @@
 /* 해설 끝 「▶ 보기 어휘」 한 줄(2026-12-10) */
 .qg-print-answer-vocab {
   margin-top: 1.2mm;
+  text-align: left !important;
+  text-justify: none;
   font-size: 0.92em;
   color: #333;
 }
