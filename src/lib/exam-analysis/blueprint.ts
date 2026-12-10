@@ -410,6 +410,35 @@ export function schoolItemNote(it: ExamItemRow, opts: { passageRewrite?: boolean
   return `이 문항은 원래 시험지 ${it.item_no}번을 따라 만든다. 그 문항을 이렇게 냈다 — 유형 규칙은 그대로 지키고, 아래와 같게 만든다.\n${lines.join("\n")}`;
 }
 
+/**
+ * 「지문 학교처럼 고쳐 쓰기」를 켠 동형 — 문항마다 지문을 얼마나·어떻게 고쳐 쓸지.
+ *
+ * 호원고1 2026 2학기 기말 대조(12-10): 학교는 문장 14.7%를 새로 쓰고 문맥 어휘 밑줄을 동의어로 바꿨는데
+ * 우리 동형은 1~2%라 본문을 외운 기억만으로 풀렸다(선생님 「동형이 너무 쉬웠다」). 원래 문항이 바꿔 쓰지 않았어도
+ * 켰으면 모든 문항에 넘긴다. 지문을 그대로 찍는 유형(주제·제목·일치 등)은 지문이 바뀌지 않으니 넘기지 않는다.
+ */
+export function mockRewriteNote(optionKey: string): string {
+  const t = optionKey.split(":")[0] ?? "";
+  const common =
+    "뜻·흐름·정답 근거는 원문 그대로 지키고, 고친 문장도 그 학년 교과서 수준의 자연스러운 영어로 쓴다. 문장 수와 차례는 원문과 같게 둔다.";
+  if (t === "grammar") {
+    return `- 지문 고쳐 쓰기(학교처럼): 밑줄 자리 말고도 문장 1~2개를 구조를 바꿔 다시 쓴다(능동↔수동, 절↔구, 낱말 순서). 밑줄 하나 이상은 그렇게 다시 쓴 문장 안에 둔다. ${common}`;
+  }
+  if (t === "vocabulary") {
+    return `- 지문 고쳐 쓰기(학교처럼): 맞는 밑줄 2~3곳은 원문 낱말 대신 같은 뜻 다른 낱말(동의어·바꿔 말하기)로 바꿔 둔다 — 본문을 외운 학생이 「원문과 다르니 틀렸다」로 풀지 못하게. 밑줄 밖 문장 하나도 낱말을 바꿔 다시 쓴다. ${common}`;
+  }
+  if (t === "sentence_blank") {
+    return `- 지문 고쳐 쓰기(학교처럼): 빈칸 문장 밖에서 문장 10~15%(지문 6~9문장이면 1문장, 10문장 이상이면 2문장)를 같은 뜻 다른 말로 다시 쓴다. 정답 근거가 되는 문장은 그대로 두지 말고 바꿔 말해, 원문 낱말을 기억해 빈칸을 채울 수 없게 한다. ${common}`;
+  }
+  if (t === "order" || t === "sentence_insertion") {
+    return `- 지문 고쳐 쓰기(학교처럼): 문장 10~15%(지문 6~9문장이면 1문장, 10문장 이상이면 2문장)를 같은 뜻 다른 말로 다시 쓴다. 차례를 정하는 단서(대명사·지시어·연결어·관사)는 다른 말로 바꾸지 말고 그대로 살린다. ${common}`;
+  }
+  if (t === "irrelevant_sentence" || t === "underlined_inference") {
+    return `- 지문 고쳐 쓰기(학교처럼): 문장 10~15%(지문 6~9문장이면 1문장, 10문장 이상이면 2문장)를 같은 뜻 다른 말로 다시 쓴다. ${common}`;
+  }
+  return "";
+}
+
 /** 원래 문항 지문의 갈래: 선생님이 정한 것 먼저, 아니면 대조 결과 */
 export function itemSourceKind(it: ExamItemRow): "textbook" | "mock" | null {
   if (it.source_kind === "textbook") return "textbook";

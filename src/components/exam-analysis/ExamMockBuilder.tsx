@@ -123,10 +123,11 @@ export function ExamMockBuilder({
   const overallDifficulty = "내신";
   /*
    * 원래 시험지가 지문을 바꿔 써서 냈으면 바꿔 쓰기를 켠 채로 연다 — 선생님 지적(2026-11-25)
-   * 「패러프레이징한 게 있으면 동형 만들 때도 그렇게 해야 해」. 셋에 하나 이상이면 켠다.
+   * 「패러프레이징한 게 있으면 동형 만들 때도 그렇게 해야 해」. 셋에 하나 이상이면 켜던 것을, 하나라도 있으면 켠다
+   * (호원고1 2026 2학기 기말 대조 12-10: 학교는 문장 14.7%를 바꿔 썼는데 동형은 원문 그대로라 너무 쉬웠다).
    */
   const rewrittenCount = slots.filter((s) => s.passageRewritten).length;
-  const [paraphraseGV, setParaphraseGV] = useState(rewrittenCount > 0 && rewrittenCount * 3 >= slots.length);
+  const [paraphraseGV, setParaphraseGV] = useState(rewrittenCount > 0);
   const [wordOrderMode, setWordOrderMode] = useState<"passage" | "paraphrase">("passage");
   /** 순서 배열 지문 — 문항 난이도대로 / 본문 그대로 / 주어진 글만 바꿔 쓰기 / 지문 일부만(Jayden 선생님 제안 2026-11-24) */
   const [orderMode, setOrderMode] = useState<"level" | "original" | "paraphrase" | "excerpt">("level");
@@ -700,9 +701,10 @@ export function ExamMockBuilder({
                 className="mt-0.5 h-3.5 w-3.5 accent-brand-600"
               />
               <span>
-                <b className="block text-slate-800">지문 바꿔 쓰기 (어법·어휘)</b>
-                꺼 두면 지문이 원문 그대로 나오고 밑줄 자리만 바뀝니다. 켜면 밑줄 자리를
-                만들려고 문장도 바꿔 씁니다.
+                <b className="block text-slate-800">지문 학교처럼 고쳐 쓰기</b>
+                꺼 두면 지문이 원문 그대로 나옵니다. 켜면 학교 시험처럼 문장 일부를 같은 뜻 다른 말로 다시 쓰고,
+                문맥 어휘의 맞는 밑줄 몇 곳은 동의어로 바꿉니다(어법·어휘·빈칸·순서·삽입·무관 문장). 본문을 외운
+                기억만으로는 풀 수 없게 됩니다.
                 {rewrittenCount > 0 ? (
                   <span className="mt-0.5 block text-brand-700">
                     원래 시험지는 {slots.length}문항 중 {rewrittenCount}문항의 지문을 바꿔 써서 냈습니다(원문 대조).
@@ -1000,6 +1002,30 @@ export function ExamMockBuilder({
                 <p className="mt-0.5 text-[11px] text-slate-500">
                   번호·배점·난이도는 이 시험 그대로 두고, 같은 유형이 두 번 이상 나온 칸을 고른 기출에만 있는 유형으로 바꿔요(객관식은 객관식, 서술형은 서술형끼리). 여러 개 고를수록 다양해져요.
                 </p>
+                {(() => {
+                  /*
+                   * 같은 학교 다른 시험에는 있는데 지금 틀에 없는 유형 — 호원고1 2026 2학기 기말 대조(12-10): 1차 시험 틀로 만든 동형에
+                   * 2차 시험의 빈칸·추론·삽입(17.1점)이 하나도 없었다. 고르지 않은 같은 학교 기출만 본다.
+                   */
+                  const have = new Set(slots.map((s) => s.typeLabel));
+                  const missing = new Map<string, string[]>();
+                  for (const r of same.filter((x) => !refOn.has(x.id))) {
+                    for (const x of r.slots) {
+                      if (have.has(x.typeLabel)) continue;
+                      const at = missing.get(x.typeLabel) ?? [];
+                      if (!at.includes(r.label)) at.push(r.label);
+                      missing.set(x.typeLabel, at);
+                    }
+                  }
+                  if (!missing.size) return null;
+                  return (
+                    <p className="mt-1.5 rounded border border-amber-300 bg-amber-50 px-2 py-1 text-[11px] text-amber-900">
+                      <b>같은 학교 다른 시험에 나왔는데 이번 틀에 없는 유형:</b>{" "}
+                      {[...missing.entries()].map(([t, at]) => `${t}(${at.join(", ")})`).join(" · ")}. 아래에서 그 시험을 고르면
+                      겹친 칸이 그 유형으로 바뀌어요.
+                    </p>
+                  );
+                })()}
                 {picked.length ? (
                   <div className="mt-1.5 flex flex-wrap gap-1">
                     {picked.map((r) => (

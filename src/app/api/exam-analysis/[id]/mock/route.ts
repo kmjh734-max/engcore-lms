@@ -3,7 +3,7 @@ import { after, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { loadOwnAnalysis, requireExamStaff } from "@/lib/exam-analysis/access";
-import { applySlotEdits, nextRoundAssignment, regroupSlots, scalePointsTo100, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, shortPassageFallback, widenWithReferences, type MockSlotEdit, type RefExam } from "@/lib/exam-analysis/blueprint";
+import { applySlotEdits, nextRoundAssignment, regroupSlots, scalePointsTo100, buildMockSlots, MAX_MOCK_PASSAGES, mockUnitIndex, shortPassageFallback, widenWithReferences, mockRewriteNote, type MockSlotEdit, type RefExam } from "@/lib/exam-analysis/blueprint";
 import { reduceAnswerLeaks } from "@/lib/exam-analysis/passage-leak";
 import { levelBriefFor } from "@/lib/exam-analysis/reading-level";
 import { countExamMocks, loadExamAnalysis } from "@/lib/exam-analysis/load";
@@ -179,7 +179,11 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
       const fallback = shortPassageFallback(optionKey, passageSentences[passageIndex] ?? 0, level);
       if (fallback) optionKey = fallback;
       // 원래 문항을 어떻게 냈는지는 유형을 그대로 둘 때만 넘긴다(선생님이 유형을 바꾸면 맞지 않는다)
-      const schoolNote = optionKey === s.optionKey ? s.schoolNote : undefined;
+      const itemNote = optionKey === s.optionKey ? s.schoolNote : undefined;
+      // 지문 학교처럼 고쳐 쓰기를 켰으면 모든 문항에(유형을 바꿨어도) 고쳐 쓰기 지시를 붙인다(호원고1 기말 대조 2026-12-10)
+      const rewriteNote =
+        body.paraphraseGrammarVocab === true && !(optionKey.startsWith("order:") && body.orderMode === "original") ? mockRewriteNote(optionKey) : "";
+      const schoolNote = [rewriteNote, itemNote].filter(Boolean).join("\n") || undefined;
       return [{ no: e.no, passageIndex, optionKey, level, points: e.points, ...(schoolNote ? { schoolNote } : {}) }];
     });
   }
