@@ -130,10 +130,11 @@ function vocabularyLevelRule(difficulty: string | null | undefined): string {
    * 「(영) 하」 유형에 걸려 학교 기출(호원고1 기말)보다 한참 쉬웠다 — 주제 보기 낱말 평균 7.6자 vs 학교 9.0자, 추상 명사 2.0 vs 3.2개/보기.
    * 이제 low = 중(학교 기출 수준), high = 상(그보다 어렵게).
    */
+  // 2026-12-10 밤 선생님 「단어 수준은 낮추지 말고, 보기 길이가 좀 긴 게 중요」 — 낱말 수준은 그대로, 길이를 먼저 지키게
   if (difficulty === "high") {
-    return "VOCABULARY 상 (학교 기출보다 어렵게): 수능필수~수능 고난도 wordbook words in dense abstract academic noun phrases (the inherent tension between …, an unintended consequence of …, the extent to which … is contingent on …). No GRE-style or specialist words that are not in the passage. Difficulty comes from abstraction and logic, not rare words.";
+    return "VOCABULARY 상 (학교 기출보다 어렵게): 수능필수~수능 고난도 wordbook words in dense abstract academic noun phrases (the inherent tension between …, an unintended consequence of …, the extent to which … is contingent on …). No GRE-style or specialist words that are not in the passage. Difficulty comes from abstraction and logic, not rare words. LENGTH comes first: never shorten a choice below its word range to fit a harder word.";
   }
-  return "VOCABULARY 중 (학교 기출 수준 = 호원고1 2026 기말): 고교필수~수능필수 wordbook words used densely, in abstract academic noun phrases (the superiority of A over B in C, the necessity of …, the inherent limitation of …, an unintended consequence of …). Never plain middle-school wording when a 수능 word states it more exactly. No GRE-style or specialist words that are not in the passage (not rapport, affinity, receptivity, substantive, remnants, toil, arable).";
+  return "VOCABULARY 중 (학교 기출 수준 = 호원고1 2026 기말): 고교필수~수능필수 wordbook words used densely, in abstract academic noun phrases (the superiority of A over B in C, the necessity of …, the inherent limitation of …, an unintended consequence of …). Never plain middle-school wording when a 수능 word states it more exactly. No GRE-style or specialist words that are not in the passage (not rapport, affinity, receptivity, substantive, remnants, toil, arable). LENGTH comes first: never shorten a choice below its word range to fit a harder word.";
 }
 
 function paraphraseChoiceRules(

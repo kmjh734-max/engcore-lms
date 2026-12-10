@@ -19,9 +19,11 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
   const level = (levelIn === "하" ? "중" : levelIn) ?? (option.isObjective && isGistChoiceType(option) ? "중" : null);
   if (!level) return "";
   const t = option.type;
+  // 2026-12-10 밤 선생님 「보기 길이가 좀 긴 게 중요 — 단어 수준은 낮추지 말고」
+  const WORDS = " LENGTH matters most: keep every choice at the long end of its word range (or longer), with joined clauses; keep the vocabulary level as set below — do not lower it, and never shorten a choice to fit a harder word.";
   const common: Record<TargetLevel, string> = {
-    상: "TARGET DIFFICULTY 상 (harder than the school exam: only top 10% students get it).",
-    중: "TARGET DIFFICULTY 중 (school-exam level: a 고1 내신 exam at a competitive high school — NOT easy; average students miss some).",
+    상: "TARGET DIFFICULTY 상 (harder than the school exam: only top 10% students get it)." + WORDS,
+    중: "TARGET DIFFICULTY 중 (school-exam level: a 고1 내신 exam at a competitive high school — NOT easy; average students miss some)." + WORDS,
     하: "TARGET DIFFICULTY 하 (most students should get it right, still not trivial).",
   };
   const byType: Record<string, Record<TargetLevel, string>> = {
@@ -45,18 +47,19 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
       하: "",
     },
     structure: {
-      상: "Choose a spot where the decisive cue is the content flow (what is said before and after) rather than an obvious 'However/For example' giveaway — but exactly one position/order must remain coherent; a second plausible place makes the item defective. Never add a connector or phrase that is not in the passage (e.g. a new 'For that reason') to the given sentence or chunks.",
-      중: "Use a normal spot with one clear cue (connector, pronoun, or article).",
+      상: "상 (harder than 중): the decisive cue is a meaning link two sentences away (a pronoun or a paraphrased idea that refers back past the next sentence), and the spot right before or after the key looks attractive at first reading but breaks the logic on careful reading — still exactly one position/order must remain coherent; a second plausible place makes the item defective. Never add a connector or phrase that is not in the passage (e.g. a new 'For that reason') to the given sentence or chunks.",
+      // 2026-12-10 선생님 「홈페이지 동형도 손으로 쓴 파이널 수준으로」 — 앞 판 상을 중으로 올림
+      중: "Choose a spot where the decisive cue is the content flow (what is said before and after) rather than an obvious 'However/For example' giveaway — but exactly one position/order must remain coherent; a second plausible place makes the item defective. Never add a connector or phrase that is not in the passage.",
       하: "Use a spot with clear cues (explicit connector + pronoun reference).",
     },
     grammar: {
-      상: "Test subtle points: long-distance subject–verb agreement, relative vs. what, participle vs. finite verb, parallelism in long sentences, inversion. The wrong one should look natural at first glance.",
-      중: "Test core 내신 grammar (tense/voice, relative pronouns, to-V vs -ing, agreement) in medium-length sentences.",
+      상: "상 (harder than 중): every underlined spot sits in a long embedded sentence (relative clause, participle phrase or inversion inside it); mix points that need the whole sentence structure to judge (the verb's real subject is 8+ words away, what vs. that after a preposition, a dangling participle whose subject differs). The wrong one(s) look natural; at least two correct ones look suspicious at first glance.",
+      중: "Test subtle 내신 points in long sentences: long-distance subject–verb agreement, relative vs. what, participle vs. finite verb, parallelism, voice, inversion. The wrong one should look natural at first glance; the correct ones should look suspicious at first glance (e.g. a correct singular verb after a plural-looking phrase).",
       하: "Test clear basic grammar in short sentences; the error is noticeable to careful readers.",
     },
     vocabulary: {
-      상: "Swap in context-dependent antonyms/near-antonyms that fit the local sentence but break the passage logic; target less common words.",
-      중: "Swap in a clear antonym that breaks the sentence meaning.",
+      상: "상 (harder than 중): the wrong word fits its own sentence and even the next one; only the passage's overall logic (two or more sentences away) shows it is reversed. Target 수능필수-level words; the correct underlined words should include ones that look surprising but are right in context.",
+      중: "Swap in context-dependent antonyms/near-antonyms that fit the local sentence but break the passage logic; target 고교필수~수능필수 words, not basic ones.",
       하: "Swap in an obviously opposite common word.",
     },
     subjective: {
@@ -99,8 +102,8 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
      * 2026-12-10 저녁 선생님 「내용불일치도 너무 쉽다」 — 보기가 지문 문장 하나씩 차례로 바꿔 쓴 꼴이라 문장 하나만 찾으면 풀렸다.
      * 앞 판 상(두 사실 잇기·부정/범위 틀)을 중으로, 상은 21번(추론할 수 없는 것)처럼 지문이 직접 말하지 않은 귀결까지.
      */
-    상: "상 (학교 기출보다 어렵게 — 호원고1 21번 「추론」 수준): 24-32 English words (Korean 55-75 characters), at most about 40% of a choice's content words from the passage, no run of 4+ consecutive passage words except names/numbers. TRUE choices are not restatements but what the passage IMPLIES — a general principle, a consequence or a comparison the reader must draw from two or more sentences (\"is not entirely independent of\", \"did not always include\", \"would not work if …\"); at least two use a negative or scope frame. The false choice sounds like the most natural conclusion of the passage but reverses ONE relation the passage depends on (cause↔effect, necessary↔optional, above↔below, already↔not yet, strengthening↔weakening). A student who reads each sentence separately must NOT be able to decide; only a reader who connects the facts can. Still exactly one false choice, decidable from the passage. Never shorter than 24 words — COUNT them (2026-12-10 선생님 「상도 더 길게」).",
-    중: "중 (학교 기출 수준 = 호원고1 2026 기말 9·12·21번): 20-26 English words (Korean 45-60 characters), at most about 40% of a choice's content words from the passage, no run of 4+ consecutive passage words except names/numbers. Each choice JOINS two facts from different sentences of the passage into one statement (with while / before / unlike / which / so that), so it must be checked against two places. Two TRUE choices use a negative or scope frame that keeps the meaning (\"is not entirely independent of\", \"is not limited to\"). The false choice is accurate in one half and flips ONE relation in the other half (position, order, cause↔effect, already/not yet, who-to-whom, a necessarily/perfectly-type absolute). Every choice still clearly true or false; position and order words name both things. The false choice must be PLAUSIBLE — it sounds like something the passage would say, consistent with common sense, and is wrong only in that one relation; never an obviously odd statement. Do not write the five choices in passage order, one sentence each.",
+    상: "상 (학교 기출보다 어렵게 — 호원고1 21번 「추론」 수준): 28-34 English words (Korean 60-75 characters), at most about 40% of a choice's content words from the passage, no run of 4+ consecutive passage words except names/numbers. TRUE choices are not restatements but what the passage IMPLIES — a general principle, a consequence or a comparison the reader must draw from two or more sentences (\"is not entirely independent of\", \"did not always include\", \"would not work if …\"); at least two use a negative or scope frame. The false choice sounds like the most natural conclusion of the passage but reverses ONE relation the passage depends on (cause↔effect, necessary↔optional, above↔below, already↔not yet, strengthening↔weakening). A student who reads each sentence separately must NOT be able to decide; only a reader who connects the facts can. Still exactly one false choice, decidable from the passage. Never shorter than 28 words — COUNT them (2026-12-10 선생님 「상도 더 길게」).",
+    중: "중 (학교 기출 수준 = 호원고1 2026 기말 9·12·21번): 24-30 English words (Korean 50-65 characters), at most about 40% of a choice's content words from the passage, no run of 4+ consecutive passage words except names/numbers. Each choice JOINS two facts from different sentences of the passage into one statement (with while / before / unlike / which / so that), so it must be checked against two places. Two TRUE choices use a negative or scope frame that keeps the meaning (\"is not entirely independent of\", \"is not limited to\"). The false choice is accurate in one half and flips ONE relation in the other half (position, order, cause↔effect, already/not yet, who-to-whom, a necessarily/perfectly-type absolute). Every choice still clearly true or false; position and order words name both things. The false choice must be PLAUSIBLE — it sounds like something the passage would say, consistent with common sense, and is wrong only in that one relation; never an obviously odd statement. Do not write the five choices in passage order, one sentence each.",
     하: "",
   };
 
@@ -139,7 +142,9 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
    * 「돌이 통로 위」 참 + 「돌이 통로 아래」 거짓) 두 보기만 견주면 답이 나왔다. 주제는 정답만 how 절이고 나머지는 명사구였다.
    */
   const NO_TWIN = " TWIN CHECK: the fact you flipped in the false choice must NOT appear (true or flipped) in any other choice — no other choice may mention the same pair of things (the same kings, the same stones-and-passage); otherwise comparing two choices gives the answer away.";
-  const SAME_FORM = " FORM CHECK: all five choices in ONE grammatical form — all \"the … of …\" noun phrases, or all how/why clauses; never only the key (or only one choice) in a different form.";
+  const SAME_FORM = " FORM CHECK: all five choices in ONE grammatical form — all \"the … of …\" noun phrases, or all starting with the SAME wh-word (all how, or all why — never a mix of whether/how/why); never only the key (or only one choice) in a different form. LENGTH CHECK: the key is neither the shortest nor the longest of the five and is as detailed as the others (a short, plain key next to long distractors gives the answer away).";
+  // 2026-12-10 밤 경민고1 12번: 정답만 「methods for …」, 하나는 「an examination of …」로 꼴이 달라 답이 보였고, 글이 끝에서 예고만 한 내용(접근성 갖추는 방법)을 주제로 골랐다
+  const TOPIC_THE = " Every topic choice begins with the word \"the\" (never methods / ways / an examination of). The key states what the WHOLE passage argues (e.g. why X matters and for whom), not what the last sentence only announces for later.";
   const HARDER = " 상 must be clearly HARDER than that school example: longer, more abstract, and more distractors that are almost right.";
   const gist = option.isObjective && isGistChoiceType(option);
   const group = !option.isObjective
@@ -148,7 +153,7 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
       ? "gist"
     : t === "order"
       ? "order"
-    : t === "content_true" || t === "content_false"
+    : t === "content_true" || t === "content_false" || t === "content_count"
       ? "fact"
     : t === "sentence_blank"
       ? "blank"
@@ -168,7 +173,7 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
     : group === "gist" ? (t === "title" ? "title" : t === "summary_mcq" ? "gistSentence" : null)
     : group === "fact" || group === "blank" ? group : null;
   const finalEx = finKey && FINAL_EX[finKey] ? `\n- ${FINAL_EX[finKey]}${level === "상" ? " 상 must be HARDER than this standard." : " 중 = this standard."}` : "";
-  const check = group === "fact" ? `\n-${NO_TWIN}` : group === "gist" && t !== "title" ? `\n-${SAME_FORM}` : "";
+  const check = group === "fact" && t !== "content_count" ? `\n-${NO_TWIN}` : group === "gist" && t !== "title" ? `\n-${SAME_FORM}${t === "topic" && option.choiceLanguage === "english" ? TOPIC_THE : ""}` : "";
   return `- ${common[level]} ${byType[group]![level]}${length ? `\n- ${length}` : ""}${finKey === "gistSentence" ? "" : example}${finalEx}${check}`;
 }
 
@@ -179,7 +184,8 @@ export function isGistChoiceType(option: QuestionTypeOption): boolean {
 }
 
 /** 선지 길이(영어 낱말) — 2026-12-10 저녁: 중 15~20(학교 기출 12.8낱말보다 길게 — 「연습이 어려워야 실전이 쉽다」) · 상 18~24. 하는 없앰(중과 같게). 제목은 7~10낱말. */
-export const GIST_WORDS: Record<TargetLevel, [number, number]> = { 하: [15, 20], 중: [15, 20], 상: [18, 24] };
+// 2026-12-10 밤 홈페이지 동형(경민고1) vs 손으로 쓴 파이널: 요지 16.6 vs 21.6낱말 — 중을 파이널 길이로 올린다(선생님 「보기 길이가 긴 게 중요」)
+export const GIST_WORDS: Record<TargetLevel, [number, number]> = { 하: [18, 24], 중: [18, 24], 상: [20, 26] };
 
 function gistChoiceLength(option: QuestionTypeOption, level: TargetLevel): string {
   if (option.type === "title") return "LENGTH: titles 7–10 words at every level (2 or 3 of the five in the \"Short Head: explanation\" colon form) — the level shows in the distractors, not in longer titles. Every title, the key above all, reads like a real headline (a \"Short Head: explanation\" or a verb-led title such as \"Burnout Reframed: …\" / \"Why …\" / \"How …\") — never a bare stack of nouns and participles like \"Physical Constants Enabling Cosmic Formation and Biological Evolution\".";

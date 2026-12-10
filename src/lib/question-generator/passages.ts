@@ -110,7 +110,9 @@ export function passageInputProblem(text: string, maxWords: number = MAX_PASSAGE
     .filter((l) => !/^\s*(\*|※|\[\[FIG|\(?출처)/.test(l));
   const ko = body.map((l) => /[가-힣]{2,}[^\n]{0,12}/.exec(l)?.[0]).find(Boolean);
   if (ko) return `영어 본문에 한글이 섞여 있습니다(「${ko}」). 영어 원문만 넣어 주세요(낱말 풀이는 * 로 시작하는 줄에).`;
-  const glued = body.join(" ").match(/\b[a-z]{2,}\.[a-z]{2,}\b/g)?.find((g) => !/^(e\.g|i\.e|www|[a-z]+\.(com|org|net|kr|edu|gov))$/i.test(g));
+  // 웹 주소(www.rbfestival.com 같은 안내문 주소)는 빼고 본다 — 2026-12-10 경민고1 범위 학평 28번 안내문 때문에 동형 만들기가 막혔다
+  const noUrl = body.join(" ").replace(/\b(?:https?:\/\/)?(?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|org|net|kr|edu|gov)\b\S*/gi, " ");
+  const glued = noUrl.match(/\b[a-z]{2,}\.[a-z]{2,}\b/g)?.find((g) => !/^(e\.g|i\.e|www|[a-z]+\.(com|org|net|kr|edu|gov))$/i.test(g));
   if (glued) return `「${glued}」처럼 마침표 뒤 띄어쓰기가 빠진 곳이 있습니다. 문장이 붙었거나 잘못 옮겨진 곳을 고쳐 넣어 주세요.`;
   return null;
 }
