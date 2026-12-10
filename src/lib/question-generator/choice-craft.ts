@@ -93,7 +93,12 @@ export function topicChoiceCraft(en: boolean): string {
 - 「범위가 좁은 오답」도 글과 어긋나는 말을 하나 넣어 그 자체로 맞는 말이 되지 않게 한다(「only」「mainly」로 범위를 잘못 못 박거나, 관계·대상을 하나 바꾼다). 일부만 다뤘을 뿐 맞는 말이면 정답과 경계가 얇아 정답이 둘로 읽힌다(2026-11-24 직접 풀기 2건: 「성인 입맛이 반복 노출로 바뀐다」가 주제 오답으로 나왔다).
 - 그 외: 도입부만 / 사례만 일반화.
 - 글감 핵심어(지문에 거듭 나오는 화제어 — self-esteem, the Law of Attraction)는 보기마다 써도 된다. 되풀이하지 말 것은 그 밖의 낱말과 문장 틀이다: 다섯 보기가 같은 시작(「How dissatisfied professionals …」)·같은 끝·같은 군말(process, ways, mainly)을 되풀이하지 않는다(2026-11-23 「선지의 단어가 반복된다」, 12-06 「핵심단어면 당연히 넣어야지, 그런 단어 말고 중복되는 게 문제」).
-- 정답만 과도하게 추상·멋진 표현 금지.`;
+- 정답만 과도하게 추상·멋진 표현 금지.
+- 학교 기출 꼴(호원고1 2026 기말 8·15번, 선생님 「주제 스타일과 난이도가 너무 좋아」):
+  · 정답은 글의 논리 모양을 통째로 담는다. 글이 장점을 인정하고 문제를 짚으면 「… despite its potential benefits」, 통념을 뒤집으면 「A rather than B」처럼 양보·대조까지 한 구에 넣는다(예: the economic and environmental problems of subsidizing electricity producers despite its potential benefits). 글이 구조와 작동을 함께 설명하면 둘을 묶는다(the unique structure and operating principle of …).
+  · 오답 하나는 「첫 문장 함정」: 글이 뒤에서 뒤집거나 좁히는 첫 문장(도입·양보)을 바꿔 말해 주제처럼 쓴다(예: the importance of reducing coal consumption through a combination of subsidies, taxation, and regulation).
+  · 오답 하나는 같은 개념어로 필자 입장을 뒤집는다(the superiority of subsidies …, the necessity of increasing subsidies …).
+  · 오답 하나는 지문에 스치듯 나온 낱말(부엌·돌·다른 나라)에서 출발한 같은 분야 이웃 화제로, 그 자체로는 그럴듯한 글 주제처럼 쓴다(the historical development of traditional Korean kitchens …). 지문에 없는 낱말로 시작하지 않는다.${en ? "\n  · 영어 주제는 소문자 the로 시작하는 명사구, 다섯 모두 11~16낱말 안에서 길이를 맞춘다(난이도 LENGTH 줄이 따로 있으면 그것이 먼저)." : ""}`;
 }
 
 export function titleChoiceCraft(en: boolean): string {
@@ -103,6 +108,13 @@ export function titleChoiceCraft(en: boolean): string {
   'A Pledge Still Out of Reach', 'When Planned Reserves Meet Present Lures', 'A Leaner Method That Opened New Visual Possibilities').
 - 강한 오답: 글감은 같되 메시지 빗나감 / 범위 오류.
 - 「범위가 좁은 오답」도 글과 어긋나는 말을 하나 넣어 그 자체로 맞는 말이 되지 않게 한다(「only」「mainly」로 범위를 잘못 못 박거나, 관계·대상을 하나 바꾼다). 일부만 다뤘을 뿐 맞는 말이면 정답과 경계가 얇아 정답이 둘로 읽힌다(2026-11-24 직접 풀기 2건: 「성인 입맛이 반복 노출로 바뀐다」가 주제 오답으로 나왔다). 오답도 직설적으로 쓴다(정답과 톤을 맞추되 모두 분명하게).
+- 학교 기출 꼴(호원고1 2026 기말 19번, 선생님 「제목 스타일과 난이도가 너무 좋아」): 오답 넷을 서로 다른 갈래로 만든다 —
+  (a) 글이 부정하는 통념을 제목으로(The Biological Clock: Nature's Control over Human Life),
+  (b) 글 속 예시를 제목으로 올리고 목적을 비튼다(From Nine to Five: The Pursuit of Greater Work Efficiency),
+  (c) 글감 낱말을 쓴 이웃 개념(One World, One Clock: The Standardization of Time),
+  (d) 글이 말하지 않은 효과·가치(The Role of Time in Promoting Greater Social Equality).
+  정답은 글의 반전을 한 번에 담는다(예: 우리가 당연하게 여기는 시간 틀이 실은 사회가 만든 것임을 드러내는 제목 — taken-for-granted처럼 통념을 가리키는 말을 쓴다).
+  다섯 가운데 둘~셋은 「짧은 머리: 풀이」 콜론 꼴, 나머지는 한 줄 꼴로 섞고, 길이는 6~10낱말로 맞춘다.
 - 다섯 보기가 같은 틀(「… That Organize Everyday Time」)을 되풀이하지 않는다. 글감 핵심어(지문에 거듭 나오는 화제어)는 보기마다 써도 되지만, 그 밖의 낱말과 제목 틀은 보기마다 달리 쓴다(2026-11-23 「선지의 단어가 반복된다」, 12-06 「핵심단어면 당연히 넣어야지, 그런 단어 말고 중복되는 게 문제」).
 ${
     en
@@ -136,6 +148,7 @@ export function contentFalseChoiceCraft(en: boolean): string {
 - 모든 선택지 = 원문 구체 내용의 자연스러운 paraphrase (원문 복사 금지).
 - 틀린 것(불일치)도 원문 단어를 활용하되 주체·방향·정도·조건·인과 중 하나만 미세 변경.
 - ‘언급되지 않음’만으로 오답 금지.
+- 거짓 하나는 바꿔 쓴 문장 속 관계 낱말 하나(위치·순서·이미/아직·단정어 perfectly·all kinds of)만 뒤집어 숨긴다(호원고1 2026 기말 12번).
 - ${en ? "영어" : "한국어"} 시험체.`;
 }
 
@@ -167,6 +180,13 @@ export function factChoiceCraft(isFalseType: boolean, en: boolean): string {
 - 보기끼리 기대지 않는다(that ideal, 그다음, 결국 금지). 보기 하나만 읽어도 무엇을 말하는지 안다 —
   「이 과정에서」「이러한 시도는」「그들은」「다른 일부 종은」처럼 가리키는 대상이 보기 밖에 있는 말로 시작하지 않고 대상을 이름으로 쓴다.
 - 정답이 표시 나지 않게: 정답만 극단어·정답만 글의 요지·정답만 유난히 길거나 짧음 금지.
+- 학교 기출 꼴(호원고1 2026 기말 9·12·21번, 선생님 「일치불일치 문장 스타일과 난이도가 너무 좋아」):
+  · 참 보기도 낱말 대조로는 안 풀리게 서술어를 쉬운 다른 말로 바꾼다(load → carry, heat that is created outside → heat generated outside, A fire is lit in an agungi → an agungi serves as a place where a fire is lit). 이름·수치·글감 명사는 그대로 둔다. 다섯 가운데 셋 이상을 이렇게 쓴다.
+  · 거짓 보기 하나는 바꿔 쓴 문장 속에 관계 낱말 <b>하나</b>만 뒤집어 숨긴다 — 위치(under ↔ above, 안 ↔ 밖), 순서(before ↔ after), 상태(이미 ↔ 아직: has been marketed → has not yet been integrated), 누가 누구에게. 예: 「돌 아래 통로」 → "The hot air moves through a passage located above the flat stones".${
+    en
+      ? "\n  · 참 보기 하나는 지문 사실을 부정 꼴로 다시 말해도 된다(not entirely independent of, is not limited to, did not always include) — 뜻은 지문과 같고 참·거짓은 분명해야 한다."
+      : ""
+  }
 - 길이(학교 기출 2026-11-24): 영어 보기는 10~16낱말, 한국어 보기는 한 줄 안. 가장 긴 보기와 가장 짧은 보기 차이는 6낱말 이내. 다른 보기를 그대로 뒤집은 보기 금지.
 - ${en ? "자연스러운 영어 시험체" : "자연스러운 한국어 시험체"}.`;
 }

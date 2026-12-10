@@ -164,7 +164,7 @@ function paraphraseChoiceRules(
  */
 function factWordingRule(lang: "english" | "korean" | null | undefined, difficulty?: string | null): string {
   return `WORDING (사실 보기):
-- Reword sentence structure naturally so the item tests understanding, not word matching — but keep the passage's names, numbers, units and key nouns as they are. Do not hunt for synonyms or rotate synonym sets; do not lift long chunks either.
+- Reword sentence structure naturally so the item tests understanding, not word matching — but keep the passage's names, numbers, units and key nouns as they are. Plain everyday verb rewording is good (load → carry, is created outside → is generated outside); do not hunt for rare synonyms or rotate synonym sets; do not lift long chunks either.
 - ${vocabularyLevelRule(difficulty)}
 - ${lang === "korean" ? "Korean choices: translate each fact faithfully into natural Korean (no English phrases)." : "English choices: plain exam English."}
 - Keep the passage's hedges: if the passage says think/believe/may/can/might/seem (「~라고 생각할 수 있다」「~일 수 있다」), the choice keeps them — dropping them turns an opinion or possibility into a flat fact and can flip true/false (× 「A라고 생각할 수 있다」 → 「A이다」).`;
