@@ -401,7 +401,7 @@ LANGUAGE: passageModified + choices MUST be ENGLISH only (no Korean).`;
 - 빈칸으로 지운 문장에만 나오는 고유명사(사람·곳 이름)·연도는 바꿔 쓴 정답에 넣지 않는다. 학생 지문에 없는 정보다 — 그 문장이 글의 흐름에서 하는 말로 쓴다.
 - 다섯 보기 모두 빈칸 앞뒤에 그대로 이어 붙여 문법이 맞는 꼴로 쓴다: 지운 글귀가 to+동사로 시작하면 보기도 모두 to+동사, 명사구면 모두 명사구 — 「empowered the police ____」에 절(police would …)을 넣어 다섯 보기 모두 어색하다며 버렸다(2026-11-28).
 - 오답은 지문이 말한 사실과 어긋나거나 글의 논리를 뒤집는 말로 쓴다. 지문이 다루지 않은 말(「~는 영향이 없었다」처럼 언급만 없는 것)은 오답이 되지 못한다 — 「지문에 모순되지 않아 5번도 답」으로 버렸다(2026-11-28).
-- 보기 낱말은 고교필수~수능필수 단어장 안에서 학교 기출처럼 추상 명사구로 쓴다(the underlying problem, institutional responsibility). levy·tally처럼 단어장 밖 드문 말은 금지. 길이는 난이도 줄을 따르고 중도 10~14낱말(2026-12-10 선생님 「단어 수준도 길이도 좀 길어야」).`;
+- 보기 낱말은 고교필수~수능필수 단어장 안에서 학교 기출처럼 추상 명사구로 쓴다(the underlying problem, institutional responsibility). levy·tally처럼 단어장 밖 드문 말은 금지. 길이는 난이도 줄을 따르고 중도 12~16낱말(2026-12-10 선생님 「단어 수준도 길이도 좀 길어야」).`;
       if (option.difficulty === "high") {
         return `문장빈칸 HIGH (상) — 효자 기출동형:
 ${paraphraseOn ? "- In passageModified, blank ONE important sentence (or key clause) with ____________________________________." : blankSpotFormatLine(false)}
