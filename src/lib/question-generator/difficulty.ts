@@ -22,8 +22,8 @@ export function difficultyRule(option: QuestionTypeOption, levelIn: TargetLevel 
   // 2026-12-10 밤 선생님 「보기 길이가 좀 긴 게 중요 — 단어 수준은 낮추지 말고」
   const WORDS = " LENGTH matters most: keep every choice at the long end of its word range (or longer), with joined clauses; keep the vocabulary level as set below — do not lower it, and never shorten a choice to fit a harder word.";
   const common: Record<TargetLevel, string> = {
-    상: "TARGET DIFFICULTY 상 (harder than the school exam: only top 10% students get it)." + WORDS,
-    중: "TARGET DIFFICULTY 중 (school-exam level: a 고1 내신 exam at a competitive high school — NOT easy; average students miss some)." + WORDS,
+    상: "TARGET DIFFICULTY 상 (심화 = clearly harder than the school exam: only top 10% students get it; difficulty from complex sentence structure and close distractors, not rare words)." + WORDS,
+    중: "TARGET DIFFICULTY 중 (학교시험 수준 = our hand-written 직보 final mock level: a 고1 내신 exam at a competitive high school — NOT easy; average students miss some)." + WORDS,
     하: "TARGET DIFFICULTY 하 (most students should get it right, still not trivial).",
   };
   const byType: Record<string, Record<TargetLevel, string>> = {

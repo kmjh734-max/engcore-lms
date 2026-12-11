@@ -659,8 +659,8 @@ export function ExamMockBuilder({
               const live = slots.filter((s) => !editOf(s.no).removed);
               const count = (lv: string) => live.filter((s) => (editOf(s.no).level ?? s.level) === lv).length;
               const LEVEL_HELP: [string, string][] = [
-                ["상", "학교 기출보다 한 단계 어렵게 — 선지가 길고(영어 15~22낱말) 더 추상적인 수능 어휘로, 오답 넷이 모두 그럴듯해요. 오답은 핵심어를 다 쓰고 인과·범위 하나만 틀려요. 빈칸 단서는 지문 다른 곳에 다른 말로 있어요."],
-                ["중", "학교 기출 수준 — 수능 필수 어휘·추상 명사구로 본문을 바꿔 말한 선지(주제 12~16·일치 14~18낱말), 첫 문장·입장 뒤집기 같은 그럴듯한 오답 2~3개. 지문 일부만 알면 헷갈려요."],
+                ["상", "심화 — 학교 시험보다 확실히 어렵게. 지문 문장 30~40%를 복잡한 구문으로 다시 쓰고, 선지가 길고 추상적이며 오답 넷이 모두 핵심어를 쓰고 관계 하나만 틀려요. 정답과 거의 같은 짝 오답은 두지 않아요."],
+                ["중", "학교시험 수준 — 정수학원 직보 파이널 동형과 같은 수준. 본문을 바꿔 말한 긴 선지(주제·요지 18~24·일치 24~30낱말), 첫 문장·입장 뒤집기 같은 그럴듯한 오답. 지문 일부만 알면 헷갈려요."],
               ];
               return (
                 <div className="space-y-1">
@@ -672,8 +672,8 @@ export function ExamMockBuilder({
                       className="ui-input h-8 flex-1 text-xs"
                     >
                       <option value="school">학교 기출 그대로 (문항마다)</option>
-                      <option value="상">모두 상</option>
-                      <option value="중">모두 중</option>
+                      <option value="상">모두 상 (심화)</option>
+                      <option value="중">모두 중 (학교시험 수준)</option>
                     </select>
                   </label>
                   {live.length ? (
