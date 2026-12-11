@@ -182,7 +182,7 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
       const itemNote = optionKey === s.optionKey ? s.schoolNote : undefined;
       // 지문 학교처럼 고쳐 쓰기를 켰으면 모든 문항에(유형을 바꿨어도) 고쳐 쓰기 지시를 붙인다(호원고1 기말 대조 2026-12-10)
       const rewriteNote =
-        body.paraphraseGrammarVocab === true && !(optionKey.startsWith("order:") && body.orderMode === "original") ? mockRewriteNote(optionKey) : "";
+        body.paraphraseGrammarVocab === true && !(optionKey.startsWith("order:") && body.orderMode === "original") ? mockRewriteNote(optionKey, level) : "";
       const schoolNote = [rewriteNote, itemNote].filter(Boolean).join("\n") || undefined;
       return [{ no: e.no, passageIndex, optionKey, level, points: e.points, ...(schoolNote ? { schoolNote } : {}) }];
     });
