@@ -40,7 +40,7 @@ export function EogudokHome({ metas }: { metas: EgMeta[] }) {
             className={`rounded-full px-4 py-1.5 text-sm font-semibold ${g === x ? "text-white" : "bg-white text-slate-600 ring-1 ring-slate-200"}`}
             style={g === x ? { background: ACCENT[x] } : undefined}
           >
-            예비고{x}
+            어구독 {x}
           </button>
         ))}
         <span className="ml-2 text-xs text-slate-500">12주 한 권 {meta.totalPages}쪽</span>

@@ -5,7 +5,8 @@ import { buildEgAnswers, buildEgBook, isEogudokOpen, parseGrade } from "@/lib/eo
 /** 어구독 인쇄 쪽: ?g=1&weeks=1,2&mode=student|teacher|answers&front=1 */
 export async function GET(req: Request) {
   const profile = await getCurrentProfile();
-  if (!profile?.academy_id || !(await isEogudokOpen(profile.academy_id))) return new NextResponse("not found", { status: 404 });
+  if (!profile?.academy_id || !["admin", "teacher", "super_admin"].includes(profile.role)) return new NextResponse("not found", { status: 404 });
+  if (!(await isEogudokOpen(profile.academy_id))) return new NextResponse("not found", { status: 404 });
   const u = new URL(req.url);
   const g = parseGrade(u.searchParams.get("g"));
   if (!g) return new NextResponse("bad grade", { status: 400 });

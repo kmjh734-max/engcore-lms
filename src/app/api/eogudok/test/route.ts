@@ -6,7 +6,8 @@ import { egTestHtml, parsePick } from "@/lib/eogudok/test-sheet";
 /** 조교 1:1 주간 테스트 시안: ?g=1&w=3&form=A&en=10&ko=10&gram=10&pass=85 */
 export async function GET(req: Request) {
   const profile = await getCurrentProfile();
-  if (!profile?.academy_id || !(await isEogudokOpen(profile.academy_id))) return new NextResponse("not found", { status: 404 });
+  if (!profile?.academy_id || !["admin", "teacher", "super_admin"].includes(profile.role)) return new NextResponse("not found", { status: 404 });
+  if (!(await isEogudokOpen(profile.academy_id))) return new NextResponse("not found", { status: 404 });
   const q = new URL(req.url).searchParams;
   const g = parseGrade(q.get("g"));
   const w = Number(q.get("w"));

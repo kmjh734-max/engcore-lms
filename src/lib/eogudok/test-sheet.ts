@@ -88,9 +88,9 @@ export function egTestHtml(g: EgGrade, wk: EgWeek, t: EgTest, o: EgTestOpts): st
     ...tr.map((x, k) => `<li><i>${longStart + arr.length + k + 1}</i>${esc(x.ko)}</li>`),
   ].join("");
   const head = (title: string) => `
-  <div class="top"><div><div class="brand">어구독 <em>WEEKLY TEST</em></div><h1>예비고${g} · WEEK ${String(wk.n).padStart(2, "0")} <small>${esc(wk.grammar)}</small></h1></div>
+  <div class="top"><div><div class="brand">어구독 <em>WEEKLY TEST</em></div><h1>어구독 ${g} · WEEK ${String(wk.n).padStart(2, "0")} <small>${esc(wk.grammar)}</small></h1></div>
   <div class="form"><b>${pk ? "선택" : o.form}</b>${pk ? "" : "형"}<small>${title}</small></div></div>`;
-  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>어구독 조교 테스트 예비고${g} W${wk.n} ${o.form}형</title>
+  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>어구독 ${g} 조교 테스트 W${wk.n} ${o.form}형</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
 @page{size:A4;margin:12mm 14mm}*{box-sizing:border-box}body{margin:0;background:#e9e9ee;font-family:Pretendard,sans-serif;color:#1d1f24;word-break:keep-all}
@@ -130,10 +130,10 @@ ${p2 ? `<h2><span>PART 2</span>단어 쓰기 <small>우리말 → 영어 · ${ko
 ${p3 ? `<h2><span>PART 3</span>어법 — 알맞은 것 고르기 <small>${gram.length}문항</small></h2><ol class="g">${p3}</ol>` : ""}
 ${p4 ? `<h2><span>PART 4</span>패턴 영작 — 〈보기〉의 말을 모두 배열 <small>${arr.length}문항</small></h2><ol class="l">${p4}</ol>` : ""}
 ${p5 ? `<h2><span>PART 5</span>독해 문장 해석 — 이번 주 지문 <small>${tr.length}문항</small></h2><ol class="l">${p5}</ol>` : ""}
-<div class="foot"><span>정수학원 영어과 · 어구독 (겨울주간지)</span><span>예비고${g} W${String(wk.n).padStart(2, "0")} ${o.form}형</span></div></section>
+<div class="foot"><span>정수학원 · 어구독 (겨울주간지)</span><span>어구독 ${g} W${String(wk.n).padStart(2, "0")} ${o.form}형</span></div></section>
 <section class="page">${head("조교용 정답")}
 <p style="font-size:9pt;color:#666;margin:3mm 0">통과 기준 ${pass}/${total} (${o.passPct}%) · 재시험은 다른 형(${o.form === "A" ? "B" : "A"}형)으로</p>
 <div class="key">${key}</div>${keyLong ? `<ol class="kl">${keyLong}</ol>` : ""}
-<div class="foot"><span>정수학원 영어과 · 어구독 (겨울주간지)</span><span>조교용 — 학생에게 주지 마세요</span></div></section>
+<div class="foot"><span>정수학원 · 어구독 (겨울주간지)</span><span>조교용 — 학생에게 주지 마세요</span></div></section>
 </body></html>`;
 }

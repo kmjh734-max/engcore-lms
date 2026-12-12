@@ -27,7 +27,7 @@
    "vocabCount": 30,
    "grammarCount": 43,
    "arrangeCount": 9,
-   "translateCount": 14
+   "translateCount": 13
   },
   {
    "n": 3,
@@ -39,7 +39,7 @@
     58
    ],
    "vocabCount": 30,
-   "grammarCount": 42,
+   "grammarCount": 43,
    "arrangeCount": 11,
    "translateCount": 12
   },
@@ -67,9 +67,9 @@
     96
    ],
    "vocabCount": 30,
-   "grammarCount": 45,
+   "grammarCount": 47,
    "arrangeCount": 11,
-   "translateCount": 10
+   "translateCount": 9
   },
   {
    "n": 6,
@@ -95,7 +95,7 @@
     134
    ],
    "vocabCount": 30,
-   "grammarCount": 38,
+   "grammarCount": 41,
    "arrangeCount": 11,
    "translateCount": 5
   },
@@ -109,7 +109,7 @@
     153
    ],
    "vocabCount": 30,
-   "grammarCount": 40,
+   "grammarCount": 46,
    "arrangeCount": 11,
    "translateCount": 9
   },
@@ -123,7 +123,7 @@
     172
    ],
    "vocabCount": 30,
-   "grammarCount": 45,
+   "grammarCount": 47,
    "arrangeCount": 11,
    "translateCount": 5
   },
@@ -151,7 +151,7 @@
     210
    ],
    "vocabCount": 30,
-   "grammarCount": 38,
+   "grammarCount": 44,
    "arrangeCount": 7,
    "translateCount": 12
   },
@@ -165,7 +165,7 @@
     232
    ],
    "vocabCount": 30,
-   "grammarCount": 54,
+   "grammarCount": 57,
    "arrangeCount": 11,
    "translateCount": 9
   }
