@@ -6,6 +6,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { loadStudyPlan } from "@/lib/study-plan";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { weekdayLabel } from "@/lib/study-plan/weekday-dates";
+import { loadCumulativeRanges } from "@/lib/textbooks/materials";
 import { StudyPlanEditor, type PlanStudent } from "@/components/study-plan/StudyPlanEditor";
 import {
   StudyPlanPicker,
@@ -164,6 +165,8 @@ export default async function StudyPlansPage({ searchParams }: PageProps) {
     academyId ? listTextbooks(admin, academyId) : Promise.resolve([]),
     getAcademyBrandingForCurrentUser(),
   ]);
+  // 2027 본수업 교재의 누적 테스트 범위 — 일정표 칸에 「누적 1~3」 꼬리표를 붙인다
+  const cumulative = await loadCumulativeRanges(admin, books.filter((b) => b.catalogKey).map((b) => b.id));
   const student: PlanStudent | null = row
     ? {
         id: String(row.id),
@@ -250,6 +253,7 @@ export default async function StudyPlansPage({ searchParams }: PageProps) {
           month={month}
           plan={plan}
           books={books}
+          cumulative={cumulative}
           academyName={branding.name}
         />
       ) : (

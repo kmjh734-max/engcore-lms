@@ -11,6 +11,13 @@ export type TextbookUnit = {
   pages: string | null;
   depth: number;
   orderIndex: number;
+  /** 2027 본수업 교재 단원의 짧은 이름(「CH03」「Unit 09」「05주」)과 번호 */
+  code?: string | null;
+  unitNo?: number | null;
+  /** 단원에서 배우는 내용(「UNIT 11 can / may · UNIT 12 must / should」) — 진도 칸에 같이 넣는다 */
+  detail?: string | null;
+  /** 앱 안 자료로 이어지는 단원(어구독 주차 → 주간 시험지) */
+  appLink?: { kind: "eogudok"; grade: number; week: number } | null;
 };
 
 export type Textbook = {
@@ -18,7 +25,30 @@ export type Textbook = {
   title: string;
   subject: string | null;
   units: TextbookUnit[];
+  /** 있으면 2027 본수업 교재(드라이브에서 불러온 것) — 목차를 화면에서 고치지 않는다 */
+  catalogKey?: string | null;
+  series?: string | null;
+  /** 문법 · 구문 · 독해 · 주간지 */
+  category?: string | null;
+  unitLabel?: string | null;
 };
+
+/**
+ * 일정표에 적힌 교재명을 서가의 책과 맞춘다.
+ * 예전에 손으로 적은 「문법의 정수 LEVEL 2」「천일문 기본」도 같은 책으로 본다.
+ */
+export function normalizeBookName(name: string): string {
+  return String(name ?? "")
+    .toLowerCase()
+    .replace(/개정판|\(고3\)|level|lv\.?/g, "")
+    .replace(/[\s·()\[\]_-]+/g, "");
+}
+
+export function findBookByName(books: Textbook[], name: string): Textbook | null {
+  const key = normalizeBookName(name);
+  if (!key) return null;
+  return books.find((b) => normalizeBookName(b.title) === key) ?? null;
+}
 
 export type ParsedUnit = { title: string; pages: string | null; depth: number };
 
@@ -93,15 +123,23 @@ export async function saveTextbook(
 export async function listTextbooks(admin: SupabaseClient, academyId: string): Promise<Textbook[]> {
   const { data: books } = await admin
     .from("textbooks")
-    .select("id, title, subject")
+    .select("id, title, subject, catalog_key, series, category, unit_label, sort_index, created_at")
     .eq("academy_id", academyId)
     .order("created_at", { ascending: false });
+  // 2027 본수업 교재는 정해 둔 차례대로 앞에, 직접 올린 교재는 새것부터 뒤에
+  (books ?? []).sort((a, b) => {
+    const ca = a.catalog_key ? 0 : 1;
+    const cb = b.catalog_key ? 0 : 1;
+    if (ca !== cb) return ca - cb;
+    if (ca === 0) return Number(a.sort_index ?? 0) - Number(b.sort_index ?? 0);
+    return String(b.created_at).localeCompare(String(a.created_at));
+  });
   const list = books ?? [];
   if (list.length === 0) return [];
 
   const { data: units } = await admin
     .from("textbook_units")
-    .select("id, textbook_id, parent_id, title, pages, depth, order_index")
+    .select("id, textbook_id, parent_id, title, pages, depth, order_index, code, unit_no, app_link, detail")
     .in("textbook_id", list.map((b) => b.id as string))
     .order("order_index");
 
@@ -109,6 +147,10 @@ export async function listTextbooks(admin: SupabaseClient, academyId: string): P
     id: b.id as string,
     title: String(b.title ?? ""),
     subject: (b.subject as string | null) ?? null,
+    catalogKey: (b.catalog_key as string | null) ?? null,
+    series: (b.series as string | null) ?? null,
+    category: (b.category as string | null) ?? null,
+    unitLabel: (b.unit_label as string | null) ?? null,
     units: (units ?? [])
       .filter((u) => u.textbook_id === b.id)
       .map((u) => ({
@@ -118,6 +160,10 @@ export async function listTextbooks(admin: SupabaseClient, academyId: string): P
         pages: (u.pages as string | null) ?? null,
         depth: Number(u.depth ?? 0),
         orderIndex: Number(u.order_index ?? 0),
+        code: (u.code as string | null) ?? null,
+        unitNo: u.unit_no == null ? null : Number(u.unit_no),
+        detail: (u.detail as string | null) ?? null,
+        appLink: (u.app_link as TextbookUnit["appLink"]) ?? null,
       })),
   }));
 }

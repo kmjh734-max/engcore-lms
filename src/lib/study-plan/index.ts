@@ -37,6 +37,11 @@ export type PlanEntry = {
    * 선생님이 손으로 찍은 칸(auto 없음)은 저절로 바꾸지 않는다(2026-12-02).
    */
   auto?: boolean;
+  /**
+   * 교재 목차에서 고른 단원(textbook_units.id) — 이 칸 진도에 맞는 테스트지·학습지를 뽑을 때 쓴다.
+   * 없으면 진도는 글자뿐이다(선생님 2026-12-14 「목차를 골라 자료와 이어지게」).
+   */
+  units?: string[];
 };
 
 /** 회차 출결 — 빈 문자열은 아직 적지 않음 */
@@ -90,6 +95,9 @@ export function fitEntries(entries: unknown, sessions: number): PlanEntry[] {
       // 예전에 저장한 줄에는 이 칸이 없다 — 모르는 값은 빈 칸으로 둔다
       check: (HOMEWORK_CHECKS as string[]).includes(check) ? (check as HomeworkCheck) : "",
       ...(e.auto === true && check === "done" ? { auto: true } : {}),
+      ...(Array.isArray(e.units) && e.units.length
+        ? { units: e.units.filter((u): u is string => typeof u === "string" && u.length > 0).slice(0, 12) }
+        : {}),
     };
   });
 }

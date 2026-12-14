@@ -1,0 +1,27 @@
+{
+  "note": "독해 교재 단원 단어장 샘플(2026-12-14). 유형독해·독해의 정수는 교재의 지문별 「단어·뜻」 표를 그대로 쓰고 섞여 있는 뜻을 짝지음. ATR은 테스트지 REVIEW TEST 어휘 상자 낱말에 뜻을 붙임.",
+  "samples": [
+    {
+      "book": "유형독해 M2-1",
+      "unit": "Unit 01 글의 목적",
+      "passage": 1,
+      "items": [
+        ["occasion", "경우, 기회"], ["express", "표현하다"], ["opinion", "견해, 의견"], ["disagree", "동의하지 않다, 일치하지 않다"],
+        ["maybe", "어쩌면, 아마"], ["hard", "열심히"], ["impress", "깊은 인상을 주다, 감동을 주다"], ["perhaps", "아마도, 어쩌면"],
+        ["manner", "방식, 태도"], ["present", "제시하다"], ["possess", "소유하다"], ["sense of humor", "유머 감각"],
+        ["hardly", "거의 ~ 아니다"], ["secret", "비밀, 비결"], ["success", "성공"], ["process", "과정, 절차"],
+        ["recommend", "추천하다, 권하다"], ["gratefully", "기꺼이, 감사하여"]
+      ]
+    },
+    {
+      "book": "유형독해 M2-1",
+      "unit": "Unit 01 글의 목적",
+      "passage": 2,
+      "items": [
+        ["product", "제품, 상품"], ["however", "하지만, 그러나"], ["reason", "이유, 원인"], ["replace", "교체하다, 대체하다"],
+        ["two times", "두 번, 두 배"], ["still", "아직도, 여전히"], ["work", "작동하다, 효과가 있다"], ["respond", "응답하다, 대답하다"],
+        ["possibly", "아마도, 어쩌면"], ["understand", "이해하다"], ["no longer", "더 이상 ~않다"], ["call", "전화"]
+      ]
+    }
+  ]
+}

@@ -8,6 +8,13 @@ import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 
 type Result = { ok: boolean; message: string };
 
+/** 2027 본수업 교재(드라이브에서 불러온 것)는 화면에서 고치거나 지우지 않는다 — 단원마다 자료 파일이 붙어 있다 */
+async function isCatalogBook(textbookId: string | null | undefined): Promise<boolean> {
+  if (!textbookId) return false;
+  const { data } = await createAdminClient().from("textbooks").select("catalog_key").eq("id", textbookId).maybeSingle();
+  return Boolean(data?.catalog_key);
+}
+
 /** 교재 목차 저장 — 붙여 넣은 목차를 층으로 나눠 트리로 만든다 */
 export async function saveTextbookAction(input: {
   textbookId?: string | null;
@@ -21,6 +28,9 @@ export async function saveTextbookAction(input: {
   }
   if (!(await isStudyPlanEnabled(profile.academy_id))) {
     return { ok: false, message: "권한이 없어요." };
+  }
+  if (await isCatalogBook(input.textbookId)) {
+    return { ok: false, message: "2027 본수업 교재는 목차를 여기서 고치지 않아요." };
   }
   const title = input.title.trim();
   if (!title) return { ok: false, message: "교재 이름을 적어 주세요." };
@@ -53,6 +63,9 @@ export async function deleteTextbookAction(textbookId: string): Promise<Result> 
   }
   if (!(await isStudyPlanEnabled(profile.academy_id))) {
     return { ok: false, message: "권한이 없어요." };
+  }
+  if (await isCatalogBook(textbookId)) {
+    return { ok: false, message: "2027 본수업 교재는 지울 수 없어요." };
   }
   const admin = createAdminClient();
   await admin.from("textbooks").delete().eq("id", textbookId).eq("academy_id", profile.academy_id);

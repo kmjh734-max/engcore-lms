@@ -3,7 +3,10 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Alert } from "@/components/ui/Alert";
 import { Button } from "@/components/ui/Button";
-import { classScheduleAction, createPlanAction, savePlanAction } from "@/app/admin/study-plans/actions";
+import { classScheduleAction, createPlanAction, previousUnitsAction, savePlanAction, unitMaterialsAction } from "@/app/admin/study-plans/actions";
+import { AssignModal } from "@/components/study-plan/AssignModal";
+import { WeekPrintModal, type WeekPrintCell } from "@/components/study-plan/WeekPrintModal";
+import { AutoPlanModal, type AutoPlanFill, type AutoPlanLine, type AutoPlanSlot } from "@/components/study-plan/AutoPlanModal";
 import { loadAssignedPlan, loadPlanDoneStatus, findVocabSetsForPlanDays } from "@/lib/study-plan/auto-fill";
 import {
   planAreaKind as autoFillArea,
@@ -27,7 +30,10 @@ import { hasHolidayTable, holidayNameOf } from "@/lib/study-plan/holidays";
 import { UnitPickerModal } from "@/components/textbooks/UnitPickerModal";
 import { TodayStatusPanel, type SessionHomework } from "@/components/study-plan/TodayStatusPanel";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
-import type { Textbook } from "@/lib/textbooks";
+import { findBookByName, type Textbook, type TextbookUnit } from "@/lib/textbooks";
+import { BookPickerModal } from "@/components/textbooks/BookPickerModal";
+import { CatalogUnitPicker } from "@/components/textbooks/CatalogUnitPicker";
+import { MaterialsModal } from "@/components/textbooks/MaterialsModal";
 
 export type PlanStudent = {
   id: string;
@@ -190,6 +196,12 @@ function applyAutoDone(
   return { rows: count > 0 ? next : rows, count };
 }
 
+/** 밀려온 단원을 원래 있던 단원 앞에 붙인다 */
+function joinUnits(moved: string[] | undefined, existing: string[] | undefined): string[] | undefined {
+  const list = [...new Set([...(moved ?? []), ...(existing ?? [])])];
+  return list.length ? list : undefined;
+}
+
 /** 밀려온 진도를 원래 있던 글 앞에 붙인다 */
 function joinPushed(moved: string, existing: string): string {
   const a = moved.trim();
@@ -207,6 +219,7 @@ export function StudyPlanEditor({
   month,
   plan,
   books,
+  cumulative = {},
   academyName,
 }: {
   student: PlanStudent;
@@ -215,6 +228,8 @@ export function StudyPlanEditor({
   plan: StudyPlan | null;
   /** 올려 둔 교재 목차 — 진도 칸을 트리로 고른다 */
   books: Textbook[];
+  /** 2027 본수업 교재 id → 누적 테스트 범위(천일문 CH01~03 …) */
+  cumulative?: Record<string, { from: number; to: number }[]>;
   /** 알림 문구에 넣을 학원 이름 */
   academyName?: string;
 }) {
@@ -248,6 +263,25 @@ export function StudyPlanEditor({
   }
   /** 목차에서 고르기: 어느 칸에 넣을지 */
   const [picking, setPicking] = useState<{ week: number; area: string; index: number } | null>(null);
+  /** 2027 본수업 교재 단원 고르기(여러 개) — 어느 칸에 넣을지 */
+  const [unitPicking, setUnitPicking] = useState<{ week: number; area: string; index: number; book: Textbook } | null>(null);
+  /** 교재 칸 고르기 — 어느 영역 줄인지 */
+  const [bookPicking, setBookPicking] = useState<string | null>(null);
+  /** 진도 자동 배치 창 — 교재 줄과 시작 단원 */
+  const [autoPlan, setAutoPlan] = useState<AutoPlanLine[] | null>(null);
+  /** 다른 학생에게도 배정 창 */
+  const [assigning, setAssigning] = useState(false);
+  /** 이번 주 프린트 창 — 보고 있는 주차 */
+  const [weekPrint, setWeekPrint] = useState<number | null>(null);
+  /** 「자료」 창 */
+  const [materialsFor, setMaterialsFor] = useState<{ label: string; unitIds: string[] } | null>(null);
+
+  /** 단원 id → 단원(진도 칩 이름을 그린다) */
+  const unitById = useMemo(() => {
+    const map = new Map<string, TextbookUnit>();
+    for (const b of books) for (const u of b.units) map.set(u.id, u);
+    return map;
+  }, [books]);
   /** 듣기·단어에서 끌어오는 중인 영역 이름 */
   const [filling, setFilling] = useState<string | null>(null);
   /** 단어를 한 회차에 며칠 치씩 볼지 */
@@ -563,25 +597,193 @@ export function StudyPlanEditor({
           return {
             ...r,
             entries: r.entries.map((x, k) => {
-              if (k === i) return { ...x, progress: "", homework: "" };
-              if (k === to.index) return { ...x, progress: joinPushed(moved.progress, x.progress), homework: joinPushed(moved.homework, x.homework) };
+              if (k === i) return { ...x, progress: "", homework: "", units: undefined };
+              if (k === to.index) return { ...x, progress: joinPushed(moved.progress, x.progress), homework: joinPushed(moved.homework, x.homework), units: joinUnits(moved.units, x.units) };
               return x;
             }),
           };
         }
         if (isFrom) {
-          return { ...r, entries: r.entries.map((x, k) => (k === i ? { ...x, progress: "", homework: "" } : x)) };
+          return { ...r, entries: r.entries.map((x, k) => (k === i ? { ...x, progress: "", homework: "", units: undefined } : x)) };
         }
         return {
           ...r,
           entries: r.entries.map((x, k) =>
             k === to.index
-              ? { ...x, progress: joinPushed(moved.progress, x.progress), homework: joinPushed(moved.homework, x.homework) }
+              ? { ...x, progress: joinPushed(moved.progress, x.progress), homework: joinPushed(moved.homework, x.homework), units: joinUnits(moved.units, x.units) }
               : x,
           ),
         };
       });
     });
+  }
+
+  /** 「1/8 (금)」 — 회차 날짜가 없으면 「1주 3회차」 */
+  function sessionLabel(week: number, i: number): string {
+    const d = dates[String(week)]?.[i];
+    return d ? `${Number(d.slice(5, 7))}/${Number(d.slice(8, 10))} (${weekdayOf(d)})` : `${week}주 ${i + 1}회차`;
+  }
+
+  /** 칸에 단원을 넣는다 — 진도 글자도 단원 이름으로 바꾼다(학생 화면·리포트는 글자를 본다) */
+  function setUnitsAt(week: number, area: string, index: number, ids: string[]) {
+    const text = describeUnits(ids);
+    patch(week, area, (r) => ({
+      ...r,
+      entries: r.entries.map((x, k) => (k === index ? { ...x, progress: ids.length ? text : x.progress, units: ids.length ? ids : undefined } : x)),
+    }));
+    if (ids.length) void fillHomework([{ week, area, index, unitIds: ids }]);
+  }
+
+  /**
+   * 진도 글 — 단원 이름에 배우는 내용을 붙인다: 「CH03 동사에 의미를 더하는 조동사 — UNIT 11 can / may · …」
+   * 학생이 일정표만 보고 그날 무엇을 하는지 알 수 있게(선생님 2026-12-14). 선생님이 칸에서 고칠 수 있다.
+   */
+  function describeUnits(ids: string[]): string {
+    return ids
+      .map((id) => unitById.get(id))
+      .filter((u): u is TextbookUnit => Boolean(u))
+      .map((u) => (u.detail ? `${u.title} — ${u.detail}` : u.title))
+      .join(" / ");
+  }
+
+  /**
+   * 숙제 칸이 비어 있으면 그 단원 자료 이름으로 채운다(「해석 연습지+문제집 · 문제지(TB) · CH01~03 누적 테스트」).
+   * 이미 적어 둔 숙제는 그대로 둔다.
+   */
+  async function fillHomework(cells: { week: number; area: string; index: number; unitIds: string[] }[]) {
+    const all = [...new Set(cells.flatMap((c) => c.unitIds))];
+    if (all.length === 0) return;
+    const r = await unitMaterialsAction({ unitIds: all });
+    if (!r.ok) return;
+    const byUnit = new Map(r.units.map((u) => [u.unitId, u]));
+    const hwOf = (ids: string[]) => {
+      const labels: string[] = [];
+      const nos = new Set<number>();
+      for (const id of ids) {
+        const u = byUnit.get(id);
+        if (!u) continue;
+        for (const m of u.materials) if (!m.isAnswer && (m.kind === "worksheet" || m.kind === "test") && !labels.includes(m.label)) labels.push(m.label);
+        if (u.appLink?.kind === "eogudok") labels.push("주간지·주간 테스트");
+        const no = unitById.get(id)?.unitNo;
+        if (no != null) nos.add(no);
+      }
+      const books = new Set(ids.map((id) => byUnit.get(id)?.textbookId));
+      for (const c of r.cumulative) if (!c.isAnswer && books.has(c.textbookId) && nos.has(c.to)) labels.push(c.label);
+      return [...new Set(labels)].join(" · ");
+    };
+    setRows((prev) =>
+      prev.map((row) => {
+        const mine = cells.filter((c) => c.area === row.area && c.week === row.week);
+        if (mine.length === 0) return row;
+        return {
+          ...row,
+          entries: row.entries.map((x, k) => {
+            const c = mine.find((m) => m.index === k);
+            return c && !x.homework.trim() ? { ...x, homework: hwOf(c.unitIds) } : x;
+          }),
+        };
+      }),
+    );
+  }
+
+  /** 이 달 같은 줄의 다른 칸에 넣은 단원 → 그 칸 날짜 */
+  function unitsUsedElsewhere(area: string, week: number, index: number): Map<string, string> {
+    const map = new Map<string, string>();
+    for (const r of rows) {
+      if (r.area !== area) continue;
+      r.entries.forEach((e, k) => {
+        if (r.week === week && k === index) return;
+        for (const id of e.units ?? []) if (!map.has(id)) map.set(id, sessionLabel(r.week, k));
+      });
+    }
+    return map;
+  }
+
+  /** 이 칸 단원에서 끝나는 누적 테스트 — 「누적 1~3」 */
+  function cumulativeTags(book: Textbook | null, units: string[] | undefined): string[] {
+    if (!book || !units?.length) return [];
+    const nos = new Set(units.map((id) => unitById.get(id)?.unitNo).filter((n): n is number => n != null));
+    return (cumulative[book.id] ?? []).filter((c) => nos.has(c.to)).map((c) => `누적 ${c.from}~${c.to}`);
+  }
+
+  /** 진도 자동 배치를 연다 — 시작 단원은 이번 달에 넣은 단원 다음, 없으면 지난달 마지막 다음 */
+  async function openAutoPlan() {
+    setFilling("배치");
+    try {
+      const prev = await previousUnitsAction({ studentId: student.id, year, month });
+      const lines: AutoPlanLine[] = [];
+      for (const area of areas) {
+        if (autoFillArea(area)) continue;
+        const textbook = rows.find((r) => r.area === area)?.textbook ?? "";
+        const book = findBookByName(books, textbook);
+        if (!book?.catalogKey || book.units.length === 0) continue;
+        const idx = (ids: string[]) => Math.max(-1, ...ids.map((id) => book.units.findIndex((u) => u.id === id)));
+        const here = idx(rows.filter((r) => r.area === area).flatMap((r) => r.entries.flatMap((e) => e.units ?? [])));
+        const before = prev.ok ? idx(Object.entries(prev.byTextbook).filter(([t]) => findBookByName(books, t)?.id === book.id).flatMap(([, ids]) => ids)) : -1;
+        const last = here >= 0 ? here : before;
+        lines.push({
+          area,
+          book,
+          start: Math.min(book.units.length - 1, last + 1),
+          startNote:
+            here >= 0 ? `이번 달 ${book.units[here]!.title}까지 넣어 둠` : before >= 0 ? `지난달 ${book.units[before]!.title}까지 함` : "처음부터",
+        });
+      }
+      setAutoPlan(lines);
+    } finally {
+      setFilling(null);
+    }
+  }
+
+  const autoPlanSlots: AutoPlanSlot[] = weeks.flatMap((w) =>
+    Array.from({ length: sessions }, (_, i) => {
+      const a = attendanceAt(w, i);
+      return { week: w, index: i, label: sessionLabel(w, i), skip: a === "absent" || a === "holiday" ? ATTENDANCE_LABELS[a] : null };
+    }),
+  );
+
+  /** 그 주 교재 칸 — 날짜 차례, 같은 날은 줄 차례 */
+  function weekPrintCells(week: number): WeekPrintCell[] {
+    const out: WeekPrintCell[] = [];
+    const list = rows.filter((r) => r.week === week && !autoFillArea(r.area)).sort((a, b) => a.orderIndex - b.orderIndex);
+    for (let i = 0; i < sessions; i++) {
+      for (const r of list) {
+        const ids = r.entries[i]?.units ?? [];
+        if (ids.length) out.push({ area: r.area, textbook: r.textbook, index: i, label: sessionLabel(week, i), unitIds: ids });
+      }
+    }
+    return out;
+  }
+
+  /** 그 주 단어 칸 — Day 가 적힌 칸마다 시험지 단추 */
+  function weekVocab(week: number): { label: string; open: () => void }[] {
+    const out: { label: string; open: () => void }[] = [];
+    for (const r of rows.filter((x) => x.week === week && autoFillArea(x.area) === "vocab")) {
+      r.entries.forEach((e, i) => {
+        const days = plannedDaysOf(e.progress);
+        if (days.length) out.push({ label: `${sessionLabel(week, i)} ${e.progress}`, open: () => void openVocabExam(r.textbook, days) });
+      });
+    }
+    return out;
+  }
+
+  function applyAutoPlan(fills: AutoPlanFill[]) {
+    setRows((prev) =>
+      prev.map((r) => {
+        const mine = fills.filter((f) => f.area === r.area && f.week === r.week);
+        if (mine.length === 0) return r;
+        return {
+          ...r,
+          entries: r.entries.map((x, k) => {
+            const f = mine.find((m) => m.index === k);
+            return f ? { ...x, units: f.unitIds, progress: describeUnits(f.unitIds) } : x;
+          }),
+        };
+      }),
+    );
+    void fillHomework(fills);
+    setAutoPlan(null);
+    setMsg({ ok: true, text: `${fills.length}칸에 진도를 넣었어요. 저장을 눌러 주세요.` });
   }
 
   /** "Day 3, 4" → [3, 4] */
@@ -686,6 +888,19 @@ export function StudyPlanEditor({
     }
   }
 
+  /** 배정하기 전에 지금 표를 저장한다 — 다른 학생에게는 저장된 표가 들어간다 */
+  async function openAssign() {
+    if (!plan) return;
+    setBusy(true);
+    const r = await savePlanAction({ planId: plan.id, sessionsPerWeek: sessions, rows, sessionDates: dates, attendance });
+    setBusy(false);
+    if (!r.ok) {
+      setMsg({ ok: false, text: r.message });
+      return;
+    }
+    setAssigning(true);
+  }
+
   async function save() {
     if (!plan) return;
     setBusy(true);
@@ -780,6 +995,11 @@ export function StudyPlanEditor({
           <Button variant="secondary" onClick={() => void pullAssigned()} disabled={filling !== null}>
             {filling === "배정" ? "가져오는 중…" : "배정된 듣기·단어 채우기"}
           </Button>
+          <Button variant="secondary" onClick={() => void openAutoPlan()} disabled={filling !== null}>
+            {filling === "배치" ? "여는 중…" : "진도 자동 배치"}
+          </Button>
+          <Button variant="secondary" onClick={() => void openAssign()} disabled={busy}>다른 학생에게도 배정</Button>
+          <Button variant="secondary" onClick={() => setWeekPrint(todaySession?.week ?? weeks[0] ?? 1)}>이번 주 프린트</Button>
           <Button variant="secondary" onClick={addArea}>+ 영역 추가</Button>
           <Button onClick={save} disabled={busy}>{busy ? "저장 중…" : "저장"}</Button>
         </div>
@@ -816,6 +1036,73 @@ export function StudyPlanEditor({
           onClose={() => setPicking(null)}
         />
       ) : null}
+
+      {bookPicking ? (
+        <BookPickerModal
+          books={books}
+          area={bookPicking}
+          current={rows.find((r) => r.area === bookPicking)?.textbook ?? ""}
+          onPick={(title) => {
+            setTextbook(bookPicking, title);
+            setBookPicking(null);
+          }}
+          onClose={() => setBookPicking(null)}
+        />
+      ) : null}
+
+      {unitPicking ? (
+        <CatalogUnitPicker
+          book={unitPicking.book}
+          label={`${sessionLabel(unitPicking.week, unitPicking.index)} · ${unitPicking.area}`}
+          selected={rows.find((r) => r.week === unitPicking.week && r.area === unitPicking.area)?.entries[unitPicking.index]?.units ?? []}
+          usedElsewhere={unitsUsedElsewhere(unitPicking.area, unitPicking.week, unitPicking.index)}
+          onSave={(ids) => {
+            setUnitsAt(unitPicking.week, unitPicking.area, unitPicking.index, ids);
+            setUnitPicking(null);
+          }}
+          onClose={() => setUnitPicking(null)}
+        />
+      ) : null}
+
+      {autoPlan ? (
+        <AutoPlanModal
+          lines={autoPlan}
+          slots={autoPlanSlots}
+          sessions={sessions}
+          cumulative={cumulative}
+          isFilled={(area, week, index) => {
+            const e = rows.find((r) => r.area === area && r.week === week)?.entries[index];
+            return Boolean(e && (e.progress.trim() || e.units?.length));
+          }}
+          onApply={applyAutoPlan}
+          onClose={() => setAutoPlan(null)}
+        />
+      ) : null}
+
+      {assigning ? (
+        <AssignModal
+          studentId={student.id}
+          studentName={student.name}
+          year={year}
+          month={month}
+          areas={areas}
+          defaultAreas={areas.filter((a) => !autoFillArea(a) && rows.some((r) => r.area === a && r.entries.some((e) => e.progress.trim() || e.units?.length)))}
+          onClose={() => setAssigning(false)}
+        />
+      ) : null}
+
+      {weekPrint !== null ? (
+        <WeekPrintModal
+          week={weekPrint}
+          weeks={weeks}
+          cellsOf={weekPrintCells}
+          vocabOf={weekVocab}
+          onWeek={setWeekPrint}
+          onClose={() => setWeekPrint(null)}
+        />
+      ) : null}
+
+      {materialsFor ? <MaterialsModal label={materialsFor.label} unitIds={materialsFor.unitIds} onClose={() => setMaterialsFor(null)} /> : null}
 
       {weeks.map((week) => {
         /** 이 주의 줄마다 실제 기록과 이어지는 영역 — 회차 머리 요약·주차 합계에 쓴다 */
@@ -871,7 +1158,7 @@ export function StudyPlanEditor({
                   </button>
                 </th>
                 <th className="w-28 px-2 py-2">영역</th>
-                <th className="w-40 px-2 py-2">교재명</th>
+                <th className="w-56 px-2 py-2">교재명</th>
                 {Array.from({ length: sessions }, (_, i) => (
                   <th key={i} className="px-2 py-2">
                     <span className="block">
@@ -974,13 +1261,28 @@ export function StudyPlanEditor({
                     </td>
                     <td className="p-1">
                       {week === weeks[0] ? (
-                        <input value={row.textbook} onChange={(e) => setTextbook(area, e.target.value)} className="ui-input h-8 text-sm" placeholder="교재명" />
+                        <div className="flex items-center gap-1">
+                          <input value={row.textbook} onChange={(e) => setTextbook(area, e.target.value)} className="ui-input h-8 min-w-0 flex-1 text-sm" placeholder="교재명" />
+                          {autoFillArea(area) ? null : (
+                            <button
+                              type="button"
+                              onClick={() => setBookPicking(area)}
+                              title="교재 고르기"
+                              className="h-8 shrink-0 rounded-md border border-slate-200 px-2 text-xs font-semibold text-slate-600 hover:bg-slate-50"
+                            >
+                              고르기
+                            </button>
+                          )}
+                        </div>
                       ) : (
                         <span className="px-1 text-slate-500">{row.textbook}</span>
                       )}
                     </td>
                     {row.entries.map((entry, i) => {
                       const kind = autoFillArea(area);
+                      const book = kind ? null : findBookByName(books, row.textbook);
+                      const chosen = kind ? [] : (entry.units ?? []);
+                      const tags = cumulativeTags(book, chosen);
                       const linked = kind !== null;
                       // 듣기·단어 영역이면 그 회차에 실제로 했는지, 강좌와 이어진 줄이면 본 영상을 진도 아래에 붙인다
                       const doneKind: PlanDoneArea | null = kind ?? (isCourseRow(area, row.textbook, courseTitles) ? "course" : null);
@@ -991,12 +1293,33 @@ export function StudyPlanEditor({
                       <td key={i} className={`p-1 ${cellState && !(doneKind === "course" && cellState === "missing") ? STATE_CELL[cellState] : ""}`}>
                         <div className="space-y-1">
                           <div className="flex items-center gap-1">
-                            <input
-                              value={entry.progress}
-                              onChange={(e) => setProgressAt(week, area, i, e.target.value)}
-                              className="ui-input h-8 flex-1 text-sm"
-                              placeholder={linked ? "계획" : "학습진도"}
-                            />
+                            {chosen.length > 0 ? (
+                              <div className="flex min-h-8 min-w-0 flex-1 flex-wrap items-center gap-1 rounded-md border border-slate-200 bg-white px-1.5 py-1">
+                                {chosen.map((id) => (
+                                  <span key={id} className="rounded border border-brand-200 bg-brand-50 px-1.5 text-[11px] font-semibold leading-5 text-brand-700">
+                                    {unitById.get(id)?.title ?? "지운 단원"}
+                                  </span>
+                                ))}
+                                {tags.map((t) => (
+                                  <span key={t} className="rounded border border-amber-300 bg-amber-50 px-1.5 text-[11px] font-bold leading-5 text-amber-700">{t}</span>
+                                ))}
+                                <button
+                                  type="button"
+                                  onClick={() => setUnitsAt(week, area, i, [])}
+                                  title="단원을 빼고 글자로 적기"
+                                  className="ml-auto px-0.5 text-xs text-slate-300 hover:text-rose-600"
+                                >
+                                  ✕
+                                </button>
+                              </div>
+                            ) : (
+                              <input
+                                value={entry.progress}
+                                onChange={(e) => setProgressAt(week, area, i, e.target.value)}
+                                className="ui-input h-8 flex-1 text-sm"
+                                placeholder={linked ? "계획" : "학습진도"}
+                              />
+                            )}
                             {kind === "vocab" && plannedDaysOf(entry.progress).length > 0 ? (
                               <button
                                 type="button"
@@ -1010,14 +1333,44 @@ export function StudyPlanEditor({
                             {linked ? null : (
                               <button
                                 type="button"
-                                onClick={() => setPicking({ week, area, index: i })}
+                                onClick={() =>
+                                  book?.catalogKey
+                                    ? setUnitPicking({ week, area, index: i, book })
+                                    : setPicking({ week, area, index: i })
+                                }
                                 title="교재 목차에서 고르기"
                                 className="h-8 shrink-0 rounded-md border border-slate-200 px-2 text-xs font-semibold text-slate-600 hover:bg-slate-50"
                               >
                                 목차
                               </button>
                             )}
+                            {chosen.length > 0 ? (
+                              <button
+                                type="button"
+                                onClick={() => setMaterialsFor({ label: `${sessionLabel(week, i)} · ${area}`, unitIds: chosen })}
+                                title="이 단원 테스트지·학습지 뽑기"
+                                className="h-8 shrink-0 rounded-md border border-brand-300 bg-brand-50 px-2 text-xs font-semibold text-brand-700 hover:bg-brand-100"
+                              >
+                                자료
+                              </button>
+                            ) : null}
                           </div>
+                          {chosen.length > 0 ? (
+                            /* 단원을 골라도 진도 글은 선생님이 고칠 수 있다 — 학생 화면에 이 글이 그대로 나간다(선생님 2026-12-14) */
+                            <textarea
+                              value={entry.progress}
+                              onChange={(e) =>
+                                patch(week, area, (r) => ({
+                                  ...r,
+                                  entries: r.entries.map((x, k) => (k === i ? { ...x, progress: e.target.value } : x)),
+                                }))
+                              }
+                              rows={3}
+                              className="ui-input min-h-[3.5rem] w-full resize-y py-1 text-xs leading-snug"
+                              placeholder="학습진도"
+                              title="학생 화면에 나가는 진도 글 — 고쳐도 돼요"
+                            />
+                          ) : null}
                           {doneCell && cellState ? <ActualLine cell={doneCell} state={cellState} /> : null}
                           {linked ? null : (
                           <input

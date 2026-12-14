@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { getKoreaYearMonth } from "@/lib/date/korea-today";
+import { getKoreaYearMonth, getTodayIsoKorea } from "@/lib/date/korea-today";
+import { listTextbooks } from "@/lib/textbooks";
+import { bookProgressOf } from "@/lib/study-plan/book-progress";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
@@ -78,6 +80,9 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
   const done = plan
     ? await computePlanDoneCells(admin, { studentId: profile!.id, year, month, sessionDates: plan.sessionDates }).catch(() => null)
     : null;
+  // 교재 진도 — 「천일문 입문 CH03까지 · 3 / 12」
+  const books = plan && profile?.academy_id ? await listTextbooks(admin, profile.academy_id) : [];
+  const progress = plan ? bookProgressOf(plan, books, getTodayIsoKorea()) : [];
   const cellOf = new Map((done?.cells ?? []).map((c) => [`${c.area}-${c.week}-${c.index}`, c]));
 
   return (
@@ -107,6 +112,31 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
         </p>
       ) : (
         <div className="space-y-3">
+          {progress.length ? (
+            <section className="rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+              <h2 className="text-sm font-bold text-slate-900">교재 진도</h2>
+              <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+                {progress.map((p) => (
+                  <li key={p.area} className="rounded-xl border border-slate-200 px-3 py-2">
+                    <div className="flex items-baseline justify-between gap-2">
+                      <span className="text-sm text-slate-800">
+                        <b>{p.area}</b> · {p.title}
+                      </span>
+                      <span className="shrink-0 text-sm font-bold text-brand-700">
+                        {p.reachedNo} / {p.total}
+                      </span>
+                    </div>
+                    <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-slate-100">
+                      <div className="h-full rounded-full bg-brand-500" style={{ width: `${Math.round((p.reachedNo / p.total) * 100)}%` }} />
+                    </div>
+                    <p className="mt-1 text-xs text-slate-500">
+                      {p.reached ? `${p.reached}까지 했어요` : "이번 달 아직 시작 전"} · 이번 달 목표 {p.plannedTo}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
           {/*
             9월처럼 5주에 걸치는 달이 있다. 고정값 [1,2,3,4]를 쓰다가 5주차 줄이 통째로
             안 보였다(선생님 지적 2026-09-28). 달력이 걸치는 주를 그대로 쓴다.

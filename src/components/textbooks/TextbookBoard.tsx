@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { Alert } from "@/components/ui/Alert";
 import { Button } from "@/components/ui/Button";
 import { deleteTextbookAction, saveTextbookAction } from "@/app/admin/textbooks/actions";
@@ -13,8 +13,19 @@ const SAMPLE = `1과 The World of Words  p.8~21
   Grammar Focus 18
 2과 Living Together  22~35`;
 
-/** 교재 목차 올리기·고치기 */
-export function TextbookBoard({ books }: { books: Textbook[] }) {
+/** 교재 목차 올리기·고치기 — 위에는 2027 본수업 교재(드라이브에서 불러와 고치지 않음), 아래는 직접 올린 교재 */
+export function TextbookBoard({
+  books: allBooks,
+  counts = {},
+  students = {},
+}: {
+  books: Textbook[];
+  counts?: Record<string, { files: number; emptyUnits: number }>;
+  students?: Record<string, number>;
+}) {
+  const catalog = allBooks.filter((b) => b.catalogKey);
+  const books = allBooks.filter((b) => !b.catalogKey);
+  const [openBook, setOpenBook] = useState<string | null>(null);
   const [editing, setEditing] = useState<Textbook | null>(null);
   const [title, setTitle] = useState("");
   const [subject, setSubject] = useState("");
@@ -55,10 +66,68 @@ export function TextbookBoard({ books }: { books: Textbook[] }) {
   }
 
   return (
+    <div className="space-y-4">
+    {catalog.length ? (
+      <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+        <div className="flex items-baseline justify-between">
+          <h2 className="text-sm font-bold text-slate-900">2027 본수업 교재 {catalog.length}권</h2>
+          <span className="text-xs text-slate-500">드라이브 「본 수업 자료 (2027)」에서 불러온 목차와 단원별 자료예요. 여기서는 고치지 않아요.</span>
+        </div>
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full border-collapse text-sm">
+            <thead>
+              <tr className="text-left text-xs text-slate-500">
+                <th className="border-b border-slate-200 px-2 py-1.5 font-semibold">분류</th>
+                <th className="border-b border-slate-200 px-2 py-1.5 font-semibold">교재</th>
+                <th className="border-b border-slate-200 px-2 py-1.5 font-semibold">단원</th>
+                <th className="border-b border-slate-200 px-2 py-1.5 font-semibold">붙은 자료</th>
+                <th className="border-b border-slate-200 px-2 py-1.5 font-semibold">자료가 빈 단원</th>
+                <th className="border-b border-slate-200 px-2 py-1.5 font-semibold">쓰는 학생</th>
+              </tr>
+            </thead>
+            <tbody>
+              {catalog.map((b) => {
+                const c = counts[b.id] ?? { files: 0, emptyUnits: 0 };
+                const isOpen = openBook === b.id;
+                return (
+                  <Fragment key={b.id}>
+                    <tr className="cursor-pointer hover:bg-slate-50" onClick={() => setOpenBook(isOpen ? null : b.id)}>
+                      <td className="border-b border-slate-100 px-2 py-1.5 text-slate-500">{b.category}</td>
+                      <td className="border-b border-slate-100 px-2 py-1.5 font-semibold text-slate-900">{b.title}</td>
+                      <td className="border-b border-slate-100 px-2 py-1.5 text-slate-600">{b.unitLabel} {b.units.length}</td>
+                      <td className="border-b border-slate-100 px-2 py-1.5 text-slate-600">{b.category === "주간지" ? "앱 안 주간지" : c.files}</td>
+                      <td className="border-b border-slate-100 px-2 py-1.5">
+                        {c.emptyUnits ? (
+                          <span className="rounded border border-amber-300 bg-amber-50 px-1.5 text-xs font-bold text-amber-700">{c.emptyUnits}개</span>
+                        ) : (
+                          <span className="rounded border border-emerald-200 bg-emerald-50 px-1.5 text-xs font-bold text-emerald-700">없음</span>
+                        )}
+                      </td>
+                      <td className="border-b border-slate-100 px-2 py-1.5 text-slate-600">{students[b.id] ? `${students[b.id]}명` : "-"}</td>
+                    </tr>
+                    {isOpen ? (
+                      <tr>
+                        <td colSpan={6} className="border-b border-slate-100 bg-slate-50 px-3 py-2">
+                          <div className="flex flex-wrap gap-1">
+                            {b.units.map((u) => (
+                              <span key={u.id} className="rounded border border-slate-200 bg-white px-1.5 py-0.5 text-xs text-slate-700">{u.title}</span>
+                            ))}
+                          </div>
+                        </td>
+                      </tr>
+                    ) : null}
+                  </Fragment>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ) : null}
     <div className="grid gap-4 lg:grid-cols-[320px_1fr]">
       <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
         <div className="flex items-center justify-between">
-          <h2 className="text-sm font-bold text-slate-900">올려 둔 교재 {books.length}권</h2>
+          <h2 className="text-sm font-bold text-slate-900">직접 올린 교재 {books.length}권</h2>
           <button type="button" onClick={startNew} className="text-sm font-semibold text-brand-700 hover:underline">
             + 새 교재
           </button>
@@ -158,6 +227,7 @@ export function TextbookBoard({ books }: { books: Textbook[] }) {
           <Button onClick={save} disabled={busy}>{busy ? "저장 중…" : "저장"}</Button>
         </div>
       </section>
+    </div>
     </div>
   );
 }

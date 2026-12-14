@@ -3,11 +3,12 @@
 import { revalidatePath } from "next/cache";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
-import { createStudyPlan, saveStudyPlanRows, type Attendance, type PlanRow } from "@/lib/study-plan";
+import { createStudyPlan, loadStudyPlan, saveStudyPlanRows, type Attendance, type PlanRow } from "@/lib/study-plan";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { syncPlan } from "@/lib/study-plan/auto-check";
 import { monthSessionDates, sessionsPerWeekFrom, weekdayLabel } from "@/lib/study-plan/weekday-dates";
 import { studentClassWeekdays } from "@/lib/study-plan/student-weekdays";
+import { loadUnitMaterials, type CumulativeMaterial, type UnitMaterials } from "@/lib/textbooks/materials";
 import { loadStudentTodayStatus, type TodayStudyStatus } from "@/lib/study-plan/today-status";
 
 type Result = { ok: boolean; message: string };
@@ -178,5 +179,197 @@ export async function classScheduleAction(input: {
     label: weekdayLabel(weekdays),
     sessionsPerWeek: sessionsPerWeekFrom(weekdays),
     sessionDates: monthSessionDates(input.year, input.month, weekdays),
+  };
+}
+
+/** 일정표 칸에서 고른 단원의 자료(테스트지·학습지·정답)와 그 단원에서 끝나는 누적 테스트 */
+export async function unitMaterialsAction(input: {
+  unitIds: string[];
+}): Promise<
+  | { ok: true; bookTitle: string; units: UnitMaterials[]; cumulative: CumulativeMaterial[] }
+  | { ok: false; message: string }
+> {
+  const profile = await staff();
+  if (!profile) return { ok: false, message: "권한이 없어요." };
+  const r = await loadUnitMaterials(createAdminClient(), String(profile.academy_id), input.unitIds ?? []);
+  if (!r) return { ok: false, message: "이 칸에 고른 단원이 없어요. 목차에서 먼저 골라 주세요." };
+  return { ok: true, ...r };
+}
+
+/** 지난달 일정표에서 교재마다 넣었던 단원 — 진도 자동 배치가 그 다음 단원부터 시작한다 */
+export async function previousUnitsAction(input: {
+  studentId: string;
+  year: number;
+  month: number;
+}): Promise<{ ok: true; byTextbook: Record<string, string[]> } | { ok: false; message: string }> {
+  const profile = await staff();
+  if (!profile) return { ok: false, message: "권한이 없어요." };
+  const admin = createAdminClient();
+  const { data: student } = await admin.from("profiles").select("academy_id").eq("id", input.studentId).maybeSingle();
+  if (!student || student.academy_id !== profile.academy_id) return { ok: false, message: "우리 학원 학생이 아니에요." };
+  const prev = input.month === 1 ? { y: input.year - 1, m: 12 } : { y: input.year, m: input.month - 1 };
+  const plan = await loadStudyPlan(admin, input.studentId, prev.y, prev.m);
+  const byTextbook: Record<string, string[]> = {};
+  for (const r of plan?.rows ?? []) {
+    if (!r.textbook) continue;
+    for (const e of r.entries) for (const u of e.units ?? []) (byTextbook[r.textbook] ??= []).push(u);
+  }
+  return { ok: true, byTextbook };
+}
+
+/** 「다른 학생에게도 배정」 고르기 목록 — 같은 반 학생을 먼저, 그다음 우리 학원 다른 학생 */
+export async function assignCandidatesAction(input: {
+  studentId: string;
+}): Promise<{ ok: true; students: { id: string; name: string; className: string | null; sameClass: boolean }[] } | { ok: false; message: string }> {
+  const profile = await staff();
+  if (!profile) return { ok: false, message: "권한이 없어요." };
+  const admin = createAdminClient();
+  const [{ data: people }, { data: links }] = await Promise.all([
+    admin
+      .from("profiles")
+      .select("id, name")
+      .eq("academy_id", profile.academy_id)
+      .eq("role", "student")
+      .not("approved_at", "is", null)
+      .order("name")
+      .limit(2000),
+    admin.from("class_students").select("student_id, class_id, classes!inner(name, academy_id)").eq("classes.academy_id", profile.academy_id).limit(5000),
+  ]);
+  const classOf = new Map<string, { id: string; name: string }>();
+  for (const l of links ?? []) {
+    const c = (Array.isArray(l.classes) ? l.classes[0] : l.classes) as { name?: string } | null;
+    if (!classOf.has(String(l.student_id))) classOf.set(String(l.student_id), { id: String(l.class_id), name: String(c?.name ?? "") });
+  }
+  const mine = classOf.get(input.studentId)?.id ?? null;
+  const students = (people ?? [])
+    .filter((p) => p.id !== input.studentId)
+    .map((p) => {
+      const c = classOf.get(String(p.id));
+      return { id: String(p.id), name: String(p.name ?? ""), className: c?.name ?? null, sameClass: Boolean(mine && c?.id === mine) };
+    })
+    .sort((a, b) => Number(b.sameClass) - Number(a.sameClass) || a.name.localeCompare(b.name, "ko"));
+  return { ok: true, students };
+}
+
+/**
+ * 다른 학생에게도 배정 — 이 학생 일정표의 고른 줄(진도·숙제·단원)을 다른 학생들 같은 달 일정표에 똑같이 넣는다.
+ * 1:1 학생도, 반 전체가 같은 진도인 학생도 고르는 대로(선생님 2026-12-14 「학생에게 같은 걸 배정하는 느낌」).
+ * - 그 달 일정표가 없으면 만든다(지난달 영역을 물려받고 반 요일로 날짜를 넣는다).
+ * - 같은 날짜 수업이 있으면 그날에, 없으면 그 학생 회차 차례대로 넣는다.
+ * - mode "empty": 빈칸에만 넣는다 / "overwrite": 그 줄 진도·숙제를 지우고 새로 넣는다. 출결·숙제 확인·특이사항은 건드리지 않는다.
+ */
+export async function assignToStudentsAction(input: {
+  sourceStudentId: string;
+  year: number;
+  month: number;
+  areas: string[];
+  studentIds: string[];
+  mode: "empty" | "overwrite";
+}): Promise<{ ok: boolean; message: string; done: string[]; failed: string[] }> {
+  const profile = await staff();
+  if (!profile) return { ok: false, message: "권한이 없어요.", done: [], failed: [] };
+  const admin = createAdminClient();
+  const ids = [...new Set(input.studentIds)].filter((id) => id !== input.sourceStudentId).slice(0, 60);
+  const { data: people } = await admin.from("profiles").select("id, name, academy_id").in("id", [input.sourceStudentId, ...ids]);
+  const own = new Map((people ?? []).filter((p) => p.academy_id === profile.academy_id).map((p) => [String(p.id), String(p.name ?? "")]));
+  if (!own.has(input.sourceStudentId)) return { ok: false, message: "우리 학원 학생이 아니에요.", done: [], failed: [] };
+
+  const src = await loadStudyPlan(admin, input.sourceStudentId, input.year, input.month);
+  if (!src) return { ok: false, message: "이 학생 일정표를 먼저 저장해 주세요.", done: [], failed: [] };
+  const areas = input.areas.filter((a) => src.rows.some((r) => r.area === a));
+  if (areas.length === 0) return { ok: false, message: "넣을 줄을 골라 주세요.", done: [], failed: [] };
+
+  const done: string[] = [];
+  const failed: string[] = [];
+  for (const id of ids) {
+    const name = own.get(id);
+    if (!name) continue;
+    try {
+      let plan = await loadStudyPlan(admin, id, input.year, input.month);
+      if (!plan) {
+        const weekdays = await studentClassWeekdays(admin, id);
+        const prev = input.month === 1 ? { year: input.year - 1, month: 12 } : { year: input.year, month: input.month - 1 };
+        const created = await createStudyPlan(admin, {
+          academyId: String(profile.academy_id),
+          studentId: id,
+          year: input.year,
+          month: input.month,
+          sessionsPerWeek: weekdays.length ? sessionsPerWeekFrom(weekdays) : src.sessionsPerWeek,
+          teacherId: profile.id,
+          createdBy: profile.id,
+          copyFrom: prev,
+        });
+        const dates = weekdays.length ? monthSessionDates(input.year, input.month, weekdays) : src.sessionDates;
+        await admin.from("study_plans").update({ session_dates: dates }).eq("id", created.id);
+        plan = await loadStudyPlan(admin, id, input.year, input.month);
+      }
+      if (!plan) throw new Error("일정표를 만들지 못했어요.");
+
+      const sessions = plan.sessionsPerWeek;
+      const weeks = [...new Set([...plan.rows.map((r) => r.week), ...src.rows.map((r) => r.week)])].sort((a, b) => a - b);
+      const rows = plan.rows.map((r) => ({ week: r.week, area: r.area, textbook: r.textbook, orderIndex: r.orderIndex, entries: r.entries.map((e) => ({ ...e })) }));
+      let nextOrder = Math.max(-1, ...rows.map((r) => r.orderIndex)) + 1;
+
+      for (const area of areas) {
+        const srcRows = src.rows.filter((r) => r.area === area);
+        const textbook = srcRows.find((r) => r.textbook)?.textbook ?? "";
+        const order = rows.find((r) => r.area === area)?.orderIndex ?? nextOrder++;
+        for (const week of weeks) {
+          if (!rows.some((r) => r.area === area && r.week === week)) {
+            rows.push({ week, area, textbook, orderIndex: order, entries: Array.from({ length: sessions }, () => ({ progress: "", homework: "", note: "", check: "" as const })) });
+          }
+        }
+        for (const r of rows) if (r.area === area) r.textbook = textbook || r.textbook;
+
+        // 대상 회차(날짜 차례)
+        const slots = weeks.flatMap((week) =>
+          Array.from({ length: sessions }, (_, i) => ({ week, i, date: plan!.sessionDates[String(week)]?.[i] ?? "", skip: ["absent", "holiday"].includes(plan!.attendance[String(week)]?.[i] ?? "") })),
+        );
+        const cellOf = (s: { week: number; i: number }) => rows.find((r) => r.area === area && r.week === s.week)!.entries[s.i]!;
+        const filled = (s: { week: number; i: number }) => {
+          const e = cellOf(s);
+          return Boolean(e.progress.trim() || e.homework.trim() || e.units?.length);
+        };
+        if (input.mode === "overwrite") {
+          for (const s of slots) {
+            const e = cellOf(s);
+            e.progress = "";
+            e.homework = "";
+            delete e.units;
+          }
+        }
+        // 원본 칸(날짜 차례, 빈칸 뺌)
+        const srcCells = [...srcRows]
+          .sort((a, b) => a.week - b.week)
+          .flatMap((r) => r.entries.map((e, i) => ({ e, date: src.sessionDates[String(r.week)]?.[i] ?? "" })))
+          .filter((c) => c.e.progress.trim() || c.e.homework.trim() || c.e.units?.length);
+        let cursor = 0;
+        for (const c of srcCells) {
+          let at = c.date ? slots.findIndex((s) => s.date === c.date && !s.skip && !filled(s)) : -1;
+          if (at < 0) {
+            at = slots.findIndex((s, k) => k >= cursor && !s.skip && !filled(s));
+          }
+          if (at < 0) break; // 넣을 칸이 없다(그 학생 회차가 더 적다)
+          const e = cellOf(slots[at]!);
+          e.progress = c.e.progress;
+          e.homework = c.e.homework;
+          if (c.e.units?.length) e.units = [...c.e.units];
+          cursor = at + 1;
+        }
+      }
+      await saveStudyPlanRows(admin, plan.id, sessions, rows, plan.sessionDates, plan.attendance);
+      done.push(name);
+    } catch (e) {
+      console.error("[study-plan] assign failed", id, e);
+      failed.push(name);
+    }
+  }
+  revalidatePath("/admin/study-plans");
+  revalidatePath("/student/plan");
+  return {
+    ok: failed.length === 0,
+    message: failed.length ? `${done.length}명에게 넣었고 ${failed.join(", ")} 학생은 못 넣었어요.` : `${done.join(", ")} 학생에게 넣었어요.`,
+    done,
+    failed,
   };
 }
