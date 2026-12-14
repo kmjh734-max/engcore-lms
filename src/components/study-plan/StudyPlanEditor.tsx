@@ -1248,10 +1248,10 @@ export function StudyPlanEditor({
                     <td className="p-1">
                       {week === weeks[0] ? (
                         <div className="flex items-center gap-1">
-                          <input
+                          <AreaNameInput
                             value={row.area}
-                            onChange={(e) => renameArea(area, e.target.value)}
-                            className="ui-input h-8 text-sm"
+                            taken={areas.filter((a) => a !== area)}
+                            onCommit={(next) => renameArea(area, next)}
                           />
                           <button type="button" onClick={() => removeArea(area)} className="px-1 text-slate-300 hover:text-red-600" title="영역 빼기">
                             ✕
@@ -1422,5 +1422,41 @@ export function StudyPlanEditor({
         );
       })}
     </div>
+  );
+}
+
+/**
+ * 영역 이름 칸. 영역 이름이 줄을 가르는 열쇠라 한 글자마다 바꾸면 칸이 다시 그려져
+ * 한글이 끊기고 커서가 빠졌다(선생님 2026-12-14). 칸 안에서는 따로 들고 있다가
+ * 칸을 벗어나거나 Enter를 누를 때 한 번에 바꾼다. 비우거나 다른 영역과 같은 이름이면 되돌린다.
+ */
+function AreaNameInput({
+  value,
+  taken,
+  onCommit,
+}: {
+  value: string;
+  taken: string[];
+  onCommit: (next: string) => void;
+}) {
+  const [draft, setDraft] = useState(value);
+  const commit = () => {
+    const next = draft.trim();
+    if (!next || next === value || taken.includes(next)) {
+      setDraft(value);
+      return;
+    }
+    onCommit(next);
+  };
+  return (
+    <input
+      value={draft}
+      onChange={(e) => setDraft(e.target.value)}
+      onBlur={commit}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" && !e.nativeEvent.isComposing) (e.target as HTMLInputElement).blur();
+      }}
+      className="ui-input h-8 text-sm"
+    />
   );
 }
