@@ -1045,7 +1045,18 @@ export function StudyPlanEditor({
           area={bookPicking}
           current={rows.find((r) => r.area === bookPicking)?.textbook ?? ""}
           onPick={(title) => {
-            setTextbook(bookPicking, title);
+            // 고른 책의 분류(문법·구문·독해·주간지)를 영역 이름으로도 넣는다(선생님 2026-12-14).
+            // 같은 이름 영역이 이미 있으면 「독해 2」처럼 붙인다.
+            const cat = books.find((b) => b.title === title)?.category ?? null;
+            let nextArea = bookPicking;
+            if (cat && cat !== bookPicking) {
+              const others = new Set(areas.filter((a) => a !== bookPicking));
+              nextArea = cat;
+              for (let n = 2; others.has(nextArea); n++) nextArea = `${cat} ${n}`;
+            }
+            setRows((prev) =>
+              prev.map((r) => (r.area === bookPicking ? { ...r, area: nextArea, textbook: title } : r)),
+            );
             setBookPicking(null);
           }}
           onClose={() => setBookPicking(null)}
