@@ -40,7 +40,7 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
 
   function open(list: UnitMaterial[], name: string, n = 1) {
     if (list.length === 0) return;
-    const q = new URLSearchParams({ ids: list.map((m) => m.id).join(","), copies: String(n), name: studentName.trim() ? `${studentName.trim()} ${name}` : name });
+    const q = new URLSearchParams({ ids: list.map((m) => m.id).join(","), copies: String(n), name: studentName.trim() ? `${studentName.trim()} ${name}` : name, student: studentName.trim() });
     window.open(`/api/textbook-materials/pdf?${q.toString()}`, "_blank");
   }
 

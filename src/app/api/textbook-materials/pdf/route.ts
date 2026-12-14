@@ -4,12 +4,14 @@ import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { MATERIALS_BUCKET } from "@/lib/textbooks/materials";
+import { loadNameFont, stampMaterialPages } from "@/lib/textbooks/stamp-name";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
 /**
- * 교재 단원 자료 PDF 묶어 받기: ?ids=a,b,c&copies=1&name=…
+ * 교재 단원 자료 PDF 묶어 받기: ?ids=a,b,c&copies=1&name=…&student=…
+ * student 가 있으면 쪽마다 「이름」 칸(없으면 첫 쪽 오른쪽 위)에 학생 이름을 찍는다(선생님 2026-12-14).
  * 고른 차례대로 한 파일로 붙인다. 선생님·관리자만(교재 원본이라 학생에게 열지 않음).
  */
 export async function GET(req: Request) {
@@ -23,7 +25,7 @@ export async function GET(req: Request) {
   if (ids.length === 0) return new NextResponse("no ids", { status: 400 });
 
   const admin = createAdminClient();
-  const { data: rows } = await admin.from("textbook_materials").select("id, textbook_id, storage_path, label").in("id", ids);
+  const { data: rows } = await admin.from("textbook_materials").select("id, textbook_id, storage_path, source_path, label, is_answer").in("id", ids);
   const bookIds = [...new Set((rows ?? []).map((r) => String(r.textbook_id)))];
   const { data: books } = bookIds.length ? await admin.from("textbooks").select("id, academy_id").in("id", bookIds) : { data: [] };
   const own = new Set((books ?? []).filter((b) => b.academy_id === profile.academy_id).map((b) => String(b.id)));
@@ -46,11 +48,14 @@ export async function GET(req: Request) {
   const docs = new Map(files);
 
   const out = await PDFDocument.create();
+  const student = (q.get("student") ?? "").trim().slice(0, 20);
+  const font = student ? await loadNameFont(new URL(req.url).origin).catch(() => null) : null;
   for (let c = 0; c < copies; c++) {
     for (const r of ordered) {
       const src = docs.get(String(r.storage_path))!;
       const pages = await out.copyPages(src, src.getPageIndices());
       pages.forEach((p) => out.addPage(p));
+      if (font && !r.is_answer) stampMaterialPages(pages, String(r.source_path ?? ""), student, font);
     }
   }
   const bytes = await out.save();

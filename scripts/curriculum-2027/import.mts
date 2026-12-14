@@ -101,13 +101,15 @@ for (const [bi, book] of books.entries()) {
   const { data: mats } = bookId ? await db.from("textbook_materials").select("id, source_path, bytes").eq("textbook_id", bookId) : { data: [] };
   const matBySrc = new Map((mats ?? []).map((m) => [m.source_path as string, m]));
   const jobs: { f: MFile; unitNo: number | null; from: number | null; to: number | null; order: number; dir: string }[] = [];
-  for (const u of book.units) u.files.forEach((f, i) => jobs.push({ f, unitNo: u.no, from: null, to: null, order: u.no * 10 + i, dir: slug(u.code) }));
+  // 천일문은 「해석 연습지+문제집+정답」 한 파일에 문제지(TB)까지 들어 있다 — 원본 TB·TB 정답은 안 올리고, 정답도 나누지 않는다(선생님 12-14)
+  const oneFileBook = book.key.startsWith("cheonilmun-");
+  for (const u of book.units) u.files.filter((f) => !(oneFileBook && /문제지\(TB\)/.test(f.src))).forEach((f, i) => jobs.push({ f, unitNo: u.no, from: null, to: null, order: u.no * 10 + i, dir: slug(u.code) }));
   for (const c of book.cumulative) c.files.forEach((f, i) => jobs.push({ f, unitNo: null, from: c.from, to: c.to, order: 9000 + c.from * 10 + i, dir: `cum-${c.from}-${c.to}` }));
 
   const run = async (j: (typeof jobs)[number]) => {
     const prev = matBySrc.get(j.f.src);
     const storagePath = `${ACADEMY_SLUG}/${book.key}/${j.dir}/${j.f.kind}-${j.order}.pdf`;
-    const split = answerSplit[j.f.src];
+    const split = oneFileBook ? undefined : answerSplit[j.f.src];
     const same = prev && Number(prev.bytes) === j.f.bytes && (!split || matBySrc.has(`${j.f.src}#answer`));
     if (!APPLY) { if (same) skipped++; else { uploaded++; prev ? rowsUpd++ : rowsNew++; } return; }
     if (same) { skipped++; return; }

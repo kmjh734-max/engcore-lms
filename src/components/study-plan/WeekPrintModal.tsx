@@ -103,7 +103,7 @@ export function WeekPrintModal({
   function open(ids: string[], name: string, n = 1) {
     if (ids.length === 0) return;
     const file = studentName.trim() ? `${studentName.trim()} ${name}` : name;
-    window.open(`/api/textbook-materials/pdf?${new URLSearchParams({ ids: ids.join(","), copies: String(n), name: file }).toString()}`, "_blank");
+    window.open(`/api/textbook-materials/pdf?${new URLSearchParams({ ids: ids.join(","), copies: String(n), name: file, student: studentName.trim() }).toString()}`, "_blank");
   }
 
   const dates = [...new Map(cells.map((c) => [c.index, c.label])).entries()].sort((a, b) => a[0] - b[0]);
