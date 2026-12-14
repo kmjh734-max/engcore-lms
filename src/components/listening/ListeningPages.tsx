@@ -19,6 +19,7 @@ import { loadListeningSetForEditor } from "@/lib/listening/load-set-editor";
 import { listScheduleAssignments } from "@/lib/listening/schedule/list-assignments";
 import { listReportClasses } from "@/lib/reports/list-students";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 import { createClient } from "@/lib/supabase/server";
 import { getAcademyBrandingForCurrentUser } from "@/lib/tenant/academy-branding";
 
@@ -42,7 +43,8 @@ export async function ListeningSetsTabPage({ role }: { role: Role }) {
   const supabase = await createClient();
   const academyId = profile!.academy_id;
   // 배정 목록은 세트 목록과 상관없으니 같이 출발하고, 문항 수는 세트 id 가 나오는 대로 읽는다
-  const pageDataPromise = loadListeningPageData(supabase, role, profile!.id, academyId);
+  const whole = role === "teacher" && (await teacherSeesWholeAcademy(academyId));
+  const pageDataPromise = loadListeningPageData(supabase, role, profile!.id, academyId, whole);
   const [{ sets, folders }, questionStats, assignments] = await Promise.all([
     pageDataPromise,
     // 세트 id 는 권한 검사를 거친 목록에서 왔으니, 문항 수는 행마다 권한을 다시 따지지 않고 센다.
@@ -81,9 +83,10 @@ export async function ListeningAssignTabPage({
   const academyId = profile!.academy_id;
   if (!academyId) return <NoAcademy />;
   const supabase = await createClient();
+  const whole = role === "teacher" && (await teacherSeesWholeAcademy(academyId));
   const [data, counts] = await Promise.all([
-    loadScheduleAssignPageData(supabase, role, profile!.id, academyId),
-    loadListeningModuleCounts(supabase, createAdminClient(), role, profile!.id, academyId),
+    loadScheduleAssignPageData(supabase, role, profile!.id, academyId, whole),
+    loadListeningModuleCounts(supabase, createAdminClient(), role, profile!.id, academyId, whole),
   ]);
 
   return (

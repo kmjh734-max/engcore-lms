@@ -720,6 +720,7 @@ export function ListeningSetsListClient({
                         <div className="min-w-0">
                           <Link
                             href={`${basePath}/${set.id}`}
+                            prefetch={false}
                             className="flex min-w-0 items-center gap-1.5 text-sm font-semibold text-slate-900 hover:text-brand-700"
                           >
                             {set.is_locked ? (

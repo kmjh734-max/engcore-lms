@@ -54,7 +54,7 @@ export function VocabAssignModal({
 
   const [data, setData] = useState<VocabAssignPanelData | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
-  const [tab, setTab] = useState<"class" | "student">("class");
+  const [tab, setTab] = useState<"class" | "student">("student");
   const [pickedClasses, setPickedClasses] = useState<Set<string>>(new Set());
   const [pickedStudents, setPickedStudents] = useState<Set<string>>(new Set());
   const [search, setSearch] = useState("");
@@ -91,7 +91,8 @@ export function VocabAssignModal({
     setData(null);
     setPickedClasses(presetClassId ? new Set([presetClassId]) : new Set());
     setPickedStudents(presetStudentId ? new Set([presetStudentId]) : new Set());
-    setTab(presetStudentId ? "student" : "class");
+    // 학생이 먼저, 반은 그다음(선생님 2026-12-14) — 반 화면에서 연 경우만 반으로
+    setTab(presetClassId && !presetStudentId ? "class" : "student");
     setSearch("");
     setMessage(null);
     void load();
@@ -372,12 +373,12 @@ export function VocabAssignModal({
               onChange={setTab}
               options={[
                 {
-                  value: "class",
-                  label: pickedClasses.size ? `반 ${pickedClasses.size}` : "반",
-                },
-                {
                   value: "student",
                   label: pickedStudents.size ? `학생 ${pickedStudents.size}` : "학생",
+                },
+                {
+                  value: "class",
+                  label: pickedClasses.size ? `반 ${pickedClasses.size}` : "반",
                 },
               ]}
             />

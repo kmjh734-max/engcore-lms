@@ -29,7 +29,8 @@ export async function listListeningSetFolders(
     )
     .order("order_index", { ascending: true })
     .order("name", { ascending: true });
-  if (role === "admin" && academyId) query = query.eq("academy_id", academyId);
+  // 선생님도 학원을 걸어 색인으로 읽는다(RLS 범위는 그대로, 12-14 속도)
+  if (academyId) query = query.eq("academy_id", academyId);
   const { data, error } = await query;
 
   if (error) throw new Error(error.message);

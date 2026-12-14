@@ -32,7 +32,9 @@ export async function loadListeningPageData(
    * 관리자 RLS 는 자기 학원 세트만 보여 준다. 학원을 직접 걸면 같은 행을
    * 학원 색인으로 읽어, 다른 학원 행마다 권한 함수를 돌리지 않는다.
    */
-  academyId?: string | null
+  academyId?: string | null,
+  /** 학원 전부를 보는 선생님(정수학원) — 학원 세트를 모두 본다 */
+  wholeAcademy = false
 ) {
   const buildSetsQuery = (columns: string) => {
     let query = supabase
@@ -45,9 +47,13 @@ export async function loadListeningPageData(
       .limit(1000);
     if (role === "teacher") {
       // 본인 세트 + 커리큘럼 잠금 세트(description 마커; is_locked 컬럼 있으면 RLS로도 허용)
-      query = query.or(
-        `teacher_id.eq.${viewerId},description.ilike.%curriculum_locked%`
-      );
+      // 학원을 직접 걸어야 학원 색인으로 읽는다 — 안 걸면 RLS 가 모든 행을 훑어 3~4초 걸렸다(12-14)
+      if (academyId) query = query.eq("academy_id", academyId);
+      if (!wholeAcademy) {
+        query = query.or(
+          `teacher_id.eq.${viewerId},description.ilike.%curriculum_locked%`
+        );
+      }
     } else if (role === "admin" && academyId) {
       query = query.eq("academy_id", academyId);
     }

@@ -7,7 +7,7 @@ type Candidate = { id: string; name: string; className: string | null; sameClass
 
 /**
  * 다른 학생에게도 배정 — 이 일정표의 고른 줄을 다른 학생들 같은 달 일정표에 똑같이 넣는다.
- * 1:1 학생은 그 학생만, 반 전체가 같은 진도면 반 학생을 한꺼번에 고른다(선생님 2026-12-14).
+ * 학생을 먼저 한 명씩 고르고, 그 아래에서 반 전체를 한꺼번에 고를 수도 있다(선생님 2026-12-14 「학생 배정이 먼저, 반 배정은 그다음」).
  */
 export function AssignModal({
   studentId,
@@ -45,8 +45,12 @@ export function AssignModal({
     const k = q.trim();
     return (people ?? []).filter((p) => !k || p.name.includes(k) || (p.className ?? "").includes(k));
   }, [people, q]);
-  const same = shown.filter((p) => p.sameClass);
-  const others = shown.filter((p) => !p.sameClass);
+  // 반 이름별 학생 — 학생 목록 아래에서 반 전체를 한꺼번에 고른다
+  const groups = useMemo(() => {
+    const m = new Map<string, string[]>();
+    for (const p of people ?? []) if (p.className) m.set(p.className, [...(m.get(p.className) ?? []), p.id]);
+    return [...m.entries()].sort((x, y) => x[0].localeCompare(y[0], "ko"));
+  }, [people]);
   const toggle = (id: string) => setPicked((p) => { const n = new Set(p); if (n.has(id)) n.delete(id); else n.add(id); return n; });
 
   async function submit() {
@@ -97,21 +101,25 @@ export function AssignModal({
           <div>
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="이름·반으로 찾기" className="ui-input mb-2 h-9 text-sm" />
             {!people ? <p className="text-sm text-slate-500">학생 목록을 읽는 중…</p> : null}
-            {same.length ? (
+            {shown.length ? (
               <div className="mb-3">
-                <div className="mb-1 flex items-center justify-between text-xs font-bold text-slate-500">
-                  <span>같은 반 {same.length}명</span>
-                  <button type="button" onClick={() => setPicked((p) => { const n = new Set(p); const all = same.every((x) => n.has(x.id)); same.forEach((x) => (all ? n.delete(x.id) : n.add(x.id))); return n; })} className="text-brand-700 hover:underline">
-                    {same.every((x) => picked.has(x.id)) ? "모두 빼기" : "모두 고르기"}
-                  </button>
-                </div>
-                {same.map((p) => <Row key={p.id} p={p} />)}
+                <div className="mb-1 text-xs font-bold text-slate-500">학생</div>
+                <div className="max-h-72 overflow-y-auto">{shown.map((p) => <Row key={p.id} p={p} />)}</div>
               </div>
             ) : null}
-            {others.length ? (
+            {groups.length ? (
               <div>
-                <div className="mb-1 text-xs font-bold text-slate-500">다른 학생</div>
-                <div className="max-h-72 overflow-y-auto">{others.map((p) => <Row key={p.id} p={p} />)}</div>
+                <div className="mb-1 text-xs font-bold text-slate-500">반으로 한꺼번에 고르기</div>
+                <div className="flex flex-wrap gap-1.5">
+                  {groups.map(([name, ids]) => {
+                    const all = ids.every((id) => picked.has(id));
+                    return (
+                      <button key={name} type="button" onClick={() => setPicked((p) => { const n = new Set(p); ids.forEach((id) => (all ? n.delete(id) : n.add(id))); return n; })} className={`rounded-full border px-2.5 py-1 text-xs ${all ? "border-brand-600 bg-brand-50 text-brand-700" : "border-slate-200 text-slate-600 hover:bg-slate-50"}`}>
+                        {name} {ids.length}명{all ? " ✓" : ""}
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             ) : null}
           </div>

@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { createAdminClient } from "@/lib/supabase/admin";
 
 /**
@@ -7,7 +8,10 @@ import { createAdminClient } from "@/lib/supabase/admin";
  */
 const WHOLE_ACADEMY_SLUGS = ["jeongsu"];
 
-export async function teacherSeesWholeAcademy(academyId: string | null | undefined): Promise<boolean> {
+/** 한 요청 안에서는 한 번만 읽는다(레이아웃·페이지·자료 읽기가 여러 번 묻는다) */
+export const teacherSeesWholeAcademy = cache(async function teacherSeesWholeAcademy(
+  academyId: string | null | undefined,
+): Promise<boolean> {
   if (!academyId) return false;
   const { data } = await createAdminClient()
     .from("academies")
@@ -15,4 +19,4 @@ export async function teacherSeesWholeAcademy(academyId: string | null | undefin
     .eq("id", academyId)
     .maybeSingle();
   return WHOLE_ACADEMY_SLUGS.includes(String(data?.slug ?? ""));
-}
+});

@@ -219,7 +219,7 @@ export async function previousUnitsAction(input: {
   return { ok: true, byTextbook };
 }
 
-/** 「다른 학생에게도 배정」 고르기 목록 — 같은 반 학생을 먼저, 그다음 우리 학원 다른 학생 */
+/** 「다른 학생에게도 배정」 고르기 목록 — 우리 학원 학생 가나다순(반 고르기는 화면에서 학생 목록 아래, 2026-12-14) */
 export async function assignCandidatesAction(input: {
   studentId: string;
 }): Promise<{ ok: true; students: { id: string; name: string; className: string | null; sameClass: boolean }[] } | { ok: false; message: string }> {
@@ -249,7 +249,7 @@ export async function assignCandidatesAction(input: {
       const c = classOf.get(String(p.id));
       return { id: String(p.id), name: String(p.name ?? ""), className: c?.name ?? null, sameClass: Boolean(mine && c?.id === mine) };
     })
-    .sort((a, b) => Number(b.sameClass) - Number(a.sameClass) || a.name.localeCompare(b.name, "ko"));
+    .sort((a, b) => a.name.localeCompare(b.name, "ko"));
   return { ok: true, students };
 }
 

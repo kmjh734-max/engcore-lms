@@ -101,7 +101,9 @@ export async function loadScheduleAssignPageData(
   supabase: SupabaseClient,
   role: UserRole,
   viewerId: string,
-  academyId: string
+  academyId: string,
+  /** 학원 전부를 보는 선생님 — 세트는 학원 것 모두(반·학생은 그대로 맡은 반) */
+  wholeAcademy = false
 ): Promise<ScheduleAssignPageData> {
   const admin = createAdminClient();
 
@@ -120,10 +122,13 @@ export async function loadScheduleAssignPageData(
 
   if (role === "teacher") {
     // 본인 세트 + 학원 커리큘럼 잠금 세트 (RLS가 academy 격리)
-    setsQuery = setsQuery.or(
-      `teacher_id.eq.${viewerId},description.ilike.%curriculum_locked%`
-    );
-    classesQuery = classesQuery.eq("teacher_id", viewerId);
+    setsQuery = setsQuery.eq("academy_id", academyId);
+    if (!wholeAcademy) {
+      setsQuery = setsQuery.or(
+        `teacher_id.eq.${viewerId},description.ilike.%curriculum_locked%`
+      );
+    }
+    classesQuery = classesQuery.eq("academy_id", academyId).eq("teacher_id", viewerId);
   } else if (role === "admin") {
     // 관리자 RLS 와 같은 범위 — 학원을 직접 걸어 학원 색인으로 읽는다
     setsQuery = setsQuery.eq("academy_id", academyId);
@@ -193,7 +198,10 @@ export async function loadScheduleAssignPageData(
     assignmentsPromise,
     classesPromise,
     setsPromise,
-    loadScheduleStudentOptions(supabase, role, viewerId, academyId),
+    // 학원 전부를 보는 선생님은 학원 학생 모두에게 한 명씩 배정할 수 있다
+    wholeAcademy
+      ? loadScheduleStudentOptions(admin, "admin", viewerId, academyId)
+      : loadScheduleStudentOptions(supabase, role, viewerId, academyId),
     // 세트 id 는 권한 검사를 거친 목록에서 왔으니, 문항 수는 행마다 권한을 다시 따지지 않고 센다.
     setsPromise.then((rows) =>
       loadListeningSetQuestionStats(

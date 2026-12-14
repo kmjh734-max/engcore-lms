@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createClient } from "@/lib/supabase/server";
 import { fetchAllPages } from "@/lib/vocab/fetch-all";
 import type {
@@ -28,23 +29,28 @@ export const loadVocabModuleData = cache(async function loadVocabModuleData(
 ): Promise<VocabModuleData> {
   // 역할만 키로 써야 레이아웃·페이지가 같은 결과를 나눠 쓴다(클라이언트 객체는 매번 새로 만들어짐)
   const supabase = await createClient();
+  // 학원을 직접 건다 — RLS 가 보여 주는 범위는 같고, 안 걸면 모든 학원 행을 훑어 선생님 화면이 2~3초 느렸다(12-14)
+  const academyId = (await getCurrentProfile())?.academy_id ?? null;
+  const foldersQuery = supabase.from("vocab_folders").select("id, name").order("name");
   const [foldersRes, setRows, teachersRes] = await Promise.all([
-    supabase.from("vocab_folders").select("id, name").order("name"),
-    fetchAllPages<SetRow>((from, to) =>
-      supabase
+    academyId ? foldersQuery.eq("academy_id", academyId) : foldersQuery,
+    fetchAllPages<SetRow>((from, to) => {
+      const q = supabase
         .from("vocab_sets")
         .select(
           "id, title, folder_id, is_locked, order_index, created_at, teacher:profiles!vocab_sets_teacher_id_fkey(name)"
-        )
+        );
+      return (academyId ? q.eq("academy_id", academyId) : q)
         .order("order_index", { ascending: true })
         .order("created_at", { ascending: true })
-        .range(from, to)
-    ),
+        .range(from, to);
+    }),
     role === "admin"
       ? supabase
           .from("profiles")
           .select("id, name")
           .eq("role", "teacher")
+          .eq("academy_id", academyId ?? "")
           .eq("is_active", true)
           .order("name")
       : Promise.resolve({ data: [] as { id: string; name: string }[] }),

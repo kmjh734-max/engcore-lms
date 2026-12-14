@@ -1,6 +1,7 @@
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { listeningSetIsLocked } from "@/lib/listening/listening-api-auth";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 export async function assertScheduleManager() {
   const profile = await getCurrentProfile();
@@ -50,7 +51,9 @@ export async function teacherCanAccessSet(
 
   const owns =
     data.teacher_id === profileId || data.created_by === profileId;
-  return owns || listeningSetIsLocked(data);
+  if (owns || listeningSetIsLocked(data)) return true;
+  // 학원 전부를 보는 선생님(정수학원)은 학원 세트 모두
+  return teacherSeesWholeAcademy(academyId);
 }
 
 export async function teacherCanAccessClass(

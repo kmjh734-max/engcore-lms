@@ -20,8 +20,8 @@ export function TargetPicker({
   pickedStudents,
   onChangeClasses,
   onChangeStudents,
-  /** 처음 열 때 보여 줄 갈래 */
-  initialTab = "class",
+  /** 처음 열 때 보여 줄 갈래 — 학생이 먼저, 반은 그다음(선생님 2026-12-14) */
+  initialTab = "student",
 }: {
   classes: TargetClass[];
   students: TargetStudent[];
@@ -75,8 +75,8 @@ export function TargetPicker({
   return (
     <div className="flex min-h-0 flex-col gap-2.5">
       <div className="inline-flex self-start rounded-xl bg-slate-100 p-1">
-        {tabBtn("class", "반", pickedC.size)}
         {tabBtn("student", "학생", pickedS.size)}
+        {tabBtn("class", "반", pickedC.size)}
       </div>
 
       <input

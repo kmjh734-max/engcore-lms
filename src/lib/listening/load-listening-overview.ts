@@ -85,15 +85,19 @@ export async function loadListeningModuleCounts(
   admin: SupabaseClient,
   role: UserRole,
   viewerId: string,
-  academyId: string | null
+  academyId: string | null,
+  wholeAcademy = false
 ): Promise<{ setCount: number; activeAssignmentCount: number }> {
   let setsQuery = supabase
     .from("listening_sets")
     .select("id", { count: "exact", head: true });
   if (role === "teacher") {
-    setsQuery = setsQuery.or(
-      `teacher_id.eq.${viewerId},description.ilike.%curriculum_locked%`
-    );
+    if (academyId) setsQuery = setsQuery.eq("academy_id", academyId);
+    if (!wholeAcademy) {
+      setsQuery = setsQuery.or(
+        `teacher_id.eq.${viewerId},description.ilike.%curriculum_locked%`
+      );
+    }
   } else if (role === "admin" && academyId) {
     // 관리자 RLS 와 같은 범위 — 학원 색인으로 센다
     setsQuery = setsQuery.eq("academy_id", academyId);
