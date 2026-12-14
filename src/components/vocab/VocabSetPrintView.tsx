@@ -394,8 +394,9 @@ export function VocabSetPrintView({
     return a === b ? short(groups[a].label) : `${short(groups[a].label)} ~ ${short(groups[b].label)}`;
   }, [sections, mode, examRange.from, examRange.to]);
   const headerTitle = passageTag ? `${title} · ${passageTag}` : title;
-  /** 시험지 이름 칸에 미리 넣을 학생 이름(선생님 2026-10-26). 학생마다 달라서 기억하지 않는다. */
-  const [studentName, setStudentName] = useState("");
+  /** 시험지 이름 칸에 미리 넣을 학생 이름(선생님 2026-10-26). 학생마다 달라서 기억하지 않는다.
+   * 학습일정표에서 열면 ?name= 으로 그 학생 이름이 들어온다(선생님 2026-12-14). */
+  const [studentName, setStudentName] = useState(() => searchParams.get("name") ?? "");
 
   const coverDefaults = useMemo(
     () =>

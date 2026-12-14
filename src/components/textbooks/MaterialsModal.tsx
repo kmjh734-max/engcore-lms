@@ -11,7 +11,8 @@ const DEFAULT_ON = new Set(["worksheet", "test", "cumulative"]);
  * 일정표 칸의 「자료」 — 그 칸에 고른 단원의 테스트지·학습지를 골라 PDF 하나로 뽑는다.
  * 정답·교사용은 학생용과 섞지 않고 따로 뽑는다.
  */
-export function MaterialsModal({ label, unitIds, onClose }: { label: string; unitIds: string[]; onClose: () => void }) {
+/** studentName: 학습일정표에서 열면 그 학생 이름을 파일 이름 앞에 붙인다(선생님 2026-12-14) */
+export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { label: string; unitIds: string[]; onClose: () => void; studentName?: string }) {
   const [data, setData] = useState<{ bookTitle: string; units: UnitMaterials[]; cumulative: CumulativeMaterial[] } | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [on, setOn] = useState<Set<string>>(new Set());
@@ -39,7 +40,7 @@ export function MaterialsModal({ label, unitIds, onClose }: { label: string; uni
 
   function open(list: UnitMaterial[], name: string, n = 1) {
     if (list.length === 0) return;
-    const q = new URLSearchParams({ ids: list.map((m) => m.id).join(","), copies: String(n), name });
+    const q = new URLSearchParams({ ids: list.map((m) => m.id).join(","), copies: String(n), name: studentName.trim() ? `${studentName.trim()} ${name}` : name });
     window.open(`/api/textbook-materials/pdf?${q.toString()}`, "_blank");
   }
 

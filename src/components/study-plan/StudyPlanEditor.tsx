@@ -258,7 +258,8 @@ export function StudyPlanEditor({
     }
     // 선생님 화면(/teacher/study-plans)에서 열면 선생님 단어 인쇄로
     const base = window.location.pathname.startsWith("/teacher") ? "/teacher" : "/admin";
-    const params = new URLSearchParams({ sets: r.setIds.join(","), mode: "exam", back: `${base}/study-plans` });
+    // 학생 이름을 시험지 이름 칸에 미리 넣는다(선생님 2026-12-14)
+    const params = new URLSearchParams({ sets: r.setIds.join(","), mode: "exam", back: `${base}/study-plans`, name: student.name ?? "" });
     const url = `${base}/vocab/print?${params.toString()}`;
     if (win) win.location.href = url;
     else window.location.href = url;
@@ -1110,12 +1111,13 @@ export function StudyPlanEditor({
           weeks={weeks}
           cellsOf={weekPrintCells}
           vocabOf={weekVocab}
+          studentName={student.name ?? ""}
           onWeek={setWeekPrint}
           onClose={() => setWeekPrint(null)}
         />
       ) : null}
 
-      {materialsFor ? <MaterialsModal label={materialsFor.label} unitIds={materialsFor.unitIds} onClose={() => setMaterialsFor(null)} /> : null}
+      {materialsFor ? <MaterialsModal label={materialsFor.label} unitIds={materialsFor.unitIds} studentName={student.name ?? ""} onClose={() => setMaterialsFor(null)} /> : null}
 
       {weeks.map((week) => {
         /** 이 주의 줄마다 실제 기록과 이어지는 영역 — 회차 머리 요약·주차 합계에 쓴다 */

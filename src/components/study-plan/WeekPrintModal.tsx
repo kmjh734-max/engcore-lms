@@ -19,6 +19,7 @@ export function WeekPrintModal({
   vocabOf,
   onWeek,
   onClose,
+  studentName = "",
 }: {
   week: number;
   weeks: number[];
@@ -28,6 +29,8 @@ export function WeekPrintModal({
   vocabOf: (week: number) => { label: string; open: () => void }[];
   onWeek: (week: number) => void;
   onClose: () => void;
+  /** 이 일정표 학생 — 파일 이름·어구독 테스트 이름 칸에 미리 넣는다(선생님 2026-12-14) */
+  studentName?: string;
 }) {
   const cells = cellsOf(week);
   // 칸 목록은 그릴 때마다 새로 만들어지므로 단원 목록을 글자 열쇠로 바꿔 한 번만 읽는다
@@ -99,7 +102,8 @@ export function WeekPrintModal({
 
   function open(ids: string[], name: string, n = 1) {
     if (ids.length === 0) return;
-    window.open(`/api/textbook-materials/pdf?${new URLSearchParams({ ids: ids.join(","), copies: String(n), name }).toString()}`, "_blank");
+    const file = studentName.trim() ? `${studentName.trim()} ${name}` : name;
+    window.open(`/api/textbook-materials/pdf?${new URLSearchParams({ ids: ids.join(","), copies: String(n), name: file }).toString()}`, "_blank");
   }
 
   const dates = [...new Map(cells.map((c) => [c.index, c.label])).entries()].sort((a, b) => a[0] - b[0]);
@@ -163,7 +167,7 @@ export function WeekPrintModal({
                 <button key={v.label} type="button" onClick={v.open} className="h-8 rounded-lg border border-slate-200 px-3 text-xs font-semibold text-slate-600 hover:bg-slate-50">{v.label} 단어 시험지</button>
               ))}
               {eogudok.map((u) => (
-                <a key={u.unitId} target="_blank" rel="noreferrer" href={`/api/eogudok/test?g=${u.appLink!.grade}&w=${u.appLink!.week}`} className="h-8 rounded-lg border border-slate-200 px-3 text-xs font-semibold leading-8 text-slate-600 hover:bg-slate-50">어구독 {u.appLink!.grade} {u.code} 주간 테스트</a>
+                <a key={u.unitId} target="_blank" rel="noreferrer" href={`/api/eogudok/test?${new URLSearchParams({ g: String(u.appLink!.grade), w: String(u.appLink!.week), name: studentName }).toString()}`} className="h-8 rounded-lg border border-slate-200 px-3 text-xs font-semibold leading-8 text-slate-600 hover:bg-slate-50">어구독 {u.appLink!.grade} {u.code} 주간 테스트</a>
               ))}
             </div>
           ) : null}
