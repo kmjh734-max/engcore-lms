@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import {
   addStudentToClass,
@@ -39,6 +40,17 @@ async function assertTeacherOwnsClass(
   teacherId: string,
   classId: string
 ): Promise<ClassActionResult | null> {
+  // 정수학원 선생님은 학원 반 전부(선생님 2026-12-14)
+  const profile = await getCurrentProfile();
+  if (profile?.academy_id && (await teacherSeesWholeAcademy(profile.academy_id))) {
+    const { data } = await createAdminClient()
+      .from("classes")
+      .select("id")
+      .eq("id", classId)
+      .eq("academy_id", profile.academy_id)
+      .maybeSingle();
+    return data ? null : { ok: false, message: "이 학원 반만 관리할 수 있습니다." };
+  }
   const supabase = await createClient();
   const { data, error } = await supabase
     .from("classes")
@@ -54,6 +66,11 @@ async function assertTeacherOwnsClass(
     return { ok: false, message: "담당 반만 관리할 수 있습니다." };
   }
   return null;
+}
+
+/** 반 확인을 마친 뒤 쓰는 DB — 정수학원 선생님은 다른 선생님 반이라 권한 규칙 대신 서버로 */
+async function classDb(academyId: string | null) {
+  return (await teacherSeesWholeAcademy(academyId)) ? createAdminClient() : await createClient();
 }
 
 function revalidateTeacherClassPaths(classId?: string) {
@@ -177,7 +194,7 @@ export async function teacherAssignVocabSetToStudent(
   const denied = await assertTeacherOwnsClass(auth.profileId, classId);
   if (denied) return denied;
 
-  const supabase = await createClient();
+  const supabase = await classDb(auth.academyId);
   const result = await assignVocabSetToStudent(
     supabase,
     setId,
@@ -205,7 +222,7 @@ export async function teacherDeactivateClass(
   const denied = await assertTeacherOwnsClass(auth.profileId, classId);
   if (denied) return denied;
 
-  const supabase = await createClient();
+  const supabase = await classDb(auth.academyId);
   const { data: existing } = await supabase
     .from("classes")
     .select("id, name")
@@ -240,7 +257,15 @@ export async function teacherRemoveVocabSetFromStudent(
   const denied = await assertTeacherOwnsClass(auth.profileId, classId);
   if (denied) return denied;
 
-  const supabase = await createClient();
+  const supabase = await classDb(auth.academyId);
+  // 이 반 배정만 지운다(서버 권한으로 지울 때 다른 반 배정을 건드리지 않게)
+  const { data: owned } = await supabase
+    .from("vocab_assignments")
+    .select("id")
+    .eq("id", assignmentId)
+    .eq("class_id", classId)
+    .maybeSingle();
+  if (!owned) return { ok: false, message: "이 반 배정을 찾을 수 없습니다." };
   const result = await removeVocabAssignment(supabase, assignmentId);
 
   if (result.ok) {

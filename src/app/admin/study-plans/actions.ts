@@ -67,6 +67,7 @@ export async function createPlanAction(input: {
     return { ok: false, message: e instanceof Error ? e.message : "만들지 못했어요." };
   }
   revalidatePath("/admin/study-plans");
+  revalidatePath("/teacher/study-plans");
   return { ok: true, message: "일정표를 만들었어요." };
 }
 
@@ -121,6 +122,7 @@ export async function savePlanAction(input: {
     console.error("[study-plan] sync after save failed", e);
   }
   revalidatePath("/admin/study-plans");
+  revalidatePath("/teacher/study-plans");
   // 학생이 보는 화면도 다시 그리게 한다
   revalidatePath("/student/plan");
   return { ok: true, message: "저장했어요." };
@@ -365,6 +367,7 @@ export async function assignToStudentsAction(input: {
     }
   }
   revalidatePath("/admin/study-plans");
+  revalidatePath("/teacher/study-plans");
   revalidatePath("/student/plan");
   return {
     ok: failed.length === 0,

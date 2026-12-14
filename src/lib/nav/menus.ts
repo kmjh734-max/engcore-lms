@@ -4,6 +4,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { isGrammarBankOpen } from "@/lib/grammar-bank/queries";
 import { isVocabDiagOpen } from "@/lib/vocab-diagnostic/access";
 import { isMiddleSchoolOpen } from "@/lib/middle-school/queries";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 /*
  * 관리자·강사 왼쪽 메뉴. 레이아웃과 홈 「사용법」 창이 같은 목록을 쓴다 — 사용법도 그 학원에 열린 메뉴만
@@ -80,6 +81,7 @@ const TEACHER_NAV: NavItem[] = [
   { href: "/teacher/classes", label: "반 관리", group: "수업 운영" },
   { href: "/teacher/students", label: "학생 관리", group: "수업 운영" },
   { href: "/teacher/progress", label: "수강 현황", group: "수업 운영" },
+  { href: "/teacher/study-plans", label: "학습일정표", group: "수업 운영" },
   { href: "/teacher/courses", label: "동영상강좌 관리", group: "학생 학습" },
   { href: "/teacher/vocab", label: "단어학습", group: "학생 학습" },
   { href: "/teacher/listening", label: "듣기학습", group: "학생 학습" },
@@ -92,10 +94,16 @@ const TEACHER_NAV: NavItem[] = [
 
 /** 그 학원 강사에게 보이는 메뉴 */
 export async function getTeacherNavItems(academyId: string | null | undefined): Promise<NavItem[]> {
-  const [grammarOpen, middleOpen] = await Promise.all([isGrammarBankOpen(academyId), isMiddleSchoolOpen(academyId)]);
+  const [grammarOpen, middleOpen, whole] = await Promise.all([
+    isGrammarBankOpen(academyId),
+    isMiddleSchoolOpen(academyId),
+    teacherSeesWholeAcademy(academyId),
+  ]);
   return filterNavItems(
     TEACHER_NAV.filter(
       (item) =>
+        // 학습일정표는 학원 학생 전부를 다루는 학원(정수학원) 선생님만(2026-12-14)
+        (whole || item.href !== "/teacher/study-plans") &&
         (grammarOpen || item.href !== "/teacher/grammar") &&
         (middleOpen || item.href !== "/teacher/middle-school") &&
         (middleOpen || item.href !== "/teacher/main-books"),

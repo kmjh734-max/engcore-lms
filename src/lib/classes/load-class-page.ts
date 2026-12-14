@@ -58,9 +58,11 @@ export async function loadClassPageData(
     classId: string;
     tab: ClassTab;
     todayIso: string;
+    /** 강사가 학원 반 전부를 다루는 학원(정수학원): 담당 대신 이 학원 반인지만 본다 */
+    wholeAcademyId?: string;
   }
 ): Promise<ClassPageData | null> {
-  const { variant, viewerId, classId, tab, todayIso } = params;
+  const { variant, viewerId, classId, tab, todayIso, wholeAcademyId } = params;
 
   let classQuery = supabase
     .from("classes")
@@ -68,7 +70,8 @@ export async function loadClassPageData(
       "id, name, description, is_active, weekdays, start_time, end_time, room, teacher_id, academy_id, teacher:profiles!classes_teacher_id_fkey(id, name)"
     )
     .eq("id", classId);
-  if (variant === "teacher") classQuery = classQuery.eq("teacher_id", viewerId);
+  if (wholeAcademyId) classQuery = classQuery.eq("academy_id", wholeAcademyId);
+  else if (variant === "teacher") classQuery = classQuery.eq("teacher_id", viewerId);
   const { data: classRow } = await classQuery.maybeSingle();
   if (!classRow) return null;
 

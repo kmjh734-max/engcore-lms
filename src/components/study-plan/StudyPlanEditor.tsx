@@ -256,8 +256,10 @@ export function StudyPlanEditor({
     if (r.missing.length > 0) {
       setMsg({ ok: false, text: `Day ${r.missing.join(", ")} 단어장은 이 학생에게 배정된 것이 없어 빼고 뽑았어요.` });
     }
-    const params = new URLSearchParams({ sets: r.setIds.join(","), mode: "exam", back: "/admin/study-plans" });
-    const url = `/admin/vocab/print?${params.toString()}`;
+    // 선생님 화면(/teacher/study-plans)에서 열면 선생님 단어 인쇄로
+    const base = window.location.pathname.startsWith("/teacher") ? "/teacher" : "/admin";
+    const params = new URLSearchParams({ sets: r.setIds.join(","), mode: "exam", back: `${base}/study-plans` });
+    const url = `${base}/vocab/print?${params.toString()}`;
     if (win) win.location.href = url;
     else window.location.href = url;
   }

@@ -5,6 +5,7 @@ import {
   parseStudentFilters,
 } from "@/lib/admin/list-students-page";
 import { StudentsBoard } from "@/components/accounts/StudentsBoard";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 interface PageProps {
   searchParams: Promise<{
@@ -21,18 +22,32 @@ export default async function TeacherStudentsPage({ searchParams }: PageProps) {
   const filters = parseStudentFilters(sp);
   const profile = await getCurrentProfile();
   const teacherId = profile!.id;
-  // 강사 권한으로는 원장님이 등록한 학생을 읽지 못해, 서버에서 같은 학원·내 학생으로 좁혀 읽는다
-  const data = await loadStudentsPageData(createAdminClient(), filters, {
-    teacherVisible: { teacherId, academyId: profile!.academy_id ?? "" },
-    classTeacherId: teacherId,
-    courseTeacherId: teacherId,
-  });
+  const academyId = profile!.academy_id ?? "";
+  const whole = await teacherSeesWholeAcademy(academyId);
+  // 강사 권한으로는 원장님이 등록한 학생을 읽지 못해, 서버에서 같은 학원·내 학생으로 좁혀 읽는다.
+  // 정수학원은 학원 학생 전부·반 전부(선생님 2026-12-14).
+  const data = await loadStudentsPageData(
+    createAdminClient(),
+    filters,
+    whole
+      ? { academyId, courseTeacherId: teacherId }
+      : {
+          teacherVisible: { teacherId, academyId },
+          classTeacherId: teacherId,
+          courseTeacherId: teacherId,
+        },
+  );
 
   return (
     <StudentsBoard
       variant="teacher"
       title="학생 관리"
-      description="내가 등록한 학생과 내 반 학생을 관리하고, 담당 강좌를 배정합니다."
+      description={
+        whole
+          ? "학원 학생을 등록하고 반에 넣고, 담당 강좌를 배정합니다."
+          : "내가 등록한 학생과 내 반 학생을 관리하고, 담당 강좌를 배정합니다."
+      }
+      classPickerOnCreate={whole}
       rows={data.rows}
       classOptions={data.classOptions}
       courseOptions={data.courseOptions}

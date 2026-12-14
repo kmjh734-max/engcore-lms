@@ -42,12 +42,13 @@ export function StudentsBoard({
   allowDelete,
   reportsHref,
   autoOpenCreate = false,
+  classPickerOnCreate = false,
 }: {
   variant: "admin" | "teacher";
   title: string;
   description: string;
   rows: StudentListRow[];
-  classOptions: { id: string; name: string }[];
+  classOptions: { id: string; name: string; teacherName?: string | null; isActive?: boolean }[];
   courseOptions: { id: string; title: string }[];
   filters: { q: string; classId: string; status: StudentStatusFilter };
   pagination: { page: number; total: number; pageSize: number };
@@ -56,6 +57,8 @@ export function StudentsBoard({
   allowDelete: boolean;
   reportsHref: string;
   autoOpenCreate?: boolean;
+  /** 강사 화면에서도 등록하면서 반 넣기(학원 학생 전부를 다루는 학원) */
+  classPickerOnCreate?: boolean;
 }) {
   const router = useRouter();
   const pathname = usePathname();
@@ -141,7 +144,7 @@ export function StudentsBoard({
             <option value="">반: 전체</option>
             {classOptions.map((c) => (
               <option key={c.id} value={c.id}>
-                {c.name}
+                {c.teacherName ? `${c.name} · ${c.teacherName}` : c.name}
               </option>
             ))}
           </select>
@@ -298,7 +301,11 @@ export function StudentsBoard({
           onSubmit={actions.create}
           onClose={() => setDialog(null)}
           withStudentDetails
-          classOptions={variant === "admin" ? classOptions : undefined}
+          classOptions={
+            variant === "admin" || classPickerOnCreate
+              ? classOptions.filter((c) => c.isActive !== false) // 보관한 반에는 넣을 수 없다
+              : undefined
+          }
           onCreateClass={
             variant === "admin"
               ? async (name) => {

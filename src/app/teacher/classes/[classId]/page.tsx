@@ -9,6 +9,7 @@ import { loadClassPageData, parseClassTab } from "@/lib/classes/load-class-page"
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { loadClassVocabPanelData } from "@/lib/vocab/load-class-vocab";
 import * as classActions from "@/app/teacher/classes/actions";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 interface PageProps {
   params: Promise<{ classId: string }>;
@@ -19,14 +20,18 @@ export default async function TeacherClassDetailPage({ params, searchParams }: P
   const [{ classId }, sp] = await Promise.all([params, searchParams]);
   const tab = parseClassTab(sp.tab);
   const profile = await getCurrentProfile();
-  const supabase = await createClient();
+  const admin = createAdminClient();
+  // 정수학원 선생님은 다른 선생님 반도 연다(선생님 2026-12-14) — 권한 규칙 대신 서버에서 학원으로 확인
+  const whole = await teacherSeesWholeAcademy(profile!.academy_id);
+  const supabase = whole ? admin : await createClient();
 
-  const data = await loadClassPageData(supabase, createAdminClient(), {
+  const data = await loadClassPageData(supabase, admin, {
     variant: "teacher",
     viewerId: profile!.id,
     classId,
     tab,
     todayIso: getTodayIsoKorea(),
+    wholeAcademyId: whole ? (profile!.academy_id ?? "") : undefined,
   });
 
   if (!data) notFound();

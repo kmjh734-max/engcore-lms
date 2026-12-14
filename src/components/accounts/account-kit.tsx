@@ -303,7 +303,7 @@ export function AccountCreateModal({
   /** 학생 등록에서는 학교·학년·연락처를 같이 받는다(학습일정표에 쓴다) */
   withStudentDetails?: boolean;
   /** 등록하면서 넣을 반 고르기 */
-  classOptions?: { id: string; name: string }[];
+  classOptions?: { id: string; name: string; teacherName?: string | null }[];
   /** 그 자리에서 새 반 만들기 — 만든 반의 id를 돌려준다 */
   onCreateClass?: (name: string) => Promise<string | null>;
 }) {
@@ -322,7 +322,9 @@ export function AccountCreateModal({
     setDetails((d) => ({ ...d, [k]: e.target.value }));
 
   const [classIds, setClassIds] = useState<string[]>([]);
-  const [extraClasses, setExtraClasses] = useState<{ id: string; name: string }[]>([]);
+  const [extraClasses, setExtraClasses] = useState<
+    { id: string; name: string; teacherName?: string | null }[]
+  >([]);
   const [newClassName, setNewClassName] = useState("");
   const [makingClass, setMakingClass] = useState(false);
   const [classBusy, setClassBusy] = useState(false);
@@ -425,6 +427,9 @@ export function AccountCreateModal({
                   >
                     {on ? "✓ " : ""}
                     {c.name}
+                    <span className={`ml-1 text-[12px] font-normal ${on ? "text-brand-600" : "text-slate-400"}`}>
+                      {c.teacherName ? `· ${c.teacherName}` : "· 담당 없음"}
+                    </span>
                   </button>
                 );
               })}

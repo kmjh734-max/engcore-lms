@@ -3,6 +3,8 @@ import { adminJsonError, getAdminClientSafe } from "@/lib/admin/api-json";
 import { createManagedAccount } from "@/lib/admin/manage-user";
 import { requireTeacherApi } from "@/lib/auth/require-teacher-api";
 import { pickStudentDetails, saveStudentDetails } from "@/lib/accounts/student-details";
+import { addStudentToClass } from "@/lib/classes/class-assignments";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 export const runtime = "nodejs";
 
@@ -42,9 +44,33 @@ export async function POST(request: Request) {
     const newId = (result.profile as { id?: string } | null)?.id;
     if (newId) await saveStudentDetails(clientResult.admin, newId, pickStudentDetails(body));
 
+    // 등록하면서 고른 반에 바로 넣는다 — 학원 학생 전부를 다루는 학원만(선생님 2026-12-14)
+    const classIds = Array.isArray(body.classIds)
+      ? [...new Set(body.classIds.map((v) => String(v)).filter(Boolean))]
+      : [];
+    const failed: string[] = [];
+    const canPickClass = classIds.length > 0 && (await teacherSeesWholeAcademy(auth.profile.academy_id));
+    if (newId && canPickClass) {
+      for (const classId of classIds) {
+        const r = await addStudentToClass(clientResult.admin, {
+          classId,
+          studentId: newId,
+          assignedBy: auth.profile.id,
+          academyId: auth.profile.academy_id ?? undefined,
+        });
+        if (!r.ok) failed.push(r.message);
+      }
+    }
+    const added = canPickClass ? classIds.length - failed.length : 0;
+
     return NextResponse.json({
       ok: true,
-      message: result.message,
+      message:
+        failed.length > 0
+          ? `${result.message} 반 넣기에서 막힌 것이 있어요: ${failed[0]}`
+          : added > 0
+            ? `${result.message} 반 ${added}개에 넣었어요.`
+            : result.message,
       student: result.profile,
     });
   } catch (error) {

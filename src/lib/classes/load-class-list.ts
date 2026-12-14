@@ -50,7 +50,7 @@ function listeningDaysLabel(days: Set<number>): string | null {
 export async function loadClassListRows(
   supabase: SupabaseClient,
   admin: SupabaseClient,
-  options: { teacherId?: string; todayIso: string }
+  options: { teacherId?: string; academyId?: string; todayIso: string }
 ): Promise<ClassListRow[]> {
   let classQuery = supabase
     .from("classes")
@@ -59,6 +59,7 @@ export async function loadClassListRows(
     )
     .order("created_at", { ascending: false });
   if (options.teacherId) classQuery = classQuery.eq("teacher_id", options.teacherId);
+  if (options.academyId) classQuery = classQuery.eq("academy_id", options.academyId);
 
   const { data: classData } = await classQuery;
   const classes = (classData ?? []) as ClassRow[];

@@ -3,6 +3,7 @@ import { adminJsonError, getAdminClientSafe } from "@/lib/admin/api-json";
 import { resetManagedAccountPassword } from "@/lib/admin/manage-user";
 import { requireTeacherApi } from "@/lib/auth/require-teacher-api";
 import { staffAcademyScope } from "@/lib/tenant/academy-scope";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 export const runtime = "nodejs";
 
@@ -37,7 +38,10 @@ export async function POST(request: Request, context: RouteContext) {
       "student",
       body.password ?? "",
       {
-        restrictToCreatorId: auth.profile.id,
+        // 정수학원은 학원 학생 전부(선생님 2026-12-14), 다른 학원은 내가 등록한 학생만
+        restrictToCreatorId: (await teacherSeesWholeAcademy(auth.profile.academy_id))
+          ? undefined
+          : auth.profile.id,
         restrictToAcademyId: staffAcademyScope(auth.profile),
       }
     );

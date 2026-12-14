@@ -27,7 +27,7 @@ export interface StudentListRow extends StudentListDetails {
 
 export interface StudentsPageData {
   rows: StudentListRow[];
-  classOptions: { id: string; name: string }[];
+  classOptions: { id: string; name: string; teacherName?: string | null; isActive?: boolean }[];
   courseOptions: { id: string; title: string }[];
   page: number;
   total: number;
@@ -79,6 +79,8 @@ export async function loadStudentsPageData(
     courseTeacherId?: string;
     /** 강사 화면: 내가 등록한 학생 + 내 반 학생 (같은 학원 안에서) */
     teacherVisible?: { teacherId: string; academyId: string };
+    /** 강사가 학원 학생 전부를 다루는 학원(정수학원): 이 학원으로만 좁힌다 */
+    academyId?: string;
   } = {}
 ): Promise<StudentsPageData> {
   const page = Math.max(1, filters.page ?? 1);
@@ -86,8 +88,13 @@ export async function loadStudentsPageData(
   const from = (page - 1) * STUDENTS_PAGE_SIZE;
   const to = from + STUDENTS_PAGE_SIZE - 1;
 
-  let classQuery = supabase.from("classes").select("id, name").order("name");
+  // 반 이름 옆에 담당 선생님을 보여 준다(선생님 2026-12-14)
+  let classQuery = supabase
+    .from("classes")
+    .select("id, name, is_active, teacher:profiles!classes_teacher_id_fkey(name)")
+    .order("name");
   if (scope.classTeacherId) classQuery = classQuery.eq("teacher_id", scope.classTeacherId);
+  if (scope.academyId) classQuery = classQuery.eq("academy_id", scope.academyId);
   // 새로 배정할 때는 휴지통·보관 강좌를 고를 수 없다(2026-09-28)
   let courseQuery = supabase
     .from("courses")
@@ -97,6 +104,7 @@ export async function loadStudentsPageData(
     .order("title")
     .limit(500);
   if (scope.courseTeacherId) courseQuery = courseQuery.eq("teacher_id", scope.courseTeacherId);
+  if (scope.academyId) courseQuery = courseQuery.eq("academy_id", scope.academyId);
 
   const [{ data: classData }, { data: courseData }, classMembers] = await Promise.all([
     classQuery,
@@ -111,7 +119,16 @@ export async function loadStudentsPageData(
       : Promise.resolve(null),
   ]);
 
-  const classOptions = (classData ?? []) as { id: string; name: string }[];
+  const classOptions = ((classData ?? []) as {
+    id: string;
+    name: string;
+    is_active?: boolean | null;
+    teacher?: { name?: string | null } | { name?: string | null }[] | null;
+  }[])
+    .map((c) => {
+      const t = Array.isArray(c.teacher) ? c.teacher[0] : c.teacher;
+      return { id: c.id, name: c.name, teacherName: t?.name ?? null, isActive: c.is_active !== false };
+    });
   const courseOptions = (courseData ?? []) as { id: string; title: string }[];
   const empty: StudentsPageData = {
     rows: [],
@@ -131,6 +148,7 @@ export async function loadStudentsPageData(
     )
     .eq("role", "student");
   if (scope.createdBy) list = list.eq("created_by", scope.createdBy);
+  if (scope.academyId) list = list.eq("academy_id", scope.academyId);
   if (scope.teacherVisible) {
     const { teacherId, academyId } = scope.teacherVisible;
     // 서버는 한 번에 1,000줄까지 — 끝까지 넘겨 읽는다

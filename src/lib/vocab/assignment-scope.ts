@@ -1,6 +1,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { fetchAllPages, fetchByIdChunks } from "@/lib/vocab/fetch-all";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 /**
  * 배정하는 사람의 범위.
@@ -31,6 +32,10 @@ export async function loadAssignerScope(
   const role = actor.role as string;
   const academyId = (actor.academy_id as string | null) ?? null;
   if (role !== "teacher") {
+    return { id: actorId, role, academyId, classIds: null, studentIds: null };
+  }
+  // 정수학원 선생님은 학원 학생 전부(선생님 2026-12-14)
+  if (await teacherSeesWholeAcademy(academyId)) {
     return { id: actorId, role, academyId, classIds: null, studentIds: null };
   }
 
