@@ -1170,7 +1170,7 @@ export function StudyPlanEditor({
                     주차 빼기
                   </button>
                 </th>
-                <th className="w-28 px-2 py-2">영역</th>
+                <th className="w-32 px-2 py-2">영역</th>
                 <th className="w-56 px-2 py-2">교재명</th>
                 {Array.from({ length: sessions }, (_, i) => (
                   <th key={i} className="px-2 py-2">
@@ -1452,11 +1452,15 @@ function AreaNameInput({
 }) {
   const [draft, setDraft] = useState(value);
   const commit = () => {
-    const next = draft.trim();
-    if (!next || next === value || taken.includes(next)) {
+    let next = draft.trim();
+    if (!next || next === value) {
       setDraft(value);
       return;
     }
+    // 같은 이름 영역이 있으면 되돌리지 않고 「독해 2」처럼 붙인다 — 되돌리면 입력이 안 되는 것처럼 보였다(선생님 2026-12-14)
+    const base = next;
+    for (let n = 2; taken.includes(next); n++) next = `${base} ${n}`;
+    setDraft(next);
     onCommit(next);
   };
   return (

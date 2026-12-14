@@ -65,10 +65,21 @@ try {
   await wait(1000);
   const areaVals = () => page.$$eval("tbody td:nth-child(2) input", (xs) => xs.map((x) => (x as HTMLInputElement).value));
   console.log("처음 영역", await areaVals());
-  // ① 첫 영역 칸에 한 글자씩 치기
+  // ① 첫 영역 칸에 한글 입력기처럼(조합 중 글자 → 확정) 치기
   const inputs = await page.$$("tbody td:nth-child(2) input");
   await inputs[0]!.click({ clickCount: 3 });
-  await page.keyboard.type("문법 심화", { delay: 40 });
+  const cdp = await page.createCDPSession();
+  const steps: { comp?: string; commit?: string }[] = [
+    { comp: "ㄷ" }, { comp: "도" }, { comp: "독" }, { commit: "독", comp: "ㅎ" }, { comp: "해" }, { commit: "해" },
+  ];
+  for (const st of steps) {
+    if (st.commit) await cdp.send("Input.insertText", { text: st.commit });
+    if (st.comp) await cdp.send("Input.imeSetComposition", { text: st.comp, selectionStart: 1, selectionEnd: 1 });
+    await wait(80);
+    const v = await page.evaluate("document.activeElement && document.activeElement.tagName === 'INPUT' ? document.activeElement.value : '포커스 없음'");
+    console.log("  조합", JSON.stringify(st), "→ 칸", v);
+  }
+  await page.keyboard.type(" 심화", { delay: 40 });
   const focused = await page.evaluate(() => (document.activeElement as HTMLInputElement | null)?.value ?? null);
   console.log("치는 중 칸 값", focused);
   await page.keyboard.press("Enter");
