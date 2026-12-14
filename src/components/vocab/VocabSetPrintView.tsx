@@ -951,8 +951,13 @@ export function VocabSetPrintView({
               className={`vocab-print-page vocab-print-page--${size} vocab-print-page--exam vocab-exam-spacing-${examSettings.layout.lineSpacing} vocab-print-page--font-${fontScale} ${bindingMargin ? "vocab-print-page--bind" : "vocab-print-page--nobind"}`}
               style={examPageStyle}
             >
+              {/*
+               * 격자 칸은 기본으로 같은 줄의 가장 큰 문항 높이로 늘어난다 — 그대로 재면 두 줄 문항 옆 문항까지
+               * 크게 잡혀 쪽 아래가 비었다(3단에서 4~5줄, 선생님 2026-12-14). 문항마다 제 높이로 잰다.
+               */}
               <div
                 className={`vocab-exam-list vocab-exam-list--basic vocab-exam-list--${examCols}col`}
+                style={{ alignItems: "start" }}
               >
                 {examBasicQuestions.map((q) => (
                   <div key={q.number} data-measure-basic={q.number}>

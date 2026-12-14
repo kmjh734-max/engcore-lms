@@ -5263,3 +5263,66 @@ body[data-vocab-print-scope="exam"] .vocab-print-page--answer-key {
     outline: 1px solid #e3a25a;
   }
 }
+
+/*
+ * 단어 시험지 단 수 다듬기(선생님 2026-12-14):
+ * - 2단도 한 쪽에 50문항은 들어가게 — 단답 한 줄의 위아래 여백을 줄이고, 문제 칸을 넓혀 두 줄로 접히는 일을 줄인다.
+ * - 3단은 글씨가 너무 작았다(문제 11px·보기 9px) — 2단과 1px 차이로만 줄이고, 보기 줄 간격으로 높이를 맞춘다.
+ * - 학생 이름 칸을 크게.
+ */
+.vocab-exam-row--inline {
+  padding: 4px 0 3px;
+}
+.vocab-exam-list--2col .vocab-exam-row--inline .vocab-exam-q-head {
+  max-width: 66%;
+}
+.vocab-exam-list--basic.vocab-exam-list--3col .vocab-exam-q-no {
+  font-size: 13px;
+}
+.vocab-exam-list--basic.vocab-exam-list--3col .vocab-exam-prompt {
+  font-size: calc(var(--vocab-body-size) + 1px);
+}
+.vocab-exam-list--basic.vocab-exam-list--3col .vocab-exam-choices li {
+  font-size: calc(var(--vocab-small-size) + 1px);
+  line-height: 1.32;
+}
+.vocab-exam-list--basic.vocab-exam-list--3col .vocab-exam-choices {
+  margin-top: 5px;
+}
+.vd-head-right {
+  font-size: 13px;
+}
+.vd-field--name {
+  font-size: 13px;
+  font-weight: 800;
+  color: #111827;
+}
+.vd-field--name i {
+  min-width: 112px;
+  height: 22px;
+  line-height: 22px;
+  font-size: 16px;
+  font-weight: 800;
+  border-bottom: 1.5px solid #475569;
+}
+.vocab-print-page--b5 .vd-field--name i {
+  min-width: 110px;
+}
+/* 2단 객관식: 보기 넷을 2×2로(세로 넷이면 한 쪽 16문항뿐이었다 — 선생님 2026-12-14) */
+.vocab-exam-list--basic.vocab-exam-list--2col .vocab-exam-choices {
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 8px;
+  margin-top: 5px;
+}
+.vocab-exam-list--basic.vocab-exam-list--2col .vocab-exam-choices li {
+  line-height: 1.32;
+  overflow-wrap: anywhere;
+}
+/* 3단 객관식도 보기 2×2(세로 넷이면 2단과 거의 같은 27문항 — 선생님 2026-12-14) */
+.vocab-exam-list--basic.vocab-exam-list--3col .vocab-exam-choices {
+  grid-template-columns: 1fr 1fr;
+  gap: 1px 6px;
+}
+.vocab-exam-list--basic.vocab-exam-list--3col .vocab-exam-choices li {
+  overflow-wrap: anywhere;
+}
