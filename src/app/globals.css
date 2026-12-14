@@ -5297,16 +5297,18 @@ body[data-vocab-print-scope="exam"] .vocab-print-page--answer-key {
   font-weight: 800;
   color: #111827;
 }
+/* 학생 이름은 크게 — 누구 시험지인지 한눈에(선생님 2026-12-14 「이름이 좀 크게」) */
 .vd-field--name i {
-  min-width: 112px;
-  height: 22px;
-  line-height: 22px;
-  font-size: 16px;
-  font-weight: 800;
+  min-width: 130px;
+  height: 30px;
+  line-height: 30px;
+  font-size: 24px;
+  font-weight: 900;
   border-bottom: 1.5px solid #475569;
 }
 .vocab-print-page--b5 .vd-field--name i {
-  min-width: 110px;
+  min-width: 120px;
+  font-size: 21px;
 }
 /* 2단 객관식: 보기 넷을 2×2로(세로 넷이면 한 쪽 16문항뿐이었다 — 선생님 2026-12-14) */
 .vocab-exam-list--basic.vocab-exam-list--2col .vocab-exam-choices {

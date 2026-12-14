@@ -27,6 +27,6 @@ export async function GET(req: Request) {
   });
   // 학습일정표에서 열면 학생 이름을 이름 칸에 미리 넣는다(선생님 2026-12-14)
   const student = (q.get("name") ?? "").trim().slice(0, 30).replace(/[<>&"]/g, "");
-  const filled = student ? html.replace('<td class="k">이름</td><td></td>', `<td class="k">이름</td><td style="font-weight:700">${student}</td>`) : html;
+  const filled = student ? html.replace('<td class="k">이름</td><td></td>', `<td class="k">이름</td><td style="font-weight:900;font-size:17pt;line-height:1.1">${student}</td>`) : html;
   return new NextResponse(filled, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "private, no-store" } });
 }
