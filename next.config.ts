@@ -58,6 +58,10 @@ const nextConfig: NextConfig = {
     "/admin/main-books/eogudok": ["./content/eogudok/**/*"],
     "/teacher/main-books/eogudok": ["./content/eogudok/**/*"],
   },
+  // (사)한국사교육연구협의회 소식지 전자책: /kapts/16 → public/kapts/16/index.html
+  async rewrites() {
+    return [{ source: "/kapts/:no(\\d+)", destination: "/kapts/:no/index.html" }];
+  },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "**.supabase.co" },

@@ -53,6 +53,8 @@ const PUBLIC_PREFIXES = [
   "/api/payments/toss/webhook",
   // 서버끼리 부르는 변형문제 생성 이어 받기. 라우트에서 서명으로 확인한다.
   "/api/question-generator/continue",
+  // (사)한국사교육연구협의회 소식지 전자책(public/kapts): 정적 파일, 누구나 링크로 본다
+  "/kapts",
 ];
 
 function isPublicPath(pathname: string): boolean {

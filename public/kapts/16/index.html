@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<base href="/kapts/16/">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>(사)한국사교육연구협의회 소식지 제16호 · 2026 가을</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="📖 한사협 소식지 제16호 (2026 가을)">
+<meta property="og:description" content="(사)한국사교육연구협의회 소식지입니다. 눌러서 책장을 넘겨 보세요.">
+<meta name="description" content="(사)한국사교육연구협의회 소식지입니다. 눌러서 책장을 넘겨 보세요.">
+<meta property="og:url" content="https://www.engcore.co.kr/kapts/16">
+<meta property="og:image" content="https://www.engcore.co.kr/kapts/16/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#1c2437;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#fff;user-select:none}
+#bg{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 40%,#34446e 0%,#1c2437 70%)}
+header{position:fixed;left:0;right:0;top:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;z-index:20}
+header .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px;font-weight:700;letter-spacing:-.3px;opacity:.92}
+@media(max-width:370px){header .t small{display:none}}
+header .t small{font-weight:500;opacity:.6;margin-left:6px}
+.ib{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ib:active{background:rgba(255,255,255,.25)}
+.hb{display:flex;gap:8px}
+#stage{position:fixed;left:0;right:0;top:52px;bottom:64px;display:flex;align-items:center;justify-content:center}
+#book{box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.page{background:#fff}
+.page img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none}
+footer{position:fixed;left:0;right:0;bottom:0;height:64px;display:flex;align-items:center;justify-content:center;gap:18px;z-index:20}
+#pn{min-width:84px;text-align:center;font-size:15px;font-weight:600;opacity:.85}
+#bar{position:fixed;left:0;bottom:0;height:3px;background:#f68930;transition:width .3s;z-index:21}
+#hint{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:rgba(0,0,0,.55);padding:10px 18px;border-radius:22px;font-size:14px;z-index:30;transition:opacity .6s;pointer-events:none;white-space:nowrap}
+#toc{position:fixed;inset:0;background:rgba(15,20,35,.94);z-index:40;display:none;flex-direction:column;padding:70px 28px 28px}
+#toc.on{display:flex}
+#toc h2{font-size:20px;margin-bottom:18px;letter-spacing:-.4px}
+#toc a{display:flex;justify-content:space-between;padding:16px 4px;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:17px;letter-spacing:-.3px}
+#toc a span{opacity:.5;font-size:14px}
+#toc a i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:10px;vertical-align:2px}
+#toc .x{position:absolute;right:16px;top:12px}
+#zoom{position:fixed;inset:0;background:#000;z-index:50;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+#zoom.on{display:block}
+#zoom img{width:200%;max-width:none;display:block}
+#zoom .x{position:fixed;right:14px;top:12px;z-index:51}
+#loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:15px;opacity:.7;z-index:5}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="loading">소식지를 펼치는 중…</div>
+<header>
+  <div class="t">한사협 소식지<small>제16호 · 2026 가을</small></div>
+  <div class="hb">
+    <button class="ib" id="snd" title="넘김 소리">🔊</button>
+    <button class="ib" id="zm" title="크게 보기">🔍</button>
+    <button class="ib" id="menu" title="목차">☰</button>
+  </div>
+</header>
+<div id="stage"><div id="book"></div></div>
+<footer>
+  <button class="ib" id="prev">‹</button>
+  <div id="pn">1 / 20</div>
+  <button class="ib" id="next">›</button>
+</footer>
+<div id="bar"></div>
+<div id="hint">옆으로 밀어서 책장을 넘겨 보세요</div>
+
+<div id="toc">
+  <button class="ib x" id="tocx">✕</button>
+  <h2>목차</h2>
+  <a data-p="1"><b><i style="background:#ffe0b3"></i>People · 홍현민 이사 인터뷰</b><span>1</span></a>
+  <a data-p="4"><b><i style="background:#5b7bd5"></i>총회/임원회의 소식</b><span>4</span></a>
+  <a data-p="7"><b><i style="background:#f68930"></i>학술대회/입학설명회 소식</b><span>7</span></a>
+  <a data-p="9"><b><i style="background:#8cc642"></i>한사협 활동 및 대외소식</b><span>9</span></a>
+  <a data-p="14"><b><i style="background:#00ad8d"></i>회원 동정 소식</b><span>14</span></a>
+  <a data-p="16"><b><i style="background:#00ad8d"></i>도서 발행 소식</b><span>16</span></a>
+  <a data-p="17"><b><i style="background:#aaa"></i>조직도 · 회원 안내</b><span>17</span></a>
+</div>
+
+<div id="zoom"><button class="ib x" id="zx">✕</button><img id="zimg" alt=""></div>
+
+<script src="page-flip.browser.js"></script>
+<script>
+// 페이지 목록: 19쪽 + 뒤표지 앞에 빈 속지 한 장(펼침면을 맞추기 위함)
+const files=[];for(let i=1;i<=18;i++)files.push('pages/p'+String(i).padStart(2,'0')+'.jpg');
+files.push(null);files.push('pages/p19.jpg');
+const TOTAL=files.length, PW=1241, PH=1754;
+const book=document.getElementById('book');
+files.forEach((f,i)=>{const d=document.createElement('div');d.className='page';
+  if(i===0||i===TOTAL-1)d.dataset.density='hard';
+  if(f){const im=document.createElement('img');im.src=f;im.alt=(i+1)+'쪽';im.loading=i<4?'eager':'lazy';d.appendChild(im);}
+  book.appendChild(d);});
+
+const stage=document.getElementById('stage');
+function size(){const w=stage.clientWidth-16,h=stage.clientHeight-8;const portrait=w<h*1.1;
+  const cols=portrait?1:2;let pw=Math.min(w/cols,h*PW/PH);return{w:Math.floor(pw),h:Math.floor(pw*PH/PW),portrait};}
+const s=size();
+book.style.width=(s.portrait?s.w:s.w*2)+'px';book.style.height=s.h+'px';
+const pf=new St.PageFlip(book,{width:s.w,height:s.h,size:'fixed',showCover:true,usePortrait:true,
+  maxShadowOpacity:.5,flippingTime:800,mobileScrollSupport:false,drawShadow:true});
+pf.loadFromHTML(document.querySelectorAll('.page'));
+document.getElementById('loading').style.display='none';
+
+const pn=document.getElementById('pn'),bar=document.getElementById('bar');
+function label(i){const real=i===TOTAL-2?null:(i===TOTAL-1?19:i+1);return real?real:'';}
+function upd(){const i=pf.getCurrentPageIndex();
+  pn.textContent=(i===TOTAL-1?19:Math.min(i+1,19))+' / 19';
+  bar.style.width=((i+1)/TOTAL*100)+'%';}
+pf.on('flip',()=>{upd();});
+pf.on('changeState',e=>{if(e.data==='flipping'||e.data==='user_fold')rustle();});
+upd();
+
+document.getElementById('prev').onclick=()=>pf.flipPrev();
+document.getElementById('next').onclick=()=>pf.flipNext();
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')pf.flipNext();if(e.key==='ArrowLeft')pf.flipPrev();});
+
+// 목차
+const toc=document.getElementById('toc');
+document.getElementById('menu').onclick=()=>toc.classList.add('on');
+document.getElementById('tocx').onclick=()=>toc.classList.remove('on');
+toc.querySelectorAll('a').forEach(a=>a.onclick=()=>{toc.classList.remove('on');pf.flip(+a.dataset.p-1);});
+
+// 크게 보기 (현재 쪽)
+const zoom=document.getElementById('zoom'),zimg=document.getElementById('zimg');
+document.getElementById('zm').onclick=()=>{const i=pf.getCurrentPageIndex();const f=files[i]||files[i-1];
+  zimg.src=f;zoom.classList.add('on');zoom.scrollTo(0,0);};
+document.getElementById('zx').onclick=()=>zoom.classList.remove('on');
+
+// 사라락 — 종이 넘기는 소리 (외부 파일 없이 합성)
+let ac=null,sound=true,last=0;
+const snd=document.getElementById('snd');
+snd.onclick=()=>{sound=!sound;snd.textContent=sound?'🔊':'🔇';};
+function rustle(){if(!sound)return;const now=Date.now();if(now-last<500)return;last=now;
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+    const dur=.42,n=Math.floor(ac.sampleRate*dur),buf=ac.createBuffer(1,n,ac.sampleRate),d=buf.getChannelData(0);
+    for(let k=0;k<n;k++){const t=k/n;const env=Math.pow(Math.sin(Math.PI*Math.min(1,t*1.15)),1.6)*(0.6+0.4*Math.random());d[k]=(Math.random()*2-1)*env;}
+    const src=ac.createBufferSource();src.buffer=buf;
+    const bp=ac.createBiquadFilter();bp.type='bandpass';bp.Q.value=.7;
+    bp.frequency.setValueAtTime(2600,ac.currentTime);bp.frequency.linearRampToValueAtTime(5200,ac.currentTime+dur);
+    const hp=ac.createBiquadFilter();hp.type='highpass';hp.frequency.value=900;
+    const g=ac.createGain();g.gain.value=.22;
+    src.connect(bp).connect(hp).connect(g).connect(ac.destination);src.start();}catch(e){}}
+
+// 안내 문구
+setTimeout(()=>document.getElementById('hint').style.opacity=0,3500);
+// 화면 회전 시 다시 맞춤
+let rt,lw=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-lw)<40)return;clearTimeout(rt);
+  rt=setTimeout(()=>{const i=pf.getCurrentPageIndex();location.hash='p'+i;location.reload();},400);});
+if(location.hash.startsWith('#p')){const i=+location.hash.slice(2);if(i>0)pf.turnToPage(i);upd();}
+</script>
+</body>
+</html>
