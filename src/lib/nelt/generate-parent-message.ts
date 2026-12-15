@@ -14,6 +14,7 @@ import {
   joinKoreanList,
   normalizeStudentNamesInMessage,
   withEunNeun,
+  hasBatchim,
 } from "@/lib/nelt/korean-name";
 import { ACADEMY_NAME } from "@/lib/branding";
 import { openAiFetch } from "@/lib/ai-usage/openai-fetch";
@@ -273,6 +274,16 @@ function variationIndex(
 }
 
 /** 「초등학교 5-6학년」→「초등 5-6학년」 */
+/** 「독해」+가, 「문법」+이 */
+function withIGa(word: string): string {
+  return `${word}${hasBatchim(word) ? "이" : "가"}`;
+}
+
+/** 문장 속에서는 「초등 4학년 (상)」의 (상)을 뺀다 */
+function proseLevel(level: string | null | undefined): string {
+  return compactLevel(level).replace(/\s*\((상|중|하)\)\s*$/, "");
+}
+
 function compactLevel(level: string | null | undefined): string {
   if (!level) return "";
   return level
@@ -350,31 +361,28 @@ export function neltGrowthCheckLines(
   return out.slice(0, limit);
 }
 
-/** 수업에서 다시 챙길 것 한 줄 (조사·중복 정리) */
-function neltPlanLine(analysis: NeltGrowthAnalysis): string | null {
-  const cats = [
-    ...new Set(
-      (analysis.focusGrammar ?? [])
-        .map((g) => g.category?.trim())
-        .filter((c): c is string => Boolean(c))
-    ),
-  ].slice(0, 3);
-  const parts: string[] = [];
-  if (cats.length > 0) {
-    const list = joinKoreanList(cats);
-    parts.push(`${list} 같은 문법을 패턴 문장으로 다시 다지고`);
-  }
-  const focusDomains = analysis.domainGrowth
-    .filter((d) => d.status === "focus_needed" && d.domain !== "grammar")
-    .map((d) => d.label);
-  if (focusDomains.length > 0) {
-    const list = joinKoreanList(focusDomains.slice(0, 2));
-    parts.push(`${list}${withEunNeun(list)} 자주 틀리는 유형을 수업에서 한 번 더 짚겠습니다`);
-  } else if (parts.length > 0) {
-    parts.push("넓어진 어휘를 문장 속에서 쓰는 연습을 이어가겠습니다");
-  }
-  if (parts.length === 0) return null;
-  return "이제 수업에서는 " + parts.join(", ") + ".";
+/** 「Lv. 4」+로, 「초등 3학년」+으로 — 숫자·받침 보고 으로/로 */
+function withEuro(word: string): string {
+  const w = word.trim();
+  const last = w[w.length - 1] ?? "";
+  if (/[0-9]/.test(last)) return "13678".includes(last) ? (last === "3" || last === "6" ? "으로" : "로") : "로";
+  const code = last.charCodeAt(0) - 0xac00;
+  if (code < 0 || code > 11171) return "로";
+  const jong = code % 28;
+  return jong === 0 || jong === 8 ? "로" : "으로"; // 8 = ㄹ
+}
+
+function grownDomains(analysis: NeltGrowthAnalysis) {
+  return analysis.domainGrowth
+    .filter(
+      (d) =>
+        (d.status === "major_growth" || d.status === "growth") &&
+        (d.levelDelta ?? 0) > 0.4 &&
+        d.beforeLevel &&
+        d.afterLevel &&
+        d.beforeLevel !== d.afterLevel
+    )
+    .sort((a, b) => (b.levelDelta ?? 0) - (a.levelDelta ?? 0));
 }
 
 function ym(iso: string | null | undefined): string | null {
@@ -382,7 +390,12 @@ function ym(iso: string | null | undefined): string | null {
   return `${iso.slice(0, 4)}.${iso.slice(5, 7)}`;
 }
 
-/** 규칙 기반 초안 — 값 들지 않음. 버전별로 여는 말·칭찬·맺음을 바꾼다. */
+/**
+ * 규칙 기반 기본 안내문 — 값 들지 않음.
+ * 꼴은 선생님이 고른 카톡(2026-12-15 정후 어머님 글): 성장 두 가지 → [기간 변화] 목록 →
+ * NELT 한 까닭과 종합 레벨 → 나머지 영역 + 칭찬 → 앞으로 → 리포트 안내 → 맺음.
+ * 「다른 말투로」(messageVersion)는 같은 꼴에서 문장만 바꾼다.
+ */
 export function buildNeltParentMessageFallback(
   analysis: NeltGrowthAnalysis,
   academyNameOrMeta: string | NeltParentMessageMeta = ACADEMY_NAME,
@@ -393,98 +406,162 @@ export function buildNeltParentMessageFallback(
       ? { academyName: academyNameOrMeta }
       : academyNameOrMeta;
   const m = resolveMeta(analysis, metaIn);
-  const { studentSubjectName, studentTopicName } = m.names;
-  const vi = m.version.index;
-  const short = tone === "short" || vi === 5;
-  const detail = tone === "detail";
-  const checks = neltGrowthCheckLines(analysis, short ? 3 : detail ? 6 : 4);
-  const plan = neltPlanLine(analysis);
+  const { studentSubjectName, studentTopicName, parentAddressName } = m.names;
+  const vi = m.version.index % 3;
+  const short = tone === "short";
   const n = analysis.attemptCount;
+  const checks = neltGrowthCheckLines(analysis, short ? 3 : tone === "detail" ? 6 : 4);
+  const grown = grownDomains(analysis);
+  const v = analysis.vocabularyGrowth;
+  const vocabUp = !!(v.beforeSize && v.afterSize && v.afterSize > v.beforeSize);
+  const s = analysis.start;
+  const e = analysis.end;
+  const overallUp = !!(s.overallLevel && e.overallLevel && s.overallLevel !== e.overallLevel);
 
-  // 말투는 담백하게 — 「정말」「확실」「눈에 띄게」 같은 부풀림 금지(선생님 12-10)
-  const opener = m.studyDuration
-    ? [
-        `${studentSubjectName} ${m.academyName}과 함께한 지도 어느덧 ${m.studyDuration}이 되었네요.`,
-        `${studentSubjectName} ${m.academyName}에서 영어를 시작한 지 ${m.studyDuration}이 되었습니다.`,
-        `${studentSubjectName} ${m.academyName}과 함께한 지 ${m.studyDuration}이 되었어요.`,
-        `${studentSubjectName} ${m.academyName}에서 ${m.studyDuration} 동안 영어를 꾸준히 공부해 왔습니다.`,
-        `${m.academyName}과 함께한 지 ${m.studyDuration}, ${studentSubjectName} 꾸준히 수업을 이어 오고 있습니다.`,
-        `${studentSubjectName} ${m.academyName}과 함께한 지 ${m.studyDuration}이 되었습니다.`,
-      ][vi]!
-    : [
-        `${studentSubjectName} ${m.academyName}에서 영어를 차근차근 쌓아 오고 있는데요.`,
-        `${studentSubjectName} 수업을 꾸준히 따라오고 있습니다.`,
-        `${studentSubjectName} ${m.academyName}에서 영어 공부를 성실히 이어 가고 있어요.`,
-        `${studentSubjectName} ${m.academyName}에서 영어 공부를 잘 이어 가고 있습니다.`,
-        `${studentSubjectName} 수업을 꾸준히 이어 오고 있습니다.`,
-        `${studentSubjectName} 영어를 꾸준히 쌓아 오고 있습니다.`,
-      ][vi]!;
-
-  const why =
-    n >= 2
-      ? [
-          `그동안 배운 내용이 어떻게 쌓였는지 확인해 보려고 NELT를 ${n}번 진행했고,\n그 결과를 정리해 보내 드립니다.`,
-          `${n}번의 NELT 결과를 나란히 놓고 달라진 부분을 정리해 보았습니다.`,
-          `NELT ${n}회 결과를 모아 변화를 정리해 보내 드립니다.`,
-          `수업에서 보던 변화를 NELT ${n}회 결과로도 확인해 보았습니다.`,
-          `처음 NELT와 이번 결과를 비교해 정리해 보았습니다.`,
-          `NELT ${n}회 결과를 정리해 보내 드립니다.`,
-        ][vi]!
-      : "이번 NELT 결과를 정리해 보내 드립니다.";
-
-  // 오른 게 두 가지 이상일 때만 칭찬 부탁
-  const celebrate = checks.length >= 2;
-
-  const span =
-    ym(analysis.start.testDate) && ym(analysis.end.testDate)
-      ? ` (${ym(analysis.start.testDate)} → ${ym(analysis.end.testDate)})`
-      : "";
-
-  const praise = [
-    `이렇게 오른 건 ${studentSubjectName} 그동안 수업을 꾸준히 따라와 준 덕분이라고 생각합니다.\n집에서도 칭찬 한마디 해 주시면 좋겠습니다 :)`,
-    `차근차근 쌓아 온 노력이 결과에 나타난 것 같습니다.\n집에서도 칭찬해 주세요.`,
-    `${m.names.parentAddressName} 스스로도 뿌듯해할 만한 변화라고 생각합니다.\n집에서도 칭찬 한마디 부탁드려요.`,
-    `꾸준히 따라와 준 덕분에 나온 결과입니다.\n집에서도 칭찬 한마디 부탁드려요.`,
-    `평소 수업에서 쌓은 것들이 결과에 반영된 것 같습니다.\n집에서도 칭찬해 주세요 :)`,
-    `집에서도 칭찬 한마디 부탁드려요 :)`,
-  ][vi]!;
-
-  const closing = [
-    `앞으로도 잘하는 부분은 더 자신 있게 키우고, 부족한 부분은 수업에서 꼼꼼히 채워 가겠습니다.\n궁금하신 점은 언제든 편하게 말씀해 주세요. 감사합니다 :)`,
-    `궁금하신 점 있으시면 언제든 편하게 연락 주세요.\n감사합니다 :)`,
-    `가정에서도 함께 응원해 주시면 ${studentSubjectName} 더 힘을 낼 것 같습니다.\n궁금하신 점은 언제든 말씀해 주세요 :)`,
-    `다음 NELT까지 수업에서 꼼꼼히 챙기겠습니다.\n감사합니다 :)`,
-    `리포트 보시고 궁금하신 점은 편하게 말씀해 주세요.\n감사합니다 :)`,
-    `감사합니다 :)`,
-  ][vi]!;
+  // 맨 앞에 말할 두 가지: 어휘량이 늘었으면 어휘 + 가장 많이 오른 다른 영역, 아니면 가장 많이 오른 둘
+  type Lead = { label: string; sentence: string; domain: string };
+  const leads: Lead[] = [];
+  if (vocabUp) {
+    leads.push({
+      label: "어휘",
+      domain: "vocabulary",
+      sentence: `처음 약 ${v.beforeSize!.toLocaleString()}단어 수준이었던 어휘량이 현재는 약 ${v.afterSize!.toLocaleString()}단어 수준까지 늘었`,
+    });
+  }
+  for (const d of grown) {
+    if (leads.length >= 2) break;
+    if (vocabUp && d.domain === "vocabulary") continue;
+    leads.push({
+      label: d.label,
+      domain: d.domain,
+      sentence: `${leads.length === 0 ? withIGa(d.label) : `${d.label}도`} ${proseLevel(d.beforeLevel)}에서 ${proseLevel(d.afterLevel)} 수준으로 올라왔`,
+    });
+  }
+  const hasGrowth = leads.length > 0;
 
   const parts: string[] = [NELT_PARENT_MESSAGE_TITLE, "", greetingLine(m), ""];
-  parts.push(opener);
-  parts.push(why);
+
+  // 1) 첫 문단
+  if (hasGrowth) {
+    const areas = joinKoreanList(leads.map((l) => l.label));
+    const opener = [
+      `${studentSubjectName} 이번 NELT 결과에서 ${areas} 쪽 성장이 특히 잘 보였습니다.`,
+      `이번 NELT 결과를 보니 ${studentSubjectName} ${areas} 쪽에서 많이 올라왔습니다.`,
+      `${studentPossessive(m)} 이번 NELT 결과에서는 ${areas} 쪽 변화가 가장 잘 보였습니다.`,
+    ][vi]!;
+    // 줄기(…늘었 / …올라왔)에 끝말을 한 번만 붙인다: 앞은 「고,」 마지막은 「습니다.」
+    const body = leads.map((l, i) => l.sentence + (i < leads.length - 1 ? "고" : "습니다.")).join(", ");
+    parts.push(`${opener} ${body}`);
+  } else {
+    parts.push(`이번 NELT 결과로 ${studentSubjectName} 그동안 배운 내용을 정리해 보았습니다.`);
+  }
+
+  // 2) 기간 변화 목록
   if (checks.length > 0) {
+    const a = ym(s.testDate);
+    const b = ym(e.testDate);
     parts.push("");
-    parts.push(span ? `[${span.trim().replace(/^\(|\)$/g, "")} 변화]` : "[이번 변화]");
+    parts.push(a && b ? `[${a} → ${b} 변화]` : "[이번 변화]");
     parts.push(...checks);
   }
-  parts.push("");
-  if (celebrate) parts.push(short ? praise.split("\n").slice(-1)[0]! : praise);
-  else parts.push(`${studentSubjectName} 차근차근 기초를 다지고 있습니다. 수업에서 더 꼼꼼히 챙기겠습니다.`);
-  if (!short && plan) {
+
+  if (!short) {
+    // 3) NELT 한 까닭 + 종합 레벨
+    parts.push("");
+    const why =
+      n >= 2
+        ? `이번 NELT는 ${studentSubjectName} 그동안 배운 내용이 어느 정도 쌓였는지, 그리고 영역별로 어떤 변화가 있었는지 확인해 보기 위해 진행했습니다.`
+        : `이번 NELT는 ${studentSubjectName} 지금까지 배운 내용이 어느 정도 쌓였는지 확인해 보기 위해 진행했습니다.`;
+    const overall =
+      n >= 2 && overallUp
+        ? ` ${n}번의 결과를 함께 보니 종합 레벨도 ${s.overallLevel}에서 ${e.overallLevel}${withEuro(e.overallLevel!)} 올라, 꾸준히 쌓아 온 부분이 잘 드러났습니다.`
+        : n >= 2
+          ? ` ${n}번의 결과를 함께 보니 꾸준히 쌓아 온 부분을 확인할 수 있었습니다.`
+          : "";
+    parts.push(why + overall);
+
+    // 4) 나머지 영역 + 칭찬
+    const rest: string[] = [];
+    const vocabLevel = grown.find((d) => d.domain === "vocabulary");
+    if (vocabUp && vocabLevel) {
+      rest.push(
+        `어휘는 단어 수만 늘어난 것이 아니라 ${proseLevel(vocabLevel.beforeLevel)}에서 ${proseLevel(vocabLevel.afterLevel)} 수준까지 이어졌고`
+      );
+    }
+    for (const d of grown) {
+      if (leads.some((l) => l.domain === d.domain)) continue;
+      if (d.domain === "vocabulary") continue;
+      rest.push(`${d.label}도 ${proseLevel(d.beforeLevel)}에서 ${proseLevel(d.afterLevel)} 수준으로 올라왔고`);
+    }
+    if (hasGrowth) {
+      parts.push("");
+      const praise = [
+        `${studentSubjectName} 수업에서 익힌 내용을 하나씩 쌓아 온 결과라 생각되어 집에서도 충분히 칭찬해 주셔도 좋겠습니다.`,
+        `${studentSubjectName} 수업을 꾸준히 따라와 준 덕분이라 생각되어 집에서도 칭찬 한마디 해 주시면 좋겠습니다.`,
+        `수업에서 익힌 것을 차근차근 쌓아 온 결과라 생각되어 집에서도 충분히 칭찬해 주셔도 좋겠습니다.`,
+      ][vi]!;
+      if (rest.length > 0) {
+        const joined = rest.slice(0, 2).join(", ").replace(/고$/, "습니다").replace(/이어졌습니다$/, "이어졌습니다");
+        parts.push(`${joined.replace(/올라왔습니다$/, "올라왔습니다")}. ${praise}`);
+      } else {
+        parts.push(praise);
+      }
+    }
+
+    // 5) 앞으로
+    const cats = [
+      ...new Set(
+        (analysis.focusGrammar ?? [])
+          .map((g) => g.category?.trim())
+          .filter((c): c is string => Boolean(c))
+      ),
+    ].slice(0, 3);
+    const focus = analysis.domainGrowth
+      .filter((d) => d.status === "focus_needed" && d.domain !== "grammar" && d.domain !== "vocabulary")
+      .map((d) => d.label);
+    const planBits: string[] = [];
+    planBits.push(vocabUp || grown.some((d) => d.domain === "vocabulary") ? "어휘는 예문 속 쓰임까지 연결하고" : "어휘는 예문과 함께 꾸준히 늘려 가고");
+    planBits.push(
+      cats.length > 0
+        ? `문법은 ${joinKoreanList(cats)} 같은 부분을 패턴 문장으로 반복해 정확도를 높이겠습니다`
+        : "문법은 패턴 문장으로 반복해 정확도를 높이겠습니다"
+    );
+    let plan = `${hasGrowth ? "앞으로는 올라온 실력을 안정적으로 자기 것으로 만드는 데 집중하겠습니다." : "앞으로는 기초를 차근차근 다지는 데 집중하겠습니다."} ${planBits.join(", ")}.`;
+    if (focus.length > 0) {
+      const list = joinKoreanList(focus.slice(0, 2));
+      plan += ` ${list}${withEunNeun(list)} 자주 틀리는 유형을 수업에서 한 번 더 짚겠습니다.`;
+    }
     parts.push("");
     parts.push(plan);
+  } else if (hasGrowth) {
+    parts.push("");
+    parts.push(`${studentSubjectName} 수업에서 익힌 내용을 하나씩 쌓아 온 결과라 생각되어 집에서도 충분히 칭찬해 주셔도 좋겠습니다.`);
   }
+
+  // 6) 리포트 안내 + 링크
   parts.push("");
   parts.push(
     short
       ? "자세한 내용은 아래 리포트에 정리해 두었습니다."
-      : "영역별 변화와 앞으로의 학습 계획은 아래 리포트에 정리해 두었습니다."
+      : "어휘·문법·듣기·독해가 차수별로 어떻게 변화했는지와 앞으로의 학습 계획은 아래 리포트에 자세히 정리해 두었습니다."
   );
   if (m.reportUrl) parts.push(m.reportUrl);
+
+  // 7) 맺음
   parts.push("");
-  parts.push(closing);
+  parts.push(
+    short
+      ? `궁금하신 부분이 있으시면 언제든 편하게 말씀해 주세요~\n감사합니다 :)`
+      : `앞으로도 ${studentTopicName} 잘하는 부분은 더 자신감을 가질 수 있도록 돕고,\n조금 더 필요한 부분은 수업에서 꼼꼼하게 채워가겠습니다.\n\n리포트를 보시고 궁금하신 부분이 있으시면\n언제든 편하게 말씀해 주세요~\n감사합니다 :)`
+  );
+  void parentAddressName;
 
   const raw = parts.join("\n").replace(/\n{3,}/g, "\n\n").trim();
   return normalizeStudentNamesInMessage(raw, m.names.studentName);
+}
+
+function studentPossessive(m: ReturnType<typeof resolveMeta>): string {
+  return m.names.studentPossessiveName;
 }
 
 const NELT_PARENT_MESSAGE_SYSTEM = `너는 정수학원에서 학부모에게 보내는 카카오톡 안내문을 작성하는 전문 교육 커뮤니케이션 담당자다.
@@ -897,5 +974,12 @@ export function attachReportUrlToMessage(
   if (/https?:\/\/\S+/i.test(base)) {
     return base.replace(/https?:\/\/\S+/gi, url);
   }
-  return `${base}\n\n영역별 변화와 앞으로의 학습 계획은 아래 리포트에 정리해 두었습니다.\n${url}`;
+  // 이미 「아래 리포트」 안내 줄이 있으면 그 줄 바로 밑에 링크만 넣는다(같은 줄이 두 번 붙던 것, 12-15)
+  const lines = base.split("\n");
+  const at = lines.findIndex((l) => l.includes("아래 리포트"));
+  if (at >= 0) {
+    lines.splice(at + 1, 0, url);
+    return lines.join("\n");
+  }
+  return `${base}\n\n어휘·문법·듣기·독해가 차수별로 어떻게 변화했는지와 앞으로의 학습 계획은 아래 리포트에 자세히 정리해 두었습니다.\n${url}`;
 }

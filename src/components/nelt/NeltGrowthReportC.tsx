@@ -429,22 +429,22 @@ export function NeltGrowthReportC({
                       </div>
                     </div>
                     {/* 회차 길 */}
-                    <div className="relative mt-5 flex items-center">
+                    <div className="relative mt-5 flex items-center gap-y-2">
                       {section.stages.map((stage, i) => {
                         const isLast = i === section.stages.length - 1;
                         return (
                           <div key={stage.attempt} className="flex flex-1 items-center last:flex-none">
                             <div
                               className={
-                                "rounded-full px-3 py-1 text-center text-[12px] font-bold whitespace-nowrap " +
+                                "shrink-0 rounded-full px-2 py-1 text-center text-[11px] font-bold whitespace-nowrap sm:px-3 sm:text-[12px] " +
                                 (isLast ? "bg-white shadow" : "bg-white/15 text-white/85")
                               }
                               style={isLast ? { color: deep } : undefined}
                             >
-                              <span className="mr-1 text-[10px] opacity-70">{stage.attempt}차</span>
+                              <span className="mr-0.5 text-[9px] opacity-70 sm:mr-1 sm:text-[10px]">{stage.attempt}차</span>
                               {shortLevel(stage.level)}
                             </div>
-                            {!isLast && <div className="mx-1.5 h-[2px] flex-1 rounded bg-white/35" />}
+                            {!isLast && <div className="mx-0.5 h-[2px] min-w-[4px] flex-1 rounded bg-white/35 sm:mx-1.5" />}
                           </div>
                         );
                       })}
