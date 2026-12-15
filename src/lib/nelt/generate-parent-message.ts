@@ -482,17 +482,23 @@ export function buildNeltParentMessageFallback(
 
     // 4) 나머지 영역 + 칭찬
     const rest: string[] = [];
+    const restDom: string[] = [];
     const vocabLevel = grown.find((d) => d.domain === "vocabulary");
     if (vocabUp && vocabLevel) {
       rest.push(
         `어휘는 단어 수만 늘어난 것이 아니라 ${proseLevel(vocabLevel.beforeLevel)}에서 ${proseLevel(vocabLevel.afterLevel)} 수준까지 이어졌고`
       );
     }
-    for (const d of grown) {
+    // 나머지는 어휘·문법·듣기·독해 차례로 모두
+    const ORDER = ["vocabulary", "grammar", "listening", "reading"];
+    const restDomains = [...grown].sort((a, b) => ORDER.indexOf(a.domain) - ORDER.indexOf(b.domain));
+    for (const d of restDomains) {
       if (leads.some((l) => l.domain === d.domain)) continue;
       if (d.domain === "vocabulary") continue;
-      rest.push(`${d.label}도 ${proseLevel(d.beforeLevel)}에서 ${proseLevel(d.afterLevel)} 수준으로 올라왔고`);
+      restDom.push(`${d.label}도 ${proseLevel(d.beforeLevel)}에서 ${proseLevel(d.afterLevel)}`);
     }
+    // 「문법도 A에서 B, 독해도 C에서 D 수준으로 올라왔습니다」 — 올라왔고를 되풀이하지 않게 한 번에
+    if (restDom.length > 0) rest.push(`${restDom.join(", ")} 수준으로 올라왔고`);
     if (hasGrowth) {
       parts.push("");
       const praise = [
@@ -501,8 +507,8 @@ export function buildNeltParentMessageFallback(
         `수업에서 익힌 것을 차근차근 쌓아 온 결과라 생각되어 집에서도 충분히 칭찬해 주셔도 좋겠습니다.`,
       ][vi]!;
       if (rest.length > 0) {
-        const joined = rest.slice(0, 2).join(", ").replace(/고$/, "습니다").replace(/이어졌습니다$/, "이어졌습니다");
-        parts.push(`${joined.replace(/올라왔습니다$/, "올라왔습니다")}. ${praise}`);
+        const joined = rest.join(", ").replace(/고$/, "습니다");
+        parts.push(`${joined}. ${praise}`);
       } else {
         parts.push(praise);
       }
