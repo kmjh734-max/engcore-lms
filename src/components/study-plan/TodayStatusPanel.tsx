@@ -16,24 +16,106 @@ import {
   type TodayNudgeRecipient,
 } from "@/lib/study-plan/build-today-nudge-message";
 import { HOMEWORK_CHECK_LABELS, type HomeworkCheck } from "@/lib/study-plan";
+import type { PlanDoneState } from "@/lib/study-plan/plan-done";
+import type { PlanMatch } from "@/lib/study-plan/plan-match";
 import {
   TODAY_STUDY_KIND_LABELS,
+  type TodayStudyKind,
   type TodayStudyItem,
   type TodayStudyState,
   type TodayStudyStatus,
 } from "@/lib/study-plan/today-status";
 
-/** 일정표에 적어 둔 이번 회차 숙제 한 줄 — 영역 이름 · 숙제 글 · 선생님이 찍은 확인 */
-export interface SessionHomework extends TodayNudgeHomework {
-  check: HomeworkCheck;
-}
-
-const STATE_LOOK: Record<TodayStudyState, { text: string; className: string }> = {
+const STATE_LOOK_BASE: Record<TodayStudyState, { text: string; className: string }> = {
   done: { text: "했음", className: "border-emerald-300 bg-emerald-50 text-emerald-700" },
   partial: { text: "덜 함", className: "border-amber-300 bg-amber-50 text-amber-700" },
   missing: { text: "안 함", className: "border-rose-300 bg-rose-50 text-rose-700" },
   none: { text: "할 것 없음", className: "border-slate-200 bg-white text-slate-400" },
 };
+
+/**
+ * 일정표 칸 하나를 실제 기록과 맞춘 것 — 「오늘 학습 현황」이 진도표와 같은 것을 보게 한다.
+ * 선생님 요청(2026-12-16): 「오늘 학습 현황도 아래 진도표에 맞게」.
+ */
+export interface PlanTodayItem {
+  key: string;
+  /** "이번 회차" · "12/14 (월)" */
+  when: string;
+  area: string;
+  kind: TodayStudyKind;
+  progress: string;
+  match: PlanMatch;
+}
+
+const PLAN_LOOK: Record<PlanDoneState, { text: string; className: string }> = {
+  done: STATE_LOOK_BASE.done,
+  partial: STATE_LOOK_BASE.partial,
+  missing: STATE_LOOK_BASE.missing,
+  upcoming: { text: "할 차례", className: "border-slate-300 bg-white text-slate-600" },
+  none: STATE_LOOK_BASE.none,
+};
+
+function PlanPill({ item }: { item: PlanTodayItem }) {
+  const st = item.match.state;
+  const look = st === "upcoming" && item.match.doneCount > 0 ? { text: "하는 중", className: STATE_LOOK_BASE.partial.className } : PLAN_LOOK[st];
+  return (
+    <span className={`inline-flex h-6 shrink-0 items-center rounded-md border px-1.5 text-[11px] font-semibold ${look.className}`}>
+      {look.text}
+    </span>
+  );
+}
+
+/** 진도표 칸 한 줄 — 마우스를 올리면 칸에 적힌 것 하나하나의 기록 */
+function PlanLine({ item }: { item: PlanTodayItem }) {
+  return (
+    <li tabIndex={0} className="group relative flex items-start gap-2 px-3 py-2 text-sm outline-none hover:bg-slate-50 focus:bg-slate-50">
+      <span className="w-12 shrink-0 truncate pt-0.5 text-xs font-bold text-slate-500" title={item.area}>
+        {item.area}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-slate-800" title={item.progress}>
+          {item.progress}
+        </span>
+        <span className="block text-xs text-slate-500">{item.match.text}</span>
+      </span>
+      <PlanPill item={item} />
+      {item.match.details.length > 0 ? (
+        <div
+          role="tooltip"
+          className="pointer-events-none absolute left-2 right-2 top-full z-20 hidden rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-700 shadow-lg group-hover:block group-focus:block"
+        >
+          <p className="mb-1 font-bold text-slate-900">
+            {item.when} · {item.area}
+          </p>
+          <ul className="space-y-0.5">
+            {item.match.details.map((line, i) => (
+              <li key={i} className="flex gap-1.5">
+                <span className="text-slate-400">·</span>
+                <span className="min-w-0 break-words">{line}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+    </li>
+  );
+}
+
+/** 진도표 칸을 알림 문구용 한 줄로 */
+function planToStudyItem(p: PlanTodayItem): TodayStudyItem {
+  return {
+    kind: p.kind,
+    state: p.match.doneCount > 0 || p.match.state === "partial" ? "partial" : "missing",
+    title: `${p.when === "이번 회차" ? "" : `${p.when} `}${p.area} ${p.progress}`.trim(),
+    detail: p.match.text,
+    details: p.match.details,
+  };
+}
+
+/** 일정표에 적어 둔 이번 회차 숙제 한 줄 — 영역 이름 · 숙제 글 · 선생님이 찍은 확인 */
+export interface SessionHomework extends TodayNudgeHomework {
+  check: HomeworkCheck;
+}
 
 const CHECK_TONE: Record<Exclude<HomeworkCheck, "">, string> = {
   none: "border-rose-300 bg-rose-50 text-rose-700",
@@ -42,7 +124,7 @@ const CHECK_TONE: Record<Exclude<HomeworkCheck, "">, string> = {
 };
 
 function StatePill({ state }: { state: TodayStudyState }) {
-  const look = STATE_LOOK[state];
+  const look = STATE_LOOK_BASE[state];
   return (
     <span className={`inline-flex h-6 shrink-0 items-center rounded-md border px-1.5 text-[11px] font-semibold ${look.className}`}>
       {look.text}
@@ -65,6 +147,7 @@ export function TodayStatusPanel({
   academyName,
   homework,
   sessionLabel,
+  plan,
 }: {
   studentId: string;
   studentName: string;
@@ -73,6 +156,11 @@ export function TodayStatusPanel({
   homework: SessionHomework[] | null;
   /** "10/22 (수) 회차" */
   sessionLabel: string | null;
+  /**
+   * 진도표와 맞춘 것 — 이번 회차 칸들과 지난 회차에 덜 한 칸들(2026-12-16).
+   * 있으면 왼쪽은 이것을 먼저 보이고, 진도표에 없는 영역만 「오늘 한 것」으로 붙인다.
+   */
+  plan?: { current: PlanTodayItem[]; past: PlanTodayItem[] } | null;
 }) {
   const [status, setStatus] = useState<TodayStudyStatus | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -94,9 +182,16 @@ export function TodayStatusPanel({
     void load();
   }, [load]);
 
+  /** 진도표 칸이 이미 다루는 영역(단어·듣기·강좌)은 「오늘 한 것」 줄을 따로 안 띄운다 */
+  const planKinds = useMemo(() => new Set((plan?.current ?? []).map((p) => p.kind)), [plan]);
+  const looseItems = useMemo(() => (status?.items ?? []).filter((i) => !planKinds.has(i.kind)), [status, planKinds]);
   const undone = useMemo(
-    () => (status?.items ?? []).filter((i) => i.state === "missing" || i.state === "partial"),
-    [status],
+    () => [
+      ...(plan?.past ?? []).map(planToStudyItem),
+      ...(plan?.current ?? []).filter((p) => p.match.state !== "done").map(planToStudyItem),
+      ...looseItems.filter((i) => i.state === "missing" || i.state === "partial"),
+    ],
+    [plan, looseItems],
   );
   const hwLines = useMemo(() => (homework ?? []).filter((h) => h.homework.trim()), [homework]);
 
@@ -164,10 +259,36 @@ export function TodayStatusPanel({
       {error ? <p className="mt-2 text-sm text-rose-600">{error}</p> : null}
 
       <div className="mt-3 grid gap-3 md:grid-cols-2">
+        {/* 실제 기록 — 진도표 칸과 맞춘 것이 먼저, 진도표에 없는 영역은 오늘 한 것 */}
+        <div className="space-y-2">
+          {plan && plan.current.length > 0 ? (
+            <div className="rounded-xl border border-slate-200">
+              <p className="px-3 pt-2 text-xs font-bold text-slate-500">
+                진도표 이번 회차{sessionLabel ? <span className="font-normal"> · {sessionLabel}</span> : null}
+              </p>
+              <ul className="divide-y divide-slate-100">
+                {plan.current.map((p) => (
+                  <PlanLine key={p.key} item={p} />
+                ))}
+              </ul>
+            </div>
+          ) : null}
+          {plan && plan.past.length > 0 ? (
+            <div className="rounded-xl border border-slate-200">
+              <p className="px-3 pt-2 text-xs font-bold text-rose-600">지난 회차에 덜 한 것</p>
+              <ul className="divide-y divide-slate-100">
+                {plan.past.map((p) => (
+                  <PlanLine key={p.key} item={{ ...p, area: `${p.when} ${p.area}` }} />
+                ))}
+              </ul>
+            </div>
+          ) : null}
         {/* 실제 기록 */}
+        {looseItems.length > 0 || !status ? (
         <ul className="divide-y divide-slate-100 rounded-xl border border-slate-200">
+          {plan && plan.current.length > 0 ? <li className="px-3 pt-2 text-xs font-bold text-slate-500">오늘 한 것</li> : null}
           {status
-            ? status.items.map((item: TodayStudyItem) => (
+            ? looseItems.map((item: TodayStudyItem) => (
                 /*
                  * 마우스를 올리면(또는 탭으로 고르면) 무엇을 어디까지 했는지 자세한 줄이 뜬다.
                  * 선생님 요청(2026-10-23): 요약은 그대로 두고 올리면 구체적으로 보이게.
@@ -205,13 +326,15 @@ export function TodayStatusPanel({
                   ) : null}
                 </li>
               ))
-            : (["vocab", "listening", "course"] as const).map((k) => (
+            : (["vocab", "listening", "course"] as const).filter((k) => !planKinds.has(k)).map((k) => (
                 <li key={k} className="flex items-center gap-2 px-3 py-2 text-sm text-slate-400">
                   <span className="w-8 shrink-0 text-xs font-bold text-slate-500">{TODAY_STUDY_KIND_LABELS[k]}</span>
                   {loading ? "읽는 중…" : "-"}
                 </li>
               ))}
         </ul>
+        ) : null}
+        </div>
 
         {/* 일정표에 적어 둔 숙제 */}
         <div className="rounded-xl border border-slate-200 px-3 py-2 text-sm">

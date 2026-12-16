@@ -6,13 +6,13 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { ensureStudentScheduleDailyTasks } from "@/lib/listening/schedule/today-summary";
 import {
-  computePlanDoneCells,
   dayNumberOf,
+  loadPlanFacts,
   monthEnd,
   one,
   type AutoFillArea,
-  type PlanDoneCell,
 } from "@/lib/study-plan/plan-done";
+import type { PlanFacts } from "@/lib/study-plan/plan-match";
 
 /** 일정표 회차 하나에 채워 넣을 한 줄 */
 export interface AutoFillCell {
@@ -501,7 +501,8 @@ async function vocabPlanRow(
 }
 
 /**
- * 일정표 회차마다 듣기·단어·강좌를 실제로 했는지 — 편집 화면용(권한 확인 뒤 plan-done.ts 계산).
+ * 일정표 칸과 맞춰 볼 학생 기록 — 편집 화면용(권한 확인 뒤). 칸 맞추기는 화면이 plan-match.ts 로 한다
+ * — 진도 칸을 고치면 서버를 다시 부르지 않고 바로 다시 맞춘다(선생님 2026-12-16).
  */
 export async function loadPlanDoneStatus(input: {
   studentId: string;
@@ -510,7 +511,7 @@ export async function loadPlanDoneStatus(input: {
   /** 주차별 회차 날짜: { "1": ["2026-09-01", …] } */
   sessionDates: Record<string, string[]>;
 }): Promise<
-  | { ok: true; cells: PlanDoneCell[]; courseTitles: string[] }
+  | { ok: true; facts: PlanFacts }
   | { ok: false; message: string }
 > {
   const profile = await getCurrentProfile();
@@ -529,9 +530,7 @@ export async function loadPlanDoneStatus(input: {
   if (!student || student.academy_id !== profile.academy_id) {
     return { ok: false, message: "우리 학원 학생이 아니에요." };
   }
-  const r = await computePlanDoneCells(admin, input);
-  if (!r) return { ok: false, message: "회차 날짜를 먼저 넣어 주세요." };
-  return { ok: true, ...r };
+  return { ok: true, facts: await loadPlanFacts(admin, input) };
 }
 
 /**

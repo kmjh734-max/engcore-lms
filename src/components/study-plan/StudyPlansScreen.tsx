@@ -211,12 +211,35 @@ export async function StudyPlansScreen({
     <div>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <PageHeader title="학습일정표" />
-        <Link
-          href={`${base}/textbooks`}
-          className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50"
-        >
-          교재 목차
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          {/* L자 화일 첫 장 가로 표지 — 이름·학교·연락처·교재(선생님 2026-12-16) */}
+          {studentId ? (
+            <a
+              href={`/api/study-plans/cover?students=${studentId}&y=${year}&m=${month}`}
+              target="_blank"
+              rel="noopener"
+              className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50"
+            >
+              표지 인쇄
+            </a>
+          ) : null}
+          {currentClass && currentClass.students.length > 1 ? (
+            <a
+              href={`/api/study-plans/cover?students=${currentClass.students.map((s) => s.id).join(",")}&y=${year}&m=${month}`}
+              target="_blank"
+              rel="noopener"
+              className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50"
+            >
+              반 표지 인쇄 ({currentClass.students.length}명)
+            </a>
+          ) : null}
+          <Link
+            href={`${base}/textbooks`}
+            className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50"
+          >
+            교재 목차
+          </Link>
+        </div>
       </div>
 
       <StudyPlanPicker

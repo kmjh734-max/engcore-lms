@@ -9,13 +9,8 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { HOMEWORK_CHECK_LABELS, listStudyPlans, loadStudyPlan, type HomeworkCheck } from "@/lib/study-plan";
 import { weeksInMonth } from "@/lib/study-plan/weekday-dates";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
-import {
-  computePlanDoneCells,
-  planAreaKind,
-  refineState,
-  type PlanDoneCell,
-  type PlanDoneState,
-} from "@/lib/study-plan/plan-done";
+import { loadPlanFacts, monthEnd, type PlanDoneState } from "@/lib/study-plan/plan-done";
+import { matchPlanEntry, planSlotsOf, sortPlanAreas, type PlanMatch } from "@/lib/study-plan/plan-match";
 
 /** 「실제」 줄 색 — 선생님 편집 화면과 같은 뜻 */
 const ACTUAL_TONE: Record<PlanDoneState, string> = {
@@ -27,10 +22,11 @@ const ACTUAL_TONE: Record<PlanDoneState, string> = {
 };
 
 /** 듣기·단어 칸 아래 「실제: …」 — 학생도 계획과 실제 한 것을 나란히 본다(선생님 2026-12-02) */
-function ActualText({ cell, progress }: { cell: PlanDoneCell | undefined; progress: string }) {
+function ActualText({ cell }: { cell: PlanMatch | null }) {
   if (!cell) return null;
-  const state = refineState(cell, progress);
-  if (state === "none" || state === "upcoming") return null;
+  const state = cell.state;
+  // 아직 기한 전이고 손도 안 댄 칸은 비워 둔다 — 「안 함」이 미리 보이면 학생이 헷갈린다
+  if (state === "none" || (state === "upcoming" && cell.doneCount === 0)) return null;
   return (
     <p className={`mt-1 text-xs ${ACTUAL_TONE[state]}`}>
       <span className="font-semibold">실제</span> {cell.text}
@@ -76,14 +72,13 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
     loadStudyPlan(admin, profile!.id, year, month),
     listStudyPlans(admin, profile!.id),
   ]);
-  // 듣기·단어를 실제로 했는지 — 못 읽어도 일정표는 보여 준다
-  const done = plan
-    ? await computePlanDoneCells(admin, { studentId: profile!.id, year, month, sessionDates: plan.sessionDates }).catch(() => null)
-    : null;
+  // 칸에 적힌 Day·문항·Unit 을 실제로 했는지 — 못 읽어도 일정표는 보여 준다(2026-12-16 날짜 말고 칸 내용으로)
+  const facts = plan ? await loadPlanFacts(admin, { studentId: profile!.id, year, month }).catch(() => null) : null;
+  const slots = plan ? planSlotsOf(plan.sessionDates, plan.sessionsPerWeek, monthEnd(year, month)) : new Map();
   // 교재 진도 — 「천일문 입문 CH03까지 · 3 / 12」
   const books = plan && profile?.academy_id ? await listTextbooks(admin, profile.academy_id) : [];
   const progress = plan ? bookProgressOf(plan, books, getTodayIsoKorea()) : [];
-  const cellOf = new Map((done?.cells ?? []).map((c) => [`${c.area}-${c.week}-${c.index}`, c]));
+  const areaOrder = plan ? sortPlanAreas(plan.rows) : [];
 
   return (
     <div>
@@ -143,7 +138,9 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
             일정표에 적힌 주차가 그보다 넘어가도 빠뜨리지 않게 합쳐 준다.
           */}
           {weeksOf(year, month, plan.rows.map((r) => r.week)).map((week) => {
-            const rows = plan.rows.filter((r) => r.week === week);
+            const rows = plan.rows
+              .filter((r) => r.week === week)
+              .sort((a, b) => areaOrder.indexOf(a.area) - areaOrder.indexOf(b.area));
             if (rows.length === 0) return null;
             return (
               <section key={week} className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
@@ -175,9 +172,7 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
                             {e.progress ? <p className="text-slate-800">{e.progress}</p> : null}
                             {e.homework ? <p className="text-brand-700">숙제: {e.homework}</p> : null}
                             {e.note ? <p className="text-xs text-slate-500">{e.note}</p> : null}
-                            {planAreaKind(r.area) ? (
-                              <ActualText cell={cellOf.get(`${planAreaKind(r.area)}-${r.week}-${i}`)} progress={e.progress} />
-                            ) : null}
+                            <ActualText cell={matchPlanEntry(r, e, slots.get(`${r.week}-${i}`) ?? null, facts)} />
                             <CheckMark check={e.check} />
                             {!e.progress && !e.homework && !e.note && !e.check ? (
                               <span className="text-slate-300">–</span>

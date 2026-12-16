@@ -9,13 +9,21 @@ import { WeekPrintModal, type WeekPrintCell } from "@/components/study-plan/Week
 import { AutoPlanModal, type AutoPlanFill, type AutoPlanLine, type AutoPlanSlot } from "@/components/study-plan/AutoPlanModal";
 import { loadAssignedPlan, loadPlanDoneStatus, findVocabSetsForPlanDays } from "@/lib/study-plan/auto-fill";
 import {
+  monthEnd,
   planAreaKind as autoFillArea,
   plannedDaysOf,
-  refineState,
   type PlanDoneArea,
-  type PlanDoneCell,
   type PlanDoneState,
 } from "@/lib/study-plan/plan-done";
+import {
+  matchPlanEntry,
+  planSlotsOf,
+  rowKindOf,
+  sortPlanAreas,
+  type PlanFacts,
+  type PlanMatch,
+  type PlanSlot,
+} from "@/lib/study-plan/plan-match";
 import {
   ATTENDANCE_LABELS,
   emptyEntry,
@@ -28,7 +36,7 @@ import {
 import { WEEKDAY_LABELS, weeksInMonth } from "@/lib/study-plan/weekday-dates";
 import { hasHolidayTable, holidayNameOf } from "@/lib/study-plan/holidays";
 import { UnitPickerModal } from "@/components/textbooks/UnitPickerModal";
-import { TodayStatusPanel, type SessionHomework } from "@/components/study-plan/TodayStatusPanel";
+import { TodayStatusPanel, type PlanTodayItem, type SessionHomework } from "@/components/study-plan/TodayStatusPanel";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { findBookByName, type Textbook, type TextbookUnit } from "@/lib/textbooks";
 import { BookPickerModal } from "@/components/textbooks/BookPickerModal";
@@ -85,7 +93,8 @@ const AREA_SHORT: Record<PlanDoneArea, string> = { listening: "듣기", vocab: "
  * 「실제」 줄 — 진도(계획) 아래에 실제로 한 것을 적고, 마우스를 올리면 날짜별 상세가 뜬다.
  * 선생님 요청(2026-10-23): 일정표와 실제 학습을 한눈에 비교하고, 올리면 구체적인 내역이 보이게.
  */
-function ActualLine({ cell, state }: { cell: PlanDoneCell; state: PlanDoneState }) {
+function ActualLine({ cell }: { cell: PlanMatch }) {
+  const state = cell.state;
   const faint = state === "upcoming" || state === "none";
   return (
     <div tabIndex={0} className="group relative outline-none">
@@ -101,7 +110,7 @@ function ActualLine({ cell, state }: { cell: PlanDoneCell; state: PlanDoneState 
           role="tooltip"
           className="pointer-events-none absolute left-0 top-full z-20 hidden w-72 rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-700 shadow-lg group-hover:block group-focus-within:block"
         >
-          <p className="mb-1 font-bold text-slate-900">{AREA_SHORT[cell.area]} · 날짜별 기록</p>
+          <p className="mb-1 font-bold text-slate-900">{AREA_SHORT[cell.area]} · 칸에 적힌 것 기록</p>
           <ul className="space-y-0.5">
             {cell.details.map((line, i) => (
               <li key={i} className="flex gap-1.5">
@@ -114,19 +123,6 @@ function ActualLine({ cell, state }: { cell: PlanDoneCell; state: PlanDoneState 
       ) : null}
     </div>
   );
-}
-
-/** 영역 이름·교재명으로 강좌(영상) 기록과 이어지는 줄인지 — "강좌/영상/인강" 이거나 교재명이 듣는 강좌 이름과 같을 때 */
-function isCourseRow(area: string, textbook: string, courseTitles: string[]): boolean {
-  if (courseTitles.length === 0) return false;
-  if (/강좌|영상|인강/.test(area)) return true;
-  const norm = (t: string) => t.toLowerCase().replace(/\s+/g, "");
-  const tb = norm(textbook);
-  if (!tb) return false;
-  return courseTitles.some((c) => {
-    const n = norm(c);
-    return n === tb || n.includes(tb) || tb.includes(n);
-  });
 }
 
 /** 숙제 확인 네 단계 단추 */
@@ -168,32 +164,42 @@ function CheckButtons({
 }
 
 /**
- * 듣기·단어를 다 한 회차를 저절로 「완료」로 찍는다.
+ * 듣기·단어를 다 한 칸을 저절로 「완료」로 찍고, 진도를 고쳐 조건이 깨진 자동 완료는 다시 비운다.
  *
  * 선생님 요청(2026-09-30): 듣기를 했으면 자동으로 완료가 되게 해 달라.
- * 이미 손으로 찍어 둔 칸은 건드리지 않는다 — 선생님이 미흡이라 본 것을
- * 기계가 완료로 덮으면 안 된다.
+ * 선생님 지적(2026-12-16): 진도를 고치면 했는지 여부도 따라 바뀌어야 한다 — 칸 내용(Day·문항)으로 본다.
+ * 이미 손으로 찍어 둔 칸은 건드리지 않는다 — 선생님이 미흡이라 본 것을 기계가 완료로 덮으면 안 된다.
  */
 function applyAutoDone(
   rows: Row[],
-  done: Map<string, PlanDoneCell>,
-): { rows: Row[]; count: number } {
-  let count = 0;
+  slots: Map<string, PlanSlot>,
+  facts: PlanFacts,
+): { rows: Row[]; added: number; cleared: number } {
+  let added = 0;
+  let cleared = 0;
   const next = rows.map((r) => {
-    const kind = autoFillArea(r.area);
-    if (!kind) return r;
+    if (!autoFillArea(r.area)) return r;
     let touched = false;
     const entries = r.entries.map((e, i) => {
-      if (e.check) return e;
-      const cell = done.get(`${kind}-${r.week}-${i}`);
-      if (!cell || refineState(cell, e.progress) !== "done") return e;
-      touched = true;
-      count += 1;
-      return { ...e, check: "done" as HomeworkCheck, auto: true };
+      if (e.check && !e.auto) return e;
+      const ok = matchPlanEntry(r, e, slots.get(`${r.week}-${i}`) ?? null, facts)?.state === "done";
+      if (ok && e.check !== "done") {
+        touched = true;
+        added += 1;
+        return { ...e, check: "done" as HomeworkCheck, auto: true };
+      }
+      if (!ok && e.auto) {
+        touched = true;
+        cleared += 1;
+        const { auto: _drop, ...rest } = e;
+        void _drop;
+        return { ...rest, check: "" as HomeworkCheck };
+      }
+      return e;
     });
     return touched ? { ...r, entries } : r;
   });
-  return { rows: count > 0 ? next : rows, count };
+  return { rows: added + cleared > 0 ? next : rows, added, cleared };
 }
 
 /** 밀려온 단원을 원래 있던 단원 앞에 붙인다 */
@@ -289,10 +295,10 @@ export function StudyPlanEditor({
   const [filling, setFilling] = useState<string | null>(null);
   /** 단어를 한 회차에 며칠 치씩 볼지 */
   const [vocabDays, setVocabDays] = useState(2);
-  /** 실제로 했는지 — "listening-1-0" 꼴 열쇠 */
-  const [done, setDone] = useState<Map<string, PlanDoneCell>>(new Map());
+  /** 칸과 맞춰 볼 학생 기록(단어장별·듣기 과제별·영상별) — 진도를 고치면 이것으로 바로 다시 맞춘다 */
+  const [facts, setFacts] = useState<PlanFacts | null>(null);
   /** 이 학생이 듣는 강좌 이름 — 교재명과 맞춰 강좌 줄을 찾는다 */
-  const [courseTitles, setCourseTitles] = useState<string[]>([]);
+  const courseTitles = facts?.courseTitles ?? [];
 
 
   /** 이 달이 달력상 걸치는 주차 — 9월이면 1~5주 */
@@ -312,7 +318,8 @@ export function StudyPlanEditor({
     return [...stored, ...monthWeeks.filter((w) => w > last)];
   });
 
-  const areas = [...new Map(rows.filter((r) => r.week === weeks[0]).map((r) => [r.area, r.orderIndex])).keys()];
+  /** 영역 차례 — 영단어·듣기가 먼저, 나머지는 넣은 차례(선생님 2026-12-16) */
+  const areas = sortPlanAreas(rows.filter((r) => r.week === weeks[0]));
   /** 뺐다가 되돌릴 수 있는 주차 */
   const droppedWeeks = monthWeeks.filter((w) => !weeks.includes(w));
 
@@ -440,56 +447,73 @@ export function StudyPlanEditor({
     rowsRef.current = rows;
   });
 
-  /** 회차 날짜를 한 줄로 — 이것이 바뀔 때만 실제 기록을 다시 읽는다 */
-  const dateKey = useMemo(
-    () =>
-      weeks
-        .map((w) => `${w}:${(dates[String(w)] ?? []).slice(0, sessions).join(",")}`)
-        .join("|"),
-    [weeks, dates, sessions],
-  );
+  /** 칸마다 이 회차 날짜·다음 회차 날짜(기한) — 「주-회차」 열쇠 */
+  const slots = useMemo(() => {
+    const shown: Record<string, string[]> = {};
+    for (const w of weeks) shown[String(w)] = dates[String(w)] ?? [];
+    return planSlotsOf(shown, sessions, monthEnd(year, month));
+  }, [weeks, dates, sessions, year, month]);
 
-  /**
-   * 회차마다 듣기·단어를 실제로 했는지 읽어 온다.
-   * 날짜 칸을 고치는 동안 매번 부르지 않도록 조금 기다렸다 부른다.
-   */
+  /** 칸 하나를 실제 기록과 맞춘다 — 진도·숙제 글을 고치면 바로 다시 맞춰진다 */
+  const matchAt = (row: Row, i: number): PlanMatch | null =>
+    matchPlanEntry(row, row.entries[i] ?? { progress: "", homework: "" }, slots.get(`${row.week}-${i}`) ?? null, facts);
+
+  /** 학생 기록을 읽는다 — 회차 날짜와 상관없이 학생·달마다 한 번 */
   useEffect(() => {
     if (!plan) return;
-    if (Object.values(dates).flat().filter(Boolean).length === 0) {
-      setDone(new Map());
-      return;
-    }
     let alive = true;
-    const timer = setTimeout(() => {
-      void (async () => {
-        const r = await loadPlanDoneStatus({
-          studentId: student.id,
-          year,
-          month,
-          sessionDates: dates,
-        });
-        if (!alive || !r.ok) return;
-        const map = new Map(r.cells.map((c) => [`${c.area}-${c.week}-${c.index}`, c]));
-        setDone(map);
-        setCourseTitles(r.courseTitles);
-        // 듣기·단어를 다 한 회차는 여기서 바로 완료로 찍어 둔다
-        const auto = applyAutoDone(rowsRef.current, map);
-        if (auto.count > 0) {
-          setRows(auto.rows);
-          setMsg({
-            ok: true,
-            text: `듣기·단어를 다 한 ${auto.count}칸을 완료로 찍어 뒀어요. 저장을 눌러 주세요.`,
-          });
-        }
-      })();
-    }, 600);
+    void (async () => {
+      const r = await loadPlanDoneStatus({ studentId: student.id, year, month, sessionDates: {} });
+      if (alive && r.ok) setFacts(r.facts);
+    })();
     return () => {
       alive = false;
-      clearTimeout(timer);
     };
-    // 날짜가 바뀔 때만 — dates 는 dateKey 로 대신 본다
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [plan?.id, dateKey, student.id, year, month]);
+  }, [plan?.id, student.id, year, month]);
+
+  /** 진도·날짜를 고치거나 기록을 읽으면 자동 완료를 다시 맞춘다 */
+  useEffect(() => {
+    if (!facts) return;
+    const auto = applyAutoDone(rows, slots, facts);
+    if (auto.added + auto.cleared === 0) return;
+    setRows(auto.rows);
+    setMsg({
+      ok: true,
+      text: [
+        auto.added ? `칸에 적힌 듣기·단어를 다 한 ${auto.added}칸을 완료로 찍었어요` : "",
+        auto.cleared ? `진도가 바뀌어 자동 완료 ${auto.cleared}칸을 비웠어요` : "",
+      ]
+        .filter(Boolean)
+        .join(" · ") + ". 저장을 눌러 주세요.",
+    });
+  }, [facts, slots, rows]);
+
+  /**
+   * 「오늘 학습 현황」에 보일 진도표 칸 — 오늘이 속한 회차의 칸들과, 그 전 회차 중 기한이 지났는데 덜 한 칸들.
+   * 선생님 요청(2026-12-16): 오늘 학습 현황도 아래 진도표에 맞게.
+   */
+  function todayPlan(): { current: PlanTodayItem[]; past: PlanTodayItem[] } | null {
+    if (!todaySession || !facts) return null;
+    const current: PlanTodayItem[] = [];
+    const past: PlanTodayItem[] = [];
+    for (const area of areas) {
+      for (const week of weeks) {
+        const row = rows.find((r) => r.week === week && r.area === area);
+        if (!row) continue;
+        row.entries.forEach((e, i) => {
+          const slot = slots.get(`${week}-${i}`);
+          if (!slot || slot.date > todaySession.date) return;
+          const m = matchAt(row, i);
+          const kind = rowKindOf(area, row.textbook, courseTitles);
+          if (!m || !kind || m.state === "none") return;
+          const item = { key: `${week}-${i}-${area}`, area, kind, progress: e.progress, match: m };
+          if (week === todaySession.week && i === todaySession.index) current.push({ ...item, when: "이번 회차" });
+          else if (m.state === "partial" || m.state === "missing") past.push({ ...item, when: sessionLabel(week, i) });
+        });
+      }
+    }
+    return { current, past: past.slice(-8) };
+  }
 
   function patch(week: number, area: string, apply: (r: Row) => Row) {
     setRows((prev) => prev.map((r) => (r.week === week && r.area === area ? apply(r) : r)));
@@ -895,7 +919,7 @@ export function StudyPlanEditor({
   async function openAssign() {
     if (!plan) return;
     setBusy(true);
-    const r = await savePlanAction({ planId: plan.id, sessionsPerWeek: sessions, rows, sessionDates: dates, attendance });
+    const r = await savePlanAction({ planId: plan.id, sessionsPerWeek: sessions, rows: orderedRows(), sessionDates: dates, attendance });
     setBusy(false);
     if (!r.ok) {
       setMsg({ ok: false, text: r.message });
@@ -904,13 +928,18 @@ export function StudyPlanEditor({
     setAssigning(true);
   }
 
+  /** 저장할 때 영역 차례(영단어·듣기 먼저)를 번호로 남긴다 — 리포트·학생 화면·인쇄가 같은 차례를 본다 */
+  function orderedRows(): Row[] {
+    return rows.map((r) => ({ ...r, orderIndex: Math.max(0, areas.indexOf(r.area)) }));
+  }
+
   async function save() {
     if (!plan) return;
     setBusy(true);
     const r = await savePlanAction({
       planId: plan.id,
       sessionsPerWeek: sessions,
-      rows,
+      rows: orderedRows(),
       sessionDates: dates,
       attendance,
     });
@@ -966,6 +995,7 @@ export function StudyPlanEditor({
           academyName={academyName}
           homework={todayHomework}
           sessionLabel={todaySessionLabel}
+          plan={todayPlan()}
         />
       ) : null}
 
@@ -1123,13 +1153,10 @@ export function StudyPlanEditor({
         /** 이 주의 줄마다 실제 기록과 이어지는 영역 — 회차 머리 요약·주차 합계에 쓴다 */
         const linkedRows = rows
           .filter((r) => r.week === week)
-          .map((r) => ({ row: r, kind: (autoFillArea(r.area) ?? (isCourseRow(r.area, r.textbook, courseTitles) ? "course" : null)) as PlanDoneArea | null }))
+          .map((r) => ({ row: r, kind: rowKindOf(r.area, r.textbook, courseTitles) }))
           .filter((x): x is { row: Row; kind: PlanDoneArea } => x.kind !== null)
-          .sort((a, b) => a.row.orderIndex - b.row.orderIndex);
-        const stateAt = (kind: PlanDoneArea, row: Row, i: number): PlanDoneState | null => {
-          const cell = done.get(`${kind}-${week}-${i}`);
-          return cell ? refineState(cell, row.entries[i]?.progress ?? "") : null;
-        };
+          .sort((a, b) => areas.indexOf(a.row.area) - areas.indexOf(b.row.area));
+        const stateAt = (_kind: PlanDoneArea, row: Row, i: number): PlanDoneState | null => matchAt(row, i)?.state ?? null;
         /** 주차 합계: 지난 회차 중 했음 수 / 본 회차 수 */
         const weekTotals = linkedRows.map(({ row, kind }) => {
           let seen = 0;
@@ -1300,9 +1327,9 @@ export function StudyPlanEditor({
                       const tags = cumulativeTags(book, chosen);
                       const linked = kind !== null;
                       // 듣기·단어 영역이면 그 회차에 실제로 했는지, 강좌와 이어진 줄이면 본 영상을 진도 아래에 붙인다
-                      const doneKind: PlanDoneArea | null = kind ?? (isCourseRow(area, row.textbook, courseTitles) ? "course" : null);
-                      const doneCell = doneKind ? done.get(`${doneKind}-${week}-${i}`) : undefined;
-                      const cellState = doneCell ? refineState(doneCell, entry.progress) : null;
+                      const doneKind: PlanDoneArea | null = rowKindOf(area, row.textbook, courseTitles);
+                      const doneCell = doneKind ? matchAt(row, i) : null;
+                      const cellState = doneCell?.state ?? null;
                       // 강좌 줄은 영상 기록이 없는 게 흔해(수업에서 듣는다) 「안 함」이어도 바탕은 안 칠하고 글만 빨갛게 둔다
                       return (
                       <td key={i} className={`p-1 ${cellState && !(doneKind === "course" && cellState === "missing") ? STATE_CELL[cellState] : ""}`}>
@@ -1386,7 +1413,7 @@ export function StudyPlanEditor({
                               title="학생 화면에 나가는 진도 글 — 고쳐도 돼요"
                             />
                           ) : null}
-                          {doneCell && cellState ? <ActualLine cell={doneCell} state={cellState} /> : null}
+                          {doneCell ? <ActualLine cell={doneCell} /> : null}
                           {linked ? null : (
                           <input
                             value={entry.homework}

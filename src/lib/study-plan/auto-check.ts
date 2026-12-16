@@ -1,7 +1,8 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { fitEntries, type PlanEntry } from "@/lib/study-plan";
-import { computePlanDoneCells, planAreaKind, refineState, type PlanDoneCell } from "@/lib/study-plan/plan-done";
+import { loadPlanFacts, monthEnd, planAreaKind } from "@/lib/study-plan/plan-done";
+import { matchPlanEntry, planSlotsOf } from "@/lib/study-plan/plan-match";
 
 /**
  * 학생이 듣기·단어를 끝내면 학습일정표의 그 회차 칸에 「완료」를 저절로 찍는다.
@@ -12,8 +13,8 @@ import { computePlanDoneCells, planAreaKind, refineState, type PlanDoneCell } fr
  *
  * 규칙(선생님 확정 2026-12-02)
  * - 저절로 찍는 것은 「완료」뿐. 미흡·미실시는 선생님 몫.
- * - 듣기: 그 회차(수업 날 ~ 다음 수업 전날)의 듣기 과제를 모두 끝냄.
- * - 단어: 진도 칸의 Day 가 모두 종합테스트 합격(Day 가 안 적혀 있으면 그 회차에 합격한 단어장이 있고 덜 한 것이 없음).
+ * - 듣기: 칸에 적힌 문항(「고1 1회 1~10번」)이 든 듣기 과제를 모두 끝냄.
+ * - 단어: 진도 칸의 Day 가 모두 종합테스트 합격. Day 가 안 적힌 칸(오리엔테이션 등)은 찍지 않는다(2026-12-16).
  * - 선생님이 손으로 찍은 칸은 건드리지 않는다. 저절로 찍은 칸(auto)은 조건이 깨지면(진도를 바꿈 등) 다시 비운다.
  *
  * 줄을 지웠다 넣지 않고 바뀐 줄만 고친다 — 선생님 저장(지웠다 넣기)과 겹쳐도 저장 뒤에 다시 부르므로 맞춰진다.
@@ -68,29 +69,24 @@ export async function syncPlan(
 ): Promise<number> {
   const { data: rows } = await admin
     .from("study_plan_rows")
-    .select("id, week, area, entries")
+    .select("id, week, area, textbook, entries")
     .eq("plan_id", p.planId);
   const linked = (rows ?? []).filter((r) => planAreaKind(String(r.area ?? "")));
   if (linked.length === 0) return 0;
 
-  const done = await computePlanDoneCells(admin, {
-    studentId: p.studentId,
-    year: p.year,
-    month: p.month,
-    sessionDates: p.sessionDates,
-  });
-  if (!done) return 0;
-  const cellOf = new Map<string, PlanDoneCell>(done.cells.map((c) => [`${c.area}-${c.week}-${c.index}`, c]));
+  const facts = await loadPlanFacts(admin, { studentId: p.studentId, year: p.year, month: p.month });
+  const slots = planSlotsOf(p.sessionDates, p.sessions, monthEnd(p.year, p.month));
+  if (slots.size === 0) return 0;
 
   let changed = 0;
   for (const r of linked) {
-    const kind = planAreaKind(String(r.area))!;
     const entries = fitEntries(r.entries, p.sessions);
     let touched = false;
     const next: PlanEntry[] = entries.map((e, i) => {
       if (e.check && !e.auto) return e; // 선생님이 찍은 칸
-      const cell = cellOf.get(`${kind}-${Number(r.week)}-${i}`);
-      const ok = cell ? refineState(cell, e.progress) === "done" : false;
+      // 칸에 적힌 Day·문항을 다 끝냈을 때만(2026-12-16 — 날짜 사이에 한 것이 아니라 칸 내용으로)
+      const m = matchPlanEntry({ area: String(r.area), textbook: String(r.textbook ?? "") }, e, slots.get(`${Number(r.week)}-${i}`) ?? null, facts);
+      const ok = m?.state === "done";
       if (ok && e.check !== "done") {
         touched = true;
         return { ...e, check: "done", auto: true };
