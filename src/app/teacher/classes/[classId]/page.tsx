@@ -21,7 +21,7 @@ export default async function TeacherClassDetailPage({ params, searchParams }: P
   const tab = parseClassTab(sp.tab);
   const profile = await getCurrentProfile();
   const admin = createAdminClient();
-  // 정수학원 선생님은 다른 선생님 반도 연다(선생님 2026-12-14) — 권한 규칙 대신 서버에서 학원으로 확인
+  // 정수학원 선생님: 내 반만 열고(2026-12-16), 반 정보도 고친다 — 권한 규칙 대신 서버에서 학원·담당으로 확인
   const whole = await teacherSeesWholeAcademy(profile!.academy_id);
   const supabase = whole ? admin : await createClient();
 
@@ -45,6 +45,7 @@ export default async function TeacherClassDetailPage({ params, searchParams }: P
   return (
     <ClassDetailView
       variant="teacher"
+      canEditInfo={whole}
       data={data}
       tab={tab}
       vocabPanel={

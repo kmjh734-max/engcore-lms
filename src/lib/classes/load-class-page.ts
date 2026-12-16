@@ -70,8 +70,9 @@ export async function loadClassPageData(
       "id, name, description, is_active, weekdays, start_time, end_time, room, teacher_id, academy_id, teacher:profiles!classes_teacher_id_fkey(id, name)"
     )
     .eq("id", classId);
+  // 정수학원 선생님도 반은 내 반만(선생님 2026-12-16) — 학원은 서버 읽기라 직접 건다
   if (wholeAcademyId) classQuery = classQuery.eq("academy_id", wholeAcademyId);
-  else if (variant === "teacher") classQuery = classQuery.eq("teacher_id", viewerId);
+  if (variant === "teacher") classQuery = classQuery.eq("teacher_id", viewerId);
   const { data: classRow } = await classQuery.maybeSingle();
   if (!classRow) return null;
 

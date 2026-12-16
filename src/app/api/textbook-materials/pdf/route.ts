@@ -5,6 +5,10 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { MATERIALS_BUCKET } from "@/lib/textbooks/materials";
 import { loadNameFont, stampMaterialPages } from "@/lib/textbooks/stamp-name";
+import answerStarts from "@/lib/textbooks/answer-starts.json";
+
+/** 자료 파일 → 정답이 시작하는 쪽(0부터) — scripts/curriculum-2027/_find-answer-starts.mts 가 적는다 */
+const ANSWER_STARTS = answerStarts as Record<string, number>;
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -49,12 +53,25 @@ export async function GET(req: Request) {
 
   const out = await PDFDocument.create();
   const student = (q.get("student") ?? "").trim().slice(0, 20);
-  const font = student ? await loadNameFont(new URL(req.url).origin).catch(() => null) : null;
+  const font = student
+    ? await loadNameFont(new URL(req.url).origin).catch((e: unknown) => {
+        console.error("[textbook-materials] name font failed", e);
+        return null;
+      })
+    : null;
   for (let c = 0; c < copies; c++) {
     for (const r of ordered) {
       const src = docs.get(String(r.storage_path))!;
       const pages = await out.copyPages(src, src.getPageIndices());
-      pages.forEach((p) => out.addPage(p));
+      // 한 파일 안에 정답이 붙은 자료(천일문)는 정답을 홀수 쪽에서 시작 — 양면으로 뽑아도 정답만 떼어 낼 수 있게(선생님 2026-12-16)
+      const ansAt = ANSWER_STARTS[String(r.source_path ?? "")];
+      pages.forEach((p, i) => {
+        if (i === ansAt && i > 0 && out.getPageCount() % 2 === 1) {
+          const { width, height } = p.getSize();
+          out.addPage([width, height]);
+        }
+        out.addPage(p);
+      });
       if (font && !r.is_answer) stampMaterialPages(pages, String(r.source_path ?? ""), student, font);
     }
   }

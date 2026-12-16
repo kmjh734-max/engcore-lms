@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { teacherOwnStudentIds } from "@/lib/auth/teacher-scope";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -88,7 +89,9 @@ export async function StudyPlansScreen({
         : Promise.resolve({ data: [] as Record<string, unknown>[] }),
     ]);
 
-  const list = students ?? [];
+  // 선생님 아이디는 내 학생만(내 반 학생 + 내가 등록한 학생) — 원장님은 전부(선생님 2026-12-16)
+  const own = base === "/teacher" && profile ? await teacherOwnStudentIds(profile.id, academyId) : null;
+  const list = (students ?? []).filter((s) => !own || own.has(String(s.id)));
   const byId = new Map(list.map((s) => [String(s.id), s]));
 
   // 반 → 학생. 어느 반에도 없는 학생은 맨 뒤 '반 없음' 칸으로.
@@ -111,6 +114,7 @@ export async function StudyPlansScreen({
 
   const classes: PickerClass[] = (classRows ?? [])
     .filter((c) => c.is_active !== false)
+    .filter((c) => !own || String(c.teacher_id ?? "") === profile?.id)
     .map((c) => ({
       id: String(c.id),
       name: String(c.name ?? ""),
@@ -120,7 +124,9 @@ export async function StudyPlansScreen({
       teacherId: String(c.teacher_id ?? ""),
       students: (studentIdsByClass.get(String(c.id)) ?? []).map(toPicker),
     }));
-  const loose = list.filter((s) => !inSomeClass.has(String(s.id))).map((s) => toPicker(String(s.id)));
+  const shown = new Set(classes.flatMap((c) => c.students.map((x) => x.id)));
+  // 보이는 반에 없는 학생(선생님 아이디: 내가 등록했지만 다른 선생님 반 학생 포함)은 '반 없음' 칸으로
+  const loose = list.filter((s) => !inSomeClass.has(String(s.id)) || !shown.has(String(s.id))).map((s) => toPicker(String(s.id)));
   if (loose.length > 0) {
     classes.push({ id: "", name: "반 없음", time: null, teacherId: "", students: loose });
   }

@@ -14,7 +14,8 @@ interface CreateClassButtonProps {
 }
 
 /** 반 목록 오른쪽 위 "새 반" — 누르면 만들기 창이 뜬다 (관리자) */
-export function CreateClassButton({ teachers, disabled = false }: CreateClassButtonProps) {
+/** basePath: 만든 뒤 열 반 화면(선생님 아이디는 /teacher/classes, 담당은 나로 고정 — 2026-12-16) */
+export function CreateClassButton({ teachers, disabled = false, basePath = "/admin/classes" }: CreateClassButtonProps & { basePath?: string }) {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
@@ -47,7 +48,7 @@ export function CreateClassButton({ teachers, disabled = false }: CreateClassBut
     }
 
     if ("classId" in result && result.classId) {
-      router.push(`/admin/classes/${result.classId}`);
+      router.push(`${basePath}/${result.classId}`);
       return;
     }
     setLoading(false);

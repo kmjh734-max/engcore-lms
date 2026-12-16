@@ -25,12 +25,12 @@ export default async function TeacherStudentsPage({ searchParams }: PageProps) {
   const academyId = profile!.academy_id ?? "";
   const whole = await teacherSeesWholeAcademy(academyId);
   // 강사 권한으로는 원장님이 등록한 학생을 읽지 못해, 서버에서 같은 학원·내 학생으로 좁혀 읽는다.
-  // 정수학원은 학원 학생 전부·반 전부(선생님 2026-12-14).
+  // 정수학원도 학생은 내 학생만(선생님 2026-12-16) — 등록하면서 반 고르기는 그대로(내 반 중에서).
   const data = await loadStudentsPageData(
     createAdminClient(),
     filters,
     whole
-      ? { academyId, courseTeacherId: teacherId }
+      ? { academyId, teacherVisible: { teacherId, academyId }, classTeacherId: teacherId, courseTeacherId: teacherId }
       : {
           teacherVisible: { teacherId, academyId },
           classTeacherId: teacherId,
@@ -44,7 +44,7 @@ export default async function TeacherStudentsPage({ searchParams }: PageProps) {
       title="학생 관리"
       description={
         whole
-          ? "학원 학생을 등록하고 반에 넣고, 담당 강좌를 배정합니다."
+          ? "내 학생을 등록하고 내 반에 넣고, 담당 강좌를 배정합니다."
           : "내가 등록한 학생과 내 반 학생을 관리하고, 담당 강좌를 배정합니다."
       }
       classPickerOnCreate={whole}

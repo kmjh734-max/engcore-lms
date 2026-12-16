@@ -16,6 +16,7 @@ import {
   removeVocabAssignment,
 } from "@/lib/vocab/class-assignments";
 import { revalidateVocabPaths } from "@/lib/vocab/revalidate";
+import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 async function requireAdmin(): Promise<
   | { ok: true; profileId: string; academyId: string }
@@ -50,8 +51,15 @@ export async function createClass(input: {
   teacherId?: string;
   isActive?: boolean;
 }): Promise<ClassActionResult & { classId?: string }> {
-  const auth = await requireAdmin();
+  // 정수학원 선생님도 반을 만든다 — 담당은 늘 그 선생님 본인(선생님 2026-12-16)
+  const me = await getCurrentProfile();
+  const asTeacher =
+    me?.role === "teacher" && me.is_active !== false && Boolean(me.academy_id) && (await teacherSeesWholeAcademy(me.academy_id));
+  const auth = asTeacher
+    ? ({ ok: true, profileId: me!.id, academyId: me!.academy_id! } as const)
+    : await requireAdmin();
   if (!auth.ok) return { ok: false, message: auth.message };
+  if (asTeacher) input = { ...input, teacherId: me!.id };
 
   const name = input.name?.trim();
   if (!name) {
@@ -113,6 +121,7 @@ export async function createClass(input: {
   }
 
   revalidateClassPaths(data.id);
+  if (asTeacher) revalidatePath("/teacher/classes");
   return { ok: true, message: "반이 생성되었습니다.", classId: data.id };
 }
 
@@ -131,8 +140,25 @@ export async function updateClass(
     room?: string;
   }
 ): Promise<ClassActionResult> {
-  const auth = await requireAdmin();
+  // 정수학원 선생님은 내 반 정보(이름·요일·시간·강의실)만 고친다 — 담당·쓰는 중 여부는 원장님만(2026-12-16)
+  const me = await getCurrentProfile();
+  const asTeacher =
+    me?.role === "teacher" && me.is_active !== false && Boolean(me.academy_id) && (await teacherSeesWholeAcademy(me.academy_id));
+  const auth = asTeacher
+    ? ({ ok: true, profileId: me!.id, academyId: me!.academy_id! } as const)
+    : await requireAdmin();
   if (!auth.ok) return { ok: false, message: auth.message };
+  if (asTeacher) {
+    const { data: mine } = await createAdminClient()
+      .from("classes")
+      .select("id")
+      .eq("id", classId)
+      .eq("academy_id", auth.academyId)
+      .eq("teacher_id", me!.id)
+      .maybeSingle();
+    if (!mine) return { ok: false, message: "담당 반만 고칠 수 있습니다." };
+    input = { ...input, teacherId: undefined, isActive: undefined };
+  }
 
   const payload: Record<string, unknown> = {};
   if (input.name !== undefined) payload.name = input.name.trim();
@@ -175,6 +201,7 @@ export async function updateClass(
   }
 
   revalidateClassPaths(classId);
+  if (asTeacher) revalidatePath(`/teacher/classes/${classId}`);
   return { ok: true, message: "반 정보가 저장되었습니다." };
 }
 

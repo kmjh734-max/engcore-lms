@@ -50,8 +50,17 @@ export async function POST(request: Request) {
       : [];
     const failed: string[] = [];
     const canPickClass = classIds.length > 0 && (await teacherSeesWholeAcademy(auth.profile.academy_id));
+    // 고를 수 있는 반은 내 반만(선생님 2026-12-16)
+    const { data: myClasses } = canPickClass
+      ? await clientResult.admin.from("classes").select("id").eq("teacher_id", auth.profile.id).in("id", classIds)
+      : { data: [] as { id: string }[] };
+    const mine = new Set((myClasses ?? []).map((c) => String(c.id)));
     if (newId && canPickClass) {
       for (const classId of classIds) {
+        if (!mine.has(classId)) {
+          failed.push("담당 반이 아니에요.");
+          continue;
+        }
         const r = await addStudentToClass(clientResult.admin, {
           classId,
           studentId: newId,

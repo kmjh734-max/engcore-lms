@@ -54,8 +54,11 @@ export function ClassDetailView({
   data,
   tab,
   vocabPanel,
+  canEditInfo = false,
 }: {
   variant: "admin" | "teacher";
+  /** 선생님 아이디도 반 정보를 고친다(정수학원, 2026-12-16) */
+  canEditInfo?: boolean;
   data: ClassPageData;
   tab: ClassTab;
   /** 강좌·교재 탭 아래 단어장 배정 칸 (단어학습을 쓰는 학원만) */
@@ -233,6 +236,7 @@ export function ClassDetailView({
             initialEndTime={data.endTime}
             initialRoom={data.room}
             teachers={data.teachers}
+            canEditInfo={canEditInfo}
           />
         ) : null}
       </div>

@@ -22,12 +22,24 @@ type GlyphFont = {
 
 let fontPromise: Promise<GlyphFont> | null = null;
 export function loadNameFont(origin: string): Promise<GlyphFont> {
-  fontPromise ??= fetch(`${origin}/fonts/NameStamp-Bold.ttf`)
-    .then((r) => {
+  // 서버 파일(public/fonts, next.config 추적 포함)에서 먼저 읽고, 없으면 주소로 받는다 —
+  // 주소로만 받으면 실패할 때 이름이 말없이 빠졌다(선생님 2026-12-16)
+  fontPromise ??= (async () => {
+    let buf: Uint8Array | null = null;
+    try {
+      const { readFile } = await import("node:fs/promises");
+      const { join } = await import("node:path");
+      buf = new Uint8Array(await readFile(join(process.cwd(), "public", "fonts", "NameStamp-Bold.ttf")));
+    } catch {
+      buf = null;
+    }
+    if (!buf) {
+      const r = await fetch(`${origin}/fonts/NameStamp-Bold.ttf`);
       if (!r.ok) throw new Error(`font ${r.status}`);
-      return r.arrayBuffer();
-    })
-    .then((buf) => (fontkit as unknown as { create: (b: Uint8Array) => GlyphFont }).create(new Uint8Array(buf)));
+      buf = new Uint8Array(await r.arrayBuffer());
+    }
+    return (fontkit as unknown as { create: (b: Uint8Array) => GlyphFont }).create(buf);
+  })();
   fontPromise.catch(() => (fontPromise = null));
   return fontPromise;
 }
@@ -71,8 +83,9 @@ export function stampMaterialPages(pages: PDFPage[], sourcePath: string, name: s
   }
   const first = pages[0];
   if (!first) return;
-  const { width, height } = first.getSize();
+  // 재단선이 있는 본교재는 보이는 칸(CropBox)이 종이 안쪽에 있다 — 그 칸 기준으로 찍어야 잘리지 않는다(2026-12-16)
+  const box = first.getCropBox();
   const size = 10;
   const text = `이름  ${name}`;
-  draw(first, font, text, width - 22 - textWidth(font, text, size), height - 16, size);
+  draw(first, font, text, box.x + box.width - 22 - textWidth(font, text, size), box.y + box.height - 16, size);
 }

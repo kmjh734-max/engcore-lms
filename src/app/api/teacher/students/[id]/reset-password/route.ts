@@ -3,7 +3,7 @@ import { adminJsonError, getAdminClientSafe } from "@/lib/admin/api-json";
 import { resetManagedAccountPassword } from "@/lib/admin/manage-user";
 import { requireTeacherApi } from "@/lib/auth/require-teacher-api";
 import { staffAcademyScope } from "@/lib/tenant/academy-scope";
-import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
+import { teacherOwnStudentIds, teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 
 export const runtime = "nodejs";
 
@@ -32,16 +32,19 @@ export async function POST(request: Request, context: RouteContext) {
       return adminJsonError("요청 형식이 올바르지 않습니다.", 400);
     }
 
+    // 정수학원 선생님은 내 학생(내 반 학생 + 내가 등록한 학생)만(선생님 2026-12-16)
+    const whole = await teacherSeesWholeAcademy(auth.profile.academy_id);
+    if (whole && !(await teacherOwnStudentIds(auth.profile.id, auth.profile.academy_id)).has(id)) {
+      return adminJsonError("내 반 학생이나 내가 등록한 학생만 고칠 수 있습니다.", 403);
+    }
     const result = await resetManagedAccountPassword(
       clientResult.admin,
       id,
       "student",
       body.password ?? "",
       {
-        // 정수학원은 학원 학생 전부(선생님 2026-12-14), 다른 학원은 내가 등록한 학생만
-        restrictToCreatorId: (await teacherSeesWholeAcademy(auth.profile.academy_id))
-          ? undefined
-          : auth.profile.id,
+        // 정수학원은 위에서 내 학생인지 확인했다, 다른 학원은 내가 등록한 학생만
+        restrictToCreatorId: whole ? undefined : auth.profile.id,
         restrictToAcademyId: staffAcademyScope(auth.profile),
       }
     );

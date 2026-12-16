@@ -642,6 +642,8 @@ interface ClassSettingsPanelProps {
   initialEndTime?: string;
   initialRoom?: string;
   teachers: { id: string; name: string }[];
+  /** 선생님 아이디도 반 정보(이름·요일·시간)를 고친다 — 정수학원(2026-12-16). 담당 강사는 원장님만 */
+  canEditInfo?: boolean;
 }
 
 const WEEKDAY_NAMES = ["월", "화", "수", "목", "금", "토", "일"];
@@ -658,12 +660,14 @@ export function ClassSettingsPanel({
   initialEndTime = "",
   initialRoom = "",
   teachers,
+  canEditInfo = false,
 }: ClassSettingsPanelProps) {
   const [weekdays, setWeekdays] = useState<number[]>(initialWeekdays);
   const [startTime, setStartTime] = useState(initialStartTime);
   const [endTime, setEndTime] = useState(initialEndTime);
   const [room, setRoom] = useState(initialRoom);
   const isAdmin = variant === "admin";
+  const canEdit = isAdmin || canEditInfo;
   const router = useRouter();
   const [name, setName] = useState(initialName);
   const [description, setDescription] = useState(initialDescription);
@@ -674,11 +678,20 @@ export function ClassSettingsPanel({
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (!isAdmin) return;
+    if (!canEdit) return;
     setLoading(true);
     setMessage(null);
     try {
-      const result = await updateClass(classId, { name, description, teacherId, isActive, weekdays, startTime, endTime, room });
+      const result = await updateClass(classId, {
+        name,
+        description,
+        teacherId: isAdmin ? teacherId : undefined,
+        isActive: isAdmin ? isActive : undefined,
+        weekdays,
+        startTime,
+        endTime,
+        room,
+      });
       setMessage({ type: result.ok ? "success" : "error", text: result.message });
       if (result.ok) router.refresh();
     } catch {
@@ -694,7 +707,7 @@ export function ClassSettingsPanel({
     <div className="space-y-5">
       <section className="ui-section-card">
         <h2 className="mb-4 text-base font-bold text-slate-900">반 정보</h2>
-        {isAdmin ? (
+        {canEdit ? (
           <form onSubmit={handleSubmit} className="max-w-xl space-y-4">
             <div>
               <label htmlFor="class-name" className="ui-label">
@@ -721,7 +734,7 @@ export function ClassSettingsPanel({
                 className="ui-input"
               />
             </div>
-            <div>
+            <div hidden={!isAdmin}>
               <label htmlFor="class-teacher" className="ui-label">
                 담당 강사
               </label>

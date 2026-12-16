@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { teacherOwnStudentIds } from "@/lib/auth/teacher-scope";
 import { listListeningSetFolders } from "@/lib/listening/folder-access";
 import { listScheduleAssignments } from "@/lib/listening/schedule/list-assignments";
 import type { ScheduleAssignmentListItem } from "@/lib/listening/schedule/list-assignments";
@@ -198,9 +199,22 @@ export async function loadScheduleAssignPageData(
     assignmentsPromise,
     classesPromise,
     setsPromise,
-    // 학원 전부를 보는 선생님은 학원 학생 모두에게 한 명씩 배정할 수 있다
+    // 정수학원 선생님: 내 학생(내 반 학생 + 내가 등록한 학생)에게 한 명씩 배정(선생님 2026-12-16)
     wholeAcademy
-      ? loadScheduleStudentOptions(admin, "admin", viewerId, academyId)
+      ? teacherOwnStudentIds(viewerId, academyId).then(async (ids) => {
+          const list = [...ids];
+          const out: ScheduleStudentOption[] = [];
+          for (let i = 0; i < list.length; i += 200) {
+            const { data } = await admin
+              .from("profiles")
+              .select("id, name")
+              .eq("role", "student")
+              .eq("is_active", true)
+              .in("id", list.slice(i, i + 200));
+            for (const s of data ?? []) out.push({ id: String(s.id), name: String(s.name ?? "") });
+          }
+          return out.sort((a, b) => a.name.localeCompare(b.name, "ko"));
+        })
       : loadScheduleStudentOptions(supabase, role, viewerId, academyId),
     // 세트 id 는 권한 검사를 거친 목록에서 왔으니, 문항 수는 행마다 권한을 다시 따지지 않고 센다.
     setsPromise.then((rows) =>

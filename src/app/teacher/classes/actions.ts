@@ -40,7 +40,7 @@ async function assertTeacherOwnsClass(
   teacherId: string,
   classId: string
 ): Promise<ClassActionResult | null> {
-  // 정수학원 선생님은 학원 반 전부(선생님 2026-12-14)
+  // 정수학원 선생님: 내 반만(선생님 2026-12-16) — 권한 규칙 대신 서버로 확인
   const profile = await getCurrentProfile();
   if (profile?.academy_id && (await teacherSeesWholeAcademy(profile.academy_id))) {
     const { data } = await createAdminClient()
@@ -48,8 +48,9 @@ async function assertTeacherOwnsClass(
       .select("id")
       .eq("id", classId)
       .eq("academy_id", profile.academy_id)
+      .eq("teacher_id", teacherId)
       .maybeSingle();
-    return data ? null : { ok: false, message: "이 학원 반만 관리할 수 있습니다." };
+    return data ? null : { ok: false, message: "담당 반만 관리할 수 있습니다." };
   }
   const supabase = await createClient();
   const { data, error } = await supabase
