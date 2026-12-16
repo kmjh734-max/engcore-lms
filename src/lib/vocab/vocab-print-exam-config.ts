@@ -31,6 +31,11 @@ export interface ExamPrintLayout {
   columns: ExamColumnCount;
   lineSpacing: ExamLineSpacing;
   shuffle: boolean;
+  /**
+   * 정답지 꼴 — same: 시험지와 똑같은 쪽에 답만 빨갛게(겹쳐 채점하기 편하게), list: 번호·답만 모아 보기.
+   * 선생님 요청(2026-12-16): 「정답지랑 시험지랑 동일양식의 답만 들어가면 좋겠어, 채점하기 편하게」.
+   */
+  answerSheet: "same" | "list";
 }
 
 export interface ExamPrintSettings {
@@ -41,6 +46,11 @@ export interface ExamPrintSettings {
   /** 출제 범위(단어 번호, 1부터). 0이면 처음·끝 — 단어장 전체 */
   rangeFrom: number;
   rangeTo: number;
+  /**
+   * 단어가 모자라면 같은 단어를 다른 유형(뜻 쓰기·단어 쓰기)으로 한 번 더 물어도 된다.
+   * 학습일정표 시험지는 단어 수와 상관없이 한글 25·영어 25(선생님 2026-12-16).
+   */
+  allowReuse: boolean;
 }
 
 export const DEFAULT_EXAM_PRINT_CONFIG: ExamPrintConfig = {
@@ -60,6 +70,7 @@ export const DEFAULT_EXAM_LAYOUT: ExamPrintLayout = {
   columns: 2,
   lineSpacing: "normal",
   shuffle: true,
+  answerSheet: "same",
 };
 
 export const DEFAULT_EXAM_SETTINGS: ExamPrintSettings = {
@@ -68,6 +79,7 @@ export const DEFAULT_EXAM_SETTINGS: ExamPrintSettings = {
   shuffleSeed: 0,
   rangeFrom: 0,
   rangeTo: 0,
+  allowReuse: false,
 };
 
 /** 출제 범위를 단어 수 안으로 맞춘 [처음, 끝] 번호(1부터, 끝 포함) */
@@ -175,6 +187,14 @@ export function clampExamConfigToPool(
   return next;
 }
 
+/** 겹치기를 허락하면 유형마다 단어 수까지만(한 유형 안에서는 한 단어 한 번) */
+export function clampEachKind(config: ExamPrintConfig, maxTotal: number): ExamPrintConfig {
+  const max = Math.max(0, maxTotal);
+  const next = { ...config };
+  for (const key of EXAM_CONFIG_KEYS) next[key] = Math.min(config[key], max);
+  return next;
+}
+
 function readCount(
   searchParams: URLSearchParams,
   key: keyof ExamPrintConfig
@@ -229,10 +249,12 @@ export function parseExamPrintSettings(
       columns: parseExamColumnCount(searchParams.get("exam_cols")),
       lineSpacing: parseExamLineSpacing(searchParams.get("exam_spacing")),
       shuffle,
+      answerSheet: searchParams.get("exam_answer") === "list" ? "list" : "same",
     },
     shuffleSeed,
     rangeFrom: readRangeNo(searchParams, "exam_from"),
     rangeTo: readRangeNo(searchParams, "exam_to"),
+    allowReuse: searchParams.get("exam_reuse") === "1",
   };
 }
 
@@ -257,6 +279,8 @@ export function examSettingsToSearchParams(
   }
   if (settings.rangeFrom > 0) out.exam_from = String(settings.rangeFrom);
   if (settings.rangeTo > 0) out.exam_to = String(settings.rangeTo);
+  if (settings.layout.answerSheet === "list") out.exam_answer = "list";
+  if (settings.allowReuse) out.exam_reuse = "1";
   return out;
 }
 

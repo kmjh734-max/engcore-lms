@@ -8,6 +8,7 @@ import type {
 } from "@/lib/vocab/vocab-print-exam-config";
 import {
   clampExamConfigToPool,
+  clampEachKind,
   examConfigTotal,
 } from "@/lib/vocab/vocab-print-exam-config";
 import { pickPrimaryExampleSentence } from "@/lib/vocab/multi-example";
@@ -269,13 +270,20 @@ export interface PrintExamGenerateResult {
 export function generatePrintExamQuestions(
   items: VocabItem[],
   config: ExamPrintConfig,
-  options?: { shuffle?: boolean; shuffleSeed?: number }
+  options?: {
+    shuffle?: boolean;
+    shuffleSeed?: number;
+    /** 단어가 모자라면 같은 단어를 다른 기본 유형으로 한 번 더(한 유형 안에서는 한 번씩) — 2026-12-16 */
+    allowReuse?: boolean;
+  }
 ): PrintExamGenerateResult {
   if (items.length < 2) {
     return { questions: [], skipped: 0, skippedNoExample: 0, skippedNoRelation: 0, capped: false };
   }
 
-  const cappedConfig = clampExamConfigToPool(config, items.length);
+  const cappedConfig = options?.allowReuse
+    ? clampEachKind(config, items.length)
+    : clampExamConfigToPool(config, items.length);
   const capped = examConfigTotal(config) > examConfigTotal(cappedConfig);
 
   const basicQuestions: PrintExamQuestion[] = [];
@@ -290,6 +298,8 @@ export function generatePrintExamQuestions(
   /** 섞지 않을 때 문항을 단어 번호 순으로 놓으려고 */
   const order = new Map<PrintExamQuestion, number>();
   const itemNo = new Map(items.map((item, i) => [item.id, i]));
+  /** 문항마다 어느 단어인지 — 겹친 단어를 서로 멀리 놓으려고 */
+  const itemOf = new Map<PrintExamQuestion, string>();
 
   /**
    * 앞에서부터 문항을 만들고, 만들지 못한 단어는 건너뛴다.
@@ -310,6 +320,7 @@ export function generatePrintExamQuestions(
       if (!q) continue;
       used.add(item.id);
       order.set(q, itemNo.get(item.id) ?? 0);
+      itemOf.set(q, item.id);
       bucket.push(q);
       made += 1;
     }
@@ -335,11 +346,17 @@ export function generatePrintExamQuestions(
     skippedNoRelation += count - made;
   }
 
-  // 3) 기본 문항은 남은 단어로
+  // 3) 기본 문항은 남은 단어로 — 겹치기를 허락했으면 모자란 만큼 다른 유형에 쓴 단어도 다시 쓴다
   for (const kind of BASIC_KINDS) {
     const count = cappedConfig[kind];
     if (count <= 0) continue;
-    const made = fill(kind, count, items, basicQuestions);
+    const before = new Set(usedIds);
+    let made = fill(kind, count, items, basicQuestions);
+    /** 이 유형에서 이미 쓴 단어 — 겹치기를 해도 한 유형 안에서는 한 번씩 */
+    const mine = new Set([...usedIds].filter((id) => !before.has(id)));
+    if (options?.allowReuse && made < count) {
+      made += fill(kind, count - made, items, basicQuestions, mine);
+    }
     skipped += count - made;
   }
 
@@ -351,8 +368,35 @@ export function generatePrintExamQuestions(
   // 섞어도 쓰기 문항 묶음 → 객관식 묶음으로 나눈다(한 줄에 객관식·쓰기가 섞이면 칸이 들쭉날쭉하다)
   const written = basicQuestions.filter((q) => !q.choices);
   const choice = basicQuestions.filter((q) => q.choices);
+  /**
+   * 겹치기를 했으면 같은 단어 두 문항이 붙어 나오지 않게(답이 바로 옆에 보임) —
+   * 여러 번 섞어 같은 단어끼리 가장 멀리 떨어진 차례를 고른다(2026-12-16).
+   */
+  const minGap = (list: PrintExamQuestion[]) => {
+    const last = new Map<string, number>();
+    let gap = Infinity;
+    list.forEach((q, i) => {
+      const id = itemOf.get(q);
+      if (!id) return;
+      const prev = last.get(id);
+      if (prev !== undefined) gap = Math.min(gap, i - prev);
+      last.set(id, i);
+    });
+    return gap;
+  };
+  const spread = (list: PrintExamQuestion[]) => {
+    let best = shuffle(list, rng);
+    if (!options?.allowReuse) return best;
+    let bestGap = minGap(best);
+    for (let t = 0; t < 60 && bestGap < Math.floor(list.length / 3); t++) {
+      const next = shuffle(list, rng);
+      const g = minGap(next);
+      if (g > bestGap) { best = next; bestGap = g; }
+    }
+    return best;
+  };
   const orderedBasic = doShuffle
-    ? [...shuffle(written, rng), ...shuffle(choice, rng)]
+    ? [...spread(written), ...spread(choice)]
     : [...basicQuestions].sort(byNo);
   const orderedExamples = doShuffle
     ? shuffle(exampleQuestions, rng)

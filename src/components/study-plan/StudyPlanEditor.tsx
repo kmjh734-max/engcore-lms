@@ -265,7 +265,19 @@ export function StudyPlanEditor({
     // 선생님 화면(/teacher/study-plans)에서 열면 선생님 단어 인쇄로
     const base = window.location.pathname.startsWith("/teacher") ? "/teacher" : "/admin";
     // 학생 이름을 시험지 이름 칸에 미리 넣는다(선생님 2026-12-14)
-    const params = new URLSearchParams({ sets: r.setIds.join(","), mode: "exam", back: `${base}/study-plans`, name: student.name ?? "" });
+    /*
+     * 단어 양과 상관없이 한글 뜻 25(영어 보고 뜻 쓰기) + 영어 25(뜻 보고 단어 쓰기) = 50문항.
+     * 단어가 50개보다 적으면 같은 단어를 다른 쪽으로 한 번 더 묻는다(선생님 2026-12-16).
+     */
+    const params = new URLSearchParams({
+      sets: r.setIds.join(","),
+      mode: "exam",
+      back: `${base}/study-plans`,
+      name: student.name ?? "",
+      word_sa: "25",
+      meaning_sa: "25",
+      exam_reuse: "1",
+    });
     const url = `${base}/vocab/print?${params.toString()}`;
     if (win) win.location.href = url;
     else window.location.href = url;

@@ -316,6 +316,7 @@ export function VocabSetPrintView({
     return generatePrintExamQuestions(examItems, examSettings.counts, {
       shuffle: examSettings.layout.shuffle,
       shuffleSeed: examSettings.shuffleSeed,
+      allowReuse: examSettings.allowReuse,
     });
   }, [
     mode,
@@ -323,6 +324,7 @@ export function VocabSetPrintView({
     examSettings.counts,
     examSettings.layout.shuffle,
     examSettings.shuffleSeed,
+    examSettings.allowReuse,
   ]);
 
   const showAnswerKey =
@@ -462,11 +464,13 @@ export function VocabSetPrintView({
     setAnswerShrink(0);
   }, [showAnswerKey, examGenerated.questions, size, fontScale, studentName]);
 
+  /** 정답지를 시험지와 같은 꼴로(답만 빨갛게) — 선생님 2026-12-16 「채점하기 편하게」 */
+  const answerSame = examSettings.layout.answerSheet !== "list";
   const answerKeyPages = useMemo(() => {
-    if (!showAnswerKey) return [];
+    if (!showAnswerKey || answerSame) return [];
     // 3단 밀집 배치 — 답 길이로 쪽을 채우고 세 단을 고르게
     return paginateAnswerKey(examGenerated.questions, size, answerShrink);
-  }, [showAnswerKey, examGenerated.questions, size, answerShrink]);
+  }, [showAnswerKey, answerSame, examGenerated.questions, size, answerShrink]);
 
   useLayoutEffect(() => {
     if (answerKeyPages.length === 0) return;
@@ -480,7 +484,7 @@ export function VocabSetPrintView({
 
   const bodyPageCount =
     mode === "exam"
-      ? resolvedExamPages.length + answerKeyPages.length
+      ? resolvedExamPages.length + (showAnswerKey && answerSame ? resolvedExamPages.length : answerKeyPages.length)
       : flatPages.length;
   const pageCount = bodyPageCount + (cover.enabled ? 1 : 0);
   const examSheetCount = resolvedExamPages.length;
@@ -715,10 +719,24 @@ export function VocabSetPrintView({
     runScopedPrint("answers");
   }, [examGenerated.questions.length, runScopedPrint]);
 
+  /**
+   * 시험지 → 정답지를 인쇄 두 번으로 연달아 — 프린터가 양면으로 맞춰져 있어도
+   * 정답지가 시험지 뒷면에 찍히지 않는다(선생님 2026-12-16 「각각 따로따로 출력」).
+   * window.print 는 인쇄 창이 닫힐 때까지 멈추므로 첫 창을 닫으면 둘째 창이 뜬다.
+   */
   const handlePrintExamWithAnswers = useCallback(() => {
     if (examGenerated.questions.length === 0) return;
-    runScopedPrint("all");
-  }, [examGenerated.questions.length, runScopedPrint]);
+    ensurePrintPageStyle();
+    document.body.dataset.vocabPrintScope = "exam";
+    window.print();
+    window.setTimeout(() => {
+      document.body.dataset.vocabPrintScope = "answers";
+      window.print();
+      window.setTimeout(() => {
+        delete document.body.dataset.vocabPrintScope;
+      }, 500);
+    }, 300);
+  }, [examGenerated.questions.length, ensurePrintPageStyle]);
 
   useEffect(() => {
     if (!printing) return;
@@ -879,6 +897,53 @@ export function VocabSetPrintView({
           </article>
           );
         })}
+        {showAnswerKey && answerSame
+          ? resolvedExamPages.map((pageSlice, pageIndex) => {
+              const isLast = pageIndex === resolvedExamPages.length - 1;
+              const { main, tag } = splitPrintTitle(headerTitle);
+              return (
+                <article
+                  key={`answer-same-${pageIndex}`}
+                  className={`vocab-print-page vocab-print-page--${size} vocab-print-page--exam vocab-print-page--answer-key vocab-exam-spacing-${examSettings.layout.lineSpacing} vocab-print-page--font-${fontScale} ${bindingMargin ? "vocab-print-page--bind" : "vocab-print-page--nobind"} vocab-print-page-break-before${isLast ? " vocab-print-page-last" : ""}`}
+                  data-size={size}
+                  style={examPageStyle}
+                >
+                  <VocabPrintDHeader
+                    badge="ANSWER KEY"
+                    title={`${main} · 정답`}
+                    tag={tag}
+                    scoreTotal={examGenerated.questions.length}
+                    studentName={studentName}
+                  />
+                  <div className="vocab-exam-body">
+                    {pageSlice.basic.length > 0 ? (
+                      <div
+                        className={`vocab-exam-list vocab-exam-list--basic vocab-exam-list--${examCols}col vocab-exam-list--colflow`}
+                        style={{ "--vocab-exam-rows": Math.ceil(pageSlice.basic.length / examCols) } as React.CSSProperties}
+                      >
+                        {pageSlice.basic.map((q) => (
+                          <PrintExamEntry key={q.number} question={q} showAnswer />
+                        ))}
+                      </div>
+                    ) : null}
+                    {pageSlice.examples.length > 0 ? (
+                      <div className="vocab-exam-list vocab-exam-list--examples">
+                        {pageSlice.examples.map((q) => (
+                          <PrintExamEntry key={q.number} question={q} variant="example" showAnswer />
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
+                  <footer className="vocab-print-footer">
+                    <span>정답지 · {academyName}</span>
+                    <span>
+                      {pageIndex + 1} / {examSheetCount}
+                    </span>
+                  </footer>
+                </article>
+              );
+            })
+          : null}
         {answerKeyPages.map((cols, pageIndex) => {
           const isLast = pageIndex === answerKeyPages.length - 1;
           // 시험지 뒤에 붙일 때·정답지 2장째부터 페이지 나눔
@@ -1169,6 +1234,33 @@ export function VocabSetPrintView({
                   relationCounts={relationCounts}
                   passageGroups={sections.length === 1 ? sections[0].passageGroups : undefined}
                 />
+                <PanelField label="정답지">
+                  <div className="grid grid-cols-2 gap-1.5">
+                    {(
+                      [
+                        ["same", "시험지와 같은 꼴"],
+                        ["list", "답만 모아 보기"],
+                      ] as const
+                    ).map(([key, label]) => (
+                      <button
+                        key={key}
+                        type="button"
+                        onClick={() =>
+                          updateExamSettings({
+                            ...examSettingsRef.current,
+                            layout: { ...examSettingsRef.current.layout, answerSheet: key },
+                          })
+                        }
+                        aria-pressed={examSettings.layout.answerSheet === key}
+                        className={`rounded-md border px-1 py-1.5 text-[12.5px] font-semibold transition ${choiceClass(
+                          examSettings.layout.answerSheet === key
+                        )}`}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
+                </PanelField>
                 {examTotal === 0 ? (
                   <p className="text-[13px] text-amber-700">
                     문항 수를 넣으면 시험지가 만들어져요.
@@ -1420,18 +1512,29 @@ export function VocabSetPrintView({
             <div className="mt-auto flex flex-col gap-2 border-t border-slate-100 pt-4">
               {mode === "exam" ? (
                 <>
+                  {/* 시험지+정답지가 주 단추(선생님 2026-12-16 「시험지 정답지 인쇄가 메인 파란색으로」) */}
                   <button
                     type="button"
-                    onClick={handlePrint}
+                    onClick={handlePrintExamWithAnswers}
                     disabled={
                       printPreparing || examGenerated.questions.length === 0
                     }
                     className="flex w-full items-center justify-center gap-1.5 rounded-md bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50"
                   >
                     <Icon name="print" size={16} strokeWidth={2} />
-                    시험지 인쇄
+                    시험지 → 정답지 따로 인쇄
                   </button>
                   <div className="flex gap-2">
+                    <button
+                      type="button"
+                      onClick={handlePrint}
+                      disabled={
+                        printPreparing || examGenerated.questions.length === 0
+                      }
+                      className="flex-1 rounded-md border border-slate-300 bg-white px-3 py-2.5 text-[13px] font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50"
+                    >
+                      시험지만
+                    </button>
                     <button
                       type="button"
                       onClick={handlePrintAnswerKey}
@@ -1442,17 +1545,10 @@ export function VocabSetPrintView({
                     >
                       정답지만
                     </button>
-                    <button
-                      type="button"
-                      onClick={handlePrintExamWithAnswers}
-                      disabled={
-                        printPreparing || examGenerated.questions.length === 0
-                      }
-                      className="flex-1 rounded-md border border-slate-300 bg-white px-3 py-2.5 text-[13px] font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50"
-                    >
-                      시험지+정답지
-                    </button>
                   </div>
+                  <p className="text-[12px] leading-snug text-slate-500">
+                    인쇄 창이 두 번 떠요. 처음은 <b className="text-slate-700">시험지</b>, 다음은 <b className="text-slate-700">정답지</b> — 따로 인쇄라 양면 프린터여도 뒷면에 겹치지 않아요.
+                  </p>
                 </>
               ) : (
                 <button
@@ -1556,12 +1652,18 @@ export function VocabSetPrintView({
   );
 }
 
+/** 정답 글씨 — 인쇄 잉크에 파랑이 안 나와 빨강(선생님 2026-12-13) */
+const ANSWER_RED = "#c8102e";
+
 const PrintExamEntry = memo(function PrintExamEntry({
   question,
   variant = "basic",
+  showAnswer = false,
 }: {
   question: PrintExamQuestion;
   variant?: "basic" | "example";
+  /** 시험지와 같은 꼴 정답지 — 쓰기 칸에 답, 객관식은 정답 보기에 동그라미 */
+  showAnswer?: boolean;
 }) {
   return (
     <section
@@ -1588,15 +1690,41 @@ const PrintExamEntry = memo(function PrintExamEntry({
       </div>
       {question.choices ? (
         <ul className="vocab-exam-choices">
-          {question.choices.map((choice, i) => (
-            <li key={i}>
-              <span className="vocab-exam-choice-mark">
-                {CHOICE_MARKS[i] ?? `${i + 1}.`}
-              </span>
-              {choice}
-            </li>
-          ))}
+          {question.choices.map((choice, i) => {
+            const hit = showAnswer && i === (question.correctChoiceIndex ?? -1);
+            return (
+              <li key={i} style={hit ? { color: ANSWER_RED, fontWeight: 800 } : undefined}>
+                <span
+                  className="vocab-exam-choice-mark"
+                  style={hit ? { color: ANSWER_RED, outline: `1.4pt solid ${ANSWER_RED}`, borderRadius: "999px", outlineOffset: "1px" } : undefined}
+                >
+                  {CHOICE_MARKS[i] ?? `${i + 1}.`}
+                </span>
+                {choice}
+              </li>
+            );
+          })}
         </ul>
+      ) : showAnswer ? (
+        <div className="vocab-exam-answer-line" style={{ position: "relative", borderBottomColor: "#cbd5e1" }}>
+          <span
+            style={{
+              position: "absolute",
+              left: "4px",
+              right: 0,
+              bottom: "2px",
+              color: ANSWER_RED,
+              fontWeight: 800,
+              fontSize: question.answer.length > 16 ? "0.78em" : "0.95em",
+              lineHeight: 1.15,
+              whiteSpace: "nowrap",
+              overflow: "hidden",
+              textOverflow: "ellipsis",
+            }}
+          >
+            {question.answer}
+          </span>
+        </div>
       ) : (
         <div className="vocab-exam-answer-line" />
       )}
