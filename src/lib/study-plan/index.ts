@@ -242,6 +242,34 @@ export async function saveStudyPlanRows(
    * 제대로 저장이 안 되는 것 같다"고 한 것이 이것이다. 이제 한 단계마다 확인하고,
    * 넣기가 실패하면 지우기 전 줄을 되돌려 놓는다.
    */
+  /*
+   * 2026-12-16: 여러 선생님이 한 계정으로 같은 일정표를 거의 동시에 저장하면 아래 「지우기 → 넣기」가
+   * 엇갈려 줄이 두 벌로 늘 수 있었다. DB 함수가 일정표를 잠그고 한 번에 끝낸다.
+   * 함수가 아직 없는 DB(마이그레이션 216 전)면 예전 방식으로 저장한다.
+   */
+  const { data: saved, error: rpcError } = await admin.rpc("save_study_plan_rows", {
+    p_plan_id: planId,
+    p_sessions_per_week: sessionsPerWeek,
+    p_session_dates: sessionDates ?? null,
+    p_attendance: attendance ?? null,
+    p_rows: rows.map((r) => ({
+      week: r.week,
+      area: r.area,
+      textbook: r.textbook,
+      order_index: r.orderIndex,
+      entries: fitEntries(r.entries, sessionsPerWeek),
+    })),
+  });
+  if (!rpcError) {
+    if (Number(saved) !== rows.length) {
+      throw new Error(`저장이 덜 됐어요. ${rows.length}줄을 보냈는데 ${Number(saved) || 0}줄만 들어갔어요.`);
+    }
+    return;
+  }
+  if (!/save_study_plan_rows|PGRST202|function/i.test(`${rpcError.code ?? ""} ${rpcError.message}`)) {
+    throw new Error(`저장하지 못했어요: ${rpcError.message}`);
+  }
+
   const { error: planError } = await admin
     .from("study_plans")
     .update({

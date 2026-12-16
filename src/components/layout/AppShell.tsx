@@ -74,7 +74,7 @@ function activeNavItem(pathname: string, items: AppNavItem[]): AppNavItem | null
 async function signOut() {
   clearRoleCookieClient();
   const supabase = createClient();
-  await supabase.auth.signOut();
+  await supabase.auth.signOut({ scope: "local" });
   clearKeepLoginCookieClient();
   clearAcademyCookieClient();
   // 처음 메인 화면으로 보낸다. 학원 주소로 들어와 있으면 거기서 그 학원 로그인으로 간다.

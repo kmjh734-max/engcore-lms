@@ -20,7 +20,7 @@ export default async function TeacherLayout({
 
   if (profile.is_active === false) {
     const supabase = await createClient();
-    await supabase.auth.signOut();
+    await supabase.auth.signOut({ scope: "local" });
     redirect("/login?inactive=1");
   }
 

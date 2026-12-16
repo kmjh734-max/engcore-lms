@@ -23,7 +23,7 @@ export default async function AdminLayout({
   // 교사·학생 화면과 같이: 사용 중지된 계정은 로그아웃하고 로그인 화면으로
   if (profile.is_active === false) {
     const supabase = await createClient();
-    await supabase.auth.signOut();
+    await supabase.auth.signOut({ scope: "local" });
     redirect("/login?inactive=1");
   }
 

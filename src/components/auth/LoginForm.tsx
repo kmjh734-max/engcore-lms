@@ -94,7 +94,7 @@ export function LoginForm({
 
       if (profile && profile.is_active === false) {
         clearRoleCookieClient();
-        await supabase.auth.signOut();
+        await supabase.auth.signOut({ scope: "local" });
         clearKeepLoginCookieClient();
         setError(
           profile.role === "teacher"
@@ -112,7 +112,7 @@ export function LoginForm({
         profile.academy_id !== expectedAcademyId
       ) {
         clearRoleCookieClient();
-        await supabase.auth.signOut();
+        await supabase.auth.signOut({ scope: "local" });
         clearKeepLoginCookieClient();
         setError(
           expectedAcademyName
