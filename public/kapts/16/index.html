@@ -94,7 +94,7 @@ footer{position:fixed;left:0;right:0;bottom:0;height:64px;display:flex;align-ite
 <div id="zoom">
   <img id="zimg" alt="" draggable="false">
   <div class="zt"><span id="zlabel"></span><button class="ib" id="zx" title="닫기">✕</button></div>
-  <div id="zhint">두 손가락으로 확대·축소 · 두 번 톡 치면 크게/작게</div>
+  <div id="zhint">두 손가락으로 확대·축소 · 두 번 톡 = 크게/작게 · 옆으로 밀면 다음 쪽</div>
   <div class="zb"><button class="ib" id="zout" title="축소">−</button><button class="ib" id="zfit" title="화면에 맞춤" style="font-size:15px;font-weight:700">맞춤</button><button class="ib" id="zin" title="확대">+</button></div>
 </div>
 
@@ -184,13 +184,14 @@ function jump(p){ // p: 1부터
 
 // ---- 손가락으로 끌어 넘기기
 let drag=null;const spts=new Map();let spinch=null;
-stage.addEventListener('pointerdown',e=>{stage.setPointerCapture(e.pointerId);spts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+stage.addEventListener('pointerdown',e=>{try{stage.setPointerCapture(e.pointerId);}catch(_){}spts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(spts.size===2){ // 두 손가락: 넘기기를 멈추고 확대 준비
     if(drag&&drag.k!=null&&!busy)layout();drag=null;const [a,b]=[...spts.values()];spinch={d:Math.hypot(a.x-b.x,a.y-b.y)};return;}
   if(busy)return;drag={x:e.clientX,y:e.clientY,t:performance.now(),k:null,dir:0,a:0};});
-stage.addEventListener('pointermove',e=>{if(spts.has(e.pointerId))spts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+stage.addEventListener('pointermove',e=>{if(zoom.classList.contains('on')){zMove(e);return;}if(spts.has(e.pointerId))spts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(spinch&&spts.size>=2){const [a,b]=[...spts.values()];const r=Math.hypot(a.x-b.x,a.y-b.y)/spinch.d;
-    if(r>1.12){spinch=null;spts.clear();openZoom(curIdx(),Math.min(3,r*1.4),(a.x+b.x)/2,(a.y+b.y)/2);}return;}
+    if(r>1.12){spinch=null;const hand=new Map(spts);spts.clear();drag=null;openZoom(curIdx(),r,(a.x+b.x)/2,(a.y+b.y)/2,true);
+      hand.forEach((v,id)=>zpts.set(id,v));const [p1,p2]=[...zpts.values()];zpinch={d:Math.hypot(p1.x-p2.x,p1.y-p2.y),s:zs};zpan=null;}return;}
   if(!drag)return;const dx=e.clientX-drag.x;
   if(!drag.dir&&Math.abs(dx)>8){drag.dir=dx<0?-1:1;
     if(drag.dir<0&&!(cur>=L||(portrait&&cur>=L-1))){drag.k=cur;rustle();}
@@ -200,7 +201,7 @@ stage.addEventListener('pointermove',e=>{if(spts.has(e.pointerId))spts.set(e.poi
   const span=portrait?pw*1.1:pw*1.6;
   let a=drag.dir<0?Math.max(-180,Math.min(0,dx/span*180)):Math.max(-180,Math.min(0,-180+dx/span*180));
   drag.a=a;setLeaf(drag.k,a,true);});
-function endDrag(e){spts.delete(e.pointerId);if(spts.size<2)spinch=null;if(!drag)return;const d=drag;drag=null;const dx=e.clientX-d.x,dt=performance.now()-d.t;
+function endDrag(e){if(zoom.classList.contains('on')&&zpts.has(e.pointerId)){zUp(e);return;}spts.delete(e.pointerId);if(spts.size<2)spinch=null;if(!drag)return;const d=drag;drag=null;const dx=e.clientX-d.x,dt=performance.now()-d.t;
   if(!d.dir){ // 톡 누르기: 오른쪽 절반은 다음, 왼쪽 절반은 이전
     const r=book.getBoundingClientRect();if(Math.abs(e.clientY-d.y)<10){if(e.clientX>r.left+r.width/2)next();else prev();}return;}
   if(d.k==null)return;
@@ -233,35 +234,44 @@ function zApply(anim){zClamp();zimg.style.transition=anim?'transform .25s ease-o
 function zScaleAt(ns,cx,cy,anim){ns=Math.max(1,Math.min(ZMAX,ns));
   zx=cx-(cx-zx)*ns/zs;zy=cy-(cy-zy)*ns/zs;zs=ns;zApply(anim);}
 function curIdx(){let i;if(portrait)i=seq[Math.min(cur,L-1)];else{i=cur<L?seq[2*cur]:null;if(i==null&&cur>0)i=seq[2*cur-1];if(i==null)i=18;}return i;}
-function openZoom(i,scale,cx,cy){zimg.src=SRC[i];const hd=new Image();hd.onload=()=>{if(zimg.dataset.i==i)zimg.src=hd.src;};hd.src=SRC[i].replace('pages/','hd/');zimg.dataset.i=i;document.getElementById('zlabel').textContent=(i+1)+'쪽';
+function openZoom(i,scale,cx,cy,live){zimg.src=SRC[i];const hd=new Image();hd.onload=()=>{if(zimg.dataset.i==i)zimg.src=hd.src;};hd.src=SRC[i].replace('pages/','hd/');zimg.dataset.i=i;document.getElementById('zlabel').textContent=(i+1)+'쪽';
   zoom.classList.add('on');zFit();zs=1;zx=0;zy=0;zApply(false);
-  if(scale&&scale>1)zScaleAt(scale,cx??innerWidth/2,cy??innerHeight/2,true);
+  if(scale&&scale>1)zScaleAt(scale,cx??innerWidth/2,cy??innerHeight/2,!live);
   const h=document.getElementById('zhint');h.style.opacity=1;setTimeout(()=>h.style.opacity=0,2500);}
-function closeZoom(){zoom.classList.remove('on');zpts.clear();zpinch=zpan=null;}
+function closeZoom(){zoom.classList.remove('on');zpts.clear();zpinch=zpan=null;spts.clear();spinch=null;drag=null;ztap=0;}
 document.getElementById('zm').onclick=()=>openZoom(curIdx(),1);
 document.getElementById('zx').onclick=closeZoom;
 document.getElementById('zin').onclick=()=>zScaleAt(zs*1.6,innerWidth/2,innerHeight/2,true);
 document.getElementById('zout').onclick=()=>zScaleAt(zs/1.6,innerWidth/2,innerHeight/2,true);
 document.getElementById('zfit').onclick=()=>{zs=1;zApply(true);};
-zoom.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;zoom.setPointerCapture(e.pointerId);
+zoom.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;try{zoom.setPointerCapture(e.pointerId);}catch(_){}
   zpts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(zpts.size===2){const [a,b]=[...zpts.values()];zpinch={d:Math.hypot(a.x-b.x,a.y-b.y),s:zs};zpan=null;}
-  else if(zpts.size===1){zpan={x:e.clientX,y:e.clientY,ox:zx,oy:zy,moved:false};}});
-zoom.addEventListener('pointermove',e=>{if(!zpts.has(e.pointerId))return;zpts.set(e.pointerId,{x:e.clientX,y:e.clientY});
-  if(zpinch&&zpts.size>=2){const [a,b]=[...zpts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);
+  else if(zpts.size===1){zpan={x:e.clientX,y:e.clientY,ox:zx,oy:zy,moved:false,swipe:true,t:performance.now()};}});
+zoom.addEventListener('pointermove',e=>zMove(e));
+function zMove(e){if(!zpts.has(e.pointerId))return;zpts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(zpinch&&zpts.size>=2){const [a,b]=[...zpts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);zpinch.raw=zpinch.s*d/zpinch.d;
     zScaleAt(zpinch.s*d/zpinch.d,(a.x+b.x)/2,(a.y+b.y)/2,false);}
   else if(zpan){const dx=e.clientX-zpan.x,dy=e.clientY-zpan.y;if(Math.abs(dx)+Math.abs(dy)>6)zpan.moved=true;
-    zx=zpan.ox+dx;zy=zpan.oy+dy;zApply(false);}});
+    zx=zpan.ox+dx;zy=zpan.oy+dy;zApply(false);}}
 function zUp(e){if(!zpts.has(e.pointerId))return;zpts.delete(e.pointerId);
-  if(zpts.size<2)zpinch=null;
-  if(zpts.size===1){const p=[...zpts.values()][0];zpan={x:p.x,y:p.y,ox:zx,oy:zy,moved:true};return;}
-  if(zpts.size===0){const tapped=zpan&&!zpan.moved;zpan=null;
+  if(zpts.size<2&&zpinch){const raw=zpinch.raw;zpinch=null;if(raw&&raw<.95&&zs<=1.02){closeZoom();return;}}
+  if(zpts.size===1){const p=[...zpts.values()][0];zpan={x:p.x,y:p.y,ox:zx,oy:zy,moved:true,swipe:false};return;}
+  if(zpts.size===0){const tapped=zpan&&!zpan.moved;
+    if(zpan&&zpan.swipe&&zs<=1.05){const dx=e.clientX-zpan.x,dy=e.clientY-zpan.y;
+      if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3){zpan=null;closeZoom();if(dx<0)next();else prev();return;}}
+    zpan=null;
     if(tapped){const now=Date.now();
       if(now-ztap<300){ztap=0;if(zs>1.05){zs=1;zApply(true);}else zScaleAt(2.5,e.clientX,e.clientY,true);}
       else ztap=now;}}}
 zoom.addEventListener('pointerup',zUp);zoom.addEventListener('pointercancel',zUp);
 zoom.addEventListener('wheel',e=>{e.preventDefault();zScaleAt(zs*(e.deltaY<0?1.15:1/1.15),e.clientX,e.clientY,false);},{passive:false});
 addEventListener('resize',()=>{if(zoom.classList.contains('on')){zFit();zApply(false);}});
+
+// 아이폰은 user-scalable=no를 무시하고 화면 전체를 확대하므로 막는다
+['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
+document.addEventListener('touchmove',e=>{if(e.touches.length>1||e.scale&&e.scale!==1)e.preventDefault();},{passive:false});
+let lastTouchEnd=0;document.addEventListener('touchend',e=>{const n=Date.now();if(n-lastTouchEnd<300&&!e.target.closest('button,a'))e.preventDefault();lastTouchEnd=n;},{passive:false});
 
 // 사라락 — 종이 넘기는 소리(합성)
 let ac=null,sound=true,last=0;const snd=document.getElementById('snd');
