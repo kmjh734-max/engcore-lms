@@ -8,6 +8,8 @@ import { getAdminClientSafe } from "@/lib/admin/api-json";
 
 import { upsertLessonProgress } from "@/lib/lesson-progress/persist-progress";
 
+import { syncStudyPlanAutoChecksQuietly } from "@/lib/study-plan/auto-check";
+
 
 
 export const runtime = "nodejs";
@@ -249,6 +251,11 @@ export async function POST(request: Request) {
     }
 
 
+
+    // 강의를 다 보면 학습일정표 그 강의 칸에 「완료」를 찍는다 — 전에는 단어·듣기만 맞추고 강의는 빠져 있었다(선생님 2026-12-16)
+    if (markCompleted && result.isCompleted) {
+      await syncStudyPlanAutoChecksQuietly(adminResult.admin, profile.id);
+    }
 
     return NextResponse.json({
 
