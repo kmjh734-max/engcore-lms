@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PickerPending } from "@/components/study-plan/PickerPending";
 
 export interface PickerStudent {
   id: string;
@@ -134,6 +135,7 @@ export function StudyPlanPicker({
                   {s.school ? (
                     <span className={`ml-1.5 text-xs ${on ? "text-slate-300" : "text-slate-400"}`}>{s.school}</span>
                   ) : null}
+                  <PickerPending />
                 </Link>
               );
             })}

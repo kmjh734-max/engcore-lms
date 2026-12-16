@@ -4,6 +4,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { loadStudyPlan } from "@/lib/study-plan";
+import { loadPlanFacts } from "@/lib/study-plan/plan-done";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { weekdayLabel } from "@/lib/study-plan/weekday-dates";
 import { loadCumulativeRanges } from "@/lib/textbooks/materials";
@@ -153,27 +154,26 @@ export async function StudyPlansScreen({
     "";
   const row = studentId ? byId.get(studentId) : undefined;
 
-  // 일정표 머리에 넣을 반·수업 시간
-  const { data: classRow } = studentId
-    ? await admin
-        .from("class_students")
-        .select("classes(name, weekdays, start_time, end_time)")
-        .eq("student_id", studentId)
-        .limit(1)
-        .maybeSingle()
-    : { data: null };
-  const cls = (classRow?.classes ?? null) as
+  // 일정표 머리에 넣을 반·수업 시간 — 이미 읽은 반 목록에서 찾는다(따로 한 번 더 묻지 않음, 2026-12-16 속도)
+  const clsRow = studentId
+    ? (classRows ?? []).find((c) => (studentIdsByClass.get(String(c.id)) ?? []).includes(studentId))
+    : undefined;
+  const cls = (clsRow ?? null) as
     | { name?: string; weekdays?: number[] | null; start_time?: string | null; end_time?: string | null }
     | null;
   const classTime = cls ? classTimeLabel(cls) : null;
 
-  const [plan, books, branding] = await Promise.all([
+  // 한꺼번에 읽는다 — 학생을 바꿀 때마다 차례로 기다리던 것을 줄임(2026-12-16 「다른 학생으로 넘어갈 때 너무 느려」)
+  const booksPromise = academyId ? listTextbooks(admin, academyId) : Promise.resolve([]);
+  const [plan, books, branding, cumulative, initialFacts] = await Promise.all([
     studentId ? loadStudyPlan(admin, studentId, year, month) : Promise.resolve(null),
-    academyId ? listTextbooks(admin, academyId) : Promise.resolve([]),
+    booksPromise,
     getAcademyBrandingForCurrentUser(),
+    // 2027 본수업 교재의 누적 테스트 범위 — 일정표 칸에 「누적 1~3」 꼬리표를 붙인다
+    booksPromise.then((bs) => loadCumulativeRanges(admin, bs.filter((b) => b.catalogKey).map((b) => b.id))),
+    // 학생이 한 것(단어·듣기·강의) — 화면이 뜬 뒤 한 번 더 묻지 않게 같이 읽는다
+    studentId ? loadPlanFacts(admin, { studentId, year, month }).catch(() => null) : Promise.resolve(null),
   ]);
-  // 2027 본수업 교재의 누적 테스트 범위 — 일정표 칸에 「누적 1~3」 꼬리표를 붙인다
-  const cumulative = await loadCumulativeRanges(admin, books.filter((b) => b.catalogKey).map((b) => b.id));
   const student: PlanStudent | null = row
     ? {
         id: String(row.id),
@@ -285,6 +285,7 @@ export async function StudyPlansScreen({
           books={books}
           cumulative={cumulative}
           academyName={branding.name}
+          initialFacts={plan ? initialFacts : null}
         />
       ) : (
         <p className="rounded-2xl border border-slate-200 bg-white px-5 py-8 text-center text-sm text-slate-500">

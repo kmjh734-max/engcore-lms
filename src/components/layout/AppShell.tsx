@@ -61,6 +61,20 @@ function homeHref(role: Profile["role"]): string {
   return "/student";
 }
 
+/**
+ * 메뉴를 누르면 바로 갈 주소 — 단어학습·듣기학습 첫 주소는 세트 화면으로 한 번 더 돌려보내므로
+ * 처음부터 거기로 간다(서버 왕복 한 번 줄임, 2026-12-16 속도). 메뉴 불 켜기는 원래 주소로 본다.
+ */
+const LANDING: Record<string, string> = {
+  "/admin/vocab": "/admin/vocab/sets",
+  "/admin/listening": "/admin/listening/sets",
+  "/teacher/vocab": "/teacher/vocab/sets",
+  "/teacher/listening": "/teacher/listening/sets",
+};
+function landingOf(href: string): string {
+  return LANDING[href] ?? href;
+}
+
 /** 지금 주소에 가장 길게 들어맞는 메뉴 */
 function activeNavItem(pathname: string, items: AppNavItem[]): AppNavItem | null {
   let best: AppNavItem | null = null;
@@ -163,9 +177,9 @@ function SidebarBody({
               return (
                 <Link
                   key={item.href}
-                  href={item.href}
+                  href={landingOf(item.href)}
                   prefetch={false}
-                  {...intent(item.href)}
+                  {...intent(landingOf(item.href))}
                   onClick={onNavigate}
                   aria-current={on ? "page" : undefined}
                   className={`flex h-[34px] items-center gap-2.5 rounded-md px-3 text-sm transition ${
@@ -344,9 +358,9 @@ export function StudentTabBar({ items }: { items: AppNavItem[] }) {
           return (
             <Link
               key={item.href}
-              href={item.href}
+              href={landingOf(item.href)}
               prefetch={false}
-              {...intent(item.href)}
+              {...intent(landingOf(item.href))}
               aria-current={on ? "page" : undefined}
               className={`flex h-16 flex-1 flex-col items-center justify-center gap-1 text-[11px] ${
                 on ? "font-bold text-brand-600" : "font-medium text-slate-400"

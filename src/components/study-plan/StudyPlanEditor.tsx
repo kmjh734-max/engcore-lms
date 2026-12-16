@@ -227,6 +227,7 @@ export function StudyPlanEditor({
   books,
   cumulative = {},
   academyName,
+  initialFacts = null,
 }: {
   student: PlanStudent;
   year: number;
@@ -238,6 +239,8 @@ export function StudyPlanEditor({
   cumulative?: Record<string, { from: number; to: number }[]>;
   /** 알림 문구에 넣을 학원 이름 */
   academyName?: string;
+  /** 서버가 화면과 함께 읽어 온 학생 기록 — 있으면 다시 묻지 않는다 */
+  initialFacts?: PlanFacts | null;
 }) {
   const [sessions, setSessions] = useState(plan?.sessionsPerWeek ?? 3);
   const [rows, setRows] = useState<Row[]>(plan?.rows ?? []);
@@ -308,7 +311,7 @@ export function StudyPlanEditor({
   /** 단어를 한 회차에 며칠 치씩 볼지 */
   const [vocabDays, setVocabDays] = useState(2);
   /** 칸과 맞춰 볼 학생 기록(단어장별·듣기 과제별·영상별) — 진도를 고치면 이것으로 바로 다시 맞춘다 */
-  const [facts, setFacts] = useState<PlanFacts | null>(null);
+  const [facts, setFacts] = useState<PlanFacts | null>(initialFacts);
   /** 이 학생이 듣는 강좌 이름 — 교재명과 맞춰 강좌 줄을 찾는다 */
   const courseTitles = facts?.courseTitles ?? [];
 
@@ -473,6 +476,7 @@ export function StudyPlanEditor({
   /** 학생 기록을 읽는다 — 회차 날짜와 상관없이 학생·달마다 한 번 */
   useEffect(() => {
     if (!plan) return;
+    if (facts) return;
     let alive = true;
     void (async () => {
       const r = await loadPlanDoneStatus({ studentId: student.id, year, month, sessionDates: {} });
@@ -481,6 +485,7 @@ export function StudyPlanEditor({
     return () => {
       alive = false;
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [plan?.id, student.id, year, month]);
 
   /** 진도·날짜를 고치거나 기록을 읽으면 자동 완료를 다시 맞춘다 */

@@ -25,26 +25,42 @@ export async function loadListeningSetQuestionStats(
   for (const id of setIds) out[id] = { questionCount: 0, audioReadyCount: 0 };
   if (setIds.length === 0) return out;
 
-  await Promise.all(
-    chunk(setIds, SET_ID_CHUNK).map(async (ids) => {
-      const rows = await fetchPagesParallel<{ set_id: string; audio_url: string | null }>(
-        (from, to, withCount) =>
-          supabase
-            .from("listening_questions")
-            .select("set_id, audio_url", withCount ? { count: "exact" } : undefined)
-            .in("set_id", ids)
-            .order("id", { ascending: true })
-            .range(from, to)
+  /*
+   * 문항 수는 세트 번호만 받아 센다 — 음성 주소(긴 글)까지 1만여 줄을 받던 것이 듣기 화면의 대부분 시간이었다.
+   * 음성이 없는 문항은 드물어서 따로 조금만 받아 빼 준다(2026-12-16 속도).
+   */
+  const missingAudio = new Map<string, number>();
+  await Promise.all([
+    ...chunk(setIds, SET_ID_CHUNK * 2).map(async (ids) => {
+      const rows = await fetchPagesParallel<{ set_id: string }>((from, to, withCount) =>
+        supabase
+          .from("listening_questions")
+          .select("set_id", withCount ? { count: "exact" } : undefined)
+          .in("set_id", ids)
+          .order("id", { ascending: true })
+          .range(from, to)
       );
       for (const row of rows) {
         const stats = out[row.set_id];
-        if (!stats) continue;
-        stats.questionCount += 1;
-        const url = row.audio_url;
-        if (typeof url === "string" && url.trim()) stats.audioReadyCount += 1;
+        if (stats) stats.questionCount += 1;
       }
-    })
-  );
+    }),
+    ...chunk(setIds, SET_ID_CHUNK * 5).map(async (ids) => {
+      const rows = await fetchPagesParallel<{ set_id: string }>((from, to, withCount) =>
+        supabase
+          .from("listening_questions")
+          .select("set_id", withCount ? { count: "exact" } : undefined)
+          .in("set_id", ids)
+          .or("audio_url.is.null,audio_url.eq.")
+          .order("id", { ascending: true })
+          .range(from, to)
+      );
+      for (const row of rows) missingAudio.set(row.set_id, (missingAudio.get(row.set_id) ?? 0) + 1);
+    }),
+  ]);
+  for (const [id, stats] of Object.entries(out)) {
+    stats.audioReadyCount = Math.max(0, stats.questionCount - (missingAudio.get(id) ?? 0));
+  }
 
   return out;
 }
