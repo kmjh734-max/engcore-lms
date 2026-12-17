@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Alert } from "@/components/ui/Alert";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { shareReportViaKakao } from "@/lib/kakao/share-report";
 import { FarewellWebReport } from "@/components/reports/FarewellWebReport";
 import {
   buildFarewellMessage,
@@ -101,6 +102,8 @@ export function FarewellWorkspace({
   /** 마지막으로 저장한 리포트 내용 — 지금 칸과 다르면 「저장 안 함」 */
   const [savedJson, setSavedJson] = useState<string | null>(null);
   const [saved, setSaved] = useState<SavedItem[]>([]);
+  const [kakaoBusy, setKakaoBusy] = useState(false);
+  const [status, setStatus] = useState<string | null>(null);
 
   async function loadSaved() {
     try {
@@ -231,8 +234,18 @@ export function FarewellWorkspace({
 
   const dirty = Boolean(input && savedJson !== JSON.stringify(stripIssued(input)));
 
-  async function makeLink() {
-    if (!input) return;
+  /** 문자 끝 「드림」 앞에 리포트 링크 줄을 넣는다(이미 있으면 바꾼다) */
+  function withLink(m: string, url: string, academy: string): string {
+    const body = m.replace(/\n*\[리포트 보기\][^\n]*\n?/g, "\n");
+    const tail = `${academy} 드림`;
+    const line = `[리포트 보기] ${url}`;
+    return body.includes(tail)
+      ? body.replace(tail, `${line}\n\n${tail}`).replace(/\n{3,}/g, "\n\n")
+      : `${body.trimEnd()}\n\n${line}`;
+  }
+
+  async function makeLink(): Promise<{ url: string; msg: string } | null> {
+    if (!input) return null;
     setSharing(true);
     setError(null);
     try {
@@ -241,29 +254,59 @@ export function FarewellWorkspace({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           input: { ...input, issuedAt: new Date().toISOString() },
-          parentMessage: message,
+          parentMessage: withLink(message, shareUrl ?? "", input.academyName),
         }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) throw new Error(data.message ?? "링크를 만들지 못했어요.");
       const url = data.shareUrl as string;
+      const msg = withLink(message, url, input.academyName);
       setShareUrl(url);
       setSavedJson(JSON.stringify(stripIssued(input)));
-      void loadSaved();
-      // 문자 끝 「드림」 앞에 리포트 링크를 넣는다
-      setMessage((m) => {
-        const body = m.replace(/\n*\[리포트 보기\][^\n]*\n?/g, "\n");
-        const tail = `${input.academyName} 드림`;
-        const line = `[리포트 보기] ${url}`;
-        return body.includes(tail)
-          ? body.replace(tail, `${line}\n\n${tail}`).replace(/\n{3,}/g, "\n\n")
-          : `${body.trimEnd()}\n\n${line}`;
-      });
+      setMessage(msg);
       setEdited(true);
+      void loadSaved();
+      return { url, msg };
     } catch (e) {
       setError(e instanceof Error ? e.message : "링크를 만들지 못했어요.");
+      return null;
     } finally {
       setSharing(false);
+    }
+  }
+
+  /** 카톡으로 보내기 — 저장 안 한 내용이 있으면 먼저 저장하고, 문자 그대로 카카오톡 공유 창을 연다 */
+  async function sendKakao() {
+    if (!input) return;
+    setStatus(null);
+    let url = shareUrl;
+    let msg = message;
+    if (!url || dirty) {
+      const r = await makeLink();
+      if (!r) return;
+      url = r.url;
+      msg = r.msg;
+    } else if (!msg.includes(url)) {
+      msg = withLink(msg, url, input.academyName);
+      setMessage(msg);
+    }
+    setKakaoBusy(true);
+    try {
+      const result = await shareReportViaKakao({
+        studentName: input.studentName,
+        periodLabel: "학습 정리",
+        shareUrl: url,
+        pasteMessage: msg,
+        academyName: input.academyName,
+        logoSrc,
+        feedTitle: `${input.studentName} 학생 학습 정리 리포트`,
+        buttonTitle: "리포트 보기",
+      });
+      if (result.ok) setStatus("카카오톡 창이 열렸어요. 보낼 대화방을 골라 주세요.");
+      else if (result.fallback) setStatus(result.message || "글을 복사했어요. 카카오톡 채팅창에 붙여 넣어 주세요.");
+      else setError(result.message);
+    } finally {
+      setKakaoBusy(false);
     }
   }
 
@@ -467,11 +510,15 @@ export function FarewellWorkspace({
               <Button variant="secondary" onClick={makeLink} disabled={!input || sharing || (Boolean(shareUrl) && !dirty)}>
                 {sharing ? "저장 중…" : shareUrl ? (dirty ? "고친 내용 저장" : "저장됨") : "저장하고 링크 만들기"}
               </Button>
-              <Button onClick={copy} disabled={!message}>
+              <Button variant="secondary" onClick={copy} disabled={!message}>
                 {copied ? "복사했어요" : "문자 복사"}
+              </Button>
+              <Button onClick={sendKakao} disabled={!input || sharing || kakaoBusy}>
+                {kakaoBusy ? "여는 중…" : "카톡으로 보내기"}
               </Button>
             </div>
           </div>
+          {status ? <p className="mt-2 text-xs font-semibold text-emerald-700">{status}</p> : null}
           {shareUrl ? (
             <p className="mt-2 break-all text-xs text-slate-500">
               링크:{" "}

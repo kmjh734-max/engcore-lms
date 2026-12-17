@@ -177,9 +177,10 @@ export function FarewellWebReport({
                   <p className="text-[12px] font-medium" style={{ color: t.sub }}>
                     {NELT_LABEL[key]}
                   </p>
-                  <p className="mt-1 text-[30px] font-extrabold leading-none tracking-[-0.04em]">{a}</p>
-                  <p className="mt-2 text-[12px]" style={{ color: t.sub }}>
-                    처음 {b}
+                  <p className="mt-2 flex items-baseline gap-1.5 leading-none tracking-[-0.04em]">
+                    <span className="text-[19px] font-semibold" style={{ color: t.sub }}>{b}</span>
+                    <span className="text-[15px]" style={{ color: t.accent }}>→</span>
+                    <span className="text-[30px] font-extrabold">{a}</span>
                   </p>
                 </div>
               );
@@ -269,24 +270,22 @@ export function FarewellWebReport({
           {first?.knownWords != null && latest?.knownWords != null ? (
             <div className="mt-12 grid grid-cols-2 gap-6 border-t pt-6" style={{ borderColor: t.line }}>
               <div>
-                <p className="text-[12px]" style={{ color: t.sub }}>아는 필수 어휘</p>
-                <p className="mt-2 text-[32px] font-extrabold leading-none tracking-[-0.04em] tabular-nums">
-                  {latest.knownWords.toLocaleString()}
-                  <span className="text-[15px] font-semibold">개</span>
-                </p>
-                <p className="mt-2 text-[12px]" style={{ color: t.sub }}>
-                  처음 약 {first.knownWords.toLocaleString()}개
+                <p className="text-[12px]" style={{ color: t.sub }}>아는 필수 어휘(대략)</p>
+                <p className="mt-2 flex items-baseline gap-1.5 leading-none tracking-[-0.04em] tabular-nums">
+                  <span className="text-[17px] font-semibold" style={{ color: t.sub }}>{first.knownWords.toLocaleString()}</span>
+                  <span className="text-[14px]" style={{ color: t.accent }}>→</span>
+                  <span className="text-[28px] font-extrabold">{latest.knownWords.toLocaleString()}</span>
+                  <span className="text-[14px] font-semibold">개</span>
                 </p>
               </div>
               {first.csatPercent != null && latest.csatPercent != null ? (
                 <div>
                   <p className="text-[12px]" style={{ color: t.sub }}>수능 기출 어휘</p>
-                  <p className="mt-2 text-[32px] font-extrabold leading-none tracking-[-0.04em] tabular-nums">
-                    {latest.csatPercent}
-                    <span className="text-[15px] font-semibold">%</span>
-                  </p>
-                  <p className="mt-2 text-[12px]" style={{ color: t.sub }}>
-                    처음 {first.csatPercent}%
+                  <p className="mt-2 flex items-baseline gap-1.5 leading-none tracking-[-0.04em] tabular-nums">
+                    <span className="text-[17px] font-semibold" style={{ color: t.sub }}>{first.csatPercent}%</span>
+                    <span className="text-[14px]" style={{ color: t.accent }}>→</span>
+                    <span className="text-[28px] font-extrabold">{latest.csatPercent}</span>
+                    <span className="text-[14px] font-semibold">%</span>
                   </p>
                 </div>
               ) : null}
