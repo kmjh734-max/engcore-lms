@@ -39,6 +39,21 @@ const PLACEHOLDER: Record<FarewellArea, { material: string; level: string; note:
 
 const STORE_KEY = "farewell-draft:";
 
+interface SavedItem {
+  studentName: string;
+  input: FarewellInput;
+  parentMessage: string;
+  shareUrl: string;
+  createdAt: string;
+}
+
+/** 저장 여부를 견줄 때 작성일은 빼고 본다 */
+function stripIssued(i: FarewellInput): Omit<FarewellInput, "issuedAt"> {
+  const { issuedAt: _issued, ...rest } = i;
+  void _issued;
+  return rest;
+}
+
 interface Draft {
   studentName: string;
   urls: Record<Which, string>;
@@ -83,6 +98,43 @@ export function FarewellWorkspace({
   const [copied, setCopied] = useState(false);
   const [shareUrl, setShareUrl] = useState<string | null>(null);
   const [sharing, setSharing] = useState(false);
+  /** 마지막으로 저장한 리포트 내용 — 지금 칸과 다르면 「저장 안 함」 */
+  const [savedJson, setSavedJson] = useState<string | null>(null);
+  const [saved, setSaved] = useState<SavedItem[]>([]);
+
+  async function loadSaved() {
+    try {
+      const res = await fetch("/api/reports/farewell-share");
+      const data = await res.json();
+      if (res.ok && data.ok) setSaved(data.items as SavedItem[]);
+    } catch {
+      /* 목록 없이도 쓸 수 있다 */
+    }
+  }
+  useEffect(() => {
+    void loadSaved();
+  }, []);
+
+  function pickSaved(name: string) {
+    const it = saved.find((x) => x.studentName === name);
+    if (!it) return;
+    const inp = it.input;
+    setDraft({
+      ...emptyDraft(inp.studentName),
+      nelt: { first: inp.first, latest: inp.latest },
+      progress: { ...structuredClone(EMPTY_PROGRESS), ...inp.progress },
+      next: { ...EMPTY_NEXT, ...inp.next },
+      closing: inp.closing ?? "",
+    });
+    setShareUrl(it.shareUrl);
+    setSavedJson(JSON.stringify(stripIssued(inp)));
+    if (it.parentMessage) {
+      setMessage(it.parentMessage);
+      setEdited(true);
+    } else {
+      setEdited(false);
+    }
+  }
 
   // 이름이 같으면 전에 쓰던 것을 이 브라우저에서 다시 불러온다
   function loadByName(name: string) {
@@ -177,10 +229,7 @@ export function FarewellWorkspace({
     }));
   }
 
-  // 리포트 내용이 바뀌면 전에 만든 링크는 지금 화면과 다르다 — 다시 만들게 한다
-  useEffect(() => {
-    setShareUrl(null);
-  }, [input]);
+  const dirty = Boolean(input && savedJson !== JSON.stringify(stripIssued(input)));
 
   async function makeLink() {
     if (!input) return;
@@ -199,6 +248,8 @@ export function FarewellWorkspace({
       if (!res.ok || !data.ok) throw new Error(data.message ?? "링크를 만들지 못했어요.");
       const url = data.shareUrl as string;
       setShareUrl(url);
+      setSavedJson(JSON.stringify(stripIssued(input)));
+      void loadSaved();
       // 문자 끝 「드림」 앞에 리포트 링크를 넣는다
       setMessage((m) => {
         const body = m.replace(/\n*\[리포트 보기\][^\n]*\n?/g, "\n");
@@ -248,6 +299,23 @@ export function FarewellWorkspace({
         <div className="space-y-4">
           <section className="rounded-lg border border-slate-200 bg-white p-4 shadow-card">
             <h2 className="text-sm font-bold text-slate-900">학생</h2>
+            {saved.length > 0 ? (
+              <label className="mt-3 block">
+                <span className="ui-label">저장된 학생</span>
+                <select
+                  className="ui-select"
+                  value=""
+                  onChange={(e) => pickSaved(e.target.value)}
+                >
+                  <option value="">이름을 고르면 저장한 내용이 나와요</option>
+                  {saved.map((it) => (
+                    <option key={it.studentName} value={it.studentName}>
+                      {it.studentName}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            ) : null}
             <label className="mt-3 block">
               <span className="ui-label">이름</span>
               <input
@@ -259,7 +327,7 @@ export function FarewellWorkspace({
               />
             </label>
             <p className="mt-1 text-xs text-slate-400">
-              이 브라우저에 이름별로 저장돼요. 같은 이름을 넣으면 전에 쓰던 내용이 다시 나와요.
+              새 학생은 이름부터 넣으세요. 「저장하고 링크 만들기」를 누르면 위 목록에 남아요.
             </p>
           </section>
 
@@ -396,8 +464,8 @@ export function FarewellWorkspace({
           <div className="mt-3 flex items-center justify-between gap-2">
             <span className="text-xs tabular-nums text-slate-400">{message.length}자</span>
             <div className="flex gap-2">
-              <Button variant="secondary" onClick={makeLink} disabled={!input || sharing}>
-                {sharing ? "만드는 중…" : shareUrl ? "링크 다시 만들기" : "리포트 링크 만들기"}
+              <Button variant="secondary" onClick={makeLink} disabled={!input || sharing || (Boolean(shareUrl) && !dirty)}>
+                {sharing ? "저장 중…" : shareUrl ? (dirty ? "고친 내용 저장" : "저장됨") : "저장하고 링크 만들기"}
               </Button>
               <Button onClick={copy} disabled={!message}>
                 {copied ? "복사했어요" : "문자 복사"}
