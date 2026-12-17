@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { VocabSetsBrowser } from "@/components/vocab/VocabSetsBrowser";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { filterModuleSets, loadVocabModuleData } from "@/lib/vocab/load-module-data";
 import { EMPTY_SET_STATS, loadVocabSetStats } from "@/lib/vocab/load-set-stats";
 import type {
@@ -31,9 +32,12 @@ export async function renderVocabSetsPage(role: VocabRole, filter: VocabSetsFilt
   }
 
   const ids = sets.map((s) => s.id);
+  // 세트 id 는 권한을 거친 목록에서 왔다 — 낱말 수는 서버 키로(행마다 권한 검사가 1,000세트에 0.3~0.5초),
+  // 배정·진도 통계도 원장님은 서버 키로(학원 전부라 결과 같음, 0.4~1.2초 → 0.3초). 강사는 내 학생 범위라 그대로(2026-12-17)
+  const admin = createAdminClient();
   const [itemCounts, stats] = await Promise.all([
-    fetchVocabItemCountsBySetIds(supabase, ids),
-    loadVocabSetStats(supabase, ids),
+    fetchVocabItemCountsBySetIds(admin, ids),
+    loadVocabSetStats(role === "admin" ? admin : supabase, ids),
   ]);
 
   const rows: VocabSetListRow[] = sets.map((s) => ({

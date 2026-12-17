@@ -458,7 +458,9 @@ export function VocabSetsBrowser({
                         <span />
                       )}
                       <div className="flex min-w-0 flex-col gap-0.5">
+                        {/* 세트가 1,000개 넘게 보여 미리 받기가 세트마다 서버를 1초씩 썼다 — 누를 때만 받는다(2026-12-17) */}
                         <Link
+                          prefetch={false}
                           href={`${base}/set/${s.id}`}
                           className="flex min-w-0 items-center gap-1.5 text-sm font-semibold text-slate-900 hover:text-brand-700"
                         >
