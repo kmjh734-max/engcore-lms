@@ -210,6 +210,8 @@ export interface FarewellInput {
   next: Record<FarewellArea, string>;
   /** 맺음말(비우면 기본 문장) */
   closing: string;
+  /** 링크를 만든 때(ISO). 링크 화면의 작성일·함께한 시간은 이 날 기준으로 고정 */
+  issuedAt?: string;
 }
 
 export function defaultClosing(studentName: string): string {

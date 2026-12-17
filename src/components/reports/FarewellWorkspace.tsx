@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Alert } from "@/components/ui/Alert";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { PageHeader } from "@/components/ui/PageHeader";
-import { FarewellWebReport, type FarewellTheme } from "@/components/reports/FarewellWebReport";
+import { FarewellWebReport } from "@/components/reports/FarewellWebReport";
 import {
   buildFarewellMessage,
   FAREWELL_AREAS,
@@ -81,7 +81,8 @@ export function FarewellWorkspace({
   const [message, setMessage] = useState("");
   const [edited, setEdited] = useState(false);
   const [copied, setCopied] = useState(false);
-  const [theme, setTheme] = useState<FarewellTheme>("ink");
+  const [shareUrl, setShareUrl] = useState<string | null>(null);
+  const [sharing, setSharing] = useState(false);
 
   // 이름이 같으면 전에 쓰던 것을 이 브라우저에서 다시 불러온다
   function loadByName(name: string) {
@@ -174,6 +175,45 @@ export function FarewellWorkspace({
       ...d,
       progress: { ...d.progress, [area]: { ...d.progress[area], [field]: v } },
     }));
+  }
+
+  // 리포트 내용이 바뀌면 전에 만든 링크는 지금 화면과 다르다 — 다시 만들게 한다
+  useEffect(() => {
+    setShareUrl(null);
+  }, [input]);
+
+  async function makeLink() {
+    if (!input) return;
+    setSharing(true);
+    setError(null);
+    try {
+      const res = await fetch("/api/reports/farewell-share", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          input: { ...input, issuedAt: new Date().toISOString() },
+          parentMessage: message,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) throw new Error(data.message ?? "링크를 만들지 못했어요.");
+      const url = data.shareUrl as string;
+      setShareUrl(url);
+      // 문자 끝 「드림」 앞에 리포트 링크를 넣는다
+      setMessage((m) => {
+        const body = m.replace(/\n*\[리포트 보기\][^\n]*\n?/g, "\n");
+        const tail = `${input.academyName} 드림`;
+        const line = `[리포트 보기] ${url}`;
+        return body.includes(tail)
+          ? body.replace(tail, `${line}\n\n${tail}`).replace(/\n{3,}/g, "\n\n")
+          : `${body.trimEnd()}\n\n${line}`;
+      });
+      setEdited(true);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "링크를 만들지 못했어요.");
+    } finally {
+      setSharing(false);
+    }
   }
 
   async function copy() {
@@ -356,33 +396,32 @@ export function FarewellWorkspace({
           <div className="mt-3 flex items-center justify-between gap-2">
             <span className="text-xs tabular-nums text-slate-400">{message.length}자</span>
             <div className="flex gap-2">
+              <Button variant="secondary" onClick={makeLink} disabled={!input || sharing}>
+                {sharing ? "만드는 중…" : shareUrl ? "링크 다시 만들기" : "리포트 링크 만들기"}
+              </Button>
               <Button onClick={copy} disabled={!message}>
                 {copied ? "복사했어요" : "문자 복사"}
               </Button>
             </div>
           </div>
+          {shareUrl ? (
+            <p className="mt-2 break-all text-xs text-slate-500">
+              링크:{" "}
+              <a href={shareUrl} target="_blank" rel="noreferrer" className="font-semibold text-brand-700 hover:underline">
+                {shareUrl}
+              </a>
+            </p>
+          ) : null}
         </section>
       </div>
 
       <div className="mb-3 mt-6 flex items-center gap-3">
         <h2 className="text-sm font-bold text-slate-900">학부모가 휴대폰으로 보는 리포트</h2>
-        <div className="flex rounded-lg border border-slate-200 bg-white p-0.5">
-          {([["ink", "시안 A · 먹색 표지"], ["ivory", "시안 B · 아이보리"]] as const).map(([k, label]) => (
-            <button
-              key={k}
-              type="button"
-              onClick={() => setTheme(k)}
-              className={`rounded-md px-3 py-1.5 text-xs font-semibold ${theme === k ? "bg-slate-900 text-white" : "text-slate-500 hover:bg-slate-50"}`}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
       </div>
       {input ? (
         <div className="flex justify-center rounded-lg bg-slate-100 py-8">
           <div data-farewell-phone className="w-[390px] overflow-hidden rounded-[28px] border border-slate-300 bg-white shadow-xl">
-            <FarewellWebReport input={input} logoSrc={logoSrc} theme={theme} />
+            <FarewellWebReport input={input} logoSrc={logoSrc} />
           </div>
         </div>
       ) : (

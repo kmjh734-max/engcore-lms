@@ -18,7 +18,8 @@ import {
  * 큰 숫자와 넉넉한 여백, 가는 선으로만 나눈다. 글꼴은 고딕(Pretendard).
  */
 
-export type FarewellTheme = "ink" | "ivory";
+/** 시안 A(먹색 표지)로 확정 — 선생님 2026-12-17 */
+export type FarewellTheme = "ink";
 
 const THEMES: Record<
   FarewellTheme,
@@ -50,20 +51,7 @@ const THEMES: Record<
     accent: "#a8834a",
     weak: "#b4442e",
   },
-  // B: 아이보리 바탕 + 짙은 초록 글씨
-  ivory: {
-    page: "#f6f3ec",
-    coverBg: "#f6f3ec",
-    coverInk: "#1d3a33",
-    coverSub: "#7d8a83",
-    ink: "#1d3a33",
-    sub: "#7d8a83",
-    line: "#ddd7ca",
-    track: "#e8e3d7",
-    before: "#bfc7bf",
-    accent: "#1d3a33",
-    weak: "#a2482c",
-  },
+
 };
 
 const NELT_LABEL: Record<FarewellArea, string> = {
@@ -109,7 +97,7 @@ export function FarewellWebReport({
   const t = THEMES[theme];
   const { studentName, academyName, progress, first, latest, next } = input;
   const names = buildKoreanNameForms(studentName);
-  const now = new Date();
+  const now = input.issuedAt ? new Date(input.issuedAt) : new Date();
   const since = yearMonth(first?.testDate);
   const period = periodLabel(monthsBetween(first?.testDate, now));
   const doneRows = FAREWELL_AREAS.filter(({ key }) => progress[key].material.trim());
@@ -153,7 +141,7 @@ export function FarewellWebReport({
             학습 정리 리포트
           </span>
         </h1>
-        <div className="mt-10 flex gap-8 border-t pt-5 text-[12px]" style={{ borderColor: theme === "ink" ? "rgba(255,255,255,0.14)" : t.line }}>
+        <div className="mt-10 flex gap-8 border-t pt-5 text-[12px]" style={{ borderColor: "rgba(255,255,255,0.14)" }}>
           {since ? (
             <div>
               <p style={{ color: t.coverSub }}>첫 등원</p>
