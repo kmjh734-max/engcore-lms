@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Alert } from "@/components/ui/Alert";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { PageHeader } from "@/components/ui/PageHeader";
-import { FarewellReportDocument } from "@/components/reports/FarewellReportDocument";
+import { FarewellWebReport, type FarewellTheme } from "@/components/reports/FarewellWebReport";
 import {
   buildFarewellMessage,
   FAREWELL_AREAS,
@@ -34,7 +34,7 @@ const PLACEHOLDER: Record<FarewellArea, { material: string; level: string; note:
   vocabulary: { material: "능률VOCA 기본 2회독", level: "중2 수준", note: "" },
   grammar: { material: "내공영문법 2권 Unit 21 원급까지", level: "중2·3 문법 거의 마침", note: "" },
   reading: { material: "유형독해 2 마침", level: "중2 독해 마침", note: "" },
-  listening: { material: "레벨 6까지 진행", level: "중3 수준", note: "레벨 통과 시험은 아직" },
+  listening: { material: "레벨 6까지 진행", level: "중3 수준", note: "" },
 };
 
 const STORE_KEY = "farewell-draft:";
@@ -81,6 +81,7 @@ export function FarewellWorkspace({
   const [message, setMessage] = useState("");
   const [edited, setEdited] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [theme, setTheme] = useState<FarewellTheme>("ink");
 
   // 이름이 같으면 전에 쓰던 것을 이 브라우저에서 다시 불러온다
   function loadByName(name: string) {
@@ -124,15 +125,7 @@ export function FarewellWorkspace({
   );
   const built = useMemo(() => (input ? buildFarewellMessage(input) : ""), [input]);
 
-  function savePdf() {
-    if (!input) return;
-    const prev = document.title;
-    document.title = `${input.studentName}_학습정리리포트`;
-    window.print();
-    window.setTimeout(() => {
-      document.title = prev;
-    }, 500);
-  }
+
 
   // 손으로 고치지 않았으면 칸을 바꿀 때마다 문자를 다시 만든다
   useEffect(() => {
@@ -195,7 +188,6 @@ export function FarewellWorkspace({
 
   return (
     <div>
-      <div className="no-print">
       <PageHeader
         title="마무리 안내"
         description="그만두는 학생의 학부모께 지금까지 한 학습, NELT 영역별 변화, 앞으로 할 학습을 정리해 보냅니다."
@@ -271,7 +263,7 @@ export function FarewellWorkspace({
             <h2 className="text-sm font-bold text-slate-900">지금까지 마친 학습</h2>
             <div className="mt-3 space-y-3">
               {FAREWELL_AREAS.map(({ key, label }) => (
-                <div key={key} className="grid gap-2 sm:grid-cols-[48px_minmax(0,2fr)_minmax(0,1.3fr)_minmax(0,1.3fr)] sm:items-center">
+                <div key={key} className="grid gap-2 sm:grid-cols-[48px_minmax(0,2fr)_minmax(0,1.3fr)] sm:items-center">
                   <span className="text-sm font-semibold text-slate-700">{label}</span>
                   <input
                     className="ui-input"
@@ -287,17 +279,11 @@ export function FarewellWorkspace({
                     placeholder={PLACEHOLDER[key].level}
                     aria-label={`${label} 수준`}
                   />
-                  <input
-                    className="ui-input"
-                    value={draft.progress[key].note}
-                    onChange={(e) => setProgress(key, "note", e.target.value)}
-                    placeholder={PLACEHOLDER[key].note || "덧붙일 말"}
-                    aria-label={`${label} 덧붙일 말`}
-                  />
+
                 </div>
               ))}
             </div>
-            <p className="mt-2 text-xs text-slate-400">교재·진도 / 수준 / 덧붙일 말. 교재를 비운 영역은 문자에서 빠져요.</p>
+            <p className="mt-2 text-xs text-slate-400">교재·진도 / 지금 수준. 교재를 비운 영역은 리포트에서 빠져요.</p>
           </section>
 
           <section className="rounded-lg border border-slate-200 bg-white p-4 shadow-card">
@@ -347,7 +333,7 @@ export function FarewellWorkspace({
 
         <section className="flex flex-col rounded-lg border border-slate-200 bg-white p-4 shadow-card xl:sticky xl:top-4 xl:h-[calc(100vh-140px)]">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-bold text-slate-900">안내 문자 (리포트 PDF와 함께)</h2>
+            <h2 className="text-sm font-bold text-slate-900">안내 문자 (리포트 링크와 함께)</h2>
             {edited ? (
               <button
                 type="button"
@@ -370,9 +356,6 @@ export function FarewellWorkspace({
           <div className="mt-3 flex items-center justify-between gap-2">
             <span className="text-xs tabular-nums text-slate-400">{message.length}자</span>
             <div className="flex gap-2">
-              <Button variant="secondary" onClick={savePdf} disabled={!input}>
-                리포트 PDF 저장
-              </Button>
               <Button onClick={copy} disabled={!message}>
                 {copied ? "복사했어요" : "문자 복사"}
               </Button>
@@ -381,16 +364,29 @@ export function FarewellWorkspace({
         </section>
       </div>
 
-      <h2 className="mb-2 mt-6 text-sm font-bold text-slate-900">상세 리포트 미리보기 (A4 두 쪽)</h2>
+      <div className="mb-3 mt-6 flex items-center gap-3">
+        <h2 className="text-sm font-bold text-slate-900">학부모가 휴대폰으로 보는 리포트</h2>
+        <div className="flex rounded-lg border border-slate-200 bg-white p-0.5">
+          {([["ink", "시안 A · 먹색 표지"], ["ivory", "시안 B · 아이보리"]] as const).map(([k, label]) => (
+            <button
+              key={k}
+              type="button"
+              onClick={() => setTheme(k)}
+              className={`rounded-md px-3 py-1.5 text-xs font-semibold ${theme === k ? "bg-slate-900 text-white" : "text-slate-500 hover:bg-slate-50"}`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
       {input ? (
-        <div className="overflow-x-auto rounded-lg bg-slate-100 py-6 print:bg-white print:py-0">
-          <div id="a4-print-root">
-            <FarewellReportDocument input={input} logoSrc={logoSrc} />
+        <div className="flex justify-center rounded-lg bg-slate-100 py-8">
+          <div data-farewell-phone className="w-[390px] overflow-hidden rounded-[28px] border border-slate-300 bg-white shadow-xl">
+            <FarewellWebReport input={input} logoSrc={logoSrc} theme={theme} />
           </div>
         </div>
       ) : (
-        <p className="no-print rounded-lg bg-slate-50 px-4 py-10 text-center text-sm text-slate-400">
+        <p className="rounded-lg bg-slate-50 px-4 py-10 text-center text-sm text-slate-400">
           이름을 넣으면 리포트가 여기 만들어져요.
         </p>
       )}
