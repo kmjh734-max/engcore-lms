@@ -100,10 +100,13 @@ export function WeekPrintModal({
   const eogudok = [...units.values()].filter((u) => u.appLink?.kind === "eogudok");
   const vocab = vocabOf(week);
 
-  function open(ids: string[], name: string, n = 1) {
+  function open(ids: string[], name: string, n = 1, answers: string[] = []) {
     if (ids.length === 0) return;
     const file = studentName.trim() ? `${studentName.trim()} ${name}` : name;
-    window.open(`/api/textbook-materials/pdf?${new URLSearchParams({ ids: ids.join(","), copies: String(n), name: file, student: studentName.trim() }).toString()}`, "_blank");
+    const q = new URLSearchParams({ ids: ids.join(","), copies: String(n), name: file, student: studentName.trim() });
+    // 학습지 뒤에 정답을 홀수 쪽부터 붙인다(선생님 2026-12-17)
+    if (answers.length) q.set("answers", answers.join(","));
+    window.open(`/api/textbook-materials/pdf?${q.toString()}`, "_blank");
   }
 
   const dates = [...new Map(cells.map((c) => [c.index, c.label])).entries()].sort((a, b) => a[0] - b[0]);
@@ -181,7 +184,7 @@ export function WeekPrintModal({
           <button type="button" disabled={answerIds.length === 0} onClick={() => open(answerIds, `${week}주차 정답`)} className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-600 disabled:opacity-40">
             정답 묶음
           </button>
-          <button type="button" disabled={picked.length === 0} onClick={() => open(picked.map((m) => m.id), `${week}주차 학생용`, copies)} className="h-9 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white disabled:opacity-40">
+          <button type="button" disabled={picked.length === 0} onClick={() => open(picked.map((m) => m.id), `${week}주차 학생용`, copies, answerIds)} className="h-9 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white disabled:opacity-40">
             학생용 묶음 인쇄 / PDF
           </button>
         </div>

@@ -38,9 +38,11 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
   const pages = student.reduce((a, m) => a + (m.pageCount ?? 0), 0) * copies;
   const toggle = (id: string) => setOn((p) => { const n = new Set(p); if (n.has(id)) n.delete(id); else n.add(id); return n; });
 
-  function open(list: UnitMaterial[], name: string, n = 1) {
+  function open(list: UnitMaterial[], name: string, n = 1, withAnswers: UnitMaterial[] = []) {
     if (list.length === 0) return;
     const q = new URLSearchParams({ ids: list.map((m) => m.id).join(","), copies: String(n), name: studentName.trim() ? `${studentName.trim()} ${name}` : name, student: studentName.trim() });
+    // 학습지 뒤에 정답을 홀수 쪽부터 붙인다(선생님 2026-12-17)
+    if (withAnswers.length) q.set("answers", withAnswers.map((m) => m.id).join(","));
     window.open(`/api/textbook-materials/pdf?${q.toString()}`, "_blank");
   }
 
@@ -99,7 +101,7 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
             <label className="flex items-center gap-2 text-sm text-slate-600">
               부수
               <input type="number" min={1} max={40} value={copies} onChange={(e) => setCopies(Math.min(40, Math.max(1, Number(e.target.value) || 1)))} className="ui-input h-8 w-16 text-sm" />
-              <span className="text-xs text-slate-400">정답은 학생용과 섞지 않고 따로 열려요.</span>
+              <span className="text-xs text-slate-400">정답은 학습지 뒤에 홀수 쪽부터 붙어요. 정답만 따로 뽑으려면 「정답」.</span>
             </label>
           ) : null}
         </div>
@@ -108,7 +110,7 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
           <button type="button" disabled={answers.length === 0} onClick={() => open(answers, `${name} 정답`)} className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-600 disabled:opacity-40">
             정답 {answers.length ? answers.length : ""}
           </button>
-          <button type="button" disabled={student.length === 0} onClick={() => open(student, name, copies)} className="h-9 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white disabled:opacity-40">
+          <button type="button" disabled={student.length === 0} onClick={() => open(student, name, copies, answers)} className="h-9 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white disabled:opacity-40">
             인쇄 / PDF
           </button>
         </div>

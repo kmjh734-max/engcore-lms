@@ -25,21 +25,24 @@ export async function GET(req: Request) {
 
   const q = new URL(req.url).searchParams;
   const ids = (q.get("ids") ?? "").split(",").map((s) => s.trim()).filter(Boolean).slice(0, 120);
+  // 학습지 뒤에 붙일 정답(answers=…) — 한 번만, 홀수 쪽부터(선생님 2026-12-17 「정답지를 따로 누르지 않아도」)
+  const answerIds = [...new Set((q.get("answers") ?? "").split(",").map((s) => s.trim()).filter(Boolean))].slice(0, 120);
   const copies = Math.min(40, Math.max(1, Number(q.get("copies")) || 1));
   if (ids.length === 0) return new NextResponse("no ids", { status: 400 });
 
   const admin = createAdminClient();
-  const { data: rows } = await admin.from("textbook_materials").select("id, textbook_id, storage_path, source_path, label, is_answer").in("id", ids);
+  const { data: rows } = await admin.from("textbook_materials").select("id, textbook_id, storage_path, source_path, label, is_answer").in("id", [...new Set([...ids, ...answerIds])]);
   const bookIds = [...new Set((rows ?? []).map((r) => String(r.textbook_id)))];
   const { data: books } = bookIds.length ? await admin.from("textbooks").select("id, academy_id").in("id", bookIds) : { data: [] };
   const own = new Set((books ?? []).filter((b) => b.academy_id === profile.academy_id).map((b) => String(b.id)));
   const byId = new Map((rows ?? []).filter((r) => own.has(String(r.textbook_id))).map((r) => [String(r.id), r]));
   const ordered = ids.map((id) => byId.get(id)).filter((r): r is NonNullable<typeof r> => Boolean(r));
   if (ordered.length === 0) return new NextResponse("not found", { status: 404 });
+  const answersAfter = answerIds.map((id) => byId.get(id)).filter((r): r is NonNullable<typeof r> => Boolean(r));
 
   // 같은 파일을 두 번 받지 않게 먼저 모두 받아 둔다
   const files = await Promise.all(
-    [...new Set(ordered.map((r) => String(r.storage_path)))].map(async (p) => {
+    [...new Set([...ordered, ...answersAfter].map((r) => String(r.storage_path)))].map(async (p) => {
       const { data, error } = await admin.storage.from(MATERIALS_BUCKET).download(p);
       if (error || !data) throw new Error(`${p}: ${error?.message ?? "없음"}`);
       return [p, await PDFDocument.load(new Uint8Array(await data.arrayBuffer()), { ignoreEncryption: true })] as const;
@@ -73,6 +76,16 @@ export async function GET(req: Request) {
         out.addPage(p);
       });
       if (font && !r.is_answer) stampMaterialPages(pages, String(r.source_path ?? ""), student, font);
+    }
+  }
+  if (answersAfter.length > 0) {
+    if (out.getPageCount() % 2 === 1) {
+      const last = out.getPage(out.getPageCount() - 1).getSize();
+      out.addPage([last.width, last.height]);
+    }
+    for (const r of answersAfter) {
+      const src = docs.get(String(r.storage_path))!;
+      (await out.copyPages(src, src.getPageIndices())).forEach((p) => out.addPage(p));
     }
   }
   const bytes = await out.save();
