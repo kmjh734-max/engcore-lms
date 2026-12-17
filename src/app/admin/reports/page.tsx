@@ -1,5 +1,6 @@
 import { createClient } from "@/lib/supabase/server";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
+import { ButtonLink } from "@/components/ui/Button";
 import { ReportWorkspace } from "@/components/reports/ReportWorkspace";
 import { loadLastReportShares } from "@/lib/reports/last-shared";
 import { listReportClasses, listReportStudents } from "@/lib/reports/list-students";
@@ -22,6 +23,11 @@ export default async function AdminReportsPage() {
       initialLastShared={lastShared}
       academyName={branding.name}
       logoSrc={branding.logoUrl}
+      extraAction={
+        <ButtonLink href="/admin/reports/farewell" variant="secondary" size="sm">
+          그만두는 학생 마무리 안내
+        </ButtonLink>
+      }
     />
   );
 }

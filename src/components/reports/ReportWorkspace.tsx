@@ -1,5 +1,6 @@
 "use client";
 
+import type React from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BulkShareDialog } from "@/components/reports/BulkShareDialog";
 import { Icon } from "@/components/layout/NavIcon";
@@ -37,6 +38,8 @@ interface ReportWorkspaceProps {
   initialLastShared?: Record<string, string>;
   academyName?: string;
   logoSrc?: string;
+  /** 머리줄 기간 옆에 붙일 단추(관리자 화면만 — 마무리 안내) */
+  extraAction?: React.ReactNode;
 }
 
 function isThisMonth(iso: string | undefined): boolean {
@@ -54,6 +57,7 @@ export function ReportWorkspace({
   initialLastShared = {},
   academyName,
   logoSrc,
+  extraAction,
 }: ReportWorkspaceProps) {
   const [classes, setClasses] = useState<ReportClassOption[]>(initialClasses);
   const [students, setStudents] = useState<ReportStudentOption[]>(initialStudents);
@@ -174,12 +178,15 @@ export function ReportWorkspace({
         title="학습 리포트"
         description="학생별 학습을 모아 학부모께 보낼 리포트를 만듭니다."
         action={
-          <Segmented
-            label="리포트 기간"
-            value={range}
-            options={RANGE_OPTIONS}
-            onChange={setRange}
-          />
+          <div className="flex items-center gap-2">
+            {extraAction}
+            <Segmented
+              label="리포트 기간"
+              value={range}
+              options={RANGE_OPTIONS}
+              onChange={setRange}
+            />
+          </div>
         }
       />
 
