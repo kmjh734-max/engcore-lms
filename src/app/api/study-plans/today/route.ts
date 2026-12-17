@@ -21,7 +21,10 @@ export async function GET(req: Request) {
     return NextResponse.json({ ok: false, message: "우리 학원 학생이 아니에요." }, { status: 404 });
   }
   try {
-    const status = await loadStudentTodayStatus(admin, studentId);
+    // 진도표 칸이 이미 다루는 영역은 건너뛴다(?skip=listening,vocab)
+    const skip = new Set((new URL(req.url).searchParams.get("skip") ?? "").split(","));
+    const kinds = (["vocab", "listening", "course"] as const).filter((k) => !skip.has(k));
+    const status = await loadStudentTodayStatus(admin, studentId, undefined, kinds);
     return NextResponse.json({ ok: true, status }, { headers: { "cache-control": "private, no-store" } });
   } catch (e) {
     return NextResponse.json({ ok: false, message: e instanceof Error ? e.message : "오늘 현황을 읽지 못했어요." });

@@ -60,10 +60,9 @@ export async function GET(req: Request) {
     const id = String(s.id);
     const name = String(s.name ?? "");
     try {
-      const [plan, facts, status] = await Promise.all([
+      const [plan, facts] = await Promise.all([
         loadStudyPlan(admin, id, year, month),
         loadPlanFacts(admin, { studentId: id, year, month }),
-        loadStudentTodayStatus(admin, id, todayIso),
       ]);
       let todayPlan = null;
       let homework: SessionHomeworkLine[] = [];
@@ -82,7 +81,11 @@ export async function GET(req: Request) {
         });
         homework = (todayHomeworkOf(plan.rows, session) ?? []).filter((h) => h.homework.trim());
       }
-      return { id, name, undone: undoneForNudge(todayPlan, status.items), homework };
+      // 진도표 칸이 이미 다루는 영역은 오늘 기록을 따로 읽지 않는다 — 듣기 읽기가 느리다(2026-12-17)
+      const covered = new Set((todayPlan?.current ?? []).map((p) => p.kind));
+      const kinds = (["vocab", "listening", "course"] as const).filter((k) => !covered.has(k));
+      const items = kinds.length > 0 ? (await loadStudentTodayStatus(admin, id, todayIso, kinds)).items : [];
+      return { id, name, undone: undoneForNudge(todayPlan, items), homework };
     } catch (e) {
       return { id, name, undone: [], homework: [], error: e instanceof Error ? e.message : "읽지 못했어요." };
     }

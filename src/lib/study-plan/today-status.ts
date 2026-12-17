@@ -318,11 +318,17 @@ export async function loadStudentTodayStatus(
   admin: SupabaseClient,
   studentId: string,
   todayIso = getTodayIsoKorea(),
+  /**
+   * 이 영역만 읽는다 — 진도표 칸이 이미 다루는 영역은 건너뛴다.
+   * 듣기는 조회가 열댓 번 이어져 학생 한 명에 2초쯤 걸린다(2026-12-17 「속도가 더 빠르면 좋겠음」).
+   */
+  kinds: readonly TodayStudyKind[] = ["vocab", "listening", "course"],
 ): Promise<TodayStudyStatus> {
+  const want = new Set(kinds);
   const [listening, vocab, course] = await Promise.all([
-    listeningItem(admin, studentId, todayIso),
-    vocabItem(admin, studentId, todayIso),
-    courseItem(admin, studentId, todayIso),
+    want.has("listening") ? listeningItem(admin, studentId, todayIso) : null,
+    want.has("vocab") ? vocabItem(admin, studentId, todayIso) : null,
+    want.has("course") ? courseItem(admin, studentId, todayIso) : null,
   ]);
-  return { todayIso, items: [vocab, listening, course] };
+  return { todayIso, items: [vocab, listening, course].filter((i): i is TodayStudyItem => i !== null) };
 }
