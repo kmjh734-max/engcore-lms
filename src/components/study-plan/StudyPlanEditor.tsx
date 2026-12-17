@@ -37,6 +37,7 @@ import { WEEKDAY_LABELS, weeksInMonth } from "@/lib/study-plan/weekday-dates";
 import { hasHolidayTable, holidayNameOf } from "@/lib/study-plan/holidays";
 import { UnitPickerModal } from "@/components/textbooks/UnitPickerModal";
 import { TodayStatusPanel, type PlanTodayItem, type SessionHomework } from "@/components/study-plan/TodayStatusPanel";
+import { computeTodayPlan } from "@/lib/study-plan/today-plan";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { findBookByName, type Textbook, type TextbookUnit } from "@/lib/textbooks";
 import { BookPickerModal } from "@/components/textbooks/BookPickerModal";
@@ -510,26 +511,8 @@ export function StudyPlanEditor({
    * 선생님 요청(2026-12-16): 오늘 학습 현황도 아래 진도표에 맞게.
    */
   function todayPlan(): { current: PlanTodayItem[]; past: PlanTodayItem[] } | null {
-    if (!todaySession || !facts) return null;
-    const current: PlanTodayItem[] = [];
-    const past: PlanTodayItem[] = [];
-    for (const area of areas) {
-      for (const week of weeks) {
-        const row = rows.find((r) => r.week === week && r.area === area);
-        if (!row) continue;
-        row.entries.forEach((e, i) => {
-          const slot = slots.get(`${week}-${i}`);
-          if (!slot || slot.date > todaySession.date) return;
-          const m = matchAt(row, i);
-          const kind = rowKindOf(area, row.textbook, courseTitles);
-          if (!m || !kind || m.state === "none") return;
-          const item = { key: `${week}-${i}-${area}`, area, kind, progress: e.progress, match: m };
-          if (week === todaySession.week && i === todaySession.index) current.push({ ...item, when: "이번 회차" });
-          else if (m.state === "partial" || m.state === "missing") past.push({ ...item, when: sessionLabel(week, i) });
-        });
-      }
-    }
-    return { current, past: past.slice(-8) };
+    if (!facts) return null;
+    return computeTodayPlan({ rows, weeks, dates, sessions, year, month, facts, todaySession });
   }
 
   function patch(week: number, area: string, apply: (r: Row) => Row) {

@@ -16,7 +16,9 @@ import {
 } from "@/lib/study-plan/build-today-nudge-message";
 import { HOMEWORK_CHECK_LABELS, type HomeworkCheck } from "@/lib/study-plan";
 import type { PlanDoneState } from "@/lib/study-plan/plan-done";
-import type { PlanMatch } from "@/lib/study-plan/plan-match";
+import { undoneForNudge, type PlanTodayItem } from "@/lib/study-plan/today-plan";
+
+export type { PlanTodayItem } from "@/lib/study-plan/today-plan";
 import {
   TODAY_STUDY_KIND_LABELS,
   type TodayStudyKind,
@@ -31,20 +33,6 @@ const STATE_LOOK_BASE: Record<TodayStudyState, { text: string; className: string
   missing: { text: "안 함", className: "border-rose-300 bg-rose-50 text-rose-700" },
   none: { text: "할 것 없음", className: "border-slate-200 bg-white text-slate-400" },
 };
-
-/**
- * 일정표 칸 하나를 실제 기록과 맞춘 것 — 「오늘 학습 현황」이 진도표와 같은 것을 보게 한다.
- * 선생님 요청(2026-12-16): 「오늘 학습 현황도 아래 진도표에 맞게」.
- */
-export interface PlanTodayItem {
-  key: string;
-  /** "이번 회차" · "12/14 (월)" */
-  when: string;
-  area: string;
-  kind: TodayStudyKind;
-  progress: string;
-  match: PlanMatch;
-}
 
 const PLAN_LOOK: Record<PlanDoneState, { text: string; className: string }> = {
   done: STATE_LOOK_BASE.done,
@@ -98,17 +86,6 @@ function PlanLine({ item }: { item: PlanTodayItem }) {
       ) : null}
     </li>
   );
-}
-
-/** 진도표 칸을 알림 문구용 한 줄로 */
-function planToStudyItem(p: PlanTodayItem): TodayStudyItem {
-  return {
-    kind: p.kind,
-    state: p.match.doneCount > 0 || p.match.state === "partial" ? "partial" : "missing",
-    title: `${p.when === "이번 회차" ? "" : `${p.when} `}${p.area} ${p.progress}`.trim(),
-    detail: p.match.text,
-    details: p.match.details,
-  };
 }
 
 /** 일정표에 적어 둔 이번 회차 숙제 한 줄 — 영역 이름 · 숙제 글 · 선생님이 찍은 확인 */
@@ -193,14 +170,7 @@ export function TodayStatusPanel({
   /** 진도표 칸이 이미 다루는 영역(단어·듣기·강좌)은 「오늘 한 것」 줄을 따로 안 띄운다 */
   const planKinds = useMemo(() => new Set((plan?.current ?? []).map((p) => p.kind)), [plan]);
   const looseItems = useMemo(() => (status?.items ?? []).filter((i) => !planKinds.has(i.kind)), [status, planKinds]);
-  const undone = useMemo(
-    () => [
-      ...(plan?.past ?? []).map(planToStudyItem),
-      ...(plan?.current ?? []).filter((p) => p.match.state !== "done").map(planToStudyItem),
-      ...looseItems.filter((i) => i.state === "missing" || i.state === "partial"),
-    ],
-    [plan, looseItems],
-  );
+  const undone = useMemo(() => undoneForNudge(plan ?? null, status?.items ?? []), [plan, status]);
   const hwLines = useMemo(() => (homework ?? []).filter((h) => h.homework.trim()), [homework]);
 
   const nudge = useMemo<KakaoNudge | null>(() => {

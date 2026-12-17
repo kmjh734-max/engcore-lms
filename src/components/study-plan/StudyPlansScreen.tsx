@@ -10,6 +10,7 @@ import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { weekdayLabel } from "@/lib/study-plan/weekday-dates";
 import { loadCumulativeRanges } from "@/lib/textbooks/materials";
 import { StudyPlanEditor, type PlanStudent } from "@/components/study-plan/StudyPlanEditor";
+import { ClassNudgeButton } from "@/components/study-plan/ClassNudgeButton";
 import {
   StudyPlanPicker,
   type PickerClass,
@@ -252,6 +253,15 @@ export async function StudyPlansScreen({
             >
               반 표지 인쇄 ({currentClass.students.length}명)
             </a>
+          ) : null}
+          {/* 반 학생 중 안 한 학생에게 차례로 카톡 — 듣기학습 현황 알림과 같은 창(선생님 2026-12-17) */}
+          {currentClass && currentClass.students.length > 0 ? (
+            <ClassNudgeButton
+              key={currentClass.id}
+              className={currentClass.name}
+              students={currentClass.students.map((s) => ({ id: s.id, name: s.name }))}
+              academyName={branding.name}
+            />
           ) : null}
           <Link
             href={`${base}/textbooks`}
