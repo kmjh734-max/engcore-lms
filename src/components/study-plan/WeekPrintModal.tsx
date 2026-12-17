@@ -96,14 +96,17 @@ export function WeekPrintModal({
     const books = new Set(c.unitIds.map((id) => units.get(id)?.textbookId).filter(Boolean));
     for (const m of cum) if (m.isAnswer && books.has(m.textbookId) && nos.includes(m.to) && !answerIds.includes(m.id)) answerIds.push(m.id);
   }
+  // 정답이 학습지 안에 붙은 자료(천일문) — 「정답 묶음」에서 그 쪽만 떼어 뽑는다(2026-12-17)
+  const answerOnlyIds = [...answerIds, ...picked.filter((m) => m.label.includes("정답")).map((m) => m.id)].filter((id, i, a) => a.indexOf(id) === i);
   const pages = picked.reduce((a, m) => a + (m.pageCount ?? 0), 0);
   const eogudok = [...units.values()].filter((u) => u.appLink?.kind === "eogudok");
   const vocab = vocabOf(week);
 
-  function open(ids: string[], name: string, n = 1, answers: string[] = []) {
+  function open(ids: string[], name: string, n = 1, answers: string[] = [], answersOnly = false) {
     if (ids.length === 0) return;
     const file = studentName.trim() ? `${studentName.trim()} ${name}` : name;
     const q = new URLSearchParams({ ids: ids.join(","), copies: String(n), name: file, student: studentName.trim() });
+    if (answersOnly) q.set("only", "answers");
     // 학습지 뒤에 정답을 홀수 쪽부터 붙인다(선생님 2026-12-17)
     if (answers.length) q.set("answers", answers.join(","));
     window.open(`/api/textbook-materials/pdf?${q.toString()}`, "_blank");
@@ -181,8 +184,8 @@ export function WeekPrintModal({
             <input type="number" min={1} max={40} value={copies} onChange={(e) => setCopies(Math.min(40, Math.max(1, Number(e.target.value) || 1)))} className="ui-input h-8 w-16 text-sm" />
             {loading ? "자료를 읽는 중…" : `학생용 ${picked.length}개 · ${pages * copies}쪽`}
           </label>
-          <button type="button" disabled={answerIds.length === 0} onClick={() => open(answerIds, `${week}주차 정답`)} className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-600 disabled:opacity-40">
-            정답 묶음
+          <button type="button" disabled={answerOnlyIds.length === 0} onClick={() => open(answerOnlyIds, `${week}주차 정답`, 1, [], true)} className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-600 disabled:opacity-40">
+            정답만 묶음
           </button>
           <button type="button" disabled={picked.length === 0} onClick={() => open(picked.map((m) => m.id), `${week}주차 학생용`, copies, answerIds)} className="h-9 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white disabled:opacity-40">
             학생용 묶음 인쇄 / PDF

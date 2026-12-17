@@ -58,6 +58,20 @@ export async function StudyPlansScreen({
   const year = Number(sp.year) || now.getFullYear();
   const month = Number(sp.month) || now.getMonth() + 1;
 
+  // 주소에 학생이 있으면(학생을 바꿀 때) 일정표·한 것·교재를 학생 목록과 함께 처음부터 읽는다.
+  // 그 학생이 볼 수 있는 학생인지는 아래에서 확인한 뒤에만 쓴다(2026-12-17 「학생별 이동이 너무 오래」)
+  const early = sp.student
+    ? {
+        id: sp.student,
+        plan: loadStudyPlan(admin, sp.student, year, month).catch(() => null),
+        facts: loadPlanFacts(admin, { studentId: sp.student, year, month }).catch(() => null),
+      }
+    : null;
+  const ownPromise = base === "/teacher" && profile ? teacherOwnStudentIds(profile.id, academyId) : Promise.resolve(null);
+  const booksPromise = academyId ? listTextbooks(admin, academyId) : Promise.resolve([]);
+  const brandingPromise = getAcademyBrandingForCurrentUser();
+  const cumulativePromise = booksPromise.then((bs) => loadCumulativeRanges(admin, bs.filter((b) => b.catalogKey).map((b) => b.id)));
+
   const [{ data: students }, { data: classRows }, { data: memberRows }, { data: teacherRows }] =
     await Promise.all([
     academyId
@@ -90,7 +104,7 @@ export async function StudyPlansScreen({
     ]);
 
   // 선생님 아이디는 내 학생만(내 반 학생 + 내가 등록한 학생) — 원장님은 전부(선생님 2026-12-16)
-  const own = base === "/teacher" && profile ? await teacherOwnStudentIds(profile.id, academyId) : null;
+  const own = await ownPromise;
   const list = (students ?? []).filter((s) => !own || own.has(String(s.id)));
   const byId = new Map(list.map((s) => [String(s.id), s]));
 
@@ -170,15 +184,15 @@ export async function StudyPlansScreen({
   const classTime = cls ? classTimeLabel(cls) : null;
 
   // 한꺼번에 읽는다 — 학생을 바꿀 때마다 차례로 기다리던 것을 줄임(2026-12-16 「다른 학생으로 넘어갈 때 너무 느려」)
-  const booksPromise = academyId ? listTextbooks(admin, academyId) : Promise.resolve([]);
+  const useEarly = early && early.id === studentId;
   const [plan, books, branding, cumulative, initialFacts] = await Promise.all([
-    studentId ? loadStudyPlan(admin, studentId, year, month) : Promise.resolve(null),
+    useEarly ? early.plan : studentId ? loadStudyPlan(admin, studentId, year, month) : Promise.resolve(null),
     booksPromise,
-    getAcademyBrandingForCurrentUser(),
+    brandingPromise,
     // 2027 본수업 교재의 누적 테스트 범위 — 일정표 칸에 「누적 1~3」 꼬리표를 붙인다
-    booksPromise.then((bs) => loadCumulativeRanges(admin, bs.filter((b) => b.catalogKey).map((b) => b.id))),
+    cumulativePromise,
     // 학생이 한 것(단어·듣기·강의) — 화면이 뜬 뒤 한 번 더 묻지 않게 같이 읽는다
-    studentId ? loadPlanFacts(admin, { studentId, year, month }).catch(() => null) : Promise.resolve(null),
+    useEarly ? early.facts : studentId ? loadPlanFacts(admin, { studentId, year, month }).catch(() => null) : Promise.resolve(null),
   ]);
   const student: PlanStudent | null = row
     ? {

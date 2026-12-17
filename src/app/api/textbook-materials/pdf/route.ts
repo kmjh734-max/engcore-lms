@@ -28,6 +28,8 @@ export async function GET(req: Request) {
   // 학습지 뒤에 붙일 정답(answers=…) — 한 번만, 홀수 쪽부터(선생님 2026-12-17 「정답지를 따로 누르지 않아도」)
   const answerIds = [...new Set((q.get("answers") ?? "").split(",").map((s) => s.trim()).filter(Boolean))].slice(0, 120);
   const copies = Math.min(40, Math.max(1, Number(q.get("copies")) || 1));
+  // only=answers: 정답만 — 따로 된 정답 파일은 통째로, 정답이 붙은 학습지(천일문)는 정답 쪽만 떼어(선생님 2026-12-17)
+  const answersOnly = q.get("only") === "answers";
   if (ids.length === 0) return new NextResponse("no ids", { status: 400 });
 
   const admin = createAdminClient();
@@ -62,7 +64,17 @@ export async function GET(req: Request) {
         return null;
       })
     : null;
-  for (let c = 0; c < copies; c++) {
+  if (answersOnly) {
+    for (const r of ordered) {
+      const src = docs.get(String(r.storage_path))!;
+      const at = r.is_answer ? 0 : ANSWER_STARTS[String(r.source_path ?? "")];
+      if (at === undefined) continue;
+      const idx = src.getPageIndices().filter((i) => i >= at);
+      (await out.copyPages(src, idx)).forEach((p) => out.addPage(p));
+    }
+    if (out.getPageCount() === 0) return new NextResponse("정답이 없어요.", { status: 404 });
+  }
+  for (let c = 0; c < (answersOnly ? 0 : copies); c++) {
     for (const r of ordered) {
       const src = docs.get(String(r.storage_path))!;
       const pages = await out.copyPages(src, src.getPageIndices());

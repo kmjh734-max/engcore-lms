@@ -7,7 +7,6 @@ import {
   useKakaoPreload,
   type KakaoNudge,
 } from "@/components/learning-status/SequentialKakaoNudgeDialog";
-import { todayStatusAction } from "@/app/admin/study-plans/actions";
 import { toPublicShareUrl } from "@/lib/kakao/share-url";
 import {
   buildTodayNudgeMessage,
@@ -169,17 +168,26 @@ export function TodayStatusPanel({
   const [open, setOpen] = useState(false);
   useKakaoPreload();
 
-  const load = useCallback(async () => {
+  // 서버 함수 대신 보통 주소로 읽는다 — 도는 동안 학생 바꾸기·메뉴 이동이 막히지 않게(2026-12-17)
+  const load = useCallback(async (signal?: AbortSignal) => {
     setLoading(true);
     setError(null);
-    const r = await todayStatusAction({ studentId });
-    if (r.ok) setStatus(r.status);
-    else setError(r.message);
+    try {
+      const res = await fetch(`/api/study-plans/today?student=${encodeURIComponent(studentId)}`, { signal, cache: "no-store" });
+      const r = (await res.json()) as { ok: true; status: TodayStudyStatus } | { ok: false; message: string };
+      if (r.ok) setStatus(r.status);
+      else setError(r.message);
+    } catch (e) {
+      if ((e as { name?: string })?.name === "AbortError") return;
+      setError("오늘 현황을 읽지 못했어요.");
+    }
     setLoading(false);
   }, [studentId]);
 
   useEffect(() => {
-    void load();
+    const ctl = new AbortController();
+    void load(ctl.signal);
+    return () => ctl.abort();
   }, [load]);
 
   /** 진도표 칸이 이미 다루는 영역(단어·듣기·강좌)은 「오늘 한 것」 줄을 따로 안 띄운다 */

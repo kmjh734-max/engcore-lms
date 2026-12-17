@@ -85,14 +85,66 @@ export async function loadPlanFacts(
   const from = new Date(Date.UTC(input.year, input.month - 2, 1)).toISOString().slice(0, 10);
   const to = monthEnd(input.year, input.month + 1);
 
-  const { data: members } = await admin.from("class_students").select("class_id").eq("student_id", input.studentId);
-  const classIds = [...new Set((members ?? []).map((m) => String(m.class_id)))];
-  const [vocabMine, vocabClass, enrollRes, vocabRows, listenRows] = await Promise.all([
+  // 서로 기다릴 필요 없는 것은 한꺼번에 읽는다 — 차례로 다섯 번 기다리면 학생 바꿀 때 1초 넘게 걸렸다(2026-12-17)
+  const vocabClassCount = admin
+    .from("class_students")
+    .select("class_id")
+    .eq("student_id", input.studentId)
+    .then(async ({ data: members }) => {
+      const classIds = [...new Set((members ?? []).map((m) => String(m.class_id)))];
+      if (!classIds.length) return 0;
+      const { count } = await admin.from("vocab_assignments").select("id", { count: "exact", head: true }).in("class_id", classIds);
+      return count ?? 0;
+    });
+  const listenPromise = admin
+    .from("listening_daily_tasks")
+    .select("task_date, status, completed_count, total_count, set_id, question_ids, set:listening_sets(title)")
+    .eq("student_id", input.studentId)
+    .gte("task_date", from)
+    .lte("task_date", to)
+    .order("task_date")
+    .limit(1000)
+    .then(async ({ data }) => {
+      const rows = (data ?? []) as unknown as Record<string, unknown>[];
+      // 과제에 든 문항만 번호를 읽는다(세트 문항 전부 말고)
+      const qids = [...new Set(rows.flatMap((t) => ((t.question_ids ?? []) as string[]).map(String)))];
+      const orderOf = new Map<string, number>();
+      await Promise.all(
+        Array.from({ length: Math.ceil(qids.length / 150) }, (_, k) =>
+          admin
+            .from("listening_questions")
+            .select("id, order_index")
+            .in("id", qids.slice(k * 150, k * 150 + 150))
+            .then(({ data: qs }) => {
+              for (const q of qs ?? []) orderOf.set(String(q.id), Number(q.order_index));
+            }),
+        ),
+      );
+      return { rows, orderOf };
+    });
+  type Prog = { lesson_id: string; is_completed: boolean; completed_at: string | null; last_watched_at: string | null; progress_percent: number | null };
+  const progPromise = admin
+    .from("lesson_progress")
+    .select("lesson_id, is_completed, completed_at, last_watched_at, progress_percent")
+    .eq("student_id", input.studentId)
+    .limit(5000);
+  const coursesPromise = admin
+    .from("enrollments")
+    .select("course_id, course:courses(id, title, deleted_at)")
+    .eq("student_id", input.studentId)
+    .then(async ({ data }) => {
+      const courses = (data ?? [])
+        .map((e) => one(e.course as unknown as { id: string; title: string | null; deleted_at: string | null } | null))
+        .filter((c): c is { id: string; title: string | null; deleted_at: string | null } => Boolean(c && !c.deleted_at));
+      const { data: ls } = courses.length
+        ? await admin.from("lessons").select("id, course_id, title, order_index").in("course_id", courses.map((c) => c.id)).order("order_index").limit(3000)
+        : { data: [] as { id: string; course_id: string; title: string | null; order_index: number }[] };
+      return { courses, ls: ls ?? [] };
+    });
+
+  const [vocabMine, vocabClass, vocabRows, listen, { courses, ls }, progRes] = await Promise.all([
     admin.from("vocab_assignments").select("id", { count: "exact", head: true }).eq("student_id", input.studentId),
-    classIds.length
-      ? admin.from("vocab_assignments").select("id", { count: "exact", head: true }).in("class_id", classIds)
-      : Promise.resolve({ count: 0 }),
-    admin.from("enrollments").select("course_id, course:courses(id, title, deleted_at)").eq("student_id", input.studentId),
+    vocabClassCount,
     admin
       .from("vocab_stage_progress")
       .select(
@@ -100,16 +152,11 @@ export async function loadPlanFacts(
       )
       .eq("student_id", input.studentId)
       .limit(2000),
-    admin
-      .from("listening_daily_tasks")
-      .select("task_date, status, completed_count, total_count, set_id, question_ids, set:listening_sets(title)")
-      .eq("student_id", input.studentId)
-      .gte("task_date", from)
-      .lte("task_date", to)
-      .order("task_date")
-      .limit(1000),
+    listenPromise,
+    coursesPromise,
+    progPromise,
   ]);
-  const hasVocab = (vocabMine.count ?? 0) + (vocabClass.count ?? 0) > 0;
+  const hasVocab = (vocabMine.count ?? 0) + vocabClass > 0;
 
   const vocab: VocabFact[] = ((vocabRows.data ?? []) as unknown as Record<string, unknown>[]).map((r) => {
     const title = one(r.set as { title: string } | { title: string }[] | null)?.title ?? "단어장";
@@ -128,46 +175,21 @@ export async function loadPlanFacts(
     };
   });
 
-  // 듣기 과제의 문항 id → 문항 번호
-  const listenData = (listenRows.data ?? []) as unknown as Record<string, unknown>[];
-  const setIds = [...new Set(listenData.map((t) => String(t.set_id)))];
-  const orderOf = new Map<string, number>();
-  for (let i = 0; i < setIds.length; i += 50) {
-    const { data: qs } = await admin.from("listening_questions").select("id, order_index").in("set_id", setIds.slice(i, i + 50));
-    for (const q of qs ?? []) orderOf.set(String(q.id), Number(q.order_index));
-  }
-  const listening: ListenFact[] = listenData.map((t) => ({
+  const listening: ListenFact[] = listen.rows.map((t) => ({
     title: one(t.set as { title: string } | { title: string }[] | null)?.title ?? "듣기",
     date: String(t.task_date),
-    nums: ((t.question_ids ?? []) as string[]).map((id) => orderOf.get(String(id)) ?? 0).filter((n) => n > 0),
+    nums: ((t.question_ids ?? []) as string[]).map((id) => listen.orderOf.get(String(id)) ?? 0).filter((n) => n > 0),
     done: Number(t.completed_count ?? 0),
     total: Number(t.total_count ?? 0),
     completed: t.status === "completed",
   }));
 
-  const courses = (enrollRes.data ?? [])
-    .map((e) => one(e.course as unknown as { id: string; title: string | null; deleted_at: string | null } | null))
-    .filter((c): c is { id: string; title: string | null; deleted_at: string | null } => Boolean(c && !c.deleted_at));
   const lessons: LessonFact[] = [];
   if (courses.length) {
     const titleOf = new Map(courses.map((c) => [c.id, c.title ?? "강좌"]));
-    const { data: ls } = await admin
-      .from("lessons")
-      .select("id, course_id, title, order_index")
-      .in("course_id", courses.map((c) => c.id))
-      .order("order_index")
-      .limit(3000);
-    const ids = (ls ?? []).map((l) => String(l.id));
-    const prog = new Map<string, { is_completed: boolean; completed_at: string | null; last_watched_at: string | null; progress_percent: number | null }>();
-    for (let i = 0; i < ids.length; i += 200) {
-      const { data: ps } = await admin
-        .from("lesson_progress")
-        .select("lesson_id, is_completed, completed_at, last_watched_at, progress_percent")
-        .eq("student_id", input.studentId)
-        .in("lesson_id", ids.slice(i, i + 200));
-      for (const p of ps ?? []) prog.set(String(p.lesson_id), p as never);
-    }
-    for (const l of ls ?? []) {
+    const prog = new Map<string, Prog>();
+    for (const p of (progRes.data ?? []) as Prog[]) prog.set(String(p.lesson_id), p);
+    for (const l of ls) {
       const p = prog.get(String(l.id));
       const at = p ? (p.is_completed && p.completed_at ? p.completed_at : p.last_watched_at) : null;
       lessons.push({

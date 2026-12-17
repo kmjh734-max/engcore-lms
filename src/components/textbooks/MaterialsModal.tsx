@@ -35,12 +35,16 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
   const all: UnitMaterial[] = data ? [...data.units.flatMap((u) => u.materials), ...data.cumulative] : [];
   const student = all.filter((m) => !m.isAnswer && on.has(m.id));
   const answers = all.filter((m) => m.isAnswer);
+  // 정답이 학습지 파일 안에 붙은 자료(천일문 「…+정답」) — 「정답」 단추로 그 쪽만 떼어 뽑는다(2026-12-17)
+  const embedded = all.filter((m) => !m.isAnswer && m.label.includes("정답"));
+  const answerOnlyList = [...answers, ...embedded];
   const pages = student.reduce((a, m) => a + (m.pageCount ?? 0), 0) * copies;
   const toggle = (id: string) => setOn((p) => { const n = new Set(p); if (n.has(id)) n.delete(id); else n.add(id); return n; });
 
-  function open(list: UnitMaterial[], name: string, n = 1, withAnswers: UnitMaterial[] = []) {
+  function open(list: UnitMaterial[], name: string, n = 1, withAnswers: UnitMaterial[] = [], answersOnly = false) {
     if (list.length === 0) return;
     const q = new URLSearchParams({ ids: list.map((m) => m.id).join(","), copies: String(n), name: studentName.trim() ? `${studentName.trim()} ${name}` : name, student: studentName.trim() });
+    if (answersOnly) q.set("only", "answers");
     // 학습지 뒤에 정답을 홀수 쪽부터 붙인다(선생님 2026-12-17)
     if (withAnswers.length) q.set("answers", withAnswers.map((m) => m.id).join(","));
     window.open(`/api/textbook-materials/pdf?${q.toString()}`, "_blank");
@@ -107,8 +111,8 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
         </div>
         <div className="flex items-center justify-end gap-2 border-t border-slate-200 bg-slate-50 px-5 py-3">
           <span className="mr-auto text-xs text-slate-500">{student.length ? `고른 것 ${student.length}개 · ${pages}쪽` : ""}</span>
-          <button type="button" disabled={answers.length === 0} onClick={() => open(answers, `${name} 정답`)} className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-600 disabled:opacity-40">
-            정답 {answers.length ? answers.length : ""}
+          <button type="button" disabled={answerOnlyList.length === 0} onClick={() => open(answerOnlyList, `${name} 정답`, 1, [], true)} className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-600 disabled:opacity-40">
+            정답만 {answerOnlyList.length ? answerOnlyList.length : ""}
           </button>
           <button type="button" disabled={student.length === 0} onClick={() => open(student, name, copies, answers)} className="h-9 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white disabled:opacity-40">
             인쇄 / PDF
