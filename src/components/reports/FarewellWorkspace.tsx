@@ -4,11 +4,13 @@ import { useEffect, useMemo, useState } from "react";
 import { Alert } from "@/components/ui/Alert";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { FarewellReportDocument } from "@/components/reports/FarewellReportDocument";
 import {
   buildFarewellMessage,
   FAREWELL_AREAS,
   suggestNextStep,
   type FarewellArea,
+  type FarewellInput,
   type FarewellNeltSummary,
   type FarewellProgressRow,
 } from "@/lib/reports/farewell-message";
@@ -66,7 +68,13 @@ function neltLine(s: FarewellNeltSummary | null): string {
   return `${s.testDate ?? "날짜 없음"} · ${s.grade ?? ""} · ${lv.join(" / ")}`;
 }
 
-export function FarewellWorkspace({ academyName }: { academyName: string }) {
+export function FarewellWorkspace({
+  academyName,
+  logoSrc,
+}: {
+  academyName: string;
+  logoSrc?: string;
+}) {
   const [draft, setDraft] = useState<Draft>(() => emptyDraft());
   const [loading, setLoading] = useState<Which | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -99,10 +107,10 @@ export function FarewellWorkspace({ academyName }: { academyName: string }) {
     }
   }, [draft]);
 
-  const built = useMemo(
+  const input: FarewellInput | null = useMemo(
     () =>
       draft.studentName.trim()
-        ? buildFarewellMessage({
+        ? {
             studentName: draft.studentName.trim(),
             academyName,
             progress: draft.progress,
@@ -110,10 +118,21 @@ export function FarewellWorkspace({ academyName }: { academyName: string }) {
             latest: draft.nelt.latest,
             next: draft.next,
             closing: draft.closing,
-          })
-        : "",
+          }
+        : null,
     [draft, academyName],
   );
+  const built = useMemo(() => (input ? buildFarewellMessage(input) : ""), [input]);
+
+  function savePdf() {
+    if (!input) return;
+    const prev = document.title;
+    document.title = `${input.studentName}_학습정리리포트`;
+    window.print();
+    window.setTimeout(() => {
+      document.title = prev;
+    }, 500);
+  }
 
   // 손으로 고치지 않았으면 칸을 바꿀 때마다 문자를 다시 만든다
   useEffect(() => {
@@ -176,6 +195,7 @@ export function FarewellWorkspace({ academyName }: { academyName: string }) {
 
   return (
     <div>
+      <div className="no-print">
       <PageHeader
         title="마무리 안내"
         description="그만두는 학생의 학부모께 지금까지 한 학습, NELT 영역별 변화, 앞으로 할 학습을 정리해 보냅니다."
@@ -327,7 +347,7 @@ export function FarewellWorkspace({ academyName }: { academyName: string }) {
 
         <section className="flex flex-col rounded-lg border border-slate-200 bg-white p-4 shadow-card xl:sticky xl:top-4 xl:h-[calc(100vh-140px)]">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-bold text-slate-900">학부모께 보낼 문자</h2>
+            <h2 className="text-sm font-bold text-slate-900">안내 문자 (리포트 PDF와 함께)</h2>
             {edited ? (
               <button
                 type="button"
@@ -339,7 +359,7 @@ export function FarewellWorkspace({ academyName }: { academyName: string }) {
             ) : null}
           </div>
           <textarea
-            className="ui-input mt-3 min-h-[420px] flex-1 font-[inherit] text-sm leading-relaxed"
+            className="ui-input mt-3 min-h-[300px] flex-1 font-[inherit] text-sm leading-relaxed"
             value={message}
             onChange={(e) => {
               setMessage(e.target.value);
@@ -349,12 +369,31 @@ export function FarewellWorkspace({ academyName }: { academyName: string }) {
           />
           <div className="mt-3 flex items-center justify-between gap-2">
             <span className="text-xs tabular-nums text-slate-400">{message.length}자</span>
-            <Button onClick={copy} disabled={!message}>
-              {copied ? "복사했어요" : "문자 복사"}
-            </Button>
+            <div className="flex gap-2">
+              <Button variant="secondary" onClick={savePdf} disabled={!input}>
+                리포트 PDF 저장
+              </Button>
+              <Button onClick={copy} disabled={!message}>
+                {copied ? "복사했어요" : "문자 복사"}
+              </Button>
+            </div>
           </div>
         </section>
       </div>
+
+      <h2 className="mb-2 mt-6 text-sm font-bold text-slate-900">상세 리포트 미리보기 (A4 두 쪽)</h2>
+      </div>
+      {input ? (
+        <div className="overflow-x-auto rounded-lg bg-slate-100 py-6 print:bg-white print:py-0">
+          <div id="a4-print-root">
+            <FarewellReportDocument input={input} logoSrc={logoSrc} />
+          </div>
+        </div>
+      ) : (
+        <p className="no-print rounded-lg bg-slate-50 px-4 py-10 text-center text-sm text-slate-400">
+          이름을 넣으면 리포트가 여기 만들어져요.
+        </p>
+      )}
     </div>
   );
 }

@@ -1,11 +1,12 @@
 /**
- * 그만두는 학생 마무리 안내 — 학부모께 보낼 문자를 코드로 만든다(모델 호출 없음).
+ * 그만두는 학생 마무리 안내 — 코드로 만든다(모델 호출 없음).
  *
- * 차례(선생님 2026-12-17 확정, 다른 세션에서도 이 꼴 그대로):
- *   인사·감사 → 지금까지 마친 학습(영역별 교재·진도·수준) →
- *   NELT 영역별 변화(첫 시험 → 최근 시험, 종합 레벨은 쓰지 않음) →
- *   앞으로 하면 좋은 학습(영역별) → 맺음말.
- * 이모티콘 없이, 목록은 「- 」로.
+ * 선생님 2026-12-17: 「안내 문구는 간단히, 리포트는 상세히」.
+ * - 안내 문자: 인사·감사 → 리포트를 보낸다는 말 → NELT 영역별 한 줄 → 맺음말.
+ * - 상세 리포트(A4, FarewellReportDocument): 1 지금까지 마친 학습 →
+ *   2 NELT 영역별 변화(종합 레벨은 쓰지 않음) → 3 영역별 세부 결과 →
+ *   4 앞으로 이어 가면 좋은 학습(근거 숫자와 함께) → 맺음말.
+ * 이모티콘 없이, 인쇄물에 파란색 없이.
  */
 import { buildKoreanNameForms } from "@/lib/nelt/korean-name";
 import type { NeltExtractedDraft } from "@/lib/nelt/types-draft";
@@ -133,24 +134,71 @@ const SUBSKILL_ADVICE: Record<FarewellArea, Record<string, string>> = {
   },
 };
 
-/** 최근 NELT에서 같은 레벨 평균보다 낮은 세부 영역 → 앞으로 할 일(약한 차례) */
+export interface WeakSubskill {
+  name: string;
+  student: number;
+  average: number;
+  advice: string | null;
+}
+
+/** 최근 NELT에서 같은 레벨 평균보다 5점 넘게 낮은 세부 영역(많이 낮은 차례) */
+export function weakSubskills(
+  area: FarewellArea,
+  latest: FarewellNeltSummary | null,
+): WeakSubskill[] {
+  const dom = latest?.domains.find((d) => d.area === area);
+  if (!dom) return [];
+  return dom.subskills
+    .filter((s) => s.student != null && s.average != null && s.student < s.average - 5)
+    .sort((a, b) => a.student! - a.average! - (b.student! - b.average!))
+    .map((s) => ({
+      name: s.name,
+      student: s.student!,
+      average: s.average!,
+      advice: SUBSKILL_ADVICE[area][s.name] ?? null,
+    }));
+}
+
+/** 최근 NELT 약한 세부 영역 → 앞으로 할 일(약한 차례, 둘까지) */
 export function suggestNextStep(
   area: FarewellArea,
   latest: FarewellNeltSummary | null,
 ): string {
   if (!latest) return "";
-  const dom = latest.domains.find((d) => d.area === area);
-  if (!dom) return "";
-  const weak = dom.subskills
-    .filter((s) => s.student != null && s.average != null && s.student < s.average - 5)
-    .sort((a, b) => (a.student! - a.average!) - (b.student! - b.average!))
-    .map((s) => SUBSKILL_ADVICE[area][s.name])
-    .filter((x): x is string => Boolean(x));
-  const parts = [...new Set(weak)].slice(0, 2);
+  const parts = [
+    ...new Set(
+      weakSubskills(area, latest)
+        .map((w) => w.advice)
+        .filter((x): x is string => Boolean(x)),
+    ),
+  ].slice(0, 2);
   if (area === "grammar" && latest.grammarMissed.length > 0) {
     parts.push(`헷갈린 단원(${latest.grammarMissed.slice(-3).join(", ")}) 다시 보기`);
   }
   return parts.join(", ");
+}
+
+/** 학년 사다리: 초1 … 고3 (12칸) */
+export const GRADE_LADDER = [
+  "초1", "초2", "초3", "초4", "초5", "초6",
+  "중1", "중2", "중3", "고1", "고2", "고3",
+];
+
+/** 「초1·2」 → [0,1], 「중2」 → [7,7]. 못 읽으면 null */
+export function gradeSpan(label: string | null | undefined): [number, number] | null {
+  if (!label) return null;
+  const m = label.match(/^(초|중|고)(\d)(?:·(\d))?$/);
+  if (!m) return null;
+  const base = m[1] === "초" ? 0 : m[1] === "중" ? 6 : 9;
+  const a = base + Number(m[2]) - 1;
+  const b = m[3] ? base + Number(m[3]) - 1 : a;
+  return [a, b];
+}
+
+export function yearMonth(iso: string | null | undefined): string | null {
+  if (!iso) return null;
+  const m = iso.match(/^(\d{4})-(\d{2})/);
+  return m ? `${m[1]}년 ${Number(m[2])}월` : null;
 }
 
 export interface FarewellInput {
@@ -160,82 +208,44 @@ export interface FarewellInput {
   first: FarewellNeltSummary | null;
   latest: FarewellNeltSummary | null;
   next: Record<FarewellArea, string>;
-  /** 맺음말 앞에 넣을 선생님 한마디(비우면 기본 문장) */
+  /** 맺음말(비우면 기본 문장) */
   closing: string;
 }
 
-function yearMonth(iso: string | null | undefined): string | null {
-  if (!iso) return null;
-  const m = iso.match(/^(\d{4})-(\d{2})/);
-  return m ? `${m[1]}년 ${Number(m[2])}월` : null;
+export function defaultClosing(studentName: string): string {
+  const call = buildKoreanNameForms(studentName).parentAddressName;
+  return `그동안 성실하게 따라와 준 ${call}에게도 고맙습니다. 어디에서 공부하든 지금처럼 꾸준히 이어 가기를 응원하겠습니다.`;
 }
 
+/** NELT 영역별 「단어 초4 → 중2」 묶음 */
+export function neltChangePairs(input: Pick<FarewellInput, "first" | "latest">): string[] {
+  if (!input.first || !input.latest) return [];
+  return FAREWELL_AREAS.flatMap(({ key, label }) => {
+    const before = input.first!.domains.find((d) => d.area === key)?.level;
+    const after = input.latest!.domains.find((d) => d.area === key)?.level;
+    return before && after ? [`${label} ${before} → ${after}`] : [];
+  });
+}
+
+/** 학부모께 보내는 짧은 안내 문자 — 자세한 것은 함께 보내는 리포트(PDF)에 */
 export function buildFarewellMessage(input: FarewellInput): string {
   const names = buildKoreanNameForms(input.studentName);
-  const call = names.parentAddressName; // 예담이
+  const call = names.parentAddressName;
+  const since = yearMonth(input.first?.testDate);
   const lines: string[] = [
-    `[${input.studentName} 학생 학습 정리]`,
+    `[${input.studentName} 학생 학습 정리 리포트]`,
     "",
     `안녕하세요. ${input.academyName}입니다.`,
     `그동안 ${call}를 믿고 맡겨 주셔서 진심으로 감사드립니다.`,
+    `${since ? `${since} 첫 등원부터 ` : ""}지금까지 ${names.studentSubjectName} 공부한 내용과 NELT 영역별 변화, 앞으로 이어 가면 좋은 학습을 리포트로 정리해 함께 보내 드립니다.`,
   ];
-  const since = yearMonth(input.first?.testDate);
-  lines.push(
-    since
-      ? `${since} 처음 등원한 때부터 지금까지 ${names.studentSubjectName} 공부한 내용과 실력 변화를 정리해 드립니다.`
-      : `지금까지 ${names.studentSubjectName} 공부한 내용과 실력 변화를 정리해 드립니다.`,
-  );
-
-  // 지금까지 마친 학습
-  const done = FAREWELL_AREAS.flatMap(({ key, label }) => {
-    const p = input.progress[key];
-    if (!p.material.trim()) return [];
-    const tail = [p.level.trim(), p.note.trim()].filter(Boolean).join(", ");
-    return [`- ${label}: ${p.material.trim()}${tail ? ` (${tail})` : ""}`];
-  });
-  if (done.length > 0) {
-    lines.push("", "■ 지금까지 마친 학습", ...done);
+  const pairs = neltChangePairs(input);
+  if (pairs.length > 0) {
+    lines.push("", `NELT로 보면 ${pairs.join(", ")} 수준으로 올라왔습니다.`);
   }
-
-  // NELT 영역별 변화
-  if (input.first && input.latest) {
-    const a = yearMonth(input.first.testDate);
-    const b = yearMonth(input.latest.testDate);
-    const rows = FAREWELL_AREAS.flatMap(({ key, label }) => {
-      const before = input.first!.domains.find((d) => d.area === key)?.level;
-      const after = input.latest!.domains.find((d) => d.area === key)?.level;
-      if (!before || !after) return [];
-      let extra = "";
-      if (key === "vocabulary") {
-        const f = input.first!;
-        const l = input.latest!;
-        if (f.knownWords != null && l.knownWords != null) {
-          extra = ` · 아는 필수 어휘 약 ${f.knownWords.toLocaleString()}개 → 약 ${l.knownWords.toLocaleString()}개`;
-        }
-        if (f.csatPercent != null && l.csatPercent != null) {
-          extra += ` · 수능 기출 어휘 ${f.csatPercent}% → ${l.csatPercent}%`;
-        }
-      }
-      return [`- ${label}: ${before} → ${after} 수준${extra}`];
-    });
-    if (rows.length > 0) {
-      lines.push("", `■ NELT 영역별 변화 (${a ?? "첫 시험"} → ${b ?? "최근 시험"})`, ...rows);
-    }
-  }
-
-  // 앞으로 하면 좋은 학습
-  const next = FAREWELL_AREAS.flatMap(({ key, label }) => {
-    const t = input.next[key].trim();
-    return t ? [`- ${label}: ${t}`] : [];
-  });
-  if (next.length > 0) {
-    lines.push("", "■ 앞으로 이어 가면 좋은 학습", ...next);
-  }
-
   lines.push(
     "",
-    input.closing.trim() ||
-      `그동안 성실하게 따라와 준 ${call}에게도 고맙습니다. 어디에서 공부하든 지금처럼 꾸준히 이어 가기를 응원하겠습니다.`,
+    input.closing.trim() || defaultClosing(input.studentName),
     "",
     `${input.academyName} 드림`,
   );
