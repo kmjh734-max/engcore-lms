@@ -30,7 +30,8 @@ export default async function TeacherStudentsPage({ searchParams }: PageProps) {
     createAdminClient(),
     filters,
     whole
-      ? { academyId, teacherVisible: { teacherId, academyId }, classTeacherId: teacherId, courseTeacherId: teacherId }
+      ? // 강좌는 학원 강좌 모두(원장님이 만든 강좌도 배정 — 선생님 2026-12-18)
+        { academyId, teacherVisible: { teacherId, academyId }, classTeacherId: teacherId }
       : {
           teacherVisible: { teacherId, academyId },
           classTeacherId: teacherId,

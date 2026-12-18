@@ -3,6 +3,8 @@
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
+import { teacherOwnStudentIds, teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 import { fetchAllRows } from "@/lib/supabase/fetch-all-rows";
 
 export interface StudentDetailEnrollment {
@@ -61,7 +63,14 @@ export async function loadStudentDetail(
   }
   if (!studentId) return { ok: false, message: "학생을 찾지 못했어요." };
 
-  const supabase = await createClient();
+  // 정수학원 선생님은 원장님이 만든 강좌의 수강 기록도 봐야 한다 — 강사 RLS는 「내 담당 강좌」만이라
+  // 수강 강좌가 0으로 보였다(김혜린 선생님 2026-12-18). 내 학생이면 서버 권한으로 읽는다.
+  let supabase = await createClient();
+  if (profile.role === "teacher" && (await teacherSeesWholeAcademy(profile.academy_id))) {
+    const mine = await teacherOwnStudentIds(profile.id, profile.academy_id);
+    if (!mine.has(studentId)) return { ok: false, message: "내 학생만 볼 수 있어요." };
+    supabase = createAdminClient() as unknown as typeof supabase;
+  }
   const todayIso = getTodayIsoKorea();
   const weekIso = weekStartIso(todayIso);
   const weekUtc = new Date(`${weekIso}T00:00:00+09:00`).toISOString();
