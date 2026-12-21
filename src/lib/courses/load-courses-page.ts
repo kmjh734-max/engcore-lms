@@ -27,15 +27,25 @@ type CourseRow = Course & { teacher?: { name: string | null } | null };
 
 export async function loadCoursesPage(
   supabase: SupabaseClient,
-  opts: { scope: CourseScope; teacherId?: string }
+  opts: {
+    scope: CourseScope;
+    teacherId?: string;
+    /**
+     * 학원 강좌 전부(정수학원 선생님 — 원장님이 올린 강좌도 보이게, 선생님 2026-12-21).
+     * 강사 RLS는 담당 강좌만 읽히므로 서비스 키 클라이언트(db)로 이 학원 것만 읽는다.
+     */
+    academy?: { id: string; db: SupabaseClient };
+  }
 ): Promise<CoursesPageData> {
-  let q = supabase
+  const db = opts.academy?.db ?? supabase;
+  let q = db
     .from("courses")
     .select("*, teacher:profiles!courses_teacher_id_fkey(name)")
     .order("order_index")
     .order("created_at", { ascending: false });
 
-  if (opts.teacherId) q = q.eq("teacher_id", opts.teacherId);
+  if (opts.academy) q = q.eq("academy_id", opts.academy.id);
+  else if (opts.teacherId) q = q.eq("teacher_id", opts.teacherId);
 
   if (opts.scope === "trash") {
     q = q.not("deleted_at", "is", null);
@@ -46,8 +56,9 @@ export async function loadCoursesPage(
   }
 
   // 왼쪽에 보여 줄 세 자리의 개수는 한 번에 센다
-  let countQ = supabase.from("courses").select("deleted_at, archived_at");
-  if (opts.teacherId) countQ = countQ.eq("teacher_id", opts.teacherId);
+  let countQ = db.from("courses").select("deleted_at, archived_at");
+  if (opts.academy) countQ = countQ.eq("academy_id", opts.academy.id);
+  else if (opts.teacherId) countQ = countQ.eq("teacher_id", opts.teacherId);
 
   const [{ data: courses }, { data: folderRows }, { data: all }] = await Promise.all([
     q,
@@ -63,7 +74,7 @@ export async function loadCoursesPage(
   }
 
   return {
-    cards: await loadCourseCards(supabase, (courses ?? []) as CourseRow[]),
+    cards: await loadCourseCards(db, (courses ?? []) as CourseRow[]),
     folders: (folderRows ?? []).map((f) => ({
       id: String(f.id),
       name: String(f.name),

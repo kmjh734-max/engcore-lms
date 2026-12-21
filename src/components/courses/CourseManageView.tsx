@@ -23,6 +23,7 @@ export function CourseManageView({
   listHref,
   lessonsError,
   folders = [],
+  readOnly = false,
 }: {
   variant: "admin" | "teacher";
   course: Course;
@@ -34,6 +35,8 @@ export function CourseManageView({
   listHref: string;
   lessonsError?: string | null;
   folders?: CourseFolder[];
+  /** 남이 만든 강좌(정수학원 선생님이 원장님 강좌를 볼 때): 영상·설정은 보기만, 배정은 된다 */
+  readOnly?: boolean;
 }) {
   const published = lessons.filter((l) => l.is_published).length;
   const totalSeconds = lessons.reduce((s, l) => s + (meta[l.id]?.durationSeconds ?? 0), 0);
@@ -68,14 +71,16 @@ export function CourseManageView({
         </p>
       </div>
 
-      <CourseStudentVisibilityBanner
-        courseId={course.id}
-        courseTitle={course.title}
-        courseIsPublished={course.is_published}
-        publishedLessonCount={published}
-        totalLessonCount={lessons.length}
-        enrollmentCount={students.length}
-      />
+      {readOnly ? null : (
+        <CourseStudentVisibilityBanner
+          courseId={course.id}
+          courseTitle={course.title}
+          courseIsPublished={course.is_published}
+          publishedLessonCount={published}
+          totalLessonCount={lessons.length}
+          enrollmentCount={students.length}
+        />
+      )}
 
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
         <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
@@ -84,26 +89,58 @@ export function CourseManageView({
               영상 목록을 불러오지 못했어요: {lessonsError}
             </p>
           ) : null}
-          <CourseVideoManager
-            courseId={course.id}
-            teacherId={lessonTeacherId}
-            lessons={lessons}
-            apiVariant={variant}
-            meta={meta}
-          />
+          {readOnly ? (
+            <div>
+              <h2 className="mb-3 text-sm font-bold text-slate-900">영상 {lessons.length}개</h2>
+              {lessons.length === 0 ? (
+                <p className="text-sm text-slate-500">아직 올린 영상이 없어요.</p>
+              ) : (
+                <ol className="divide-y divide-slate-100">
+                  {lessons.map((l, i) => (
+                    <li key={l.id} className="flex items-center gap-3 py-2.5 text-sm">
+                      <span className="w-7 shrink-0 text-right tabular-nums text-slate-400">{i + 1}</span>
+                      <span className="min-w-0 flex-1 truncate text-slate-800">{l.title}</span>
+                      {meta[l.id]?.durationSeconds ? (
+                        <span className="shrink-0 tabular-nums text-xs text-slate-500">
+                          {formatDuration(meta[l.id]!.durationSeconds!)}
+                        </span>
+                      ) : null}
+                      {!l.is_published ? (
+                        <span className="shrink-0 text-xs text-slate-400">비공개</span>
+                      ) : null}
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </div>
+          ) : (
+            <CourseVideoManager
+              courseId={course.id}
+              teacherId={lessonTeacherId}
+              lessons={lessons}
+              apiVariant={variant}
+              meta={meta}
+            />
+          )}
         </section>
 
         <div className="space-y-5 lg:sticky lg:top-[72px]">
           <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
             <h2 className="mb-3 text-sm font-bold text-slate-900">강좌 설정</h2>
-            <CourseSettingsForm
-              variant={variant}
-              course={course}
-              teachers={teachers}
-              listHref={listHref}
-              folders={folders}
-              studentCount={students.length}
-            />
+            {readOnly ? (
+              <p className="text-sm leading-relaxed text-slate-600">
+                다른 선생님이 만든 강좌예요. 학생 배정은 여기서 할 수 있고, 영상·설정은 만든 선생님(원장님) 계정에서 고쳐요.
+              </p>
+            ) : (
+              <CourseSettingsForm
+                variant={variant}
+                course={course}
+                teachers={teachers}
+                listHref={listHref}
+                folders={folders}
+                studentCount={students.length}
+              />
+            )}
           </section>
 
           <CourseStudentsPanel
