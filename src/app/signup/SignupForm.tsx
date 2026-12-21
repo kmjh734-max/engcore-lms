@@ -110,7 +110,7 @@ export function SignupForm() {
 
   return (
     <form onSubmit={submit} className="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-      <div className="grid grid-cols-2 gap-1 rounded-lg bg-slate-100 p-1" role="radiogroup" aria-label="회원 종류">
+      <div className="grid grid-cols-3 gap-1 rounded-lg bg-slate-100 p-1" role="radiogroup" aria-label="회원 종류">
         {(
           [
             ["academy", "학원회원", "학원·공부방·교습소"],
@@ -131,6 +131,14 @@ export function SignupForm() {
             <span className="block text-xs text-slate-500">{sub}</span>
           </button>
         ))}
+        {/* 학생은 다니는 학원의 가입 코드로 따로 가입한다(선생님 2026-12-21) */}
+        <Link
+          href="/signup/student"
+          className="rounded-md px-3 py-2 text-center text-slate-500 transition hover:bg-white/60 hover:text-slate-700"
+        >
+          <span className="block text-[15px] font-bold text-slate-900">학생회원</span>
+          <span className="block text-xs text-slate-500">학원 코드로 가입</span>
+        </Link>
       </div>
       {memberType === "academy" ? (
         <label className="block space-y-1.5">
