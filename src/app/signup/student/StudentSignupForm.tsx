@@ -42,6 +42,9 @@ export function StudentSignupForm({ initialCode }: { initialCode: string }) {
 
   const set = (k: keyof typeof form) => (e: { target: { value: string } }) =>
     setForm((f) => ({ ...f, [k]: e.target.value }));
+  // 전화번호는 숫자만 (- 없이, 선생님 2026-12-21) — 아이디도 숫자만으로 만들어진다
+  const setDigits = (k: "phone" | "parentPhone") => (e: { target: { value: string } }) =>
+    setForm((f) => ({ ...f, [k]: e.target.value.replace(/\D/g, "").slice(0, 11) }));
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -108,15 +111,15 @@ export function StudentSignupForm({ initialCode }: { initialCode: string }) {
 
       <div>
         <label htmlFor="signup-phone" className="ui-label">
-          휴대전화 번호 <span className="font-normal text-slate-400">이 번호가 아이디가 돼요</span>
+          휴대전화 번호 <span className="font-normal text-slate-400">- 없이 숫자만 · 이 번호가 아이디가 돼요</span>
         </label>
         <input
           id="signup-phone"
           required
           value={form.phone}
-          onChange={set("phone")}
+          onChange={setDigits("phone")}
           className="ui-input"
-          placeholder="010-0000-0000"
+          placeholder="01012345678"
           inputMode="numeric"
           autoComplete="tel"
         />
@@ -160,9 +163,9 @@ export function StudentSignupForm({ initialCode }: { initialCode: string }) {
         <input
           id="signup-parent"
           value={form.parentPhone}
-          onChange={set("parentPhone")}
+          onChange={setDigits("parentPhone")}
           className="ui-input"
-          placeholder="010-0000-0000"
+          placeholder="01012345678"
           inputMode="numeric"
         />
       </div>

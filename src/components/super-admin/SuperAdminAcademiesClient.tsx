@@ -392,6 +392,36 @@ export function SuperAdminAcademiesClient({
     }
   }
 
+  /** 잘못 가입한 학원 지우기 — 학원 이름을 그대로 쳐야 지운다(학생·결제 기록이 있으면 서버가 막는다) */
+  async function deleteAcademy(id: string, name: string) {
+    const typed = window.prompt(
+      `「${name}」을(를) 지울까요?\n관리자·강사 계정과 학원 설정이 모두 지워지고 되돌릴 수 없어요.\n학생이 있거나 결제 기록이 있으면 지워지지 않아요.\n\n확인하려면 학원 이름을 그대로 적어 주세요.`
+    );
+    if (typed == null) return;
+    setBusy(true);
+    setError(null);
+    setMessage(null);
+    try {
+      const res = await fetch(`/api/super-admin/academies/${id}`, {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ confirmName: typed }),
+      });
+      const data = await res.json();
+      if (!data.ok) {
+        setError(data.message ?? "지우지 못했어요.");
+        return;
+      }
+      setRows((prev) => prev.filter((r) => r.id !== id));
+      setMessage(data.message ?? "지웠어요.");
+      router.refresh();
+    } catch {
+      setError("요청에 실패했습니다.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   async function linkAdmin() {
     if (!manageId) return;
     setBusy(true);
@@ -808,6 +838,17 @@ export function SuperAdminAcademiesClient({
                         onClick={() => void setStatus(r.id, "suspended")}
                       >
                         중지
+                      </button>
+                    )}
+                    {r.slug !== "jeongsu" && (
+                      <button
+                        type="button"
+                        disabled={busy}
+                        className="text-xs text-red-700 hover:underline disabled:opacity-40"
+                        title="잘못 가입한 학원을 지웁니다(학생·결제 기록이 있으면 안 지워져요)"
+                        onClick={() => void deleteAcademy(r.id, r.name)}
+                      >
+                        삭제
                       </button>
                     )}
                   </div>
