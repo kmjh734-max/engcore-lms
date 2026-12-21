@@ -246,8 +246,9 @@ function StudentTodayCard({ onNavigate }: { onNavigate?: () => void }) {
   const pathname = usePathname();
   const [data, setData] = useState<TodayCardData | null>(todayCache?.data ?? null);
   const [changedAt, setChangedAt] = useState(0);
+  const inDrawer = Boolean(onNavigate);
 
-  // 단계를 끝내거나 시험을 내면 20초를 기다리지 않고 바로 다시 읽는다
+  // 단계를 끝내거나 시험을 내면 3분을 기다리지 않고 바로 다시 읽는다
   useEffect(() => {
     const onChanged = () => {
       todayCache = null;
@@ -258,8 +259,12 @@ function StudentTodayCard({ onNavigate }: { onNavigate?: () => void }) {
   }, []);
 
   useEffect(() => {
-    // 화면을 옮길 때마다 새로 읽되, 20초 안에는 다시 묻지 않는다
-    if (todayCache && Date.now() - todayCache.at < 20_000) {
+    // 휴대폰에서는 왼쪽 메뉴가 CSS로 숨겨져 있어도 이 카드가 그대로 붙어 있다.
+    // 보이지 않으면 묻지 않는다 (메뉴 서랍 안의 카드는 열렸을 때만 붙으므로 onNavigate 가 있으면 보이는 것)
+    if (!inDrawer && !window.matchMedia("(min-width: 1024px)").matches) return;
+    // 화면을 옮길 때마다 새로 읽되, 3분 안에는 다시 묻지 않는다 (단계를 끝내면 아래 이벤트로 바로 다시 읽음).
+    // 2026-12-21 DB 메모리 부족으로 멈춘 뒤 20초 → 3분
+    if (todayCache && Date.now() - todayCache.at < 180_000) {
       setData(todayCache.data);
       return;
     }
@@ -279,7 +284,7 @@ function StudentTodayCard({ onNavigate }: { onNavigate?: () => void }) {
     return () => {
       cancelled = true;
     };
-  }, [pathname, changedAt]);
+  }, [pathname, changedAt, inDrawer]);
 
   if (data && data.items.length === 0) return null;
   const total = data?.items.length ?? 0;

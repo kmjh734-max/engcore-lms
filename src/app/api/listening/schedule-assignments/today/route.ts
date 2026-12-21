@@ -3,7 +3,7 @@ import { assertStudentProfile } from "@/lib/listening/schedule/schedule-access";
 import { getStudentListeningCalendar } from "@/lib/listening/schedule/calendar";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import {
-  ensureStudentScheduleDailyTasks,
+  ensureStudentFutureTasksOncePerDay,
   loadStudentListeningTodayPayload,
 } from "@/lib/listening/schedule/today-summary";
 
@@ -48,10 +48,7 @@ export async function GET(request: Request) {
 
     // 45일 미래 생성은 응답을 막지 않음 (끝날 때까지 함수가 살아 있도록 약속을 돌려준다)
     after(() =>
-      ensureStudentScheduleDailyTasks(access.admin, access.profile.id, todayIso, {
-        futureDays: 45,
-        context,
-      }).catch(() => undefined)
+      ensureStudentFutureTasksOncePerDay(access.admin, access.profile.id, todayIso, context)
     );
 
     return NextResponse.json({

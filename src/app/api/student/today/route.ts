@@ -9,7 +9,8 @@ export async function GET() {
     return NextResponse.json({ ok: false }, { status: 403 });
   }
   try {
-    const today = await loadStudentToday(profile.id);
+    // 카드에는 오늘 할 일만 — 달력 두 달 치는 읽지 않는다
+    const today = await loadStudentToday(profile.id, false, true);
     return NextResponse.json({
       ok: true,
       doneCount: today.doneCount,

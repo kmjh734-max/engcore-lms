@@ -19,6 +19,7 @@ export interface ScheduleAssignmentRow {
   lock_next_until_today_complete: boolean;
   is_active: boolean;
   created_at?: string | null;
+  updated_at?: string | null;
 }
 
 export interface QuestionQueueItem {

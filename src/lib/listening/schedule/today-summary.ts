@@ -367,8 +367,30 @@ export async function ensureStudentTodayAndMissedTasks(
   const { assignments, effectiveStartByAssignment, pausesByAssignment } = ctx;
   if (assignments.length === 0) return;
 
+  // 오늘 과제가 이미 있고, 그 뒤로 과제 설정을 고친 적이 없으면 다시 짜지 않는다.
+  // (다시 짜려면 세트 문항 전체·지난 과제·푼 기록을 다 읽어야 해서, 학생 홈을 열 때마다 돌면 무겁다
+  //  — 2026-12-21 DB 메모리 부족. 선생님이 과제를 고치면 고치는 쪽에서 학생 과제를 다시 만든다)
+  const { data: todayRows } = await admin
+    .from("listening_daily_tasks")
+    .select("assignment_id, created_at")
+    .eq("student_id", studentId)
+    .eq("task_date", todayIso);
+  const todayCreatedAt = new Map(
+    ((todayRows ?? []) as { assignment_id: string; created_at: string }[]).map((r) => [
+      r.assignment_id,
+      r.created_at,
+    ])
+  );
+
   await Promise.all(
     assignments.map(async (assignment) => {
+      const madeAt = todayCreatedAt.get(assignment.id);
+      if (
+        madeAt &&
+        (!assignment.updated_at || new Date(madeAt).getTime() >= new Date(assignment.updated_at).getTime())
+      ) {
+        return;
+      }
       const effectiveStart =
         effectiveStartByAssignment.get(assignment.id) ?? assignment.start_date;
       if (todayIso < effectiveStart) return;
@@ -442,6 +464,35 @@ export async function ensureStudentScheduleDailyTasks(
       );
     })
   );
+}
+
+/**
+ * 학생 듣기 화면용 45일 미래 과제 만들기 — 같은 학생은 하루 한 번만.
+ * 듣기 화면을 열 때·새로 고칠 때마다 세트 문항 전체·지난 과제·푼 기록을 다시 읽어 무거웠다
+ * (2026-12-21 DB 메모리 부족). 오늘 과제는 화면이 따로 만들고, 선생님이 과제를 고치면
+ * 고치는 쪽에서 다시 짜므로 하루 한 번이면 충분하다.
+ * 서버 인스턴스마다 기억하므로 완전히 한 번은 아니지만, 놓쳐도 지금처럼 다시 도는 것뿐이다.
+ */
+const futureEnsuredOn = new Map<string, string>();
+
+export async function ensureStudentFutureTasksOncePerDay(
+  admin: SupabaseClient,
+  studentId: string,
+  todayIso: string,
+  context?: StudentScheduleContext
+): Promise<void> {
+  if (futureEnsuredOn.get(studentId) === todayIso) return;
+  if (futureEnsuredOn.size > 5000) futureEnsuredOn.clear();
+  futureEnsuredOn.set(studentId, todayIso);
+  try {
+    await ensureStudentScheduleDailyTasks(admin, studentId, todayIso, {
+      futureDays: 45,
+      context,
+    });
+  } catch {
+    // 실패하면 다음에 다시 해 본다
+    futureEnsuredOn.delete(studentId);
+  }
 }
 
 export async function getStudentScheduleTodaySummary(

@@ -11,7 +11,7 @@ import {
 } from "@/components/listening/StudentListeningTodayPanel";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import {
-  ensureStudentScheduleDailyTasks,
+  ensureStudentFutureTasksOncePerDay,
   loadStudentListeningTodayPayload,
 } from "@/lib/listening/schedule/today-summary";
 import { fetchStudentListeningSets } from "@/lib/listening/student-sets";
@@ -50,10 +50,7 @@ export default async function StudentListeningPage() {
     };
     // 45일 미래 과제 만들기는 응답 뒤에 (API 와 같게)
     after(() =>
-      ensureStudentScheduleDailyTasks(admin, studentId, todayIso, {
-        futureDays: 45,
-        context,
-      }).catch(() => undefined)
+      ensureStudentFutureTasksOncePerDay(admin, studentId, todayIso, context)
     );
   }
 

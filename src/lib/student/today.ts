@@ -14,6 +14,7 @@ import {
   ensureStudentTodayAndMissedTasks,
   getStudentScheduleTodaySummaryReadOnly,
 } from "@/lib/listening/schedule/today-summary";
+import { loadStudentScheduleContext } from "@/lib/listening/schedule/student-context";
 import type { Lesson, Section, StudentVocabSetSummary } from "@/types/database";
 
 /** 홈·왼쪽 메뉴의 '오늘 할 일' 한 줄 */
@@ -87,11 +88,32 @@ type VocabTimes = {
   stage4_passed_at: string | null;
 };
 
-async function listeningPart(studentId: string, todayIso: string, ensure: boolean) {
+async function listeningPart(
+  studentId: string,
+  todayIso: string,
+  ensure: boolean,
+  withCalendar: boolean
+) {
   const admin = createAdminClient();
+  // 과제 목록은 한 번만 읽어 아래 셋(만들기·요약·달력 둘)에 넘긴다.
+  // 전에는 넷이 각자 다시 읽어 학생 홈 한 번에 같은 목록을 4번 읽었다(2026-12-21 DB 메모리 부족).
+  const context = await loadStudentScheduleContext(admin, studentId).catch(() => null);
+  if (!context) return { summary: null, days: [] as ListeningCalendarDay[] };
   // 홈에서는 오늘 과제를 먼저 만들어 둔다(듣기 화면과 같은 방식). 메뉴 카드는 읽기만.
   if (ensure) {
-    await ensureStudentTodayAndMissedTasks(admin, studentId, todayIso).catch(() => undefined);
+    await ensureStudentTodayAndMissedTasks(admin, studentId, todayIso, context).catch(
+      () => undefined
+    );
+  }
+  if (!withCalendar) {
+    // 메뉴 카드는 오늘 할 일만 쓴다 — 달력(이번 주·연속 학습)은 읽지 않는다
+    const summary = await getStudentScheduleTodaySummaryReadOnly(
+      admin,
+      studentId,
+      todayIso,
+      context
+    ).catch(() => null);
+    return { summary, days: [] as ListeningCalendarDay[] };
   }
   const year = Number(todayIso.slice(0, 4));
   const month = Number(todayIso.slice(5, 7));
@@ -101,24 +123,29 @@ async function listeningPart(studentId: string, todayIso: string, ensure: boolea
   const prevMonth = prevMonthDate.getUTCMonth() + 1;
 
   const [summary, cal, prevCal] = await Promise.all([
-    getStudentScheduleTodaySummaryReadOnly(admin, studentId, todayIso).catch(() => null),
-    getStudentListeningCalendar(admin, studentId, year, month, todayIso)
+    getStudentScheduleTodaySummaryReadOnly(admin, studentId, todayIso, context).catch(() => null),
+    getStudentListeningCalendar(admin, studentId, year, month, todayIso, context)
       .then((c) => c.days)
       .catch(() => [] as ListeningCalendarDay[]),
-    getStudentListeningCalendar(admin, studentId, prevYear, prevMonth, todayIso)
+    getStudentListeningCalendar(admin, studentId, prevYear, prevMonth, todayIso, context)
       .then((c) => c.days)
       .catch(() => [] as ListeningCalendarDay[]),
   ]);
   return { summary, days: [...prevCal, ...cal] };
 }
 
+/**
+ * @param ensure 오늘 듣기 과제를 먼저 만든다 (학생 홈)
+ * @param cardOnly 왼쪽 메뉴 카드용 — 오늘 할 일(items·doneCount)만 맞게 채우고, 달력에서 나오는
+ *   이번 주·연속 학습·이달 완료는 비워 둔다
+ */
 export const loadStudentToday = cache(
-  async (studentId: string, ensure = false): Promise<StudentTodaySummary> => {
+  async (studentId: string, ensure = false, cardOnly = false): Promise<StudentTodaySummary> => {
     const todayIso = getTodayIsoKorea();
     const supabase = await createClient();
 
     const [listening, vocab, courses, vocabTimesRes, lessonDoneRes] = await Promise.all([
-      listeningPart(studentId, todayIso, ensure),
+      listeningPart(studentId, todayIso, ensure, !cardOnly),
       fetchStudentVocabSummaries(supabase, studentId).catch(
         () => [] as StudentVocabSetSummary[]
       ),
@@ -228,15 +255,19 @@ export const loadStudentToday = cache(
     if (courseTarget) {
       const courseId = courseTarget.course.id;
       const [{ data: sections }, { data: lessons }] = await Promise.all([
-        supabase.from("sections").select("*").eq("course_id", courseId).order("order_index"),
+        // 순서 맞추기·제목에 쓰는 칸만 (설명·영상 정보 등은 안 읽는다)
+        supabase.from("sections").select("id, order_index").eq("course_id", courseId).order("order_index"),
         supabase
           .from("lessons")
-          .select("*")
+          .select("id, section_id, title, order_index")
           .eq("course_id", courseId)
           .eq("is_published", true)
           .order("order_index"),
       ]);
-      const flat = flattenCourseLessons((sections ?? []) as Section[], (lessons ?? []) as Lesson[]);
+      const flat = flattenCourseLessons(
+        (sections ?? []) as unknown as Section[],
+        (lessons ?? []) as unknown as Lesson[]
+      );
       const ids = flat.map((l) => l.id);
       const { data: prog } =
         ids.length > 0
