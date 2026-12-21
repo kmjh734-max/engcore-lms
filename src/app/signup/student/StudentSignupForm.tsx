@@ -11,6 +11,7 @@ export function StudentSignupForm({ initialCode }: { initialCode: string }) {
   const [academyName, setAcademyName] = useState<string | null>(null);
   const [form, setForm] = useState({
     name: "",
+    birthDate: "",
     phone: "",
     password: "",
     school: "",
@@ -107,6 +108,23 @@ export function StudentSignupForm({ initialCode }: { initialCode: string }) {
           이름
         </label>
         <input id="signup-name" required value={form.name} onChange={set("name")} className="ui-input" />
+      </div>
+
+      <div>
+        <label htmlFor="signup-birth" className="ui-label">
+          생년월일 <span className="font-normal text-slate-400">새 학년에 학년을 올릴 때 써요</span>
+        </label>
+        {/* 선생님 2026-12-21: 학년 올릴 때 쓰려고 생년월일을 받는다(profiles.birth_date) */}
+        <input
+          id="signup-birth"
+          type="date"
+          required
+          min="2005-01-01"
+          max={new Date().toISOString().slice(0, 10)}
+          value={form.birthDate}
+          onChange={set("birthDate")}
+          className="ui-input"
+        />
       </div>
 
       <div>
