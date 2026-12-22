@@ -20,7 +20,7 @@ alter table public.lesson_material_projects
 --    단어 표 권한과 같게: 학생은 공개된 세트만 단어가 보인다.
 create schema if not exists private;
 revoke all on schema private from public, anon;
-grant usage on schema private to authenticated;
+grant usage on schema private to authenticated, service_role;  -- 관리자 화면은 서버 계정으로 부른다(빠지면 옛 방식 1000줄 제한으로 0단어, 12-22)
 
 create or replace function private.vocab_item_counts_raw(set_ids uuid[])
 returns table(set_id uuid, item_count bigint)
@@ -35,7 +35,7 @@ as $$
   group by vi.set_id;
 $$;
 revoke all on function private.vocab_item_counts_raw(uuid[]) from public, anon;
-grant execute on function private.vocab_item_counts_raw(uuid[]) to authenticated;
+grant execute on function private.vocab_item_counts_raw(uuid[]) to authenticated, service_role;
 
 create or replace function public.count_vocab_items_by_set_ids(set_ids uuid[])
 returns table(set_id uuid, item_count bigint)
