@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "approximately",
+   "ans": "대략"
+  },
+  {
+   "k": "meaning",
+   "q": "commitment",
+   "ans": "약속, 전념"
+  },
+  {
+   "k": "meaning",
+   "q": "consistency",
+   "ans": "일관성"
+  },
+  {
+   "k": "meaning",
+   "q": "contrast",
+   "ans": "대조"
+  },
+  {
+   "k": "meaning",
+   "q": "convert",
+   "ans": "전환하다, 바꾸다"
+  },
+  {
+   "k": "meaning",
+   "q": "cultivate",
+   "ans": "경작하다, 재배하다"
+  },
+  {
+   "k": "meaning",
+   "q": "deforestation",
+   "ans": "삼림 벌채"
+  },
+  {
+   "k": "meaning",
+   "q": "emission",
+   "ans": "배출"
+  },
+  {
+   "k": "meaning",
+   "q": "enormous",
+   "ans": "거대한"
+  },
+  {
+   "k": "meaning",
+   "q": "evident",
+   "ans": "분명한"
+  },
+  {
+   "k": "meaning",
+   "q": "exacting",
+   "ans": "엄밀한, 까다로운"
+  },
+  {
+   "k": "meaning",
+   "q": "fertilizer",
+   "ans": "비료"
+  },
+  {
+   "k": "meaning",
+   "q": "harvest",
+   "ans": "수확"
+  },
+  {
+   "k": "meaning",
+   "q": "horizontal",
+   "ans": "수평의"
+  },
+  {
+   "k": "meaning",
+   "q": "inadequacy",
+   "ans": "불충분함, 부적절함"
+  },
+  {
+   "k": "meaning",
+   "q": "interrelated",
+   "ans": "상호 관련된"
+  },
+  {
+   "k": "meaning",
+   "q": "memorable",
+   "ans": "기억할 만한"
+  },
+  {
+   "k": "meaning",
+   "q": "miraculous",
+   "ans": "기적적인"
+  },
+  {
+   "k": "meaning",
+   "q": "progressively",
+   "ans": "점점, 계속해서"
+  },
+  {
+   "k": "meaning",
+   "q": "proposition",
+   "ans": "명제"
+  },
+  {
+   "k": "meaning",
+   "q": "recall",
+   "ans": "기억해 내다"
+  },
+  {
+   "k": "meaning",
+   "q": "regulator",
+   "ans": "조절자, 조절 장치"
+  },
+  {
+   "k": "meaning",
+   "q": "reliable",
+   "ans": "신뢰할 만한"
+  },
+  {
+   "k": "meaning",
+   "q": "settlement",
+   "ans": "정착지"
+  },
+  {
+   "k": "meaning",
+   "q": "span",
+   "ans": "(범위가) ~에 걸치다"
+  },
+  {
+   "k": "meaning",
+   "q": "spontaneously",
+   "ans": "자발적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "striking",
+   "ans": "인상적인, 두드러진"
+  },
+  {
+   "k": "meaning",
+   "q": "subjective",
+   "ans": "주관적인"
+  },
+  {
+   "k": "meaning",
+   "q": "undertake",
+   "ans": "착수하다, 수행하다"
+  },
+  {
+   "k": "meaning",
+   "q": "vegetation",
+   "ans": "초목, 식물"
+  },
+  {
+   "k": "spell",
+   "q": "대략",
+   "ans": "approximately"
+  },
+  {
+   "k": "spell",
+   "q": "약속, 전념",
+   "ans": "commitment"
+  },
+  {
+   "k": "spell",
+   "q": "일관성",
+   "ans": "consistency"
+  },
+  {
+   "k": "spell",
+   "q": "대조",
+   "ans": "contrast"
+  },
+  {
+   "k": "spell",
+   "q": "전환하다, 바꾸다",
+   "ans": "convert"
+  },
+  {
+   "k": "spell",
+   "q": "경작하다, 재배하다",
+   "ans": "cultivate"
+  },
+  {
+   "k": "spell",
+   "q": "삼림 벌채",
+   "ans": "deforestation"
+  },
+  {
+   "k": "spell",
+   "q": "배출",
+   "ans": "emission"
+  },
+  {
+   "k": "spell",
+   "q": "거대한",
+   "ans": "enormous"
+  },
+  {
+   "k": "spell",
+   "q": "분명한",
+   "ans": "evident"
+  },
+  {
+   "k": "spell",
+   "q": "엄밀한, 까다로운",
+   "ans": "exacting"
+  },
+  {
+   "k": "spell",
+   "q": "비료",
+   "ans": "fertilizer"
+  },
+  {
+   "k": "spell",
+   "q": "수확",
+   "ans": "harvest"
+  },
+  {
+   "k": "spell",
+   "q": "수평의",
+   "ans": "horizontal"
+  },
+  {
+   "k": "spell",
+   "q": "불충분함, 부적절함",
+   "ans": "inadequacy"
+  },
+  {
+   "k": "spell",
+   "q": "상호 관련된",
+   "ans": "interrelated"
+  },
+  {
+   "k": "spell",
+   "q": "기억할 만한",
+   "ans": "memorable"
+  },
+  {
+   "k": "spell",
+   "q": "기적적인",
+   "ans": "miraculous"
+  },
+  {
+   "k": "spell",
+   "q": "점점, 계속해서",
+   "ans": "progressively"
+  },
+  {
+   "k": "spell",
+   "q": "명제",
+   "ans": "proposition"
+  },
+  {
+   "k": "spell",
+   "q": "기억해 내다",
+   "ans": "recall"
+  },
+  {
+   "k": "spell",
+   "q": "조절자, 조절 장치",
+   "ans": "regulator"
+  },
+  {
+   "k": "spell",
+   "q": "신뢰할 만한",
+   "ans": "reliable"
+  },
+  {
+   "k": "spell",
+   "q": "정착지",
+   "ans": "settlement"
+  },
+  {
+   "k": "spell",
+   "q": "(범위가) ~에 걸치다",
+   "ans": "span"
+  },
+  {
+   "k": "spell",
+   "q": "자발적으로",
+   "ans": "spontaneously"
+  },
+  {
+   "k": "spell",
+   "q": "인상적인, 두드러진",
+   "ans": "striking"
+  },
+  {
+   "k": "spell",
+   "q": "주관적인",
+   "ans": "subjective"
+  },
+  {
+   "k": "spell",
+   "q": "착수하다, 수행하다",
+   "ans": "undertake"
+  },
+  {
+   "k": "spell",
+   "q": "초목, 식물",
+   "ans": "vegetation"
+  },
+  {
+   "k": "context",
+   "q": "The coach praised the team for its strong ____ to training throughout the long season.",
+   "hint": "c",
+   "ans": "commitment",
+   "ko": "코치는 긴 시즌 내내 훈련에 보여 준 팀의 강한 전념을 칭찬했다."
+  },
+  {
+   "k": "context",
+   "q": "Good teachers show ____ in applying their rules, so students know what to expect.",
+   "hint": "c",
+   "ans": "consistency",
+   "ko": "좋은 교사는 규칙을 적용하는 데 일관성을 보여서, 학생들은 무엇을 예상해야 할지 안다."
+  },
+  {
+   "k": "context",
+   "q": "The city plans to reduce carbon ____ from public buses by replacing them with electric ones.",
+   "hint": "e",
+   "ans": "emissions",
+   "ko": "그 도시는 시내버스를 전기 버스로 바꿔 버스에서 나오는 탄소 배출을 줄일 계획이다."
+  },
+  {
+   "k": "context",
+   "q": "The new stadium is so ____ that it can hold more than sixty thousand fans.",
+   "hint": "e",
+   "ans": "enormous",
+   "ko": "새 경기장은 너무 거대해서 6만 명이 넘는 팬을 수용할 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "It was ____ from her tired face that she had stayed up all night studying for the exam.",
+   "hint": "e",
+   "ans": "evident",
+   "ko": "그녀의 지친 얼굴로 보아 그녀가 시험공부를 하느라 밤을 새웠다는 것이 분명했다."
+  },
+  {
+   "k": "context",
+   "q": "Before writing a report, collect information only from ____ sources such as official websites.",
+   "hint": "r",
+   "ans": "reliable",
+   "ko": "보고서를 쓰기 전에 공식 웹사이트 같은 신뢰할 만한 출처에서만 정보를 모아라."
+  },
+  {
+   "k": "context",
+   "q": "Archaeologists found the remains of an ancient ____ deep in the wilderness, where about two hundred people once farmed and lived together.",
+   "hint": "s",
+   "ans": "settlement",
+   "ko": "고고학자들은 황야 깊숙한 곳에서 한때 약 200명의 사람들이 함께 농사를 지으며 살았던 고대 정착지의 유적을 발견했다."
+  },
+  {
+   "k": "context",
+   "q": "Nobody had planned it: the dance party in the street happened completely ____ after the team won the final.",
+   "hint": "s",
+   "ans": "spontaneously",
+   "ko": "아무도 계획하지 않았다. 그 팀이 결승에서 이긴 뒤 거리의 춤 파티는 완전히 자발적으로 일어났다."
+  },
+  {
+   "k": "context",
+   "q": "On a map, the lines that run from left to right are ____, while the lines that run from top to bottom are vertical.",
+   "hint": "h",
+   "ans": "horizontal",
+   "ko": "지도에서 왼쪽에서 오른쪽으로 뻗은 선은 수평이고, 위에서 아래로 뻗은 선은 수직이다."
+  },
+  {
+   "k": "context",
+   "q": "Judging a piece of art is often ____, because each viewer brings different feelings and experiences to it.",
+   "hint": "s",
+   "ans": "subjective",
+   "ko": "예술 작품을 평가하는 것은 흔히 주관적인데, 보는 사람마다 서로 다른 감정과 경험을 가지고 작품을 대하기 때문이다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The enthusiastic volunteers at the animal shelter fed the dogs, washed their old blankets, and [ took / taking ] them for long walks along the river every weekend.",
+   "ans": "took"
+  },
+  {
+   "k": "pick",
+   "q": "During the field trip, the students observed the rare birds in the protected wetland, recorded their songs, and [ drawing / drew ] detailed pictures of them in their notebooks.",
+   "ans": "drew"
+  },
+  {
+   "k": "pick",
+   "q": "You can register for the summer science program by visiting the school office or [ fill / filling ] out the online form before the end of May.",
+   "ans": "filling"
+  },
+  {
+   "k": "pick",
+   "q": "The main purpose of the new library program is to encourage children to read more and [ to discover / discovering ] the joy of books on their own.",
+   "ans": "to discover"
+  },
+  {
+   "k": "pick",
+   "q": "My younger brother enjoys building model airplanes and [ to fly / flying ] them in the park.",
+   "ans": "flying"
+  },
+  {
+   "k": "pick",
+   "q": "The doctor advised my grandfather to walk for thirty minutes every day and [ avoid / avoiding ] salty food, which can be hazardous to his weak heart.",
+   "ans": "avoid"
+  },
+  {
+   "k": "pick",
+   "q": "Either the students or their teacher [ are / is ] going to explain the story of the play.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "The new museum guide is designed not only to explain the history of each painting but also [ to help / helping ] visitors understand the artists’ ideas and lives.",
+   "ans": "to help"
+  },
+  {
+   "k": "pick",
+   "q": "Neither my parents nor my older sister [ know / knows ] how to fix the old washing machine in the kitchen.",
+   "ans": "knows"
+  },
+  {
+   "k": "pick",
+   "q": "For many teenagers, sending a short text message is much easier than [ to call / calling ] someone and talking on the phone.",
+   "ans": "calling"
+  },
+  {
+   "k": "pick",
+   "q": "The average temperature in this region during the summer is far higher than [ that / those ] of the northern mountain areas, where precipitation is also much heavier.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The prices of fresh fruits at the local market are often lower than [ that / those ] at the big supermarkets downtown.",
+   "ans": "those"
+  },
+  {
+   "k": "pick",
+   "q": "[ Although / Despite ] the bus was crowded with tourists, the old man found a seat and soon fell asleep.",
+   "ans": "Although"
+  },
+  {
+   "k": "pick",
+   "q": "The outdoor concert in the downtown park had to be canceled [ because / because of ] the strong winds and heavy rain that unexpectedly hit the city that evening.",
+   "ans": "because of"
+  },
+  {
+   "k": "pick",
+   "q": "Many students take short naps [ during / while ] the lunch break so that they can concentrate better in class.",
+   "ans": "during"
+  },
+  {
+   "k": "pick",
+   "q": "Many health experts agree [ that / what ] drinking enough water every day is beneficial for the brain and helps it work more efficiently.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The good news is [ that / what ] the library will stay open until midnight during the exam period.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "It is surprising [ what / that ] such a small village has produced so many famous scientists and writers over the centuries.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "Scientists finally rejected the idea [ which / that ] the Earth was the center of the universe after years of rigorous observation.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The fact [ that / which ] most of the plastic we use ends up in the ocean shocked many students.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "There is no clear evidence [ that / what ] the new energy drink, which many students buy before tests, substantially improves their memory or concentration.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "[ If / Whether ] the school trip will take place next week depends on the weather forecast for the region.",
+   "ans": "Whether"
+  },
+  {
+   "k": "pick",
+   "q": "The students argued about [ if / whether ] they should spend the class budget on a party.",
+   "ans": "whether"
+  },
+  {
+   "k": "pick",
+   "q": "Nobody could tell me [ whether / if ] or not the museum would be open on the national holiday.",
+   "ans": "whether"
+  },
+  {
+   "k": "pick",
+   "q": "[ What / That ] impressed the judges most was the sophisticated design of the robot that the team had built in only two weeks.",
+   "ans": "What"
+  },
+  {
+   "k": "pick",
+   "q": "The teacher reminded the students [ what / that ] the final report must be handed in before noon on Friday.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The small habits that we repeat every day ultimately decide [ that / what ] we become in the future more than our talents do.",
+   "ans": "what"
+  },
+  {
+   "k": "pick",
+   "q": "The documentary about climate change was [ so / such ] moving that many viewers decided to use less plastic.",
+   "ans": "so"
+  },
+  {
+   "k": "pick",
+   "q": "It was [ so / such ] a hot afternoon that the coach canceled the outdoor practice and showed the players a video of last year’s final match instead.",
+   "ans": "such"
+  },
+  {
+   "k": "pick",
+   "q": "The teacher spoke slowly and clearly [ so that / so as ] every student in the large hall could follow her explanation.",
+   "ans": "so that"
+  },
+  {
+   "k": "ox",
+   "q": "The members of the hiking club climbed the mountain, ate lunch at the top, and <u>returning</u> home before sunset.",
+   "ans": "X → returned"
+  },
+  {
+   "k": "ox",
+   "q": "Students can study in the library after school or <u>join</u> one of the many school clubs.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The aim of the campaign is to protect wild birds and <u>raising</u> awareness of the hazardous plastic waste that keeps washing up along the coast.",
+   "ans": "X → (to) raise"
+  },
+  {
+   "k": "ox",
+   "q": "Many retired people in the town enjoy growing vegetables in their gardens and <u>sharing</u> them with their neighbors.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Not only the players but also the coach <u>were</u> disappointed by the referee’s final decision.",
+   "ans": "X → was"
+  },
+  {
+   "k": "ox",
+   "q": "Both the city government and the local residents <u>want</u> to turn the empty factory into a public park.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Reading a paper book before bed is far better for your sleep than <u>watch</u> videos on your phone.",
+   "ans": "X → watching"
+  },
+  {
+   "k": "ox",
+   "q": "The number of students who use the school library during the exam period this year is substantially larger than <u>those</u> of the same period last year.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Despite</u> the long and difficult journey, the climbers reached the top of the mountain before noon.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The baseball game was delayed for two hours <u>because of</u> the field was still wet from the heavy precipitation in the morning.",
+   "ans": "X → because"
+  },
+  {
+   "k": "ox",
+   "q": "Recent studies show <u>that</u> students who sleep more than eight hours a night remember new words better.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The real problem was <u>what</u> nobody in the group had enough experience to complete such a big and complicated project within such a short duration.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "The belief <u>that</u> money can buy happiness is common, but studies suggest that relationships ultimately matter more.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Many people were excited by the news <u>which</u> a famous writer would visit our town library next month.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "<u>If</u> the new shopping mall will help the local economy prosper is still a matter of debate among the residents.",
+   "ans": "X → Whether"
+  },
+  {
+   "k": "ox",
+   "q": "The teacher asked me <u>whether</u> I had finished reading the novel that she had recommended last week.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>What</u> the students need most before the final exam is enough sleep and a quiet place to study.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The tour guide told us <u>what</u> the old castle on the hill had been used as a prison for nearly two centuries before becoming a museum.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "The last math problem on the test was <u>such</u> difficult that only two students in the class could solve it.",
+   "ans": "X → so"
+  },
+  {
+   "k": "ox",
+   "q": "We left home an hour early <u>so that</u> we would not miss the first train to the airport.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "Last weekend, our club members visited a small village, <u>①cleaned</u> the streets, and painted the walls of the old community center. <u>②Although</u> the work was hard and tiring, everyone enjoyed it and worked enthusiastically until the evening. The leader told us <u>③what</u> the villagers had prepared a special lunch for us. After lunch we talked about <u>④whether</u> we could come back next year to help the villagers again. It was <u>⑤such</u> a meaningful day that none of us wanted to leave.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Despite</u> many people think that ants are simple insects, some ants actually grow their own food. They cut leaves, carry them back to the nest, and <u>②use</u> them to grow fungus underground. The fact <u>③that</u> such tiny insects can cultivate their own food so successfully surprises many scientists. What is even more amazing <u>④is</u> the size of their nests, which are <u>⑤so</u> large that they can cover hundreds of square meters.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Many students wonder <u>①whether</u> it is better to study alone or with their friends. Studying with friends can be fun and <u>②helpful</u>, since you can ask questions and <u>③share</u> ideas. However, studying alone is often more effective than <u>④studying</u> in a group, because there are fewer distractions. <u>⑤That</u> works best for you ultimately depends on your own learning style and the subject you are studying.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Trees are important not only because they give us cool shade <u>①but also</u> because they clean the air. They take in carbon dioxide from the air and <u>②producing</u> the oxygen we breathe. <u>③Because of</u> deforestation, however, the number of trees today is much smaller than <u>④that</u> of a hundred years ago. Scientists warn <u>⑤that</u> this unprecedented loss of forests could make global warming even worse in the coming decades.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Last month, my family moved to a new city far from our hometown. <u>①While</u> we were unpacking our boxes, our neighbors brought us some cookies and a card that welcomed us to the town. They were <u>②so</u> kind and generous that we felt at home in the new neighborhood right away. Neither my parents nor I <u>③was</u> sure about the new place at first, but now we all love it. I wonder <u>④that</u> I will ever want to move again, because living here is much more pleasant than <u>⑤living</u> in our old apartment near the highway.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandmother has a small garden, and she grows tomatoes, peppers, and beans there every year. She enjoys watering the plants in the morning and <u>①picking</u> the vegetables in the evening. <u>②During</u> she works in the garden, she often sings the old songs that her mother taught her long ago. She believes <u>③that</u> fresh vegetables from her garden taste much better than <u>④those</u> from the store. Whenever we visit, she gives us <u>⑤what</u> she has harvested that week, along with surplus seeds for the next spring.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Researchers wanted to find out <u>①whether</u> gestures help people remember the events they describe. They had adults watch short videos and <u>②describe</u> what they saw in them. Some adults were told to gesture, <u>③while</u> others were told not to move their hands at all. The results showed <u>④that</u> the adults who gestured remembered more, even weeks later. The idea <u>⑤what</u> our hands can actually help our memory surprised many people.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The weather was <u>①such</u> cold this morning that the water in the small pond near our school was frozen. <u>②Because of</u> the ice on the roads, many buses arrived late, and some students had to wait at the bus stop for nearly an hour. Some students walked to school through the snow, and others <u>③took</u> the crowded subway instead. The teacher said <u>④that</u> anyone who arrived late would not be punished on such an unusual day. <u>⑤What</u> mattered most to her was the safety of every student in her class, not the school rules.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Measuring things with body parts such as hands and feet was common in many early societies around the world. For example, people used their own feet or fingers <u>①to measure</u> the length of objects. This system was simple <u>②and</u> easy to use within a small village where everyone knew one another. <u>③As</u> communities grew larger, however, people realized that one person’s foot was not the same as <u>④those</u> of another. They needed units that were both clear and <u>⑤reliable</u> for trade between distant towns.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Some people believe <u>①that</u> success in life depends mostly on the natural talent that they are born with. However, hard work and patience <u>②are</u> just as important as talent, and they often make a substantial difference in the long run. Successful people set clear goals, plan their time carefully, and <u>③checking</u> their progress every day. They keep going <u>④although</u> they occasionally fail, and they treat every mistake as a chance to learn. Not only their skills but also their positive attitude <u>⑤helps</u> them reach their goals in the end.",
+   "ans": "③"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "As Kuhn proposed, our propositions about the world are embedded within paradigms, roughly a network of interrelated commitments to a particular theory, a conception of a subject matter, and methodological practices.",
+   "ans": "As Kuhn proposed, / [our propositions about the world] are embedded / within paradigms, / roughly a network of interrelated commitments / to a particular theory, / a conception of a subject matter, / and methodological practices. / Kuhn이 제안했듯이, 세상에 관한 우리의 명제들은 패러다임, 즉 대략 말해 특정 이론, 주제에 대한 개념, 방법론적 관행에 대한 상호 관련된 약속들의 네트워크 안에 깊이 박혀 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "For example, a look into a microscope tells you nothing unless you are already informed about the nature of the instrument and what you are supposed to be looking at.",
+   "ans": "For example, / [a look into a microscope] tells you nothing / unless you are already informed / about the nature of the instrument / and what you are supposed to be looking at. / 예를 들어, 그 도구의 특성과 여러분이 무엇을 보아야 하는지를 이미 알고 있지 않으면 현미경을 들여다보는 것은 여러분에게 아무것도 알려 주지 않는다."
+  },
+  {
+   "k": "chunk",
+   "q": "Making two visits to one of our cold greenhouses — one at dawn after a below-zero night, and the other a few hours later — provides a striking introduction to the winter harvest.",
+   "ans": "[Making two visits / to one of our cold greenhouses] / — one at dawn after a below-zero night, / and the other a few hours later — / provides a striking introduction / to the winter harvest. / 우리의 추운 온실 중 한 곳을 두 번 방문해 보는 것은 — 한 번은 영하의 밤이 지난 새벽에, 다른 한 번은 몇 시간 뒤에 — 겨울 수확에 대한 인상적인 소개가 된다."
+  },
+  {
+   "k": "chunk",
+   "q": "Yet a few hours later, after the sun has warmed the greenhouses above freezing, the second visit presents a miraculous contrast.",
+   "ans": "Yet a few hours later, / after the sun has warmed the greenhouses / above freezing, / [the second visit] presents / a miraculous contrast. / 그러나 몇 시간 뒤, 해가 온실을 영상의 온도로 데우고 난 후에는 두 번째 방문이 기적 같은 대조를 보여 준다."
+  },
+  {
+   "k": "chunk",
+   "q": "Adults who were told to gesture while describing the events remembered more than adults who were told not to gesture, particularly several weeks later.",
+   "ans": "[Adults / who were told to gesture / while describing the events] / remembered more / than adults who were told not to gesture, / particularly several weeks later. / 사건을 묘사하면서 제스처를 하라는 말을 들은 성인들은 제스처를 하지 말라는 말을 들은 성인들보다, 특히 몇 주 뒤에 더 많이 기억했다."
+  },
+  {
+   "k": "chunk",
+   "q": "We found the same patterns: people remembered items on which they had gestured spontaneously better than items on which they had not gestured.",
+   "ans": "[We] found the same patterns: / people remembered items / on which they had gestured spontaneously / better than items / on which they had not gestured. / 우리는 같은 양상을 발견했다. 사람들은 제스처를 하지 않았던 항목보다 자발적으로 제스처를 했던 항목을 더 잘 기억했다."
+  },
+  {
+   "k": "chunk",
+   "q": "They convert the CO₂ in the air to oxygen through the process of photosynthesis, and consequently, they are viewed as a natural regulator of carbon dioxide.",
+   "ans": "[They] convert the CO₂ in the air / to oxygen / through the process of photosynthesis, / and consequently, / they are viewed / as a natural regulator of carbon dioxide. / 나무는 광합성 과정을 통해 공기 중의 이산화탄소를 산소로 바꾸며, 그 결과 이산화탄소의 자연적인 조절자로 여겨진다."
+  },
+  {
+   "k": "chunk",
+   "q": "With more carbon dioxide in the atmosphere, more of the sun’s radiation is being reflected back to Earth instead of being released into space, and this is causing the planet’s average temperature to rise.",
+   "ans": "With more carbon dioxide / in the atmosphere, / [more of the sun’s radiation] is being reflected / back to Earth / instead of being released into space, / and this is causing / the planet’s average temperature / to rise. / 대기 중에 이산화탄소가 더 많아지면서 태양 복사 에너지가 우주로 방출되는 대신 더 많이 지구로 반사되고 있으며, 이것이 지구의 평균 기온을 상승시키고 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Subjective measures contain useful knowledge, but this can be difficult to share, based as it is on an individual’s experience.",
+   "ans": "[Subjective measures] contain useful knowledge, / but this can be difficult to share, / based as it is / on an individual’s experience. / 주관적인 측정은 유용한 지식을 담고 있지만, 그것은 개인의 경험에 바탕을 두고 있기 때문에 공유하기 어려울 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Following this logic, if measurement is another sort of language, then just as with words, individual units need reliable definitions in order to communicate.",
+   "ans": "Following this logic, / if measurement is another sort of language, / then just as with words, / [individual units] need reliable definitions / in order to communicate. / 이 논리에 따르면, 측정이 또 다른 종류의 언어라면 낱말과 마찬가지로 개별 단위들도 의사소통을 하기 위해 신뢰할 만한 정의가 필요하다."
+  },
+  {
+   "k": "chunk",
+   "q": "Some of the ants set forth from the nest to find fresh vegetation; when they find it, they chew off large pieces that they carry back to the nest.",
+   "ans": "[Some of the ants] set forth from the nest / to find fresh vegetation; / when they find it, / they chew off large pieces / that they carry back to the nest. / 개미들 중 일부는 신선한 초목을 찾아 둥지에서 출발하는데, 그것을 찾으면 큰 조각들을 뜯어내어 둥지로 운반한다."
+  },
+  {
+   "k": "chunk",
+   "q": "The ants feed the fungus, and the fungus blossoms into small fruiting bodies which the ants later eat.",
+   "ans": "[The ants] feed the fungus, / and the fungus blossoms / into small fruiting bodies / which the ants later eat. / 개미는 균류에게 먹이를 주고, 균류는 개미가 나중에 먹을 작은 자실체로 피어난다."
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 시험 전날 밤에 늦게까지 공부하지 않았다. 대신, 나는 일찍 잠자리에 들었고 아침에 노트를 복습했다.",
+   "bogi": "and reviewed my notes in the morning / I did not study late / instead, I went to bed early / the night before the test.",
+   "ans": "I did not study late the night before the test. Instead, I went to bed early and reviewed my notes in the morning.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 작은 박물관은 방문객들에게 입장료를 받지 않는다. 오히려, 그곳은 방문객들에게 원하는 만큼 기부해 달라고 요청한다.",
+   "bogi": "rather, it asks them / an entrance fee. / the small museum does not charge visitors / to donate as much as they want",
+   "ans": "The small museum does not charge visitors an entrance fee. Rather, it asks them to donate as much as they want.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 과학자들은 첫 실험이 실패한 뒤에 포기하지 않았다. 대신, 그들은 방법을 바꿔 그것을 더 엄밀하게 다시 했다.",
+   "bogi": "instead, they changed their method / after the first experiment failed. / and repeated it more rigorously / the scientists did not give up",
+   "ans": "The scientists did not give up after the first experiment failed. Instead, they changed their method and repeated it more rigorously.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 강은 여름 동안 아이들이 안전하게 수영할 수 있을 만큼 충분히 얕았다.",
+   "bogi": "to swim in safely during the summer / the river was / shallow enough for children",
+   "ans": "The river was shallow enough for children to swim in safely during the summer.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그녀는 사전 없이 그 소설을 원서로 읽을 수 있을 만큼 영어를 충분히 잘한다.",
+   "bogi": "to read the novel in its original language / without a dictionary / she speaks English / well enough",
+   "ans": "She speaks English well enough to read the novel in its original language without a dictionary.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 감독은 배우들에게 첫 공연 전에 그 장면을 열 번 연습하게 했는데, 그 덕분에 연극이 훨씬 더 짜임새 있어졌다.",
+   "bogi": "practice the scene ten times / which made the play much more coherent / the director / before the first performance, / had the actors",
+   "ans": "The director had the actors practice the scene ten times before the first performance, which made the play much more coherent.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 부모님은 저녁 식사 후에 내가 남동생의 수학 숙제를 도와주게 하셨다.",
+   "bogi": "with his math homework after dinner / had me / my parents / help my younger brother",
+   "ans": "My parents had me help my younger brother with his math homework after dinner.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "공항 위의 짙은 안개 때문에 비행기들이 몇 시간 동안 이륙하지 못해서, 많은 승객이 붐비는 터미널에서 기다려야 했다.",
+   "bogi": "so many passengers had to wait in the crowded terminal / from taking off / prevented the planes / the thick fog over the airport / for several hours,",
+   "ans": "The thick fog over the airport prevented the planes from taking off for several hours, so many passengers had to wait in the crowded terminal.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "새 안전 규칙은 학생들이 과학 실험실에서 다치는 것을 막아 줄 것이다.",
+   "bogi": "will prevent students / the new safety rules / from being injured in the science lab",
+   "ans": "The new safety rules will prevent students from being injured in the science lab.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그는 두 눈을 감은 채로 가장 좋아하는 음악을 들으며 소파에 앉아 있었다.",
+   "bogi": "his favorite music / he sat on the sofa with his eyes closed, / listening to",
+   "ans": "He sat on the sofa with his eyes closed, listening to his favorite music.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 학생들이 시험을 준비하고 있어서 도서관은 평소보다 훨씬 더 조용했다.",
+   "bogi": "the library was much quieter / preparing for their exams, / than usual / with many students",
+   "ans": "With many students preparing for their exams, the library was much quieter than usual.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 개는 꼬리를 신나게 흔들며 문 앞에서 주인이 돌아오기를 기다렸다.",
+   "bogi": "for its owner to come back / the dog waited at the door / with its tail wagging happily,",
+   "ans": "With its tail wagging happily, the dog waited at the door for its owner to come back.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "As Kuhn proposed, our propositions about the world are embedded within paradigms, roughly a network of interrelated commitments to a particular theory, a conception of a subject matter, and methodological practices. Thus, when scientists undertake research, they do so from within a specific paradigm. Even the most exacting measurements are only sensible from within that paradigm. For example, a look into a microscope tells you nothing unless you are already informed about the nature of the instrument and what you are supposed to be looking at. Thus, what we call major progress in science is not a movement from a less to a more accurate paradigm. Rather, it is a horizontal shift from one ‘way of seeing the world’ to another. For Kuhn, ‘the scientist with a new paradigm sees differently from the way he had seen before.’\n* embed: 깊이 박아 넣다 ** microscope: 현미경",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the development of more accurate measuring tools",
+    "the dependence of scientific observation on paradigms",
+    "the role of microscopes in modern biology research",
+    "the conflict between scientists with different theories",
+    "the steady growth of scientific knowledge over time"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "As Kuhn proposed, our propositions about the world are embedded within paradigms, roughly a network of interrelated commitments to a particular theory, a conception of a subject matter, and methodological practices. Thus, when scientists undertake research, they do so from within a specific paradigm. Even the most exacting measurements are only sensible from within that paradigm. For example, a look into a microscope tells you nothing unless you are already informed about the nature of the instrument and what you are supposed to be looking at. Thus, what we call major progress in science is not a movement from a less to a more accurate paradigm. Rather, it is a horizontal shift from one ‘way of seeing the world’ to another. For Kuhn, ‘the scientist with a new paradigm sees differently from the way he had seen before.’\n* embed: 깊이 박아 넣다 ** microscope: 현미경",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Microscopes: The Key to Scientific Progress",
+    "How Scientists Measure the World Accurately",
+    "Why Old Paradigms Never Really Disappear",
+    "Science Moves Sideways, Not Straight Upward",
+    "Learning Science Through Careful Observation"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "As Kuhn proposed, our propositions about the world are embedded within paradigms, roughly a network of interrelated commitments to a particular theory, a conception of a subject matter, and methodological practices. Thus, when scientists undertake research, they do so from within a specific paradigm. Even the most exacting measurements are only sensible from within that paradigm. For example, a look into a microscope tells you nothing unless you are already informed about the nature of the instrument and what you are supposed to be looking at. Thus, what we call major progress in science is not a movement from a less to a more accurate paradigm. Rather, it is a horizontal shift from one ‘way of seeing the world’ to another. For Kuhn, ‘the scientist with a new paradigm sees differently from the way he had seen before.’\n* embed: 깊이 박아 넣다 ** microscope: 현미경",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "Kuhn은 과학의 진보를 더 정확해지는 과정으로 보았다.",
+    "과학자들은 연구할 때 특정한 패러다임 안에서 연구를 수행한다.",
+    "가장 엄밀한 측정도 패러다임 안에서만 의미를 가진다.",
+    "도구의 특성을 모르면 현미경을 보아도 알 수 있는 것이 없다.",
+    "새로운 패러다임을 가진 과학자는 이전과 다르게 세상을 본다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Making two visits to one of our cold greenhouses — one at dawn after a below-zero night, and the other a few hours later — provides a striking introduction to the winter harvest. During the dawn visit all the crops are frozen solid. Raising the inner covers, which is difficult because they too are frozen, reveals a sight of hard, frost-coated leaves bleak enough to convince anyone that this idea is foolish. Yet a few hours later, after the sun has warmed the greenhouses above freezing, the second visit presents a miraculous contrast. Under the inner covers are closely spaced rows of vigorous, healthy leaves that stretch the length of the greenhouse. The leaf colors in different shades of greens, reds, maroons, and yellows stand bright against the dark soil. It looks like a never-ending spring.\n* frost-coated: 서리가 내려앉은 ** bleak: 황량한 *** vigorous: 생기가 넘치는",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "ways to protect crops from cold winter nights",
+    "the difficulty of raising frozen greenhouse covers",
+    "why vegetables cannot grow in winter greenhouses",
+    "the best time of day to harvest winter crops",
+    "the striking change in a greenhouse after sunrise"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Making two visits to one of our cold greenhouses — one at dawn after a below-zero night, and the other a few hours later — provides a striking introduction to the winter harvest. During the dawn visit all the crops are frozen solid. Raising the inner covers, which is difficult because they too are frozen, reveals a sight of hard, frost-coated leaves bleak enough to convince anyone that this idea is foolish. Yet a few hours later, after the sun has warmed the greenhouses above freezing, the second visit presents a miraculous contrast. Under the inner covers are closely spaced rows of vigorous, healthy leaves that stretch the length of the greenhouse. The leaf colors in different shades of greens, reds, maroons, and yellows stand bright against the dark soil. It looks like a never-ending spring.\n* frost-coated: 서리가 내려앉은 ** bleak: 황량한 *** vigorous: 생기가 넘치는",
+   "q": "다음 글에 묘사된 온실 안 모습의 변화로 가장 적절한 것은?",
+   "choices": [
+    "busy and noisy → calm and silent",
+    "warm and bright → cold and dark",
+    "frozen and bleak → vivid and lively",
+    "dry and dusty → wet and muddy",
+    "colorful and fresh → pale and lifeless"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Making two visits to one of our cold greenhouses — one at dawn after a below-zero night, and the other a few hours later — provides a striking introduction to the winter harvest. During the dawn visit all the crops are frozen solid. Raising the inner covers, which is difficult because they too are frozen, reveals a sight of hard, frost-coated leaves bleak enough to convince anyone that this idea is foolish. Yet a few hours later, after the sun has warmed the greenhouses above freezing, the second visit presents a miraculous contrast. Under the inner covers are closely spaced rows of vigorous, healthy leaves that stretch the length of the greenhouse. The leaf colors in different shades of greens, reds, maroons, and yellows stand bright against the dark soil. It looks like a never-ending spring.\n* frost-coated: 서리가 내려앉은 ** bleak: 황량한 *** vigorous: 생기가 넘치는",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "How to Build a Greenhouse for Winter",
+    "From Frost to Spring in a Few Hours",
+    "The Dangers of Farming in Cold Weather",
+    "Why Crops Need Sunlight Every Day",
+    "Choosing the Right Colors for a Garden"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "If you gesture while describing an event, do you think you’ll be able to recall that event better than if you don’t gesture? We had adults watch videos of toy objects, animals, and people performing various, sometimes odd, actions: a chicken sliding to a policeman, a jogger bending down to touch his toes, a fence swinging shut on its own. We then tested the adults’ memories of these events immediately after the descriptions and three weeks later. Adults who were told to gesture while describing the events remembered more than adults who were told not to gesture, particularly several weeks later. To see if we’d get the same effects if people gestured on their own, we did the study again, but this time we gave the adults no instructions about gesture. We found the same patterns: people remembered items on which they had gestured spontaneously better than items on which they had not gestured. Producing gesture along with speech makes the information encoded in that speech memorable.\n* encode: 부호화하다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the effect of gesturing on people’s memory of events",
+    "the reasons people use gestures in conversation",
+    "the difference between adults’ and children’s memory",
+    "how watching videos improves people’s speech",
+    "why people forget events after several weeks"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "If you gesture while describing an event, do you think you’ll be able to recall that event better than if you don’t gesture? We had adults watch videos of toy objects, animals, and people performing various, sometimes odd, actions: a chicken sliding to a policeman, a jogger bending down to touch his toes, a fence swinging shut on its own. We then tested the adults’ memories of these events immediately after the descriptions and three weeks later. Adults who were told to gesture while describing the events remembered more than adults who were told not to gesture, particularly several weeks later. To see if we’d get the same effects if people gestured on their own, we did the study again, but this time we gave the adults no instructions about gesture. We found the same patterns: people remembered items on which they had gestured spontaneously better than items on which they had not gestured. Producing gesture along with speech makes the information encoded in that speech memorable.\n* encode: 부호화하다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Watching Videos Makes You Much Smarter",
+    "Why We Easily Forget What We See",
+    "Gestures Can Replace Spoken Words",
+    "Move Your Hands, Keep Your Memories",
+    "Children Learn Best Through Play"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "If you gesture while describing an event, do you think you’ll be able to recall that event better than if you don’t gesture? We had adults watch videos of toy objects, animals, and people performing various, sometimes odd, actions: a chicken sliding to a policeman, a jogger bending down to touch his toes, a fence swinging shut on its own. We then tested the adults’ memories of these events immediately after the descriptions and three weeks later. Adults who were told to gesture while describing the events remembered more than adults who were told not to gesture, particularly several weeks later. To see if we’d get the same effects if people gestured on their own, we did the study again, but this time we gave the adults no instructions about gesture. We found the same patterns: people remembered items on which they had gestured spontaneously better than items on which they had not gestured. Producing gesture along with speech makes the information encoded in that speech memorable.\n* encode: 부호화하다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "연구자들은 성인들에게 여러 행동이 담긴 영상을 보여 주었다.",
+    "성인들의 기억은 묘사 직후와 3주 뒤에 검사되었다.",
+    "제스처를 하라는 지시를 받은 성인들이 더 많이 기억했다.",
+    "두 번째 연구에서는 제스처에 관한 지시를 하지 않았다.",
+    "스스로 제스처를 했을 때는 기억에 아무 차이가 없었다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Approximately 15-20% of global greenhouse gas emissions are caused by degradation and deforestation. Trees play a huge role in the carbon cycle. They convert the CO₂ in the air to oxygen through the process of photosynthesis, and consequently, they are viewed as a natural regulator of carbon dioxide. The existence of a larger amount of trees will no doubt lead to the reduced presence of carbon dioxide in the atmosphere and the increased existence of oxygen. Unfortunately, deforestation is preventing this process from being fully accomplished. And with half of the Earth’s forests gone, the amount of carbon dioxide is progressively rising. With more carbon dioxide in the atmosphere, more of the sun’s radiation is being reflected back to Earth instead of being released into space, and this is causing the planet’s average temperature to rise. Accordingly, deforestation is a major issue when it comes to global warming.\n* degradation: (환경) 악화 ** photosynthesis: 광합성 *** radiation: 복사 (에너지)",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "나무를 심는 것보다 공장의 배출가스를 줄이는 것이 더 중요하다.",
+    "광합성은 대기 중 산소의 양을 줄이는 원인이 된다.",
+    "삼림 벌채는 탄소 순환을 방해해 지구 온난화를 심화시킨다.",
+    "태양 복사 에너지가 늘어나면서 숲이 점점 사라지고 있다.",
+    "지구 온난화는 숲이 자라는 속도를 점점 빠르게 만든다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Approximately 15-20% of global greenhouse gas emissions are caused by degradation and deforestation. Trees play a huge role in the carbon cycle. They convert the CO₂ in the air to oxygen through the process of photosynthesis, and consequently, they are viewed as a natural regulator of carbon dioxide. The existence of a larger amount of trees will no doubt lead to the reduced presence of carbon dioxide in the atmosphere and the increased existence of oxygen. Unfortunately, deforestation is preventing this process from being fully accomplished. And with half of the Earth’s forests gone, the amount of carbon dioxide is progressively rising. With more carbon dioxide in the atmosphere, more of the sun’s radiation is being reflected back to Earth instead of being released into space, and this is causing the planet’s average temperature to rise. Accordingly, deforestation is a major issue when it comes to global warming.\n* degradation: (환경) 악화 ** photosynthesis: 광합성 *** radiation: 복사 (에너지)",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Losing Forests, Warming the Planet",
+    "How Trees Produce Their Own Food",
+    "The Sun: The Main Cause of Climate Change",
+    "Why Oxygen Levels Are Rising Quickly",
+    "Planting Trees in the Hot Desert"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "To harness the full potential of units of measurement, we need some degree of consistency. Subjective measures contain useful knowledge, but this can be difficult to share, based as it is on an individual’s experience. The historian of science Theodore M. Porter describes measurement as a ‘technology of distance’: a tool that uses shared rules to bridge differences of culture and geography, allowing for the exchange of information. Following this logic, if measurement is another sort of language, then just as with words, individual units need reliable definitions in order to communicate. In the earliest societies, these definitions might need to be shared no more widely than a single settlement, meaning that the definition can be no more complex than knowing that a unit was equal to a certain body part. As these communities grew in size, though, the inadequacies of this system would become evident. Imagine a disagreement over trade or tribute: it is a moment of conflict that demands greater consistency in measurement.\n* harness: 이용하다 ** tribute: 조공",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "개인의 경험에 바탕을 둔 주관적인 측정이 가장 정확한 정보를 준다.",
+    "측정 단위가 제 역할을 하려면 일관되고 신뢰할 만한 정의가 필요하다.",
+    "측정은 언어와 달리 문화와 지리의 차이를 넘어설 수 없다.",
+    "초기 사회의 측정 방식은 오늘날보다 훨씬 복잡했다.",
+    "무역과 조공을 둘러싼 갈등은 측정 단위가 발달하는 것을 크게 늦추었다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "To harness the full potential of units of measurement, we need some degree of consistency. Subjective measures contain useful knowledge, but this can be difficult to share, based as it is on an individual’s experience. The historian of science Theodore M. Porter describes measurement as a ‘technology of distance’: a tool that uses shared rules to bridge differences of culture and geography, allowing for the exchange of information. Following this logic, if measurement is another sort of language, then just as with words, individual units need reliable definitions in order to communicate. In the earliest societies, these definitions might need to be shared no more widely than a single settlement, meaning that the definition can be no more complex than knowing that a unit was equal to a certain body part. As these communities grew in size, though, the inadequacies of this system would become evident. Imagine a disagreement over trade or tribute: it is a moment of conflict that demands greater consistency in measurement.\n* harness: 이용하다 ** tribute: 조공",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Body Parts: The Most Accurate Units",
+    "Why Trade Was Rare in Early Societies",
+    "Measuring Things Without Any Rules",
+    "How Language First Developed from Measurement",
+    "Shared Units: The Language of Measurement"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "With millions of members in a colony, leaf-cutter ants cultivate their own food. Just like humans, they’re farmers. Some of the ants set forth from the nest to find fresh vegetation; when they find it, they chew off large pieces that they carry back to the nest. However, the ants don’t eat these leaves. Instead, smaller worker ants take the pieces of leaves, chew them into smaller pieces, and use these as fertilizer to grow fungus in large underground ‘gardens.’ The ants feed the fungus, and the fungus blossoms into small fruiting bodies which the ants later eat. Using this successful farming strategy, the ants build enormous nests underground, something spanning hundreds of square meters. Just like humans, they have perfected an agricultural civilization.\n* fungus: 균류",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the danger fungus poses to ant colonies",
+    "how humans first learned to grow crops",
+    "the way ants build nests above the ground",
+    "the farming system of leaf-cutter ants",
+    "competition between ants and other insects"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "With millions of members in a colony, leaf-cutter ants cultivate their own food. Just like humans, they’re farmers. Some of the ants set forth from the nest to find fresh vegetation; when they find it, they chew off large pieces that they carry back to the nest. However, the ants don’t eat these leaves. Instead, smaller worker ants take the pieces of leaves, chew them into smaller pieces, and use these as fertilizer to grow fungus in large underground ‘gardens.’ The ants feed the fungus, and the fungus blossoms into small fruiting bodies which the ants later eat. Using this successful farming strategy, the ants build enormous nests underground, something spanning hundreds of square meters. Just like humans, they have perfected an agricultural civilization.\n* fungus: 균류",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "절엽개미 한 군락에는 수백만 마리의 구성원이 있다.",
+    "일부 개미는 신선한 초목을 찾아 둥지를 떠난다.",
+    "개미는 둥지로 가져온 잎을 곧바로 먹이로 삼는다.",
+    "개미는 균류가 피워 낸 작은 자실체를 먹는다.",
+    "개미의 지하 둥지는 수백 제곱미터에 이르기도 한다."
+   ],
+   "ans": "③"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "따라서 과학자들은 연구에 착수할 때 특정한 패러다임 안에서 그렇게 한다.",
+   "bogi": "from within a specific paradigm / they do so / thus, when scientists / undertake research,",
+   "ans": "Thus, when scientists undertake research, they do so from within a specific paradigm.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "오히려 그것은 하나의 ‘세상을 보는 방식’에서 다른 방식으로의 수평적 이동이다.",
+   "bogi": "to another / rather, it is / from one ‘way of seeing the world’ / a horizontal shift",
+   "ans": "Rather, it is a horizontal shift from one ‘way of seeing the world’ to another.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그러나 몇 시간 뒤, 해가 온실을 영상의 온도로 데우고 난 후에는 두 번째 방문이 기적 같은 대조를 보여 준다.",
+   "bogi": "the second visit / after the sun has warmed the greenhouses above freezing, / present a miraculous contrast / yet a few hours later,",
+   "ans": "Yet a few hours later, after the sun has warmed the greenhouses above freezing, the second visit presents a miraculous contrast.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "사람들이 스스로 제스처를 할 때도 같은 효과가 나타나는지 알아보기 위해 우리는 연구를 다시 했다.",
+   "bogi": "we did the study again / if people gestured on their own, / to see if / we’d get the same effects",
+   "ans": "To see if we’d get the same effects if people gestured on their own, we did the study again.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "말과 함께 제스처를 하는 것은 그 말 속에 부호화된 정보를 기억에 잘 남게 만든다.",
+   "bogi": "memorable / producing gesture along with speech / the information encoded in that speech / make",
+   "ans": "Producing gesture along with speech makes the information encoded in that speech memorable.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "전 세계 온실가스 배출량의 대략 15~20%는 환경 악화와 삼림 벌채로 인해 발생한다.",
+   "bogi": "by degradation and deforestation / approximately 15-20% / be caused / of global greenhouse gas emissions",
+   "ans": "Approximately 15-20% of global greenhouse gas emissions are caused by degradation and deforestation.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "따라서 지구 온난화에 관해서라면 삼림 벌채는 주요한 문제이다.",
+   "bogi": "when it comes to global warming / deforestation / accordingly, / is a major issue",
+   "ans": "Accordingly, deforestation is a major issue when it comes to global warming.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "측정 단위의 잠재력을 온전히 이용하려면 우리는 어느 정도의 일관성이 필요하다.",
+   "bogi": "some degree of consistency / we need / to harness the full potential / of units of measurement,",
+   "ans": "To harness the full potential of units of measurement, we need some degree of consistency.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그러나 이러한 공동체들의 규모가 커지면서 이 체계의 불충분함이 분명해졌을 것이다.",
+   "bogi": "would become evident / as these communities / the inadequacies of this system / grow in size, though,",
+   "ans": "As these communities grew in size, though, the inadequacies of this system would become evident.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이 성공적인 농업 전략을 사용하여, 개미는 지하에 수백 제곱미터에 달하는 거대한 둥지를 짓는다.",
+   "bogi": "something spanning hundreds of square meters / the ants build enormous nests underground, / using this successful farming strategy,",
+   "ans": "Using this successful farming strategy, the ants build enormous nests underground, something spanning hundreds of square meters.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "수학 시험에 통과하는 것은 공식을 외우는 것보다 개념을 이해하는 것에 더 달려 있다.",
+   "bogi": "than on / understanding the concepts / passing a math test / memorize the formulas / depends more on",
+   "ans": "Passing a math test depends more on understanding the concepts than on memorizing the formulas.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "짓는 데 5년이 걸린 그 새 다리가 시내 중심가의 교통 체증을 상당히 줄일지는 아직 아무도 확신하지 못한다.",
+   "bogi": "will substantially reduce traffic jams / nobody is sure yet / in the city center / which took five years to build, / whether the new bridge,",
+   "ans": "Nobody is sure yet whether the new bridge, which took five years to build, will substantially reduce traffic jams in the city center.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 영화는 너무 감동적이어서 관객 중 많은 사람이 마지막 장면에서 울었다.",
+   "bogi": "cried during the final scene / the movie was / that many people in the audience / so touching",
+   "ans": "The movie was so touching that many people in the audience cried during the final scene.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "비록 그 마을은 작지만, 매년 여름 전 세계에서 온 수천 명의 관광객을 끌어들인다.",
+   "bogi": "it / from all over the world every summer / although the village is small, / attract thousands of tourists",
+   "ans": "Although the village is small, it attracts thousands of tourists from all over the world every summer.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The students cleaned the classroom, moved the desks, and decorating the walls with colorful paintings for the school festival last Friday.",
+   "ans": "decorating → decorated"
+  },
+  {
+   "k": "fix",
+   "q": "The goal of our club is to help members improve their writing skills and building confidence in public speaking.",
+   "ans": "building → (to) build"
+  },
+  {
+   "k": "fix",
+   "q": "Neither the manager nor the workers was informed about the sudden change in the factory’s schedule, so the whole production line stopped for a day.",
+   "ans": "was → were"
+  },
+  {
+   "k": "fix",
+   "q": "Exercising regularly is much more helpful for your health than to take expensive vitamins every day.",
+   "ans": "to take → taking"
+  },
+  {
+   "k": "fix",
+   "q": "Despite it was raining heavily, thousands of enthusiastic fans waited outside the stadium to see the band.",
+   "ans": "Despite → Although"
+  },
+  {
+   "k": "fix",
+   "q": "It was so a beautiful day that we decided to have lunch in the park.",
+   "ans": "so → such"
+  },
+  {
+   "k": "fix",
+   "q": "That surprised me most about the trip was the kindness of the local people in the small village.",
+   "ans": "That → What"
+  },
+  {
+   "k": "fix",
+   "q": "If the new library will open next month has not been announced yet by the city government, which is still carefully reviewing the construction budget.",
+   "ans": "If → Whether"
+  },
+  {
+   "k": "fix",
+   "q": "The rumor what the school would close next year made many parents worried about their children’s future.",
+   "ans": "what → that"
+  },
+  {
+   "k": "fix",
+   "q": "The prices of houses in Seoul are much higher than that in most other cities in Korea.",
+   "ans": "that → those"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "As Kuhn proposed, our propositions about the world are embedded within paradigms, roughly a network of interrelated commitments to a particular theory, a conception of a subject matter, and methodological practices.",
+   "ans": "Kuhn이 제안했듯이, 세상에 관한 우리의 명제들은 패러다임, 즉 대략 말해 특정 이론, 주제에 대한 개념, 방법론적 관행에 대한 상호 관련된 약속들의 네트워크 안에 깊이 박혀 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Thus, when scientists undertake research, they do so from within a specific paradigm.",
+   "ans": "따라서 과학자들은 연구에 착수할 때 특정한 패러다임 안에서 그렇게 한다."
+  },
+  {
+   "k": "tr",
+   "q": "For example, a look into a microscope tells you nothing unless you are already informed about the nature of the instrument and what you are supposed to be looking at.",
+   "ans": "예를 들어, 그 도구의 특성과 여러분이 무엇을 보아야 하는지를 이미 알고 있지 않으면 현미경을 들여다보는 것은 여러분에게 아무것도 알려 주지 않는다."
+  },
+  {
+   "k": "tr",
+   "q": "Thus, what we call major progress in science is not a movement from a less to a more accurate paradigm.",
+   "ans": "따라서 우리가 과학에서 주요한 진보라고 부르는 것은 덜 정확한 패러다임에서 더 정확한 패러다임으로의 이동이 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "Rather, it is a horizontal shift from one ‘way of seeing the world’ to another.",
+   "ans": "오히려 그것은 하나의 ‘세상을 보는 방식’에서 다른 방식으로의 수평적 이동이다."
+  },
+  {
+   "k": "tr",
+   "q": "Making two visits to one of our cold greenhouses — one at dawn after a below-zero night, and the other a few hours later — provides a striking introduction to the winter harvest.",
+   "ans": "우리의 추운 온실 중 한 곳을 두 번 방문해 보는 것은 — 한 번은 영하의 밤이 지난 새벽에, 다른 한 번은 몇 시간 뒤에 — 겨울 수확에 대한 인상적인 소개가 된다."
+  },
+  {
+   "k": "tr",
+   "q": "During the dawn visit all the crops are frozen solid.",
+   "ans": "새벽에 방문했을 때는 모든 농작물이 단단히 얼어 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Raising the inner covers, which is difficult because they too are frozen, reveals a sight of hard, frost-coated leaves bleak enough to convince anyone that this idea is foolish.",
+   "ans": "내부 덮개를 들어 올리는 것은, 그것 또한 얼어 있기 때문에 어려운데, 이 생각이 어리석다는 것을 누구에게라도 납득시킬 만큼 충분히 황량한, 뻣뻣하고 서리로 뒤덮인 잎의 광경을 드러낸다."
+  },
+  {
+   "k": "tr",
+   "q": "Yet a few hours later, after the sun has warmed the greenhouses above freezing, the second visit presents a miraculous contrast.",
+   "ans": "그러나 몇 시간 뒤, 해가 온실을 영상의 온도로 데우고 난 후에는 두 번째 방문이 기적 같은 대조를 보여 준다."
+  },
+  {
+   "k": "tr",
+   "q": "The leaf colors in different shades of greens, reds, maroons, and yellows stand bright against the dark soil.",
+   "ans": "녹색, 빨간색, 적갈색, 노란색의 여러 색조를 띤 잎의 색깔이 어두운 흙을 배경으로 밝게 두드러진다."
+  },
+  {
+   "k": "tr",
+   "q": "We had adults watch videos of toy objects, animals, and people performing various, sometimes odd, actions: a chicken sliding to a policeman, a jogger bending down to touch his toes, a fence swinging shut on its own.",
+   "ans": "우리는 성인들에게 다양한, 때로는 기이한 행동을 하는 장난감 물체, 동물, 사람들의 영상을 보게 했다. 경찰관에게 미끄러져 가는 닭, 몸을 굽혀 발가락을 만지는 조깅하는 사람, 저절로 휙 닫히는 울타리 같은 것이었다."
+  },
+  {
+   "k": "tr",
+   "q": "Adults who were told to gesture while describing the events remembered more than adults who were told not to gesture, particularly several weeks later.",
+   "ans": "사건을 묘사하면서 제스처를 하라는 말을 들은 성인들은 제스처를 하지 말라는 말을 들은 성인들보다, 특히 몇 주 뒤에 더 많이 기억했다."
+  },
+  {
+   "k": "tr",
+   "q": "To see if we’d get the same effects if people gestured on their own, we did the study again, but this time we gave the adults no instructions about gesture.",
+   "ans": "사람들이 스스로 제스처를 할 때도 같은 효과가 나타나는지 알아보기 위해 우리는 연구를 다시 했지만, 이번에는 성인들에게 제스처에 관해 아무런 지시도 하지 않았다."
+  },
+  {
+   "k": "tr",
+   "q": "We found the same patterns: people remembered items on which they had gestured spontaneously better than items on which they had not gestured.",
+   "ans": "우리는 같은 양상을 발견했다. 사람들은 제스처를 하지 않았던 항목보다 자발적으로 제스처를 했던 항목을 더 잘 기억했다."
+  },
+  {
+   "k": "tr",
+   "q": "Producing gesture along with speech makes the information encoded in that speech memorable.",
+   "ans": "말과 함께 제스처를 하는 것은 그 말 속에 부호화된 정보를 기억에 잘 남게 만든다."
+  },
+  {
+   "k": "tr",
+   "q": "Approximately 15-20% of global greenhouse gas emissions are caused by degradation and deforestation.",
+   "ans": "전 세계 온실가스 배출량의 대략 15~20%는 환경 악화와 삼림 벌채로 인해 발생한다."
+  },
+  {
+   "k": "tr",
+   "q": "They convert the CO₂ in the air to oxygen through the process of photosynthesis, and consequently, they are viewed as a natural regulator of carbon dioxide.",
+   "ans": "나무는 광합성 과정을 통해 공기 중의 이산화탄소를 산소로 바꾸며, 그 결과 이산화탄소의 자연적인 조절자로 여겨진다."
+  },
+  {
+   "k": "tr",
+   "q": "The existence of a larger amount of trees will no doubt lead to the reduced presence of carbon dioxide in the atmosphere and the increased existence of oxygen.",
+   "ans": "더 많은 양의 나무가 존재하는 것은 의심할 여지 없이 대기 중 이산화탄소의 감소와 산소의 증가로 이어질 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "And with half of the Earth’s forests gone, the amount of carbon dioxide is progressively rising.",
+   "ans": "그리고 지구 삼림의 절반이 사라지면서 이산화탄소의 양은 점점 증가하고 있다."
+  },
+  {
+   "k": "tr",
+   "q": "With more carbon dioxide in the atmosphere, more of the sun’s radiation is being reflected back to Earth instead of being released into space, and this is causing the planet’s average temperature to rise.",
+   "ans": "대기 중에 이산화탄소가 더 많아지면서 태양 복사 에너지가 우주로 방출되는 대신 더 많이 지구로 반사되고 있으며, 이것이 지구의 평균 기온을 상승시키고 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Subjective measures contain useful knowledge, but this can be difficult to share, based as it is on an individual’s experience.",
+   "ans": "주관적인 측정은 유용한 지식을 담고 있지만, 그것은 개인의 경험에 바탕을 두고 있기 때문에 공유하기 어려울 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "The historian of science Theodore M. Porter describes measurement as a ‘technology of distance’: a tool that uses shared rules to bridge differences of culture and geography, allowing for the exchange of information.",
+   "ans": "과학사학자 Theodore M. Porter는 측정을 ‘거리의 기술’, 즉 공유된 규칙을 사용해 문화와 지리의 차이를 메워 정보 교환을 가능하게 하는 도구라고 설명한다."
+  },
+  {
+   "k": "tr",
+   "q": "Following this logic, if measurement is another sort of language, then just as with words, individual units need reliable definitions in order to communicate.",
+   "ans": "이 논리에 따르면, 측정이 또 다른 종류의 언어라면 낱말과 마찬가지로 개별 단위들도 의사소통을 하기 위해 신뢰할 만한 정의가 필요하다."
+  },
+  {
+   "k": "tr",
+   "q": "In the earliest societies, these definitions might need to be shared no more widely than a single settlement, meaning that the definition can be no more complex than knowing that a unit was equal to a certain body part.",
+   "ans": "가장 초기의 사회에서는 이러한 정의가 단 하나의 정착지보다 더 넓게 공유될 필요가 없었을지도 모르는데, 이는 그 정의가 한 단위가 특정 신체 부위와 같다는 것을 아는 정도에 불과할 수 있다는 뜻이다."
+  },
+  {
+   "k": "tr",
+   "q": "As these communities grew in size, though, the inadequacies of this system would become evident.",
+   "ans": "그러나 이러한 공동체들의 규모가 커지면서 이 체계의 불충분함이 분명해졌을 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Some of the ants set forth from the nest to find fresh vegetation; when they find it, they chew off large pieces that they carry back to the nest.",
+   "ans": "개미들 중 일부는 신선한 초목을 찾아 둥지에서 출발하는데, 그것을 찾으면 큰 조각들을 뜯어내어 둥지로 운반한다."
+  },
+  {
+   "k": "tr",
+   "q": "Instead, smaller worker ants take the pieces of leaves, chew them into smaller pieces, and use these as fertilizer to grow fungus in large underground ‘gardens.’",
+   "ans": "대신에, 더 작은 일개미가 잎 조각을 가져다가 더 작은 조각으로 씹고, 그것들을 커다란 지하 ‘정원’에서 균류를 키우기 위한 비료로 사용한다."
+  },
+  {
+   "k": "tr",
+   "q": "The ants feed the fungus, and the fungus blossoms into small fruiting bodies which the ants later eat.",
+   "ans": "개미는 균류에게 먹이를 주고, 균류는 개미가 나중에 먹을 작은 자실체로 피어난다."
+  },
+  {
+   "k": "tr",
+   "q": "Using this successful farming strategy, the ants build enormous nests underground, something spanning hundreds of square meters.",
+   "ans": "이 성공적인 농업 전략을 사용하여, 개미는 지하에 수백 제곱미터에 달하는 거대한 둥지를 짓는다."
+  },
+  {
+   "k": "tr",
+   "q": "Just like humans, they have perfected an agricultural civilization.",
+   "ans": "인간과 마찬가지로, 그들은 농업 문명을 완성했다."
+  }
+ ]
+}

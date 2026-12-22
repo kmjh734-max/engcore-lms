@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "background",
+   "ans": "배경"
+  },
+  {
+   "k": "meaning",
+   "q": "communicative",
+   "ans": "의사소통의"
+  },
+  {
+   "k": "meaning",
+   "q": "emergence",
+   "ans": "등장, 출현"
+  },
+  {
+   "k": "meaning",
+   "q": "journalist",
+   "ans": "기자"
+  },
+  {
+   "k": "meaning",
+   "q": "previously",
+   "ans": "이전에"
+  },
+  {
+   "k": "meaning",
+   "q": "channel",
+   "ans": "경로, 통로"
+  },
+  {
+   "k": "meaning",
+   "q": "expectation",
+   "ans": "기대"
+  },
+  {
+   "k": "meaning",
+   "q": "broadcast",
+   "ans": "방송(의)"
+  },
+  {
+   "k": "meaning",
+   "q": "barrier",
+   "ans": "장벽"
+  },
+  {
+   "k": "meaning",
+   "q": "democratize",
+   "ans": "민주화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "infinite",
+   "ans": "무한한"
+  },
+  {
+   "k": "meaning",
+   "q": "influence",
+   "ans": "영향(력)"
+  },
+  {
+   "k": "meaning",
+   "q": "variety",
+   "ans": "다양성, 여러 가지"
+  },
+  {
+   "k": "meaning",
+   "q": "transmit",
+   "ans": "전파하다, 전송하다"
+  },
+  {
+   "k": "meaning",
+   "q": "environmental",
+   "ans": "환경의, 환경적인"
+  },
+  {
+   "k": "meaning",
+   "q": "purchase",
+   "ans": "구매, 구입"
+  },
+  {
+   "k": "meaning",
+   "q": "sustainability",
+   "ans": "지속 가능성"
+  },
+  {
+   "k": "meaning",
+   "q": "align",
+   "ans": "일치시키다, 나란히 하다"
+  },
+  {
+   "k": "meaning",
+   "q": "processing",
+   "ans": "처리"
+  },
+  {
+   "k": "meaning",
+   "q": "static",
+   "ans": "정적인, 움직이지 않는"
+  },
+  {
+   "k": "meaning",
+   "q": "perspective",
+   "ans": "관점"
+  },
+  {
+   "k": "meaning",
+   "q": "disable",
+   "ans": "작동하지 않게 하다"
+  },
+  {
+   "k": "meaning",
+   "q": "acknowledge",
+   "ans": "인정하다"
+  },
+  {
+   "k": "meaning",
+   "q": "highlight",
+   "ans": "강조하다"
+  },
+  {
+   "k": "meaning",
+   "q": "consequence",
+   "ans": "결과"
+  },
+  {
+   "k": "meaning",
+   "q": "ethical",
+   "ans": "윤리적인"
+  },
+  {
+   "k": "meaning",
+   "q": "reversible",
+   "ans": "되돌릴 수 있는"
+  },
+  {
+   "k": "meaning",
+   "q": "deliver",
+   "ans": "전달하다, 배달하다"
+  },
+  {
+   "k": "meaning",
+   "q": "merchant",
+   "ans": "상인"
+  },
+  {
+   "k": "meaning",
+   "q": "tremble",
+   "ans": "떨다"
+  },
+  {
+   "k": "spell",
+   "q": "배경",
+   "ans": "background"
+  },
+  {
+   "k": "spell",
+   "q": "의사소통의",
+   "ans": "communicative"
+  },
+  {
+   "k": "spell",
+   "q": "등장, 출현",
+   "ans": "emergence"
+  },
+  {
+   "k": "spell",
+   "q": "기자",
+   "ans": "journalist"
+  },
+  {
+   "k": "spell",
+   "q": "이전에",
+   "ans": "previously"
+  },
+  {
+   "k": "spell",
+   "q": "경로, 통로",
+   "ans": "channel"
+  },
+  {
+   "k": "spell",
+   "q": "기대",
+   "ans": "expectation"
+  },
+  {
+   "k": "spell",
+   "q": "방송(의)",
+   "ans": "broadcast"
+  },
+  {
+   "k": "spell",
+   "q": "장벽",
+   "ans": "barrier"
+  },
+  {
+   "k": "spell",
+   "q": "민주화하다",
+   "ans": "democratize"
+  },
+  {
+   "k": "spell",
+   "q": "무한한",
+   "ans": "infinite"
+  },
+  {
+   "k": "spell",
+   "q": "영향(력)",
+   "ans": "influence"
+  },
+  {
+   "k": "spell",
+   "q": "다양성, 여러 가지",
+   "ans": "variety"
+  },
+  {
+   "k": "spell",
+   "q": "전파하다, 전송하다",
+   "ans": "transmit"
+  },
+  {
+   "k": "spell",
+   "q": "환경의, 환경적인",
+   "ans": "environmental"
+  },
+  {
+   "k": "spell",
+   "q": "구매, 구입",
+   "ans": "purchase"
+  },
+  {
+   "k": "spell",
+   "q": "지속 가능성",
+   "ans": "sustainability"
+  },
+  {
+   "k": "spell",
+   "q": "일치시키다, 나란히 하다",
+   "ans": "align"
+  },
+  {
+   "k": "spell",
+   "q": "처리",
+   "ans": "processing"
+  },
+  {
+   "k": "spell",
+   "q": "정적인, 움직이지 않는",
+   "ans": "static"
+  },
+  {
+   "k": "spell",
+   "q": "관점",
+   "ans": "perspective"
+  },
+  {
+   "k": "spell",
+   "q": "작동하지 않게 하다",
+   "ans": "disable"
+  },
+  {
+   "k": "spell",
+   "q": "인정하다",
+   "ans": "acknowledge"
+  },
+  {
+   "k": "spell",
+   "q": "강조하다",
+   "ans": "highlight"
+  },
+  {
+   "k": "spell",
+   "q": "결과",
+   "ans": "consequence"
+  },
+  {
+   "k": "spell",
+   "q": "윤리적인",
+   "ans": "ethical"
+  },
+  {
+   "k": "spell",
+   "q": "되돌릴 수 있는",
+   "ans": "reversible"
+  },
+  {
+   "k": "spell",
+   "q": "전달하다, 배달하다",
+   "ans": "deliver"
+  },
+  {
+   "k": "spell",
+   "q": "상인",
+   "ans": "merchant"
+  },
+  {
+   "k": "spell",
+   "q": "떨다",
+   "ans": "tremble"
+  },
+  {
+   "k": "context",
+   "q": "The ____ of smartphones in the late 2000s completely changed the way people shop, study, and communicate.",
+   "hint": "e",
+   "ans": "emergence",
+   "ko": "2000년대 후반 스마트폰의 등장은 사람들이 물건을 사고, 공부하고, 소통하는 방식을 완전히 바꾸어 놓았다."
+  },
+  {
+   "k": "context",
+   "q": "For many immigrants, language is the biggest ____ to finding a good job and making friends in a new country.",
+   "hint": "b",
+   "ans": "barrier",
+   "ko": "많은 이민자에게 언어는 새 나라에서 좋은 일자리를 구하고 친구를 사귀는 데 가장 큰 장벽이다."
+  },
+  {
+   "k": "context",
+   "q": "The final match of the World Cup will be ____ live to more than two hundred countries around the world.",
+   "hint": "b",
+   "ans": "broadcast",
+   "ko": "월드컵 결승전은 전 세계 200개가 넘는 나라에 생중계될 것이다."
+  },
+  {
+   "k": "context",
+   "q": "Some scientists believe that the universe is ____, stretching endlessly in every direction with no edge at all.",
+   "hint": "i",
+   "ans": "infinite",
+   "ko": "어떤 과학자들은 우주가 무한하여, 가장자리 없이 모든 방향으로 끝없이 뻗어 있다고 믿는다."
+  },
+  {
+   "k": "context",
+   "q": "You can get a full refund if you return the shoes with your receipt within two weeks of ____.",
+   "hint": "p",
+   "ans": "purchase",
+   "ko": "구입 후 2주 안에 영수증과 함께 신발을 반품하면 전액 환불을 받을 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The company decided to use recycled paper for all its packaging as part of its effort to improve environmental ____.",
+   "hint": "s",
+   "ans": "sustainability",
+   "ko": "그 회사는 환경적 지속 가능성을 높이려는 노력의 하나로 모든 포장에 재생 종이를 쓰기로 했다."
+  },
+  {
+   "k": "context",
+   "q": "The school tried hard to ____ its new rules with the needs of both students and teachers.",
+   "hint": "a",
+   "ans": "align",
+   "ko": "그 학교는 새 규칙을 학생과 교사 모두의 필요에 맞추려고 애썼다."
+  },
+  {
+   "k": "context",
+   "q": "In her speech, the principal ____ the importance of reading books for at least thirty minutes every day.",
+   "hint": "h",
+   "ans": "highlighted",
+   "ko": "교장 선생님은 연설에서 매일 적어도 30분씩 책을 읽는 것의 중요성을 강조했다."
+  },
+  {
+   "k": "context",
+   "q": "If you do not get enough sleep before an important exam, you will have to face the ____ the next morning.",
+   "hint": "c",
+   "ans": "consequences",
+   "ko": "중요한 시험 전에 잠을 충분히 자지 않으면, 다음 날 아침 그 결과를 감당해야 할 것이다."
+  },
+  {
+   "k": "context",
+   "q": "Many people believe that it is not ____ to test new cosmetics on animals such as rabbits and mice.",
+   "hint": "e",
+   "ans": "ethical",
+   "ko": "많은 사람들은 토끼와 쥐 같은 동물에게 새 화장품을 실험하는 것이 윤리적이지 않다고 생각한다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The enthusiastic tour guide gave us a lot of useful [ informations / information ] about the history of the old castle and the famous kings who lived there.",
+   "ans": "information"
+  },
+  {
+   "k": "pick",
+   "q": "All the [ furnitures / furniture ] in the new classroom was donated by a local company that wanted to support the school’s smooth transition to a new building.",
+   "ans": "furniture"
+  },
+  {
+   "k": "pick",
+   "q": "My science teacher gave me some [ advice / advices ] on how to prepare thoroughly for the national science contest next spring.",
+   "ans": "advice"
+  },
+  {
+   "k": "pick",
+   "q": "There were only [ a few / a little ] students in the library on Saturday morning because of the heavy snow that fell throughout the night and blocked the roads.",
+   "ans": "a few"
+  },
+  {
+   "k": "pick",
+   "q": "We had [ few / little ] time to finish the group project, so we had to work late every night and occasionally even on weekends to complete it.",
+   "ans": "little"
+  },
+  {
+   "k": "pick",
+   "q": "[ Many / Much ] of the information on the internet is not reliable, so you should always check the sources thoroughly before you use it.",
+   "ans": "Much"
+  },
+  {
+   "k": "pick",
+   "q": "The new members of the soccer team introduced [ themselves / them ] to the coach and the other players on the first day.",
+   "ans": "themselves"
+  },
+  {
+   "k": "pick",
+   "q": "My parents always tell me to believe in [ me / myself ] even when things do not go as planned.",
+   "ans": "myself"
+  },
+  {
+   "k": "pick",
+   "q": "The teacher asked the students to help [ her / herself ] carry the heavy boxes of books to the library on the third floor before the vacation began.",
+   "ans": "her"
+  },
+  {
+   "k": "pick",
+   "q": "The company changed [ its / their ] name last year because many customers found the old one confusing and frustrating.",
+   "ans": "its"
+  },
+  {
+   "k": "pick",
+   "q": "Plants that grow in extremely dry desert areas store water in [ its / their ] thick leaves so that they can survive prolonged periods without any rain or snow.",
+   "ans": "their"
+  },
+  {
+   "k": "pick",
+   "q": "The city built a new library for [ its / their ] citizens, and it soon became one of the most popular places in town.",
+   "ans": "its"
+  },
+  {
+   "k": "pick",
+   "q": "The population of Busan is smaller than [ that / those ] of Seoul, but the city is still one of the largest in Korea.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The paintings in this museum are substantially older than [ that / those ] in the new gallery across the street.",
+   "ans": "those"
+  },
+  {
+   "k": "pick",
+   "q": "The climate of this island is much milder than [ that / it ] of the mainland, so many people visit it in winter.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "I have two older brothers; one is a doctor, and [ another / the other ] is a firefighter in Busan.",
+   "ans": "the other"
+  },
+  {
+   "k": "pick",
+   "q": "Some students like to study early in the morning, while [ the other / others ] prefer to study late at night.",
+   "ans": "others"
+  },
+  {
+   "k": "pick",
+   "q": "This pen does not work anymore, so I need to buy [ another / the other ] one at the stationery store.",
+   "ans": "another"
+  },
+  {
+   "k": "pick",
+   "q": "The soup that my grandmother made for us tasted [ wonderful / wonderfully ] after the long, cold walk home.",
+   "ans": "wonderful"
+  },
+  {
+   "k": "pick",
+   "q": "The firefighters worked [ quick / quickly ] to rescue the family from the burning house before the damaged roof finally collapsed.",
+   "ans": "quickly"
+  },
+  {
+   "k": "pick",
+   "q": "Regular exercise and enough sleep can keep your body and mind [ healthy / healthily ] throughout the prolonged and stressful exam period.",
+   "ans": "healthy"
+  },
+  {
+   "k": "pick",
+   "q": "The players practiced [ hard / hardly ] every day, so they ultimately won the national championship after ten years of frustrating defeats.",
+   "ans": "hard"
+  },
+  {
+   "k": "pick",
+   "q": "It was so dark outside that I could [ hard / hardly ] see the path in front of me.",
+   "ans": "hardly"
+  },
+  {
+   "k": "pick",
+   "q": "Have you heard from your old friends in Busan [ late / lately ]? I have not talked to them for months.",
+   "ans": "lately"
+  },
+  {
+   "k": "pick",
+   "q": "Our new neighbor is a very [ friend / friendly ] person who always greets us with a warm smile and occasionally brings us delicious homemade cookies on weekends.",
+   "ans": "friendly"
+  },
+  {
+   "k": "pick",
+   "q": "The hall was not [ large enough / enough large ] to hold all the students and parents at the graduation ceremony, so it was moved to the gym.",
+   "ans": "large enough"
+  },
+  {
+   "k": "pick",
+   "q": "My younger sister is now [ old enough / enough old ] to travel to her grandmother’s house by herself.",
+   "ans": "old enough"
+  },
+  {
+   "k": "pick",
+   "q": "It was [ so / such ] an exciting game that nobody in the stadium wanted to leave before the end, even though it was raining and getting cold.",
+   "ans": "such"
+  },
+  {
+   "k": "pick",
+   "q": "I want to do [ special something / something special ] for my parents on their twentieth wedding anniversary.",
+   "ans": "something special"
+  },
+  {
+   "k": "pick",
+   "q": "The movie was [ so / such ] boring that half of the audience fell asleep before it ended.",
+   "ans": "so"
+  },
+  {
+   "k": "ox",
+   "q": "Our school recently received a lot of new <u>equipments</u> for the science lab from a local company that produces sophisticated medical devices.",
+   "ans": "X → equipment"
+  },
+  {
+   "k": "ox",
+   "q": "Much of the evidence that the police found at the crime scene <u>was</u> sent to a laboratory for rigorous testing.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Few</u> people came to the outdoor concert because of the heavy precipitation, so many seats were empty.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "We still have <u>a few</u> money left after paying for lunch, so we can buy some snacks on the way home.",
+   "ans": "X → a little"
+  },
+  {
+   "k": "ox",
+   "q": "The children enjoyed <u>themselves</u> at the amusement park until it closed late at night.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "She accidentally cut <u>her</u> with a sharp knife while she was cooking dinner for her family.",
+   "ans": "X → herself"
+  },
+  {
+   "k": "ox",
+   "q": "Each country has <u>its</u> own traditional food that reflects its unique history, climate, and the ingredients that its farmers have cultivated for many centuries.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Bees play an important role in nature and agriculture because <u>it</u> carry pollen from flower to flower, which helps many plants produce fruit and seeds.",
+   "ans": "X → they"
+  },
+  {
+   "k": "ox",
+   "q": "The weather in Seoul is much colder than <u>those</u> in Busan during the winter months.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "The results of this year’s survey were very different from <u>those</u> of last year’s survey.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "I have two cats at home; one is white, and <u>another</u> is completely black.",
+   "ans": "X → the other"
+  },
+  {
+   "k": "ox",
+   "q": "Some people like summer, while <u>others</u> prefer winter because they enjoy playing in the snow.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The flowers in my grandmother’s garden smell <u>sweetly</u> in the early morning, especially after a light rain.",
+   "ans": "X → sweet"
+  },
+  {
+   "k": "ox",
+   "q": "She answered all the difficult questions <u>calmly</u> and confidently during the job interview yesterday, which impressed the interviewers.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The train arrived <u>lately</u> because of the unprecedented snowfall, so many passengers missed their important appointments in the city.",
+   "ans": "X → late"
+  },
+  {
+   "k": "ox",
+   "q": "My grandmother is <u>nearly</u> eighty years old, but she still walks five kilometers every day.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The new library is a <u>lovely</u> place where students can read and study quietly after school.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "He did not study <u>enough hard</u> to pass the final exam, so he has to take it again next month with the students who were absent.",
+   "ans": "X → hard enough"
+  },
+  {
+   "k": "ox",
+   "q": "It was <u>such</u> a beautiful day that we decided to have a picnic by the lake.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Did you see <u>strange anything</u> in the classroom when you came in last night?",
+   "ans": "X → anything strange"
+  },
+  {
+   "k": "mcq",
+   "q": "The internet has <u>①fundamentally</u> changed the way slang spreads among young people around the world. In the past, people who wanted their voices to be heard had to follow the <u>②strict</u> rules of print and broadcast media. Today, however, content creators can <u>③easy</u> share new words on social media, and <u>④their</u> influence helps these words reach a large audience. As a result, slang can now travel <u>⑤much</u> faster than it could before.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Autoplaying videos and infinite scroll may seem <u>①convenient</u>, but they waste a surprising amount of energy. They keep loading new content even when users do not want <u>②it</u>, which substantially increases data usage. These features also make <u>③users</u> spend more time on their devices than they plan to. Designers should therefore make <u>④themselves</u> responsible for these choices and their environmental consequences. A good default is one that keeps energy use <u>⑤lowly</u> while keeping other options clearly available.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandmother has <u>①much</u> close friends in her small village, and she visits them almost every day. She is <u>②nearly</u> eighty years old, but she still walks <u>③quickly</u> up the steep hill to their houses. She always brings <u>④something delicious</u> that she has baked <u>⑤herself</u> in her old kitchen.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "My aunt has two pet dogs that she adopted from an animal shelter three years ago. One is very quiet, but <u>①the other</u> barks at every stranger who passes by. She takes care of them <u>②carefully</u>, and she always gives them <u>③healthy</u> food. Last week, one of the dogs hurt <u>④it</u> badly while it was playing in the park. Since then, my aunt has watched <u>⑤both</u> of them more closely whenever they play outside.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The population of our city is much larger than <u>①that</u> of the neighboring town. Many young people have moved here because there are <u>②much</u> jobs in the new factories. However, the city does not have <u>③enough</u> parks, and <u>④few</u> streets are safe for bikes. The mayor has promised to make the city <u>⑤greener</u> and safer by improving its infrastructure within the next five years.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Tuti was a beautiful parrot that lived in a <u>①shiny</u> golden cage in a merchant’s house. The merchant loved him <u>②deeply</u> and gave him the best food, but Tuti always seemed <u>③sad</u>. One day, Tuti asked the merchant to find his friend in India and tell <u>④her</u> all about him. The merchant was <u>⑤so</u> a kind man that he promised to deliver the message.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Some students study best early in the morning, while <u>①others</u> prefer to study late at night. There is no <u>②single</u> rule that works for everyone, so you should not simply copy your friends. What is important is that you find a way of studying that works <u>③good</u> for you. If you study <u>④hard</u> and get <u>⑤enough</u> sleep every night, you will ultimately see good results.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "We had <u>①a few</u> rain in our region this summer, so many crops dried up in the fields. The farmers worked <u>②hard</u> to save <u>③their</u> crops with irrigation, but the dry weather lasted <u>④too</u> long. As a result, the price of vegetables this year is much higher than <u>⑤that</u> of last year.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Before the school festival, the students decorated the main hall <u>①beautifully</u> with flowers and colorful posters. They wanted everything to look <u>②perfectly</u> for the guests who would visit the next day. Some students made posters, and <u>③others</u> prepared food and drinks for the visitors. The teachers were very proud of <u>④them</u> because they had worked together so <u>⑤well</u>.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Many teenagers spend <u>①too much</u> time on their phones late at night, often without realizing how much sleep they lose. Some of them even find it <u>②difficult</u> to fall asleep after using their phones in bed. Experts say that teenagers should keep their phones <u>③away</u> from their beds at night. They also advise parents to talk with their children <u>④regular</u> about healthy phone habits. Even this kind of simple change can ultimately make a <u>⑤big</u> difference in their health.",
+   "ans": "④"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "Since the emergence of Standard English, the rule makers of language have been in charge, and their prescriptive norms about a ‘correct’ version of the English language have narrowed our channels of communication.",
+   "ans": "Since the emergence of Standard English, / [the rule makers of language] have been in charge, / and [their prescriptive norms / about a ‘correct’ version of the English language] / have narrowed / our channels of communication. / 표준 영어가 등장한 이후로 언어의 규칙을 만드는 사람들이 주도권을 쥐어 왔고, 영어의 ‘올바른’ 형태에 관한 그들의 규범적 기준은 우리의 소통 통로를 좁혀 왔다."
+  },
+  {
+   "k": "chunk",
+   "q": "Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules.",
+   "ans": "[Anybody and everybody] can become a public figure / on the new communicative platforms, / meaning that nobody’s left / to enforce the old rules. / 누구나 새로운 소통 플랫폼에서 공인이 될 수 있는데, 이는 옛 규칙을 강요할 사람이 아무도 남지 않았다는 뜻이다."
+  },
+  {
+   "k": "chunk",
+   "q": "We regularly use words like ‘function’ and ‘side-eye,’ and our influence both legitimizes these terms and gives them a large platform to spread quicker than they could have before.",
+   "ans": "[We] regularly use words / like ‘function’ and ‘side-eye,’ / and [our influence] both legitimizes these terms / and gives them a large platform / to spread quicker / than they could have before. / 우리는 ‘function’과 ‘side-eye’ 같은 단어를 일상적으로 사용하며, 우리의 영향력은 이러한 용어를 합법화하고 그것들이 이전보다 더 빠르게 퍼질 수 있는 큰 플랫폼을 제공한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Content creators also come from a greater variety of backgrounds than people working in traditional media.",
+   "ans": "[Content creators] also come / from a greater variety of backgrounds / than people working in traditional media. / 콘텐츠 제작자들은 또한 전통 매체에서 일하는 사람들보다 더 다양한 배경 출신이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience.",
+   "ans": "[Patterns / such as infinite scroll, autoplaying videos, / or requiring an account / just to make a purchase] / all interfere / with the user’s control / over their own experience. / 무한 스크롤, 자동 재생 영상, 또는 물건 하나를 사는 데에도 계정을 요구하는 것 같은 패턴들은 모두 사용자가 자신의 경험을 통제하는 것을 방해한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing.",
+   "ans": "[Infinite scroll] keeps loading new content / whether the user wants it or not, / increasing data usage / and device processing. / 무한 스크롤은 사용자가 원하든 원하지 않든 새로운 콘텐츠를 계속 불러와 데이터 사용량과 기기의 처리량을 늘린다."
+  },
+  {
+   "k": "chunk",
+   "q": "This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings.",
+   "ans": "[This change] significantly increases / data usage and battery consumption, / while [the option to disable it] / is buried deep / in the settings. / 이 변화는 데이터 사용량과 배터리 소비를 크게 늘리는 반면, 그것을 끄는 선택지는 설정 깊숙이 묻혀 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available.",
+   "ans": "In many cases, / [the most responsible approach] is / to make the lower-impact option the default, / while keeping alternatives / clearly available. / 많은 경우, 가장 책임 있는 방법은 영향이 더 적은 선택지를 기본값으로 정하고, 대안들은 분명하게 이용할 수 있도록 두는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti.",
+   "ans": "On one of his journeys to India, / [he] received a beautiful parrot / as a gift / and named him Tuti. / 인도로 떠난 여행 중 한 번은, 그가 아름다운 앵무새 한 마리를 선물로 받아 Tuti라고 이름 지었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad.",
+   "ans": "Days passed, / but no matter how much / the merchant cared for his parrot, / [the colorful bird] seemed sad. / 날이 지났지만, 상인이 아무리 앵무새를 아껴도 그 화려한 새는 슬퍼 보였다."
+  },
+  {
+   "k": "chunk",
+   "q": "The merchant loved his parrot so much that he couldn’t imagine letting him out of the cage for fear of losing him, but he promised to deliver the message and then left to go on his trip.",
+   "ans": "[The merchant] loved his parrot so much / that he couldn’t imagine / letting him out of the cage / for fear of losing him, / but he promised / to deliver the message / and then left / to go on his trip. / 상인은 자신의 앵무새를 너무 사랑해서 그를 잃을까 두려워 새장 밖으로 풀어 주는 것을 상상할 수 없었지만, 그 메시지를 전해 주겠다고 약속하고 나서 여행을 떠났다."
+  },
+  {
+   "k": "chunk",
+   "q": "The moment the merchant finished the last sentence, Tuti’s friend began to tremble and fell down dead.",
+   "ans": "The moment / the merchant finished the last sentence, / [Tuti’s friend] began to tremble / and fell down dead. / 상인이 마지막 문장을 끝내자마자, Tuti의 친구는 몸을 떨기 시작하더니 쓰러져 죽었다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 작가는 자신의 소설이 전 세계의 여러 다른 언어로 번역되기를 원했다.",
+   "bogi": "around the world / wanted her novel / the writer / to be translated into many different languages",
+   "ans": "The writer wanted her novel to be translated into many different languages around the world.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선생님은 모든 숙제가 금요일 오후까지 제출되기를 원하신다.",
+   "bogi": "by Friday afternoon / the teacher wants / to be handed in / all the homework",
+   "ans": "The teacher wants all the homework to be handed in by Friday afternoon.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "대부분의 시민들은 그 오래된 공원이 또 하나의 쇼핑몰로 바뀌는 대신 그들의 자녀와 손주들을 위해 보존되기를 원한다.",
+   "bogi": "most citizens want / instead of being turned into another shopping mall / to be preserved for their children and grandchildren / the old park",
+   "ans": "Most citizens want the old park to be preserved for their children and grandchildren instead of being turned into another shopping mall.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "사고 뒤에 고속도로가 너무 막혀서 그녀는 제시간에 공항에 도착하지 못했을지도 모른다.",
+   "bogi": "at the airport on time / she might not have arrived / because the traffic on the highway was so heavy after the accident",
+   "ans": "She might not have arrived at the airport on time because the traffic on the highway was so heavy after the accident.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 고대 도시의 사람들은 그 강이 얼마나 위험한지 알지 못했을지도 모른다.",
+   "bogi": "how dangerous the river was / might not have known / the people of the ancient city",
+   "ans": "The people of the ancient city might not have known how dangerous the river was.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "모든 학생은 준비가 되었든 되지 않았든 다음 주 월요일에 발표를 해야 한다.",
+   "bogi": "whether they are ready or not / every student must / give a presentation next Monday",
+   "ans": "Every student must give a presentation next Monday whether they are ready or not.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 가게는 손님이 있든 없든 매일 밤 10시까지 문을 연다.",
+   "bogi": "whether there are customers or not / until ten every night / the store stays open",
+   "ans": "The store stays open until ten every night whether there are customers or not.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "문제는 우리가 그 경기를 이길 수 있느냐가 아니라 우리가 한 팀으로 경기할 수 있느냐이다.",
+   "bogi": "but whether we can play as a team / the question is / not whether we can win the game,",
+   "ans": "The question is not whether we can win the game, but whether we can play as a team.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "진짜 문제는 그 새 규칙이 엄격하냐가 아니라 그것이 모든 학생에게 공정하냐이다.",
+   "bogi": "but whether it is fair to every student / not whether the new rule is strict, / the real issue is",
+   "ans": "The real issue is not whether the new rule is strict, but whether it is fair to every student.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 예비 시험은 너무 쉬워서 거의 모든 학생이 만점을 받았다.",
+   "bogi": "that almost every student / the preliminary test was / got a perfect score / so easy",
+   "ans": "The preliminary test was so easy that almost every student got a perfect score.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 강아지는 공원을 가로질러 너무 빨리 달려서 그것이 도로에 이르기 전에 아무도 잡을 수 없었다.",
+   "bogi": "before it reached the road / that nobody could catch it / the puppy ran so fast / across the park",
+   "ans": "The puppy ran so fast across the park that nobody could catch it before it reached the road.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그는 그 소식에 너무 압도되어 한동안 아무 말도 할 수 없었다.",
+   "bogi": "that he could not say anything / he was so overwhelmed / for a while / by the news",
+   "ans": "He was so overwhelmed by the news that he could not say anything for a while.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The role of ‘slang’ in popular culture has fundamentally changed because of the internet. Since the emergence of Standard English, the rule makers of language have been in charge, and their prescriptive norms about a ‘correct’ version of the English language have narrowed our channels of communication. If you wanted your voice to be heard by the public, you had to work within their limits, conforming to the strict expectations of either print or broadcast media. Social media completely broke that barrier. The playing field is now level, and public access is democratized. Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules. TV presenters and journalists might not have been able to use slang, but content creators can. We regularly use words like ‘function’ and ‘side-eye,’ and our influence both legitimizes these terms and gives them a large platform to spread quicker than they could have before. Content creators also come from a greater variety of backgrounds than people working in traditional media. This means that slang can more naturally go beyond the economic and social barriers that once limited its growth. The loose social networks that previously connected us geographically are simply stronger online, and memes are now transmitted at rapid pace.\n* prescriptive norm: 규범적 기준 ** conform: 순응하다 *** legitimize: 합법화하다",
+   "q": "윗글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the reasons slang is disappearing from everyday speech",
+    "the strict rules of print and broadcast media today",
+    "how teenagers create new words in their schools",
+    "the internet’s role in changing the status of slang",
+    "the economic benefits of becoming a content creator"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The role of ‘slang’ in popular culture has fundamentally changed because of the internet. Since the emergence of Standard English, the rule makers of language have been in charge, and their prescriptive norms about a ‘correct’ version of the English language have narrowed our channels of communication. If you wanted your voice to be heard by the public, you had to work within their limits, conforming to the strict expectations of either print or broadcast media. Social media completely broke that barrier. The playing field is now level, and public access is democratized. Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules. TV presenters and journalists might not have been able to use slang, but content creators can. We regularly use words like ‘function’ and ‘side-eye,’ and our influence both legitimizes these terms and gives them a large platform to spread quicker than they could have before. Content creators also come from a greater variety of backgrounds than people working in traditional media. This means that slang can more naturally go beyond the economic and social barriers that once limited its growth. The loose social networks that previously connected us geographically are simply stronger online, and memes are now transmitted at rapid pace.\n* prescriptive norm: 규범적 기준 ** conform: 순응하다 *** legitimize: 합법화하다",
+   "q": "윗글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "표준 영어의 규범은 앞으로도 언어 사용을 지배할 것이다.",
+    "소셜 미디어는 속어가 널리 퍼지고 인정받는 길을 열어 주었다.",
+    "콘텐츠 제작자는 전통 매체 종사자보다 영어를 더 정확하게 쓴다.",
+    "속어는 경제적·사회적 장벽 때문에 온라인에서 잘 퍼지지 않는다.",
+    "밈은 지리적으로 가까운 사람들 사이에서만 전파된다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The role of ‘slang’ in popular culture has fundamentally changed because of the internet. Since the emergence of Standard English, the rule makers of language have been in charge, and their prescriptive norms about a ‘correct’ version of the English language have narrowed our channels of communication. If you wanted your voice to be heard by the public, you had to work within their limits, conforming to the strict expectations of either print or broadcast media. Social media completely broke that barrier. The playing field is now level, and public access is democratized. Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules. TV presenters and journalists might not have been able to use slang, but content creators can. We regularly use words like ‘function’ and ‘side-eye,’ and our influence both legitimizes these terms and gives them a large platform to spread quicker than they could have before. Content creators also come from a greater variety of backgrounds than people working in traditional media. This means that slang can more naturally go beyond the economic and social barriers that once limited its growth. The loose social networks that previously connected us geographically are simply stronger online, and memes are now transmitted at rapid pace.\n* prescriptive norm: 규범적 기준 ** conform: 순응하다 *** legitimize: 합법화하다",
+   "q": "윗글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "표준 영어가 등장한 이후 언어의 규칙을 만드는 사람들이 주도권을 쥐었다.",
+    "과거에는 대중에게 목소리를 내려면 인쇄·방송 매체의 기준에 맞춰야 했다.",
+    "새로운 소통 플랫폼에서는 누구나 공인이 될 수 있다.",
+    "콘텐츠 제작자들은 전통 매체 종사자들보다 배경이 더 다양하다.",
+    "온라인에서는 예전의 느슨한 사회적 연결망이 더 약해졌다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The role of ‘slang’ in popular culture has fundamentally changed because of the internet. Since the emergence of Standard English, the rule makers of language have been in charge, and their prescriptive norms about a ‘correct’ version of the English language have narrowed our channels of communication. If you wanted your voice to be heard by the public, you had to work within their limits, conforming to the strict expectations of either print or broadcast media. Social media completely broke that barrier. The playing field is now level, and public access is democratized. Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules. TV presenters and journalists might not have been able to use slang, but content creators can. We regularly use words like ‘function’ and ‘side-eye,’ and our influence both legitimizes these terms and gives them a large platform to spread quicker than they could have before. Content creators also come from a greater variety of backgrounds than people working in traditional media. This means that slang can more naturally go beyond the economic and social barriers that once limited its growth. The loose social networks that previously connected us geographically are simply stronger online, and memes are now transmitted at rapid pace.\n* prescriptive norm: 규범적 기준 ** conform: 순응하다 *** legitimize: 합법화하다",
+   "q": "윗글의 내용과 일치하는 것은?",
+   "choices": [
+    "TV 진행자와 기자들은 속어를 쓰지 못했을 수도 있다.",
+    "소셜 미디어는 언어 사용의 장벽을 더 높였다.",
+    "‘side-eye’ 같은 말은 온라인에서 거의 쓰이지 않는다.",
+    "속어의 성장은 오늘날에도 경제적 장벽에 막혀 있다.",
+    "밈은 예전보다 훨씬 느린 속도로 사람들에게 전달된다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The role of ‘slang’ in popular culture has fundamentally changed because of the internet. Since the emergence of Standard English, the rule makers of language have been in charge, and their prescriptive norms about a ‘correct’ version of the English language have narrowed our channels of communication. If you wanted your voice to be heard by the public, you had to work within their limits, conforming to the strict expectations of either print or broadcast media. Social media completely broke that barrier. The playing field is now level, and public access is democratized. Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules. TV presenters and journalists might not have been able to use slang, but content creators can. We regularly use words like ‘function’ and ‘side-eye,’ and our influence both legitimizes these terms and gives them a large platform to spread quicker than they could have before. Content creators also come from a greater variety of backgrounds than people working in traditional media. This means that slang can more naturally go beyond the economic and social barriers that once limited its growth. The loose social networks that previously connected us geographically are simply stronger online, and memes are now transmitted at rapid pace.\n* prescriptive norm: 규범적 기준 ** conform: 순응하다 *** legitimize: 합법화하다",
+   "q": "윗글에서 콘텐츠 제작자에 관해 알 수 있는 것으로 가장 적절한 것은?",
+   "choices": [
+    "표준 영어의 규칙을 엄격하게 지킨다.",
+    "대부분 전통 매체에서 일하던 사람들이다.",
+    "그들의 영향력이 속어에 정당성을 부여한다.",
+    "속어 대신 정확한 표준어만 사용한다.",
+    "비슷한 사회적 배경을 가진 경우가 대부분이다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency.\n* default: 기본값 ** nudge: 유도하다 *** transparent: 투명한",
+   "q": "윗글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the history of music streaming platforms",
+    "how web design choices affect energy use",
+    "ways to make online videos load faster",
+    "the benefits of infinite scroll for users",
+    "why users should never create online accounts"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency.\n* default: 기본값 ** nudge: 유도하다 *** transparent: 투명한",
+   "q": "윗글에서 필자가 주장하는 바로 가장 적절한 것은?",
+   "choices": [
+    "웹사이트의 모든 자동 재생 기능을 법으로 금지해야 한다.",
+    "사용자는 데이터를 아끼기 위해 앱 사용을 멈춰야 한다.",
+    "행동 유도는 어떤 경우에도 비윤리적이므로 없애야 한다.",
+    "음악 플랫폼은 앨범 그림을 짧은 영상으로 바꿔야 한다.",
+    "환경 영향이 더 적은 선택지를 기본값으로 삼아야 한다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency.\n* default: 기본값 ** nudge: 유도하다 *** transparent: 투명한",
+   "q": "윗글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "무한 스크롤과 자동 재생은 사용자의 통제를 방해한다.",
+    "자동 재생은 보지 않을 사람에게도 미디어를 불러온다.",
+    "영상 반복을 끄는 메뉴는 첫 화면에서 쉽게 찾을 수 있다.",
+    "웹 디자인은 언제나 어떤 식으로든 사용자의 행동을 유도한다.",
+    "기본값을 신중하게 고르면 환경 영향을 줄일 수 있다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency.\n* default: 기본값 ** nudge: 유도하다 *** transparent: 투명한",
+   "q": "윗글에 나온 음악 스트리밍 플랫폼의 사례가 보여 주는 것으로 가장 적절한 것은?",
+   "choices": [
+    "사용자들이 정적인 그림보다 영상을 더 좋아한다는 점",
+    "휴대폰 배터리 기술이 빠르게 발전하고 있다는 점",
+    "사용자들이 설정을 자주 바꾸는 편이라는 점",
+    "기본값 하나가 자원 소비를 크게 늘릴 수 있다는 점",
+    "짧은 반복 영상이 데이터를 절약해 준다는 점"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency.\n* default: 기본값 ** nudge: 유도하다 *** transparent: 투명한",
+   "q": "윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nResponsible web design sets the (A) ______ option as the default and keeps alternatives (B) ______ to users.",
+   "choices": [
+    "lower-impact … accessible",
+    "attractive … inaccessible",
+    "high-impact … accessible",
+    "lower-impact … hidden",
+    "attractive … unavailable"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Once upon a time in Persia, there was a merchant who traveled the world for his business. On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti. He loved Tuti deeply and put him in a shiny golden cage. Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad. Before leaving for India again, the merchant asked Tuti, “What present would you like me to bring from India?” “When you see the parrots of India, look for my friend and tell her all about me. Tell her that I would love to see her, but I can’t because I live in a cage,” Tuti answered. The merchant loved his parrot so much that he couldn’t imagine letting him out of the cage for fear of losing him, but he promised to deliver the message and then left to go on his trip. At the end of his visit to India, he found Tuti’s friend and repeated Tuti’s exact words. The moment the merchant finished the last sentence, Tuti’s friend began to tremble and fell down dead. He couldn’t believe his eyes. “How can I tell this sad news to Tuti?” he said. A few days later, he arrived home and went straight to Tuti. “Did you give my message to my friend?” his parrot asked him happily. The merchant told him the whole story. The moment he finished, Tuti trembled and fell down dead, just like the parrot in India.",
+   "q": "윗글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "The Merchant Who Sold His Parrot",
+    "A Long Journey to Find Gold in India",
+    "A Message That Changed Tuti’s Life",
+    "How to Teach a Parrot to Speak",
+    "The Golden Cage That Made Tuti Happy"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Once upon a time in Persia, there was a merchant who traveled the world for his business. On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti. He loved Tuti deeply and put him in a shiny golden cage. Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad. Before leaving for India again, the merchant asked Tuti, “What present would you like me to bring from India?” “When you see the parrots of India, look for my friend and tell her all about me. Tell her that I would love to see her, but I can’t because I live in a cage,” Tuti answered. The merchant loved his parrot so much that he couldn’t imagine letting him out of the cage for fear of losing him, but he promised to deliver the message and then left to go on his trip. At the end of his visit to India, he found Tuti’s friend and repeated Tuti’s exact words. The moment the merchant finished the last sentence, Tuti’s friend began to tremble and fell down dead. He couldn’t believe his eyes. “How can I tell this sad news to Tuti?” he said. A few days later, he arrived home and went straight to Tuti. “Did you give my message to my friend?” his parrot asked him happily. The merchant told him the whole story. The moment he finished, Tuti trembled and fell down dead, just like the parrot in India.",
+   "q": "윗글의 내용과 일치하는 것은?",
+   "choices": [
+    "상인은 Tuti를 깊이 사랑해서 반짝이는 금빛 새장에 넣었다.",
+    "Tuti는 인도에서 가져올 선물로 금을 부탁했다.",
+    "상인은 인도에서 Tuti의 친구를 끝내 찾지 못하고 집으로 돌아왔다.",
+    "Tuti의 친구는 상인의 말을 듣고 기뻐하며 날아갔다.",
+    "상인은 Tuti를 새장 밖으로 자주 풀어 주었다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Once upon a time in Persia, there was a merchant who traveled the world for his business. On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti. He loved Tuti deeply and put him in a shiny golden cage. Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad. Before leaving for India again, the merchant asked Tuti, “What present would you like me to bring from India?” “When you see the parrots of India, look for my friend and tell her all about me. Tell her that I would love to see her, but I can’t because I live in a cage,” Tuti answered. The merchant loved his parrot so much that he couldn’t imagine letting him out of the cage for fear of losing him, but he promised to deliver the message and then left to go on his trip. At the end of his visit to India, he found Tuti’s friend and repeated Tuti’s exact words. The moment the merchant finished the last sentence, Tuti’s friend began to tremble and fell down dead. He couldn’t believe his eyes. “How can I tell this sad news to Tuti?” he said. A few days later, he arrived home and went straight to Tuti. “Did you give my message to my friend?” his parrot asked him happily. The merchant told him the whole story. The moment he finished, Tuti trembled and fell down dead, just like the parrot in India.",
+   "q": "윗글로 보아, Tuti가 늘 슬퍼 보인 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "상인이 자신을 충분히 돌보지 않아서",
+    "금빛 새장이 너무 작고 어두워서",
+    "인도로 가는 여행이 너무 길어서",
+    "새장에 갇혀 친구를 만날 수 없어서",
+    "상인이 다른 앵무새를 데려와서"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Once upon a time in Persia, there was a merchant who traveled the world for his business. On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti. He loved Tuti deeply and put him in a shiny golden cage. Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad. Before leaving for India again, the merchant asked Tuti, “What present would you like me to bring from India?” “When you see the parrots of India, look for my friend and tell her all about me. Tell her that I would love to see her, but I can’t because I live in a cage,” Tuti answered. The merchant loved his parrot so much that he couldn’t imagine letting him out of the cage for fear of losing him, but he promised to deliver the message and then left to go on his trip. At the end of his visit to India, he found Tuti’s friend and repeated Tuti’s exact words. The moment the merchant finished the last sentence, Tuti’s friend began to tremble and fell down dead. He couldn’t believe his eyes. “How can I tell this sad news to Tuti?” he said. A few days later, he arrived home and went straight to Tuti. “Did you give my message to my friend?” his parrot asked him happily. The merchant told him the whole story. The moment he finished, Tuti trembled and fell down dead, just like the parrot in India.",
+   "q": "인도에서 Tuti의 친구가 쓰러져 죽었을 때 상인의 심경으로 가장 적절한 것은?",
+   "choices": [
+    "bored and tired",
+    "shocked and sad",
+    "proud and excited",
+    "calm and relaxed",
+    "jealous and angry"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Once upon a time in Persia, there was a merchant who traveled the world for his business. On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti. He loved Tuti deeply and put him in a shiny golden cage. Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad. Before leaving for India again, the merchant asked Tuti, “What present would you like me to bring from India?” “When you see the parrots of India, look for my friend and tell her all about me. Tell her that I would love to see her, but I can’t because I live in a cage,” Tuti answered. The merchant loved his parrot so much that he couldn’t imagine letting him out of the cage for fear of losing him, but he promised to deliver the message and then left to go on his trip. At the end of his visit to India, he found Tuti’s friend and repeated Tuti’s exact words. The moment the merchant finished the last sentence, Tuti’s friend began to tremble and fell down dead. He couldn’t believe his eyes. “How can I tell this sad news to Tuti?” he said. A few days later, he arrived home and went straight to Tuti. “Did you give my message to my friend?” his parrot asked him happily. The merchant told him the whole story. The moment he finished, Tuti trembled and fell down dead, just like the parrot in India.",
+   "q": "Tuti가 인도로 떠나는 상인에게 부탁한 것으로 가장 적절한 것은?",
+   "choices": [
+    "인도에서 아름다운 새장을 사다 달라는 것",
+    "인도에 사는 친구를 집으로 데려와 달라는 것",
+    "자신을 인도로 함께 데려가 달라는 것",
+    "인도의 새로운 노래를 배워 와 달라는 것",
+    "인도의 친구에게 자기 소식을 전해 달라는 것"
+   ],
+   "ans": "⑤"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "대중문화에서 ‘속어’의 역할은 인터넷 때문에 근본적으로 바뀌었다.",
+   "bogi": "because of the internet / has fundamentally changed / the role of ‘slang’ in popular culture",
+   "ans": "The role of ‘slang’ in popular culture has fundamentally changed because of the internet.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "누구나 새로운 소통 플랫폼에서 공인이 될 수 있는데, 이는 옛 규칙을 강요할 사람이 아무도 남지 않았다는 뜻이다.",
+   "bogi": "meaning that nobody’s left / anybody and everybody can become / to enforce the old rules / a public figure on the new communicative platforms,",
+   "ans": "Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "콘텐츠 제작자들은 또한 전통 매체에서 일하는 사람들보다 더 다양한 배경 출신이다.",
+   "bogi": "than people / content creators also come / work in traditional media / from a greater variety of backgrounds",
+   "ans": "Content creators also come from a greater variety of backgrounds than people working in traditional media.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이전에 우리를 지리적으로 연결했던 느슨한 사회적 네트워크는 온라인에서 그저 더 강하다.",
+   "bogi": "are simply stronger online / that previously connected us / the loose social networks / geographical",
+   "ans": "The loose social networks that previously connected us geographically are simply stronger online.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "지속 가능성의 관점에서 보면, 이러한 패턴의 다수는 데이터와 주의력의 과소비를 부추긴다.",
+   "bogi": "overconsumption of data and attention / many of these patterns / from a sustainability perspective, / encourage",
+   "ans": "From a sustainability perspective, many of these patterns encourage overconsumption of data and attention.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 결과, 대부분의 사용자는 빠져나올 방법을 적극적으로 찾지 않는 한 더 많은 자원을 소비한다.",
+   "bogi": "unless they / for a way to opt out / most users consume more resources / active / search / as a result,",
+   "ans": "As a result, most users consume more resources unless they actively search for a way to opt out.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "웹 디자인이 언제나 어떤 식으로든 행동을 유도한다는 것을 인정하는 것이 중요하다.",
+   "bogi": "in some way / it is important / that web design always nudges behavior / to acknowledge",
+   "ans": "It is important to acknowledge that web design always nudges behavior in some way.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 변화는 데이터 사용량과 배터리 소비를 크게 늘리는 반면, 그것을 끄는 선택지는 설정 깊숙이 묻혀 있다.",
+   "bogi": "while the option to disable it / this change significantly increases / is buried deep in the settings / data usage and battery consumption,",
+   "ans": "This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 경우, 가장 책임 있는 방법은 영향이 더 적은 선택지를 기본값으로 정하고, 대안들은 분명하게 이용할 수 있도록 두는 것이다.",
+   "bogi": "while keeping alternatives / in many cases, the most responsible approach is / available / clear / to make the lower-impact option the default,",
+   "ans": "In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "날이 지났지만, 상인이 아무리 앵무새를 아껴도 그 화려한 새는 슬퍼 보였다.",
+   "bogi": "the colorful bird seemed / days passed, but / sad / no matter how much the merchant cared for his parrot,",
+   "ans": "Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "인도로 떠난 여행 중 한 번은, 그가 아름다운 앵무새 한 마리를 선물로 받아 Tuti라고 이름 지었다.",
+   "bogi": "and named him Tuti / he received a beautiful parrot / on one of his journeys to India, / as a gift",
+   "ans": "On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그가 말을 마치자마자, Tuti는 인도의 앵무새와 똑같이 몸을 떨더니 쓰러져 죽었다.",
+   "bogi": "just like the parrot in India / the moment he finished, / and fell down dead, / tremble / Tuti",
+   "ans": "The moment he finished, Tuti trembled and fell down dead, just like the parrot in India.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 학교 학생들의 독서 습관은 스마트폰이 아직 흔하지 않았던 10년 전 학생들의 독서 습관과 매우 다르다.",
+   "bogi": "very different from those / when smartphones were not yet common / the reading habits of students at our school / of students ten years ago, / are",
+   "ans": "The reading habits of students at our school are very different from those of students ten years ago, when smartphones were not yet common.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내 남동생은 부모님의 도움 없이 그 어려운 천 조각 퍼즐을 다 맞춰서 스스로를 자랑스러워했다.",
+   "bogi": "because he had finished the difficult thousand-piece puzzle / my little brother was proud of / without any help from our parents / himself",
+   "ans": "My little brother was proud of himself because he had finished the difficult thousand-piece puzzle without any help from our parents.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "The hotel staff carried all of our luggages to the room on the tenth floor without any complaint, even though the elevator was broken that day.",
+   "ans": "luggages → luggage"
+  },
+  {
+   "k": "fix",
+   "q": "Only a little students came to the preliminary meeting because it was held during the summer vacation.",
+   "ans": "a little → a few"
+  },
+  {
+   "k": "fix",
+   "q": "The new members of the club introduced themselves to us and asked ourselves many questions about the school.",
+   "ans": "ourselves → us"
+  },
+  {
+   "k": "fix",
+   "q": "The old tree in our school yard loses all of their leaves every autumn and grows new ones in spring.",
+   "ans": "their → its"
+  },
+  {
+   "k": "fix",
+   "q": "The quality of the apples from this farm is better than those of the apples from other farms nearby, because the farmer uses organic fertilizer.",
+   "ans": "those → that"
+  },
+  {
+   "k": "fix",
+   "q": "I have two sisters; one lives in Seoul, and another lives in Busan with her husband and two children.",
+   "ans": "another → the other"
+  },
+  {
+   "k": "fix",
+   "q": "The cookies that my mother baked yesterday smelled so wonderfully that everyone in the house wanted to taste them immediately.",
+   "ans": "wonderfully → wonderful"
+  },
+  {
+   "k": "fix",
+   "q": "My grandfather has hard been able to walk without a cane since his knee injury got worse last winter.",
+   "ans": "hard → hardly"
+  },
+  {
+   "k": "fix",
+   "q": "The room was not enough big for all the guests, so we moved the birthday party to the garden.",
+   "ans": "enough big → big enough"
+  },
+  {
+   "k": "fix",
+   "q": "We need someone reliably to take care of our dog while we are away on vacation next month.",
+   "ans": "reliably → reliable"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "The role of ‘slang’ in popular culture has fundamentally changed because of the internet.",
+   "ans": "대중문화에서 ‘속어’의 역할은 인터넷 때문에 근본적으로 바뀌었다."
+  },
+  {
+   "k": "tr",
+   "q": "Since the emergence of Standard English, the rule makers of language have been in charge, and their prescriptive norms about a ‘correct’ version of the English language have narrowed our channels of communication.",
+   "ans": "표준 영어가 등장한 이후로 언어의 규칙을 만드는 사람들이 주도권을 쥐어 왔고, 영어의 ‘올바른’ 형태에 관한 그들의 규범적 기준은 우리의 소통 통로를 좁혀 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "If you wanted your voice to be heard by the public, you had to work within their limits, conforming to the strict expectations of either print or broadcast media.",
+   "ans": "만약 당신이 당신의 목소리가 대중에게 들리기를 원했다면, 당신은 인쇄 혹은 방송 매체의 엄격한 기대에 순응하며 그들의 제약 안에서 활동해야만 했다."
+  },
+  {
+   "k": "tr",
+   "q": "Social media completely broke that barrier.",
+   "ans": "소셜 미디어는 그 장벽을 완전히 무너뜨렸다."
+  },
+  {
+   "k": "tr",
+   "q": "Anybody and everybody can become a public figure on the new communicative platforms, meaning that nobody’s left to enforce the old rules.",
+   "ans": "누구나 새로운 소통 플랫폼에서 공인이 될 수 있는데, 이는 옛 규칙을 강요할 사람이 아무도 남지 않았다는 뜻이다."
+  },
+  {
+   "k": "tr",
+   "q": "TV presenters and journalists might not have been able to use slang, but content creators can.",
+   "ans": "TV 진행자와 기자들은 속어를 사용할 수 없었을지도 모르지만, 콘텐츠 제작자들은 사용할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "We regularly use words like ‘function’ and ‘side-eye,’ and our influence both legitimizes these terms and gives them a large platform to spread quicker than they could have before.",
+   "ans": "우리는 ‘function’과 ‘side-eye’ 같은 단어를 일상적으로 사용하며, 우리의 영향력은 이러한 용어를 합법화하고 그것들이 이전보다 더 빠르게 퍼질 수 있는 큰 플랫폼을 제공한다."
+  },
+  {
+   "k": "tr",
+   "q": "Content creators also come from a greater variety of backgrounds than people working in traditional media.",
+   "ans": "콘텐츠 제작자들은 또한 전통 매체에서 일하는 사람들보다 더 다양한 배경 출신이다."
+  },
+  {
+   "k": "tr",
+   "q": "This means that slang can more naturally go beyond the economic and social barriers that once limited its growth.",
+   "ans": "이것은 속어가 한때 그 성장을 제한했던 경제적, 사회적 장벽을 더 자연스럽게 넘어설 수 있다는 것을 의미한다."
+  },
+  {
+   "k": "tr",
+   "q": "The loose social networks that previously connected us geographically are simply stronger online, and memes are now transmitted at rapid pace.",
+   "ans": "이전에 우리를 지리적으로 연결했던 느슨한 사회적 네트워크는 온라인에서 그저 더 강하며, 밈은 이제 빠른 속도로 전파된다."
+  },
+  {
+   "k": "tr",
+   "q": "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience.",
+   "ans": "무한 스크롤, 자동 재생 영상, 또는 물건 하나를 사는 데에도 계정을 요구하는 것 같은 패턴들은 모두 사용자가 자신의 경험을 통제하는 것을 방해한다."
+  },
+  {
+   "k": "tr",
+   "q": "From a sustainability perspective, many of these patterns encourage overconsumption of data and attention.",
+   "ans": "지속 가능성의 관점에서 보면, 이러한 패턴의 다수는 데이터와 주의력의 과소비를 부추긴다."
+  },
+  {
+   "k": "tr",
+   "q": "Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing.",
+   "ans": "무한 스크롤은 사용자가 원하든 원하지 않든 새로운 콘텐츠를 계속 불러와 데이터 사용량과 기기의 처리량을 늘린다."
+  },
+  {
+   "k": "tr",
+   "q": "These choices consume more energy on both the user’s device and the servers delivering the content.",
+   "ans": "이러한 선택들은 사용자의 기기와 콘텐츠를 전달하는 서버 둘 다에서 더 많은 에너지를 소비한다."
+  },
+  {
+   "k": "tr",
+   "q": "This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings.",
+   "ans": "이 변화는 데이터 사용량과 배터리 소비를 크게 늘리는 반면, 그것을 끄는 선택지는 설정 깊숙이 묻혀 있다."
+  },
+  {
+   "k": "tr",
+   "q": "As a result, most users consume more resources unless they actively search for a way to opt out.",
+   "ans": "그 결과, 대부분의 사용자는 빠져나올 방법을 적극적으로 찾지 않는 한 더 많은 자원을 소비한다."
+  },
+  {
+   "k": "tr",
+   "q": "It is important to acknowledge that web design always nudges behavior in some way.",
+   "ans": "웹 디자인이 언제나 어떤 식으로든 행동을 유도한다는 것을 인정하는 것이 중요하다."
+  },
+  {
+   "k": "tr",
+   "q": "The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests.",
+   "ans": "윤리적 기준은 행동 유도가 존재하느냐가 아니라, 그것이 투명하고 되돌릴 수 있으며 사용자의 이익과 일치하느냐이다."
+  },
+  {
+   "k": "tr",
+   "q": "In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives clearly available.",
+   "ans": "많은 경우, 가장 책임 있는 방법은 영향이 더 적은 선택지를 기본값으로 정하고, 대안들은 분명하게 이용할 수 있도록 두는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency.",
+   "ans": "기본값은 강력하며, 신중하게 선택되면 사용자의 주체성을 없애지 않고도 환경에 미치는 영향을 줄일 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Once upon a time in Persia, there was a merchant who traveled the world for his business.",
+   "ans": "옛날 옛적 페르시아에 사업을 위해 세계를 여행하는 한 상인이 있었다."
+  },
+  {
+   "k": "tr",
+   "q": "On one of his journeys to India, he received a beautiful parrot as a gift and named him Tuti.",
+   "ans": "인도로 떠난 여행 중 한 번은, 그가 아름다운 앵무새 한 마리를 선물로 받아 Tuti라고 이름 지었다."
+  },
+  {
+   "k": "tr",
+   "q": "Days passed, but no matter how much the merchant cared for his parrot, the colorful bird seemed sad.",
+   "ans": "날이 지났지만, 상인이 아무리 앵무새를 아껴도 그 화려한 새는 슬퍼 보였다."
+  },
+  {
+   "k": "tr",
+   "q": "Before leaving for India again, the merchant asked Tuti, “What present would you like me to bring from India?”",
+   "ans": "다시 인도로 떠나기 전에, 상인은 Tuti에게 “인도에서 무슨 선물을 가져다줄까?”라고 물었다."
+  },
+  {
+   "k": "tr",
+   "q": "The merchant loved his parrot so much that he couldn’t imagine letting him out of the cage for fear of losing him, but he promised to deliver the message and then left to go on his trip.",
+   "ans": "상인은 자신의 앵무새를 너무 사랑해서 그를 잃을까 두려워 새장 밖으로 풀어 주는 것을 상상할 수 없었지만, 그 메시지를 전해 주겠다고 약속하고 나서 여행을 떠났다."
+  },
+  {
+   "k": "tr",
+   "q": "At the end of his visit to India, he found Tuti’s friend and repeated Tuti’s exact words.",
+   "ans": "인도 방문이 끝나 갈 무렵, 그는 Tuti의 친구를 찾아 Tuti가 한 말을 그대로 되풀이했다."
+  },
+  {
+   "k": "tr",
+   "q": "The moment the merchant finished the last sentence, Tuti’s friend began to tremble and fell down dead.",
+   "ans": "상인이 마지막 문장을 끝내자마자, Tuti의 친구는 몸을 떨기 시작하더니 쓰러져 죽었다."
+  },
+  {
+   "k": "tr",
+   "q": "A few days later, he arrived home and went straight to Tuti.",
+   "ans": "며칠 뒤, 그는 집에 도착해 곧장 Tuti에게 갔다."
+  },
+  {
+   "k": "tr",
+   "q": "“Did you give my message to my friend?” his parrot asked him happily.",
+   "ans": "“내 메시지를 내 친구에게 전해 주었나요?” 그의 앵무새가 그에게 즐겁게 물었다."
+  },
+  {
+   "k": "tr",
+   "q": "The moment he finished, Tuti trembled and fell down dead, just like the parrot in India.",
+   "ans": "그가 말을 마치자마자, Tuti는 인도의 앵무새와 똑같이 몸을 떨더니 쓰러져 죽었다."
+  }
+ ]
+}

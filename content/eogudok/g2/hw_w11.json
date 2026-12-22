@@ -1,0 +1,1546 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "simultaneously",
+   "ans": "동시에"
+  },
+  {
+   "k": "meaning",
+   "q": "classification",
+   "ans": "분류"
+  },
+  {
+   "k": "meaning",
+   "q": "devise",
+   "ans": "고안하다"
+  },
+  {
+   "k": "meaning",
+   "q": "authority",
+   "ans": "권위, 권한"
+  },
+  {
+   "k": "meaning",
+   "q": "microorganism",
+   "ans": "미생물"
+  },
+  {
+   "k": "meaning",
+   "q": "component",
+   "ans": "구성 요소"
+  },
+  {
+   "k": "meaning",
+   "q": "evidently",
+   "ans": "분명히"
+  },
+  {
+   "k": "meaning",
+   "q": "manageable",
+   "ans": "다룰 수 있는"
+  },
+  {
+   "k": "meaning",
+   "q": "intimidate",
+   "ans": "겁을 주다, 위협하다"
+  },
+  {
+   "k": "meaning",
+   "q": "permanence",
+   "ans": "영속성"
+  },
+  {
+   "k": "meaning",
+   "q": "magnify",
+   "ans": "확대하다, 크게 하다"
+  },
+  {
+   "k": "meaning",
+   "q": "strategic",
+   "ans": "전략적인"
+  },
+  {
+   "k": "meaning",
+   "q": "obedience",
+   "ans": "복종"
+  },
+  {
+   "k": "meaning",
+   "q": "dictate",
+   "ans": "좌우하다, 지시하다"
+  },
+  {
+   "k": "meaning",
+   "q": "considerable",
+   "ans": "상당한"
+  },
+  {
+   "k": "meaning",
+   "q": "publicity",
+   "ans": "주목, 홍보"
+  },
+  {
+   "k": "meaning",
+   "q": "spatial",
+   "ans": "공간의"
+  },
+  {
+   "k": "meaning",
+   "q": "numerical",
+   "ans": "수의, 수치상의"
+  },
+  {
+   "k": "meaning",
+   "q": "assign",
+   "ans": "부여하다, 배정하다"
+  },
+  {
+   "k": "meaning",
+   "q": "fluid",
+   "ans": "액체, 체액"
+  },
+  {
+   "k": "meaning",
+   "q": "shrink",
+   "ans": "줄어들다"
+  },
+  {
+   "k": "meaning",
+   "q": "distinguish",
+   "ans": "구별하다"
+  },
+  {
+   "k": "meaning",
+   "q": "stereotypical",
+   "ans": "고정 관념의, 정형화된"
+  },
+  {
+   "k": "meaning",
+   "q": "sensible",
+   "ans": "합리적인, 분별 있는"
+  },
+  {
+   "k": "meaning",
+   "q": "numerous",
+   "ans": "수많은"
+  },
+  {
+   "k": "meaning",
+   "q": "respectively",
+   "ans": "각각"
+  },
+  {
+   "k": "meaning",
+   "q": "minimize",
+   "ans": "최소화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "inevitable",
+   "ans": "불가피한"
+  },
+  {
+   "k": "meaning",
+   "q": "sustain",
+   "ans": "지속시키다, 유지하다"
+  },
+  {
+   "k": "meaning",
+   "q": "acknowledge",
+   "ans": "인정하다"
+  },
+  {
+   "k": "spell",
+   "q": "동시에",
+   "ans": "simultaneously"
+  },
+  {
+   "k": "spell",
+   "q": "분류",
+   "ans": "classification"
+  },
+  {
+   "k": "spell",
+   "q": "고안하다",
+   "ans": "devise"
+  },
+  {
+   "k": "spell",
+   "q": "권위, 권한",
+   "ans": "authority"
+  },
+  {
+   "k": "spell",
+   "q": "미생물",
+   "ans": "microorganism"
+  },
+  {
+   "k": "spell",
+   "q": "구성 요소",
+   "ans": "component"
+  },
+  {
+   "k": "spell",
+   "q": "분명히",
+   "ans": "evidently"
+  },
+  {
+   "k": "spell",
+   "q": "다룰 수 있는",
+   "ans": "manageable"
+  },
+  {
+   "k": "spell",
+   "q": "겁을 주다, 위협하다",
+   "ans": "intimidate"
+  },
+  {
+   "k": "spell",
+   "q": "영속성",
+   "ans": "permanence"
+  },
+  {
+   "k": "spell",
+   "q": "확대하다, 크게 하다",
+   "ans": "magnify"
+  },
+  {
+   "k": "spell",
+   "q": "전략적인",
+   "ans": "strategic"
+  },
+  {
+   "k": "spell",
+   "q": "복종",
+   "ans": "obedience"
+  },
+  {
+   "k": "spell",
+   "q": "좌우하다, 지시하다",
+   "ans": "dictate"
+  },
+  {
+   "k": "spell",
+   "q": "상당한",
+   "ans": "considerable"
+  },
+  {
+   "k": "spell",
+   "q": "주목, 홍보",
+   "ans": "publicity"
+  },
+  {
+   "k": "spell",
+   "q": "공간의",
+   "ans": "spatial"
+  },
+  {
+   "k": "spell",
+   "q": "수의, 수치상의",
+   "ans": "numerical"
+  },
+  {
+   "k": "spell",
+   "q": "부여하다, 배정하다",
+   "ans": "assign"
+  },
+  {
+   "k": "spell",
+   "q": "액체, 체액",
+   "ans": "fluid"
+  },
+  {
+   "k": "spell",
+   "q": "줄어들다",
+   "ans": "shrink"
+  },
+  {
+   "k": "spell",
+   "q": "구별하다",
+   "ans": "distinguish"
+  },
+  {
+   "k": "spell",
+   "q": "고정 관념의, 정형화된",
+   "ans": "stereotypical"
+  },
+  {
+   "k": "spell",
+   "q": "합리적인, 분별 있는",
+   "ans": "sensible"
+  },
+  {
+   "k": "spell",
+   "q": "수많은",
+   "ans": "numerous"
+  },
+  {
+   "k": "spell",
+   "q": "각각",
+   "ans": "respectively"
+  },
+  {
+   "k": "spell",
+   "q": "최소화하다",
+   "ans": "minimize"
+  },
+  {
+   "k": "spell",
+   "q": "불가피한",
+   "ans": "inevitable"
+  },
+  {
+   "k": "spell",
+   "q": "지속시키다, 유지하다",
+   "ans": "sustain"
+  },
+  {
+   "k": "spell",
+   "q": "인정하다",
+   "ans": "acknowledge"
+  },
+  {
+   "k": "context",
+   "q": "The new translation app can listen to a conversation and translate it ____, which makes it extremely useful for travelers.",
+   "hint": "s",
+   "ans": "simultaneously",
+   "ko": "그 새 번역 앱은 대화를 들으면서 동시에 번역할 수 있어서 여행자들에게 매우 유용하다."
+  },
+  {
+   "k": "context",
+   "q": "Engineers ____ an ingenious system that collects rainwater from rooftops and uses it to irrigate the city’s public gardens.",
+   "hint": "d",
+   "ans": "devised",
+   "ko": "기술자들은 지붕에서 빗물을 모아 도시의 공원에 물을 주는 데 쓰는 기발한 장치를 고안했다."
+  },
+  {
+   "k": "context",
+   "q": "Some coaches try to ____ young players by shouting at them, but this approach rarely improves their performance.",
+   "hint": "i",
+   "ans": "intimidate",
+   "ko": "어떤 코치들은 어린 선수들에게 소리를 질러 겁을 주려 하지만, 이런 방식은 그들의 경기력을 거의 높여 주지 못한다."
+  },
+  {
+   "k": "context",
+   "q": "A powerful microscope can ____ a single cell hundreds of times, allowing students to observe structures invisible to the naked eye.",
+   "hint": "m",
+   "ans": "magnify",
+   "ko": "성능 좋은 현미경은 세포 하나를 수백 배로 확대할 수 있어서, 학생들이 맨눈으로는 보이지 않는 구조를 관찰할 수 있게 해 준다."
+  },
+  {
+   "k": "context",
+   "q": "The actor’s visit to the hospital brought the charity a great deal of ____, and donations doubled within a week.",
+   "hint": "p",
+   "ans": "publicity",
+   "ko": "그 배우가 병원을 방문하면서 그 자선 단체는 큰 주목을 받았고, 기부금은 일주일 만에 두 배가 되었다."
+  },
+  {
+   "k": "context",
+   "q": "Wool sweaters may ____ if you wash them in hot water, so always check the label before putting them in the washing machine with other clothes.",
+   "hint": "s",
+   "ans": "shrink",
+   "ko": "양모 스웨터는 뜨거운 물에 빨면 줄어들 수 있으므로, 세탁기에 넣기 전에 항상 표시를 확인하라."
+  },
+  {
+   "k": "context",
+   "q": "Even their teachers find it hard to ____ the twins from each other, because they deliberately wear the same clothes and have identical haircuts.",
+   "hint": "d",
+   "ans": "distinguish",
+   "ko": "그 쌍둥이는 일부러 같은 옷을 입고 똑같은 머리 모양을 하고 있어서 선생님들조차 둘을 구별하기 어려워한다."
+  },
+  {
+   "k": "context",
+   "q": "With proper warm-ups and optimal nutrition, the risk of injury during a long marathon can be ____ to a great extent.",
+   "hint": "m",
+   "ans": "minimized",
+   "ko": "충분한 준비 운동과 최적의 영양 섭취로 긴 마라톤 중 부상 위험을 크게 줄일 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "As the prices of raw materials continue to rise, an increase in the cost of electricity seems ____ next year, despite generous government subsidies.",
+   "hint": "i",
+   "ans": "inevitable",
+   "ko": "원자재 가격이 계속 오르면서, 정부의 넉넉한 보조금에도 불구하고 내년에 전기 요금 인상은 불가피해 보인다."
+  },
+  {
+   "k": "context",
+   "q": "After reviewing the evidence, the company ____ that its contaminated product had caused health problems for some customers.",
+   "hint": "a",
+   "ans": "acknowledged",
+   "ko": "증거를 검토한 뒤, 그 회사는 자사의 오염된 제품이 일부 고객에게 건강 문제를 일으켰다는 것을 인정했다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The renovated stadium is now almost [ as large as / as larger as ] the national arena, but it uses far less energy thanks to the solar panels installed on its roof last year.",
+   "ans": "as large as"
+  },
+  {
+   "k": "pick",
+   "q": "According to a recent survey, teenagers today spend twice [ as more time / as much time ] online as their parents did at the same age.",
+   "ans": "as much time"
+  },
+  {
+   "k": "pick",
+   "q": "The new electric car is not [ so / more ] expensive as many consumers had feared, thanks to substantial government subsidies.",
+   "ans": "so"
+  },
+  {
+   "k": "pick",
+   "q": "The average salary of nurses in private clinics is substantially higher than [ those / that ] of nurses in public hospitals.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The symptoms reported by patients who received the new treatment were far milder than [ that / those ] of patients in the control group of the clinical trial.",
+   "ans": "those"
+  },
+  {
+   "k": "pick",
+   "q": "The climate of this coastal city is much milder than [ that / those ] of the inland regions, which is why so many couples settle here after retirement.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "Thanks to the new tunnel, the commute from the suburbs to the metropolitan area is now [ very / much ] shorter than it used to be.",
+   "ans": "much"
+  },
+  {
+   "k": "pick",
+   "q": "The second version of the software proved [ even / very ] more reliable than the first, so the company quickly abandoned the outdated system.",
+   "ans": "even"
+  },
+  {
+   "k": "pick",
+   "q": "This year’s flood was [ very / by far ] the most devastating disaster that the region had experienced in a century.",
+   "ans": "by far"
+  },
+  {
+   "k": "pick",
+   "q": "The more prudently you plan your monthly budget, the [ less / least ] likely you are to run out of money before payday.",
+   "ans": "less"
+  },
+  {
+   "k": "pick",
+   "q": "As election day approached, the competition between the two candidates over the controversial housing policy grew [ fiercer and fiercer / fierce and fierce ].",
+   "ans": "fiercer and fiercer"
+  },
+  {
+   "k": "pick",
+   "q": "The longer the negotiations dragged on, the [ most / more ] frustrated the workers became with the management’s proposals.",
+   "ans": "more"
+  },
+  {
+   "k": "pick",
+   "q": "Mount Everest is higher than any other [ mountains / mountain ] in the world, attracting hundreds of climbers every spring despite the serious risks of altitude sickness.",
+   "ans": "mountain"
+  },
+  {
+   "k": "pick",
+   "q": "The coral reef is one of the most threatened [ ecosystem / ecosystems ] on the planet because of rising ocean temperatures and pollution from nearby farms.",
+   "ans": "ecosystems"
+  },
+  {
+   "k": "pick",
+   "q": "No other athlete on the national team trained [ harder / hardest ] than the young swimmer, whose remarkable performance earned her three gold medals.",
+   "ans": "harder"
+  },
+  {
+   "k": "pick",
+   "q": "The museum [ has acquired / acquired ] a rare collection of medieval manuscripts from a private collector two years ago.",
+   "ans": "acquired"
+  },
+  {
+   "k": "pick",
+   "q": "Since the city introduced free bicycle rentals, traffic congestion downtown [ decreased / has decreased ] considerably, and the air has become noticeably cleaner.",
+   "ans": "has decreased"
+  },
+  {
+   "k": "pick",
+   "q": "When [ did the company launch / has the company launched ] its first electric vehicle, and how did skeptical consumers react to it?",
+   "ans": "did the company launch"
+  },
+  {
+   "k": "pick",
+   "q": "Scientists [ monitored / have monitored ] the endangered cranes in this wetland for three decades, and the work continues today.",
+   "ans": "have monitored"
+  },
+  {
+   "k": "pick",
+   "q": "The rescue workers [ have been searching / are searching ] for survivors since the devastating earthquake struck early this morning.",
+   "ans": "have been searching"
+  },
+  {
+   "k": "pick",
+   "q": "By the time the firefighters arrived at the scene, the flames [ have already destroyed / had already destroyed ] most of the warehouse.",
+   "ans": "had already destroyed"
+  },
+  {
+   "k": "pick",
+   "q": "The detective discovered that the stolen paintings [ had been hidden / have been hidden ] in an abandoned warehouse for a decade.",
+   "ans": "had been hidden"
+  },
+  {
+   "k": "pick",
+   "q": "The outdoor concert in the park will be postponed if the heavy rain [ will continue / continues ] through Saturday evening, as the weather forecast suggests.",
+   "ans": "continues"
+  },
+  {
+   "k": "pick",
+   "q": "Many employees wonder if the new manager [ will accept / accepts ] their proposal when she reviews it next week.",
+   "ans": "will accept"
+  },
+  {
+   "k": "pick",
+   "q": "Our science teacher explained that water [ boiled / boils ] at a lower temperature on top of a high mountain because the air pressure up there is much lower than at sea level.",
+   "ans": "boils"
+  },
+  {
+   "k": "pick",
+   "q": "The textbook states that the Korean War [ broke / has broken ] out in 1950, causing millions of casualties.",
+   "ans": "broke"
+  },
+  {
+   "k": "pick",
+   "q": "By the time the new hospital opens next spring, the construction company [ will have spent / has spent ] nearly five years and a substantial budget on the project.",
+   "ans": "will have spent"
+  },
+  {
+   "k": "pick",
+   "q": "If current trends continue, the glacier [ will have lost / had lost ] most of its ice by the end of this century, according to climate scientists.",
+   "ans": "will have lost"
+  },
+  {
+   "k": "pick",
+   "q": "Teenagers today spend far more time in front of screens than their grandparents [ did / were ] at the same age.",
+   "ans": "did"
+  },
+  {
+   "k": "pick",
+   "q": "Small local farms recovered from the severe drought much faster than [ were / did ] the large agricultural corporations in the region.",
+   "ans": "did"
+  },
+  {
+   "k": "ox",
+   "q": "The new public library is almost three times <u>as large as</u> the old one, yet it consumes less electricity thanks to its solar panels.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The population of Busan is considerably smaller than <u>those</u> of Seoul, but the city attracts more tourists to its beaches in summer.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "Online courses have become <u>very</u> more popular than traditional classes among working adults, presumably because of their flexibility.",
+   "ans": "X → much (far, even, still, a lot)"
+  },
+  {
+   "k": "ox",
+   "q": "The more you practice speaking with native speakers, <u>the more confident</u> you will become in real conversations, even if you make many mistakes at first.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Seoul is one of the most crowded <u>city</u> in Asia, with nearly ten million people living within its borders.",
+   "ans": "X → cities"
+  },
+  {
+   "k": "ox",
+   "q": "The researchers <u>have published</u> their findings on microplastics in a prestigious scientific journal three years ago.",
+   "ans": "X → published"
+  },
+  {
+   "k": "ox",
+   "q": "My grandmother <u>has lived</u> in the same small fishing village since she got married in 1965, and she refuses to leave.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "When the ambulance finally arrived at the scene of the accident, the injured driver <u>had already lost</u> a lot of blood, so he was rushed to the nearest hospital.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The school will cancel all outdoor activities tomorrow if the concentration of fine dust <u>will rise</u> above the limit set by the new regulations.",
+   "ans": "X → rises"
+  },
+  {
+   "k": "ox",
+   "q": "Copernicus argued that the Earth <u>moved</u> around the Sun, a controversial idea that shocked many people in the sixteenth century.",
+   "ans": "X → moves"
+  },
+  {
+   "k": "ox",
+   "q": "By the end of next year, the coffee company <u>will have opened</u> fifty new stores in metropolitan areas across the country.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Small businesses adapted to the economic crisis more quickly than <u>did</u> the large corporations in the capital.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Electric buses produce <u>far</u> less pollution than diesel buses, although their batteries are still relatively costly to manufacture.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The second experiment was not as <u>successfully</u> as the first one because some of the samples had been contaminated.",
+   "ans": "X → successful"
+  },
+  {
+   "k": "ox",
+   "q": "Water can store more heat than any other common <u>liquids</u>, which keeps coastal cities mild.",
+   "ans": "X → liquid"
+  },
+  {
+   "k": "ox",
+   "q": "The volunteers <u>had been working</u> at the shelter for six hours when a sudden blackout plunged the building into darkness.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Since the new traffic regulations were introduced, the number of accidents near elementary schools <u>decreased</u> dramatically.",
+   "ans": "X → has decreased"
+  },
+  {
+   "k": "ox",
+   "q": "The guide told us that the magnificent palace <u>has been built</u> in the fifteenth century.",
+   "ans": "X → was built"
+  },
+  {
+   "k": "ox",
+   "q": "Please call me as soon as the test results <u>arrive</u>, because the surgeon needs them before the operation.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Thanks to new wage legislation, factory workers in the region now earn twice as much as their parents <u>were</u> thirty years ago.",
+   "ans": "X → did"
+  },
+  {
+   "k": "mcq",
+   "q": "Over the past twenty years, the number of people who work from home <u>①has increased</u> dramatically. Many workers say that their productivity is <u>②much</u> higher at home than it was in the crowded office. However, a recent study <u>③has shown</u> last year that remote workers feel lonelier than <u>④those</u> who work with colleagues. The longer they work alone, the <u>⑤more</u> isolated they feel, and some even develop symptoms of depression.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "When the exhausted explorers <u>①reached</u> the summit, the storm <u>②had already passed</u>, and the sky was clearer than it <u>③had been</u> all week. They photographed the glacier below, which <u>④has shrunk</u> dramatically over the past century. Scientists predict that the glacier <u>⑤had disappeared</u> completely by 2080 unless emissions are substantially reduced.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "This year’s rice harvest was <u>①very</u> larger than last year’s, thanks to abundant rain and improved irrigation. Farmers in the region now produce three times <u>②as much</u> rice as they did in the 1980s, when most of the work was still done by hand. The more efficiently they use water, <u>③the more</u> profit they make, and <u>④no other</u> region in the country grows rice <u>⑤more cheaply</u> than this one.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Marie Curie remains one of the most influential <u>①scientists</u> in the history of modern medicine. She <u>②won</u> the Nobel Prize twice, a remarkable feat that few researchers <u>③have achieved</u> since then. Before she died in 1934, she <u>④has trained</u> dozens of young scientists, and her laboratory produced <u>⑤more</u> discoveries than almost any other laboratory of its time.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The city council will announce its final decision as soon as the engineers <u>①finish</u> their inspection of the old bridge. Residents are anxiously wondering whether the city <u>②closes</u> the bridge next year, because it is the only route to the hospital in the adjacent town. The engineers say that the bridge is <u>③much</u> weaker than it <u>④was</u> a decade ago, and they <u>⑤have found</u> several deep cracks so far.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Light <u>①travels</u> about 300,000 kilometers per second, which is <u>②far</u> faster than the speed of sound. Our physics teacher explained that this <u>③is</u> why we always see lightning before we hear thunder. The closer the storm is, <u>④the shorter</u> the gap between the flash and the sound. Last night the gap was less than two seconds, so the storm was <u>⑤very</u> closer than we had thought.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Teenagers today read fewer printed books and newspapers than their parents <u>①did</u> at their age, according to several surveys. However, they read <u>②much</u> more text online, and some researchers argue that their reading skills <u>③had not declined</u> at all. In fact, the total amount of time young people spend reading <u>④has grown</u> considerably since smartphones <u>⑤became</u> common in the late 2000s, especially among students.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The Pacific Ocean is larger than any other <u>①ocean</u> on Earth and covers about one third of the planet’s surface. Its deepest point is <u>②deep</u> than Mount Everest is high, so the pressure there is enormous. Scientists <u>③have explored</u> only a small part of it so far, and the more they explore, <u>④the more</u> new species they <u>⑤discover</u> in the darkness.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "In 1969, astronauts <u>①landed</u> on the Moon for the first time in human history. The computers that guided them were <u>②far</u> less powerful than <u>③those</u> in today’s sophisticated smartphones. Since then, space agencies <u>④sent</u> robots to Mars several times, and by 2040 they <u>⑤will have built</u> a permanent base there, according to some optimistic experts.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "When the old textile factory <u>①has closed</u> in 2015, hundreds of workers lost their jobs almost overnight. Since then, the town <u>②has changed</u> a great deal, mainly because of a booming tourism industry and new infrastructure. The new shopping center attracts <u>③more</u> visitors than the factory ever <u>④did</u>, and rents downtown are now twice <u>⑤as high as</u> they were a decade ago.",
+   "ans": "①"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies.",
+   "ans": "[Phenomena / such as prices being charged and products being sold] exist, / but [the categories and classification frameworks / supporting the collection, aggregation, and organisation of official statistics] / are devised / to serve the purposes of the state, / for macroeconomic or for social policies. / 부과되는 가격이나 판매되는 상품 같은 현상은 존재하지만, 공식 통계의 수집, 집계, 정리를 뒷받침하는 범주와 분류 체계는 거시 경제 정책이나 사회 정책을 위해 국가의 목적에 이바지하도록 고안된다."
+  },
+  {
+   "k": "chunk",
+   "q": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others.",
+   "ans": "Just as an expert in the taste and colour of wine / will gain much / by being aware of the chemistry / that underlies those qualities, / so [each perspective on the body] / can potentially enhance the others. / 와인의 맛과 색에 대한 전문가가 그러한 특성의 바탕이 되는 화학을 앎으로써 많은 것을 얻듯이, 몸에 대한 각각의 관점은 잠재적으로 다른 관점들을 향상시킬 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’.",
+   "ans": "As long ago as 1890, / [The Times newspaper] commented / that knowledge ‘had already become too vast / to be manageable’. / 일찍이 1890년에 The Times 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The introduction of large windows in palaces allowed rulers to literally look down upon their subjects, emphasizing their elevated position.",
+   "ans": "[The introduction of large windows in palaces] / allowed rulers / to literally look down upon their subjects, / emphasizing their elevated position. / 궁전에 큰 창문이 도입되면서 통치자들은 말 그대로 백성들을 내려다볼 수 있게 되었고, 이는 그들의 높은 지위를 강조했다."
+  },
+  {
+   "k": "chunk",
+   "q": "Consider the Palace of Versailles: its Hall of Mirrors, lined with reflective surfaces, not only magnified the grandeur of the space but also placed the king at the center of a dazzling display, reinforcing his absolute authority.",
+   "ans": "Consider the Palace of Versailles: / [its Hall of Mirrors], / lined with reflective surfaces, / not only magnified the grandeur of the space / but also placed the king / at the center of a dazzling display, / reinforcing his absolute authority. / 베르사유 궁전을 생각해 보라. 반사되는 표면들로 둘러싸인 그곳의 거울의 방은 공간의 웅장함을 극대화했을 뿐 아니라 왕을 눈부신 장식의 중심에 두어 그의 절대 권력을 강화했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet.",
+   "ans": "[The spiral of silence] occurs / when individuals / who perceive that their opinions are popular / express them, / whereas those / who do not think their opinions are popular / remain quiet. / 침묵의 나선은 자신의 의견이 인기 있다고 인식하는 사람들은 그것을 표현하는 반면, 자신의 의견이 인기 있다고 생각하지 않는 사람들은 침묵할 때 일어난다."
+  },
+  {
+   "k": "chunk",
+   "q": "We further conclude that any feature depending on that choice, such as the particular numerical value assigned to the spatial separation between two locations, is not out there in the world apart from a choice of unit.",
+   "ans": "[We] further conclude / that any feature depending on that choice, / such as the particular numerical value / assigned to the spatial separation between two locations, / is not out there in the world / apart from a choice of unit. / 우리는 더 나아가, 두 위치 사이의 공간적 간격에 부여되는 특정한 수치처럼 그 선택에 따라 달라지는 어떤 특징도 단위의 선택과 별개로 세계에 존재하는 것은 아니라고 결론짓는다."
+  },
+  {
+   "k": "chunk",
+   "q": "On the other hand, if the amount of salt in the seawater is higher than the amount of salt in the body fluids of a sea animal, the extra salt in the water will draw fluids out of the creature’s body, causing it to dehydrate and shrink.",
+   "ans": "On the other hand, / if the amount of salt in the seawater / is higher than the amount of salt / in the body fluids of a sea animal, / [the extra salt in the water] / will draw fluids out of the creature’s body, / causing it to dehydrate and shrink. / 반면에 바닷물의 소금 양이 바다 동물 체액의 소금 양보다 많으면, 물속의 여분의 소금이 생물의 몸에서 체액을 빼내어 그것을 탈수시키고 쪼그라들게 할 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view.",
+   "ans": "[Butterflies] tend to rest / with their wings held shut / above their body, / whereas moths more usually rest / with the upper sides of the wings / on full view. / 나비는 날개를 몸 위로 접은 채 쉬는 경향이 있는 반면, 나방은 대개 날개의 윗면이 다 보이게 펼친 채 쉰다."
+  },
+  {
+   "k": "chunk",
+   "q": "If population numbers are too low for the goal of management agencies, other active management can be incorporated, such as predator control to minimize neonatal deaths or habitat improvement to provide required cover for neonates from predators.",
+   "ans": "If population numbers are too low / for the goal of management agencies, / [other active management] can be incorporated, / such as predator control / to minimize neonatal deaths / or habitat improvement / to provide required cover for neonates / from predators. / 개체 수가 관리 기관의 목표에 비해 너무 적으면, 갓 태어난 개체의 죽음을 최소화하기 위한 포식자 통제나 갓 태어난 새끼들에게 포식자로부터 필요한 은신처를 제공하기 위한 서식지 개선 같은 다른 적극적 관리가 포함될 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Many strategies have been incorporated into product design and use to ensure that waste is inevitable, such as planned obsolescence, limited access to tools for repairs, and use of cheap materials.",
+   "ans": "[Many strategies] have been incorporated / into product design and use / to ensure that waste is inevitable, / such as planned obsolescence, / limited access to tools for repairs, / and use of cheap materials. / 계획적 노후화, 수리 도구에 대한 제한된 접근, 값싼 재료의 사용처럼 폐기를 불가피하게 만들기 위한 많은 전략이 제품 설계와 사용에 포함되어 왔다."
+  },
+  {
+   "k": "chunk",
+   "q": "Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century.",
+   "ans": "Indeed, / [the Earth’s spin] is generally slowing / because the moon’s gravity / is acting as a drag, / so days are getting longer / by about 1.7 milliseconds per century. / 실제로 달의 중력이 제동 장치 역할을 하기 때문에 지구의 자전은 대체로 느려지고 있어서, 하루는 한 세기마다 약 1.7밀리초씩 길어지고 있다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 새 박물관은 그 지역의 고대 유물을 보존할 뿐만 아니라 해마다 수천 명의 관광객을 끌어들인다.",
+   "bogi": "but also attracts / the new museum / thousands of tourists every year. / not only preserves the region’s ancient artifacts",
+   "ans": "The new museum not only preserves the region’s ancient artifacts but also attracts thousands of tourists every year.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "규칙적인 운동은 체력을 길러 줄 뿐만 아니라 학생들이 시험 스트레스에 더 효과적으로 대처하도록 돕는다.",
+   "bogi": "but also helps students / regular exercise / cope with exam stress more effectively. / not only builds physical strength",
+   "ans": "Regular exercise not only builds physical strength but also helps students cope with exam stress more effectively.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 강력한 태풍은 해안 도로를 망가뜨려, 외딴 마을 여러 곳을 일주일 동안 고립된 채로 남겨 두었다.",
+   "bogi": "leaving several remote villages / the powerful typhoon destroyed / isolated for a week. / the coastal road,",
+   "ans": "The powerful typhoon destroyed the coastal road, leaving several remote villages isolated for a week.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "정부가 전기 요금을 두 배로 올려서, 많은 저소득 가정이 겨울 동안 난방을 줄일 수밖에 없었다.",
+   "bogi": "forcing many low-income families / the government doubled electricity prices, / during the winter. / to reduce their heating",
+   "ans": "The government doubled electricity prices, forcing many low-income families to reduce their heating during the winter.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "고층 건물과 넓은 도로 같은 도시 기반 시설에 대한 투자는 결실을 보기까지 보통 수십 년이 걸린다.",
+   "bogi": "such as tall buildings and wide roads / usually takes decades / investment in urban infrastructure / to pay off.",
+   "ans": "Investment in urban infrastructure such as tall buildings and wide roads usually takes decades to pay off.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "십 대의 수면 습관에 관한 엄밀한 연구의 결과는 많은 교사와 부모들에게 놀라웠다.",
+   "bogi": "was surprising / the result of the rigorous research / to many teachers and parents. / on teenagers’ sleep habits",
+   "ans": "The result of the rigorous research on teenagers’ sleep habits was surprising to many teachers and parents.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 선수는 무릎에 두꺼운 붕대를 감은 채로 경기를 끝까지 뛰었다.",
+   "bogi": "with his knee / the player finished the whole match / wrapped in a thick bandage.",
+   "ans": "The player finished the whole match with his knee wrapped in a thick bandage.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 아이들은 작은 개 한 마리가 신나게 뒤따라오는 가운데 해변을 따라 달렸다.",
+   "bogi": "with a small dog / the children ran along the beach / following them excitedly.",
+   "ans": "The children ran along the beach with a small dog following them excitedly.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "새 고속 열차 덕분에, 서울과 부산 사이의 이동 시간이 거의 한 시간만큼 짧아졌는데, 이는 출장 다니는 사람들에게 좋은 소식이다.",
+   "bogi": "has become shorter / thanks to the new high-speed train, / by almost an hour, / which is good news for business travelers. / the trip between Seoul and Busan",
+   "ans": "Thanks to the new high-speed train, the trip between Seoul and Busan has become shorter by almost an hour, which is good news for business travelers.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 제약 회사의 올해 이익은 작년 이익보다 거의 20퍼센트만큼 더 높다.",
+   "bogi": "by nearly twenty percent. / are higher than last year’s / the pharmaceutical company’s profits this year",
+   "ans": "The pharmaceutical company’s profits this year are higher than last year’s by nearly twenty percent.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "날씨가 더 더워질수록, 사람들은 냉방에 더 많은 전기를 쓴다.",
+   "bogi": "the more electricity people use / the hotter the weather becomes, / for air conditioning.",
+   "ans": "The hotter the weather becomes, the more electricity people use for air conditioning.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "네가 대학을 졸업할 무렵이면, 시 정부는 새 지하철 노선을 완공했을 것이다.",
+   "bogi": "the municipal government will have completed / by the time you graduate from university, / its new subway line.",
+   "ans": "By the time you graduate from university, the municipal government will have completed its new subway line.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state. This process occurred in all the industrialised countries as a key part of their becoming modern states. Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”. Yet this is the case. Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies. Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.\n* aggregation: 집계",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how official statistics serve the purposes of the state",
+    "the long history of measuring prices in modern global markets",
+    "why numbers are always neutral and objective",
+    "the role of statistics in scientific experiments",
+    "difficulties in collecting data in poor countries"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state. This process occurred in all the industrialised countries as a key part of their becoming modern states. Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”. Yet this is the case. Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies. Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.\n* aggregation: 집계",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "통계는 현실을 있는 그대로 가장 객관적으로 보여 주는 도구이다.",
+    "국가는 통계 없이도 국민의 신뢰를 얻을 수 있다.",
+    "공식 통계의 분류 체계는 국가의 목적에 맞게 만들어진 것이다.",
+    "산업화된 나라일수록 통계를 덜 사용하는 경향이 있다.",
+    "가격과 상품 같은 현상은 실제로 존재하지 않는다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state. This process occurred in all the industrialised countries as a key part of their becoming modern states. Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”. Yet this is the case. Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies. Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.\n* aggregation: 집계",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "20세기에 통계는 국가가 필요로 하는 정보를 모으는 일이 되었다.",
+    "이러한 변화는 산업화된 나라들에서 두루 나타났다.",
+    "Desrosières는 측정 대상의 실재와 관습성을 함께 생각하기 어렵다고 했다.",
+    "Porter는 계량화를 결정하지 않는 듯 보이며 결정하는 방법이라고 했다.",
+    "통계의 분류 체계는 자연에 이미 정해져 있는 것이다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others. And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary. Research communities may be dedicated to one type of scientific tool or a specific component of the body, such as one type of cell. How different types of cell communicate with one another becomes its own specialist topic. Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex. As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’. Today, nobody is an expert in the whole of anything.\n* in silos: 개별적으로 분리해서",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Wine Tasting as a Branch of Chemistry",
+    "Experts in Silos: Why No One Knows the Whole Body",
+    "The Brain Is Simpler Than We Think",
+    "How Microscopes Changed Modern Medicine",
+    "How Newspapers Helped Spread Scientific Knowledge in 1890"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others. And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary. Research communities may be dedicated to one type of scientific tool or a specific component of the body, such as one type of cell. How different types of cell communicate with one another becomes its own specialist topic. Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex. As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’. Today, nobody is an expert in the whole of anything.\n* in silos: 개별적으로 분리해서",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "인체 연구는 한 분야의 전문가가 이끌어야 한다.",
+    "와인 전문가는 화학을 몰라도 맛을 잘 평가할 수 있다.",
+    "단순한 생명체는 인체보다 연구하기가 훨씬 어렵다.",
+    "지식이 세분화되면서 인체를 전체로 연구하기 어려워졌다.",
+    "과학 도구는 인체를 연구하는 데 별 도움이 되지 않는다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others. And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary. Research communities may be dedicated to one type of scientific tool or a specific component of the body, such as one type of cell. How different types of cell communicate with one another becomes its own specialist topic. Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex. As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’. Today, nobody is an expert in the whole of anything.\n* in silos: 개별적으로 분리해서",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "1890년에 이미 지식이 너무 방대해졌다는 지적이 있었다.",
+    "필자는 각 연구 공동체가 같은 어휘를 쓴다고 본다.",
+    "오늘날 단순한 생명체는 대개 전체로 연구된다.",
+    "세포 사이의 소통은 별도의 전문 주제가 아니다.",
+    "필자는 어떤 분야든 그 전체를 아는 전문가가 많다고 본다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Historically, palaces weren’t just homes; they were carefully constructed stages designed to impress and intimidate. While stone symbolized permanence and strength, glass offered something equally powerful: visibility. The introduction of large windows in palaces allowed rulers to literally look down upon their subjects, emphasizing their elevated position. Conversely, it also allowed subjects to gaze up at their leaders, creating a sense of awe and distance. Consider the Palace of Versailles: its Hall of Mirrors, lined with reflective surfaces, not only magnified the grandeur of the space but also placed the king at the center of a dazzling display, reinforcing his absolute authority. The use of glass in palaces wasn’t merely aesthetic; it was strategic. Open sightlines allowed for better surveillance and control, ensuring the safety and security of the ruling family. Courtiers and visitors were constantly aware of being observed, contributing to an atmosphere of careful obedience and respect. The very architecture dictated social behavior, with glass acting as a silent enforcer of the power dynamic.\n* surveillance: 감시 ** courtier: 신하",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the technical difficulty of making large and clear windows for palaces",
+    "why stone was better than glass for palaces",
+    "glass as a tool for displaying and maintaining royal power",
+    "the daily lives of ordinary people in palaces",
+    "how mirrors became popular among the public"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Historically, palaces weren’t just homes; they were carefully constructed stages designed to impress and intimidate. While stone symbolized permanence and strength, glass offered something equally powerful: visibility. The introduction of large windows in palaces allowed rulers to literally look down upon their subjects, emphasizing their elevated position. Conversely, it also allowed subjects to gaze up at their leaders, creating a sense of awe and distance. Consider the Palace of Versailles: its Hall of Mirrors, lined with reflective surfaces, not only magnified the grandeur of the space but also placed the king at the center of a dazzling display, reinforcing his absolute authority. The use of glass in palaces wasn’t merely aesthetic; it was strategic. Open sightlines allowed for better surveillance and control, ensuring the safety and security of the ruling family. Courtiers and visitors were constantly aware of being observed, contributing to an atmosphere of careful obedience and respect. The very architecture dictated social behavior, with glass acting as a silent enforcer of the power dynamic.\n* surveillance: 감시 ** courtier: 신하",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "궁전은 사람들을 감동시키고 위압하도록 설계되었다.",
+    "큰 창문 덕분에 통치자는 백성을 내려다볼 수 있었다.",
+    "베르사유의 거울의 방은 왕의 절대 권력을 강화했다.",
+    "신하와 방문객은 늘 관찰당한다는 것을 의식했다.",
+    "궁전의 유리는 순전히 미적인 목적으로만 쓰였다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Historically, palaces weren’t just homes; they were carefully constructed stages designed to impress and intimidate. While stone symbolized permanence and strength, glass offered something equally powerful: visibility. The introduction of large windows in palaces allowed rulers to literally look down upon their subjects, emphasizing their elevated position. Conversely, it also allowed subjects to gaze up at their leaders, creating a sense of awe and distance. Consider the Palace of Versailles: its Hall of Mirrors, lined with reflective surfaces, not only magnified the grandeur of the space but also placed the king at the center of a dazzling display, reinforcing his absolute authority. The use of glass in palaces wasn’t merely aesthetic; it was strategic. Open sightlines allowed for better surveillance and control, ensuring the safety and security of the ruling family. Courtiers and visitors were constantly aware of being observed, contributing to an atmosphere of careful obedience and respect. The very architecture dictated social behavior, with glass acting as a silent enforcer of the power dynamic.\n* surveillance: 감시 ** courtier: 신하",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nIn palaces, glass not only (A) ______ the ruler’s authority but also helped (B) ______ the behavior of the people inside.",
+   "choices": [
+    "weakened … control",
+    "reinforced … control",
+    "concealed … influence",
+    "reinforced … reward",
+    "questioned … record"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "As a political researcher in Germany, Noelle-Neumann observed that during election campaigns, certain views seemed to get more play than others, and sometimes people muted their opinions rather than talking about them, especially if those opinions were perceived to be unpopular. Noelle-Neumann calls this the spiral of silence. The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet. This process occurs in a spiral, so that one side of an issue ends up with considerable publicity and the other side with very little. In everyday life, people express their opinions in a variety of ways: they talk about them, they wear buttons, they put bumper stickers on their cars, and they post their views on social media. According to this theory, people are more apt to do these kinds of things when they perceive that others share their opinions.\n* apt: ~하는 경향이 있는",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "선거 운동은 유권자들이 서로 다른 의견을 자유롭게 말하도록 해 다양성을 높인다.",
+    "인기 없는 의견일수록 사람들은 더 큰 소리로 말한다.",
+    "소셜 미디어는 사람들의 정치적 침묵을 줄여 준다.",
+    "사람들은 자기 의견이 다수의 지지를 받는다고 느낄 때 더 적극적으로 표현한다.",
+    "범퍼 스티커는 가장 효과적인 의견 표현 방식이다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "As a political researcher in Germany, Noelle-Neumann observed that during election campaigns, certain views seemed to get more play than others, and sometimes people muted their opinions rather than talking about them, especially if those opinions were perceived to be unpopular. Noelle-Neumann calls this the spiral of silence. The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet. This process occurs in a spiral, so that one side of an issue ends up with considerable publicity and the other side with very little. In everyday life, people express their opinions in a variety of ways: they talk about them, they wear buttons, they put bumper stickers on their cars, and they post their views on social media. According to this theory, people are more apt to do these kinds of things when they perceive that others share their opinions.\n* apt: ~하는 경향이 있는",
+   "q": "윗글에서 the spiral of silence가 뜻하는 바로 가장 적절한 것은?",
+   "choices": [
+    "소수 의견이 침묵하면서 한쪽 의견만 더 널리 퍼지는 현상",
+    "선거가 끝난 뒤 사람들이 정치에 관심을 잃는 현상",
+    "모든 사람이 자기 의견을 똑같이 자주 말하는 현상",
+    "인기 없던 의견이 시간이 지나면서 점차 다수 의견이 되는 현상",
+    "연구자들이 여론 조사 결과를 일부러 숨기는 현상"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "As a political researcher in Germany, Noelle-Neumann observed that during election campaigns, certain views seemed to get more play than others, and sometimes people muted their opinions rather than talking about them, especially if those opinions were perceived to be unpopular. Noelle-Neumann calls this the spiral of silence. The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet. This process occurs in a spiral, so that one side of an issue ends up with considerable publicity and the other side with very little. In everyday life, people express their opinions in a variety of ways: they talk about them, they wear buttons, they put bumper stickers on their cars, and they post their views on social media. According to this theory, people are more apt to do these kinds of things when they perceive that others share their opinions.\n* apt: ~하는 경향이 있는",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "Noelle-Neumann은 독일의 정치 연구자였다.",
+    "선거 기간에 어떤 견해는 다른 견해보다 더 많이 다뤄졌다.",
+    "사람들은 인기 없는 의견을 더 널리 드러낸다.",
+    "사람들은 단추나 범퍼 스티커로도 의견을 드러낸다.",
+    "이 과정은 나선 모양으로 일어난다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Consider units of measure, one kind of descriptive device we are familiar with using in physics. Spatial distances can be given in terms of feet or meters or some other unit, and the physics will be the same regardless. We conclude from this that physics does not prefer one unit of length over any other, and we may choose any one we like for reasons of convenience. We further conclude that any feature depending on that choice, such as the particular numerical value assigned to the spatial separation between two locations, is not out there in the world apart from a choice of unit. Temperatures can likewise be given in terms of the Fahrenheit or Celsius or Kelvin scale, and nothing in the physics changes when we switch from one scale to another. We conclude that the choice of scale is an arbitrary choice in description, and that any feature that depends on that choice is scale-dependent.\n* arbitrary: 임의적인",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the long history of the metric system",
+    "why Celsius is more accurate than Fahrenheit",
+    "how physicists measure the enormous distance between stars",
+    "the advantages of using a single global unit",
+    "the arbitrary nature of units and scales in physics"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Consider units of measure, one kind of descriptive device we are familiar with using in physics. Spatial distances can be given in terms of feet or meters or some other unit, and the physics will be the same regardless. We conclude from this that physics does not prefer one unit of length over any other, and we may choose any one we like for reasons of convenience. We further conclude that any feature depending on that choice, such as the particular numerical value assigned to the spatial separation between two locations, is not out there in the world apart from a choice of unit. Temperatures can likewise be given in terms of the Fahrenheit or Celsius or Kelvin scale, and nothing in the physics changes when we switch from one scale to another. We conclude that the choice of scale is an arbitrary choice in description, and that any feature that depends on that choice is scale-dependent.\n* arbitrary: 임의적인",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "물리학은 미터 같은 특정한 길이 단위를 다른 단위보다 선호한다.",
+    "단위 선택에 따라 달라지는 특징은 세계 자체의 성질이 아니다.",
+    "온도 척도를 바꾸면 물리 법칙도 함께 달라진다.",
+    "편리함보다 정확성을 기준으로 단위를 골라야 한다.",
+    "두 지점 사이의 거리 수치는 단위와 관계없이 같다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Consider units of measure, one kind of descriptive device we are familiar with using in physics. Spatial distances can be given in terms of feet or meters or some other unit, and the physics will be the same regardless. We conclude from this that physics does not prefer one unit of length over any other, and we may choose any one we like for reasons of convenience. We further conclude that any feature depending on that choice, such as the particular numerical value assigned to the spatial separation between two locations, is not out there in the world apart from a choice of unit. Temperatures can likewise be given in terms of the Fahrenheit or Celsius or Kelvin scale, and nothing in the physics changes when we switch from one scale to another. We conclude that the choice of scale is an arbitrary choice in description, and that any feature that depends on that choice is scale-dependent.\n* arbitrary: 임의적인",
+   "q": "윗글에서 scale-dependent의 의미로 가장 적절한 것은?",
+   "choices": [
+    "크기가 클수록 더 중요해지는",
+    "모든 척도에서 똑같이 나타나는",
+    "저울로만 정확히 잴 수 있는",
+    "척도의 선택에 따라 달라지는",
+    "척도를 바꾸어도 전혀 변하지 않는"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Even though sea creatures live in it, they still need to take in water for their bodies to function properly. They just need to get rid of any extra salt it might bring with it. Salt absorbs water like a sponge. If you put a tiny mountain of salt on a small plate, then add enough water to the side, making sure an edge touches the salt, the salt will absorb the water. Now you have a pile of wet salt. Notice that it has increased in size. The same principle applies to sea creatures. If the body fluids in a sea animal are saltier than the seawater it lives in, then the extra salt in the creature’s body will absorb seawater. This can cause them to swell up. On the other hand, if the amount of salt in the seawater is higher than the amount of salt in the body fluids of a sea animal, the extra salt in the water will draw fluids out of the creature’s body, causing it to dehydrate and shrink.\n* swell: 부풀다 ** dehydrate: 수분이 빠지다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Salt and Water: How Sea Creatures Keep Their Balance",
+    "Why Seawater Tastes So Salty",
+    "A Simple Recipe Using Sea Salt",
+    "The Hidden Dangers of Drinking Seawater on a Long Voyage",
+    "How Sponges Clean the Ocean Floor"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Even though sea creatures live in it, they still need to take in water for their bodies to function properly. They just need to get rid of any extra salt it might bring with it. Salt absorbs water like a sponge. If you put a tiny mountain of salt on a small plate, then add enough water to the side, making sure an edge touches the salt, the salt will absorb the water. Now you have a pile of wet salt. Notice that it has increased in size. The same principle applies to sea creatures. If the body fluids in a sea animal are saltier than the seawater it lives in, then the extra salt in the creature’s body will absorb seawater. This can cause them to swell up. On the other hand, if the amount of salt in the seawater is higher than the amount of salt in the body fluids of a sea animal, the extra salt in the water will draw fluids out of the creature’s body, causing it to dehydrate and shrink.\n* swell: 부풀다 ** dehydrate: 수분이 빠지다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "바다 생물도 몸이 제대로 기능하려면 물을 섭취해야 한다.",
+    "소금은 스펀지처럼 물을 흡수한다.",
+    "바닷물이 체액보다 짜면 생물의 몸은 물을 흡수해 커진다.",
+    "체액이 바닷물보다 짜면 생물의 몸이 부풀 수 있다.",
+    "실험에서 젖은 소금 더미는 크기가 커진다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Even though sea creatures live in it, they still need to take in water for their bodies to function properly. They just need to get rid of any extra salt it might bring with it. Salt absorbs water like a sponge. If you put a tiny mountain of salt on a small plate, then add enough water to the side, making sure an edge touches the salt, the salt will absorb the water. Now you have a pile of wet salt. Notice that it has increased in size. The same principle applies to sea creatures. If the body fluids in a sea animal are saltier than the seawater it lives in, then the extra salt in the creature’s body will absorb seawater. This can cause them to swell up. On the other hand, if the amount of salt in the seawater is higher than the amount of salt in the body fluids of a sea animal, the extra salt in the water will draw fluids out of the creature’s body, causing it to dehydrate and shrink.\n* swell: 부풀다 ** dehydrate: 수분이 빠지다",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nIf a sea creature’s body fluids are (A) ______ salty than the seawater, it swells up, but if they are less salty, it (B) ______.",
+   "choices": [
+    "less … swells",
+    "more … grows",
+    "equally … floats",
+    "less … dissolves",
+    "more … shrinks"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "Distinguishing moths from butterflies on outward appearance is not always easy, but there are a few rules of thumb that can help. In most butterflies the antennae end with a small club-shaped swelling, whereas in moths they are usually feathery or narrow to a fine tip. Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view. Further distinctions can be made by looking for a tiny hook that joins fore- and hindwings, a feature only present in moths. The stereotypical differences, with moths cast as the gloomy, nocturnal cousins of colourful sun-loving butterflies are simply wrong. There are many brightly coloured moths and many which are active throughout the day. Equally, there are a few nocturnal butterflies and plenty that come clothed in shades of brown and grey. It’s more sensible to think of them together; both butterflies and moths are beautiful and fascinating insects.\n* nocturnal: 야행성의 ** club-shaped: 곤봉 모양의",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "나방은 모두 밤에만 활동하므로 날개 색과 모양만 보고도 언제나 나비와 쉽게 구별된다.",
+    "나방과 나비의 전형적인 차이는 틀린 경우가 많아 함께 생각하는 것이 합리적이다.",
+    "나비는 나방보다 훨씬 아름답고 흥미로운 곤충이다.",
+    "곤충은 겉모습만으로도 정확하게 분류할 수 있다.",
+    "나방을 연구하려면 먼저 나비의 생태를 알아야 한다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "Distinguishing moths from butterflies on outward appearance is not always easy, but there are a few rules of thumb that can help. In most butterflies the antennae end with a small club-shaped swelling, whereas in moths they are usually feathery or narrow to a fine tip. Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view. Further distinctions can be made by looking for a tiny hook that joins fore- and hindwings, a feature only present in moths. The stereotypical differences, with moths cast as the gloomy, nocturnal cousins of colourful sun-loving butterflies are simply wrong. There are many brightly coloured moths and many which are active throughout the day. Equally, there are a few nocturnal butterflies and plenty that come clothed in shades of brown and grey. It’s more sensible to think of them together; both butterflies and moths are beautiful and fascinating insects.\n* nocturnal: 야행성의 ** club-shaped: 곤봉 모양의",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "나비는 대개 날개를 활짝 펼친 채 쉰다.",
+    "앞날개와 뒷날개를 잇는 작은 갈고리는 나비에게만 있다.",
+    "낮에 활동하는 나방은 거의 없다.",
+    "나방의 더듬이는 대개 깃털 모양이거나 끝이 가늘다.",
+    "갈색이나 회색을 띤 나비는 존재하지 않는다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "Distinguishing moths from butterflies on outward appearance is not always easy, but there are a few rules of thumb that can help. In most butterflies the antennae end with a small club-shaped swelling, whereas in moths they are usually feathery or narrow to a fine tip. Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view. Further distinctions can be made by looking for a tiny hook that joins fore- and hindwings, a feature only present in moths. The stereotypical differences, with moths cast as the gloomy, nocturnal cousins of colourful sun-loving butterflies are simply wrong. There are many brightly coloured moths and many which are active throughout the day. Equally, there are a few nocturnal butterflies and plenty that come clothed in shades of brown and grey. It’s more sensible to think of them together; both butterflies and moths are beautiful and fascinating insects.\n* nocturnal: 야행성의 ** club-shaped: 곤봉 모양의",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Moths and Butterflies: More Alike Than We Think",
+    "Why Moths Only Come Out at Night",
+    "The Brightest Butterflies in the World",
+    "How to Catch Garden Insects Without Harming Their Wings",
+    "Antennae: The Secret of Insect Flight"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "There are numerous ways wildlife is managed, but they all imply stewardship and can be classified into two broad categories: active management and inactive management. Active management does something to the population — such as increasing or decreasing its size — in a direct manner through strategies like translocations or hunting, respectively. Populations can also be actively managed by altering the habitat to the benefit or disadvantage of a population. If population numbers are too low for the goal of management agencies, other active management can be incorporated, such as predator control to minimize neonatal deaths or habitat improvement to provide required cover for neonates from predators. These efforts represent active approaches to management. Other populations may not be actively managed, like those in national parks. In such situations, management activities minimize external influences on populations and habitat, which often involves management of humans and not animals.\n* stewardship: (재산·조직체 등의) 관리 책임 ** neonatal: 갓 태어난",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the dangers of hunting in national parks",
+    "why predators should be removed from forests",
+    "two broad approaches to managing wildlife",
+    "the history of wildlife protection laws",
+    "how animals adapt to changing habitats"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "There are numerous ways wildlife is managed, but they all imply stewardship and can be classified into two broad categories: active management and inactive management. Active management does something to the population — such as increasing or decreasing its size — in a direct manner through strategies like translocations or hunting, respectively. Populations can also be actively managed by altering the habitat to the benefit or disadvantage of a population. If population numbers are too low for the goal of management agencies, other active management can be incorporated, such as predator control to minimize neonatal deaths or habitat improvement to provide required cover for neonates from predators. These efforts represent active approaches to management. Other populations may not be actively managed, like those in national parks. In such situations, management activities minimize external influences on populations and habitat, which often involves management of humans and not animals.\n* stewardship: (재산·조직체 등의) 관리 책임 ** neonatal: 갓 태어난",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "모든 야생 생물 관리는 관리 책임을 수반한다.",
+    "적극적 관리는 이전이나 사냥으로 개체군 크기를 바꾼다.",
+    "서식지를 바꾸는 것도 적극적 관리에 해당한다.",
+    "소극적 관리는 흔히 인간을 관리하는 일을 포함한다.",
+    "국립공원의 개체군은 대개 적극적으로 관리된다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "There are numerous ways wildlife is managed, but they all imply stewardship and can be classified into two broad categories: active management and inactive management. Active management does something to the population — such as increasing or decreasing its size — in a direct manner through strategies like translocations or hunting, respectively. Populations can also be actively managed by altering the habitat to the benefit or disadvantage of a population. If population numbers are too low for the goal of management agencies, other active management can be incorporated, such as predator control to minimize neonatal deaths or habitat improvement to provide required cover for neonates from predators. These efforts represent active approaches to management. Other populations may not be actively managed, like those in national parks. In such situations, management activities minimize external influences on populations and habitat, which often involves management of humans and not animals.\n* stewardship: (재산·조직체 등의) 관리 책임 ** neonatal: 갓 태어난",
+   "q": "윗글에서 포식자 통제(predator control)를 하는 목적으로 가장 적절한 것은?",
+   "choices": [
+    "사냥꾼들의 수입을 늘리려고",
+    "갓 태어난 새끼들의 죽음을 줄이려고",
+    "국립공원을 찾는 방문객의 수를 늘리려고",
+    "서식지를 인간에게 돌려주려고",
+    "개체 수를 일부러 줄이려고"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "Waste has historically been seen as a necessary driver of the economy. Sales are tied to the amount of a product supplied, which is directly dependent on the demand for that product. Therefore, if you design the product to eventually be wasted, you can ensure that the demand for more products will be sustained. Many strategies have been incorporated into product design and use to ensure that waste is inevitable, such as planned obsolescence, limited access to tools for repairs, and use of cheap materials. All these strategies ensure that the consumer will have limited access to the product in use and will eventually require a replacement. Those who supported the idea that waste is necessary to drive demand failed to realize that prioritizing the elimination of waste via repair and remanufacturing creates a different kind of demand: products as a service. Through this setup, companies simply lease out products that were once sold directly to the customer. With this transition of ownership, companies maintain profit by offering maintenance and repair services and are encouraged to develop long-lasting products.\n* planned obsolescence: 계획적 노후화",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "값싼 재료를 쓰면 기업의 이윤이 크게 늘어난다.",
+    "소비자는 오래 쓰는 제품보다 새 제품을 자주 사는 것을 더 좋아한다.",
+    "폐기물을 줄이면 경제 성장이 멈출 수밖에 없다.",
+    "제품을 서비스로 제공하면 수리와 오래가는 제품 개발이 장려된다.",
+    "수리 도구는 전문가만 쓸 수 있도록 해야 한다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "Waste has historically been seen as a necessary driver of the economy. Sales are tied to the amount of a product supplied, which is directly dependent on the demand for that product. Therefore, if you design the product to eventually be wasted, you can ensure that the demand for more products will be sustained. Many strategies have been incorporated into product design and use to ensure that waste is inevitable, such as planned obsolescence, limited access to tools for repairs, and use of cheap materials. All these strategies ensure that the consumer will have limited access to the product in use and will eventually require a replacement. Those who supported the idea that waste is necessary to drive demand failed to realize that prioritizing the elimination of waste via repair and remanufacturing creates a different kind of demand: products as a service. Through this setup, companies simply lease out products that were once sold directly to the customer. With this transition of ownership, companies maintain profit by offering maintenance and repair services and are encouraged to develop long-lasting products.\n* planned obsolescence: 계획적 노후화",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "From Waste to Service: A New Kind of Demand",
+    "Cheap Materials Make Better and Longer-Lasting Products",
+    "Why Repairs Always Cost Too Much",
+    "The End of Buying and Selling",
+    "How Waste Keeps Prices Low"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "Waste has historically been seen as a necessary driver of the economy. Sales are tied to the amount of a product supplied, which is directly dependent on the demand for that product. Therefore, if you design the product to eventually be wasted, you can ensure that the demand for more products will be sustained. Many strategies have been incorporated into product design and use to ensure that waste is inevitable, such as planned obsolescence, limited access to tools for repairs, and use of cheap materials. All these strategies ensure that the consumer will have limited access to the product in use and will eventually require a replacement. Those who supported the idea that waste is necessary to drive demand failed to realize that prioritizing the elimination of waste via repair and remanufacturing creates a different kind of demand: products as a service. Through this setup, companies simply lease out products that were once sold directly to the customer. With this transition of ownership, companies maintain profit by offering maintenance and repair services and are encouraged to develop long-lasting products.\n* planned obsolescence: 계획적 노후화",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "폐기는 역사적으로 경제를 움직이는 필수 동인으로 여겨졌다.",
+    "계획적 노후화는 폐기를 불가피하게 만드는 전략이다.",
+    "서비스 모델에서는 기업이 제품을 고객에게 직접 판매한다.",
+    "값싼 재료 사용도 폐기를 늘리는 전략에 포함된다.",
+    "서비스 모델에서 기업은 유지·보수로 이윤을 얻는다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Viewing time as a purchasable and consistent product cemented artificial views on time into our psyche, but every now and again we are forced to acknowledge this mistake. On twenty-six occasions in the last fifty years, a second has been added to everyone’s day to adjust for the Earth wobbling and the rate of its spin changing. For instance, when El Niño, a climatic system in the Pacific, causes wind speed to change dramatically, it can slow the rotation of the Earth slightly. Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century. Such events disturb the similarity between man-made time and more flexible time based on the Earth’s naturally occurring rotation. When events like this happen, a bunch of humans make the decision to add a small slice of time to your day, without your knowledge. We try to force our fixed, man-made view of time on to nature in the false hope that it will yield. It doesn’t.\n* wobble: 흔들리다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the benefits of adding seconds to the calendar",
+    "how El Niño changes ocean temperatures",
+    "why the moon moves farther away every year",
+    "the history of clocks in the Pacific region",
+    "the gap between man-made time and natural time"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Viewing time as a purchasable and consistent product cemented artificial views on time into our psyche, but every now and again we are forced to acknowledge this mistake. On twenty-six occasions in the last fifty years, a second has been added to everyone’s day to adjust for the Earth wobbling and the rate of its spin changing. For instance, when El Niño, a climatic system in the Pacific, causes wind speed to change dramatically, it can slow the rotation of the Earth slightly. Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century. Such events disturb the similarity between man-made time and more flexible time based on the Earth’s naturally occurring rotation. When events like this happen, a bunch of humans make the decision to add a small slice of time to your day, without your knowledge. We try to force our fixed, man-made view of time on to nature in the false hope that it will yield. It doesn’t.\n* wobble: 흔들리다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "지난 50년 동안 스물여섯 번 하루에 1초가 더해졌다.",
+    "하루는 한 세기마다 약 1.7밀리초씩 짧아지고 있다.",
+    "엘니뇨는 지구의 자전을 약간 늦출 수 있다.",
+    "달의 중력은 지구 자전을 늦추는 역할을 한다.",
+    "1초를 더하는 일은 사람들이 모르는 사이에 결정된다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Viewing time as a purchasable and consistent product cemented artificial views on time into our psyche, but every now and again we are forced to acknowledge this mistake. On twenty-six occasions in the last fifty years, a second has been added to everyone’s day to adjust for the Earth wobbling and the rate of its spin changing. For instance, when El Niño, a climatic system in the Pacific, causes wind speed to change dramatically, it can slow the rotation of the Earth slightly. Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century. Such events disturb the similarity between man-made time and more flexible time based on the Earth’s naturally occurring rotation. When events like this happen, a bunch of humans make the decision to add a small slice of time to your day, without your knowledge. We try to force our fixed, man-made view of time on to nature in the false hope that it will yield. It doesn’t.\n* wobble: 흔들리다",
+   "q": "윗글에서 필자가 비판하는 것으로 가장 적절한 것은?",
+   "choices": [
+    "지구의 자전 속도를 정확히 재려는 과학자들의 노력",
+    "엘니뇨의 피해를 막으려는 여러 나라의 국제적인 협력",
+    "시간을 아껴 쓰라고 가르치는 학교 교육",
+    "고정된 인간의 시간관을 자연에 억지로 맞추려는 태도",
+    "달 탐사에 지나치게 많은 돈을 쓰는 정책"
+   ],
+   "ans": "④"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "이 과정은 근대 국가가 되는 핵심 과정의 하나로서 모든 산업화된 나라에서 일어났다.",
+   "bogi": "as a key part of / this process occurred / their becoming modern states. / in all the industrialised countries",
+   "ans": "This process occurred in all the industrialised countries as a key part of their becoming modern states.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "지구상의 단순한 생명체조차 이제는 전체로 연구되는 일이 드물고, 인체는 분명히 훨씬 더 복잡하다.",
+   "bogi": "and the human body is evidently much more complex. / are now rarely studied as a whole, / even simple forms of life on Earth",
+   "ans": "Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "일찍이 1890년에 The Times 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다.",
+   "bogi": "that knowledge ‘had already become too vast to be manageable’. / The Times newspaper comment / as long ago as 1890,",
+   "ans": "As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "돌이 영속성과 힘을 상징한 반면, 유리는 그만큼 강력한 무언가, 즉 가시성을 제공했다.",
+   "bogi": "something equally powerful: visibility. / glass offered / while stone symbolized permanence and strength,",
+   "ans": "While stone symbolized permanence and strength, glass offered something equally powerful: visibility.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "신하와 방문객은 자신이 관찰당하고 있다는 것을 늘 의식했고, 이는 조심스러운 복종과 존경의 분위기에 기여했다.",
+   "bogi": "contribute to an atmosphere of careful obedience and respect. / were constantly aware of being observed, / courtiers and visitors",
+   "ans": "Courtiers and visitors were constantly aware of being observed, contributing to an atmosphere of careful obedience and respect.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "침묵의 나선은 자기 의견이 인기 있다고 인식하는 사람들은 그것을 표현하는 반면, 그렇지 않다고 생각하는 사람들은 침묵할 때 일어난다.",
+   "bogi": "whereas those who do not think their opinions are popular remain quiet. / the spiral of silence occurs / express them, / when individuals who perceive that their opinions are popular",
+   "ans": "The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 과정은 나선 모양으로 일어나서, 쟁점의 한쪽은 상당한 주목을 받게 되고 다른 쪽은 거의 받지 못하게 된다.",
+   "bogi": "and the other side with very little. / this process occurs in a spiral, / ends up with considerable publicity / so that one side of an issue",
+   "ans": "This process occurs in a spiral, so that one side of an issue ends up with considerable publicity and the other side with very little.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리는 이로부터 물리학이 어떤 길이 단위도 다른 것보다 선호하지 않으며, 편리함을 이유로 원하는 어떤 단위든 고를 수 있다고 결론짓는다.",
+   "bogi": "and we may choose any one we like for reasons of convenience. / does not prefer one unit of length over any other, / we conclude from this that physics",
+   "ans": "We conclude from this that physics does not prefer one unit of length over any other, and we may choose any one we like for reasons of convenience.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "바다 동물의 체액이 그것이 사는 바닷물보다 더 짜면, 생물의 몸속에 있는 여분의 소금이 바닷물을 흡수할 것이다.",
+   "bogi": "then the extra salt in the creature’s body will absorb seawater. / if the body fluids in a sea animal / than the seawater it lives in, / are salty",
+   "ans": "If the body fluids in a sea animal are saltier than the seawater it lives in, then the extra salt in the creature’s body will absorb seawater.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "나비는 날개를 몸 위로 접은 채 쉬는 경향이 있는 반면, 나방은 대개 날개의 윗면이 다 보이게 펼친 채 쉰다.",
+   "bogi": "whereas moths more usually rest with the upper sides of the wings on full view. / with their wings hold shut above their body, / butterflies tend to rest",
+   "ans": "Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "개체군은 또한 서식지를 개체군에 유리하게 또는 불리하게 바꿈으로써 적극적으로 관리될 수 있다.",
+   "bogi": "to the benefit or disadvantage of a population. / populations can also be active managed / by altering the habitat",
+   "ans": "Populations can also be actively managed by altering the habitat to the benefit or disadvantage of a population.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그러므로 제품이 결국 버려지도록 설계하면, 더 많은 제품에 대한 수요가 유지되도록 보장할 수 있다.",
+   "bogi": "you can ensure that the demand for more products will be sustained. / to eventually be wasted, / therefore, if you design the product",
+   "ans": "Therefore, if you design the product to eventually be wasted, you can ensure that the demand for more products will be sustained.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "달의 중력이 제동 장치 역할을 하기 때문에 지구의 자전은 대체로 느려지고 있어서, 하루는 한 세기마다 약 1.7밀리초씩 길어지고 있다.",
+   "bogi": "so days are getting long by about 1.7 milliseconds per century. / because the moon’s gravity is acting as a drag, / indeed, the Earth’s spin is generally slowing",
+   "ans": "Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "지난 50년 동안 스물여섯 번, 지구의 흔들림과 자전 속도의 변화에 맞추려고 모든 사람의 하루에 1초가 더해졌다.",
+   "bogi": "to adjust for the Earth wobbling and the rate of its spin changing. / a second has been add to everyone’s day / on twenty-six occasions in the last fifty years,",
+   "ans": "On twenty-six occasions in the last fifty years, a second has been added to everyone’s day to adjust for the Earth wobbling and the rate of its spin changing.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The new smartphone is twice as expensive as the outdated model, but its battery lasts three times as longer.",
+   "ans": "longer → long"
+  },
+  {
+   "k": "fix",
+   "q": "The average rainfall in Seoul this summer was much higher than those of last summer, forcing thousands of residents to evacuate.",
+   "ans": "those → that"
+  },
+  {
+   "k": "fix",
+   "q": "This year’s winter was very colder than last year’s, so heating costs rose dramatically in most households.",
+   "ans": "very → much (far, even, still, a lot)"
+  },
+  {
+   "k": "fix",
+   "q": "The more rigorously you train before the national competition, the most likely you are to win a medal.",
+   "ans": "most → more"
+  },
+  {
+   "k": "fix",
+   "q": "The Amazon rainforest is one of the most important ecosystem on Earth, producing a substantial share of the planet’s oxygen.",
+   "ans": "ecosystem → ecosystems"
+  },
+  {
+   "k": "fix",
+   "q": "The municipal government has built a new sports complex last year to host the national youth games in the summer.",
+   "ans": "has built → built"
+  },
+  {
+   "k": "fix",
+   "q": "The two pharmaceutical companies have competed with each other since twenty years, but they have never cooperated.",
+   "ans": "since → for"
+  },
+  {
+   "k": "fix",
+   "q": "When I finally arrived at the station, the last train has already left, so I had to take an expensive taxi home in the rain.",
+   "ans": "has already left → had already left"
+  },
+  {
+   "k": "fix",
+   "q": "Please let us know as soon as you will receive the documents from the immigration office, so that we can book your flight.",
+   "ans": "will receive → receive"
+  },
+  {
+   "k": "fix",
+   "q": "Children today spend much less time playing outdoors than their parents were, which may partly explain rising obesity.",
+   "ans": "were → did"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state.",
+   "ans": "20세기에 통계는 국가가 필요로 하는 양적 정보를 체계적으로 수집하는 일이 되었다."
+  },
+  {
+   "k": "tr",
+   "q": "Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”.",
+   "ans": "Desrosières는 “측정되는 대상이 실제로 존재한다는 것과 이것이 단지 관습일 뿐이라는 것을 동시에 생각하기는 어렵다”라고 쓴다."
+  },
+  {
+   "k": "tr",
+   "q": "Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies.",
+   "ans": "부과되는 가격이나 판매되는 상품 같은 현상은 존재하지만, 공식 통계의 수집, 집계, 정리를 뒷받침하는 범주와 분류 체계는 거시 경제 정책이나 사회 정책을 위해 국가의 목적에 이바지하도록 고안된다."
+  },
+  {
+   "k": "tr",
+   "q": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others.",
+   "ans": "와인의 맛과 색에 대한 전문가가 그러한 특성의 바탕이 되는 화학을 앎으로써 많은 것을 얻듯이, 몸에 대한 각각의 관점은 잠재적으로 다른 관점들을 향상시킬 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary.",
+   "ans": "그러나 현미경에서 수학에 이르는 모든 과학 도구와 뇌에서 미생물에 이르는 몸의 모든 측면은 매우 깊은 전문 지식을 필요로 해서 이런 일은 잘 일어나지 않는다. 우리는 인체를 개별적으로 분리해서 연구하는 경향이 있고, 각 공동체는 저마다의 전문 어휘로 다른 공동체와 나뉘어 있다."
+  },
+  {
+   "k": "tr",
+   "q": "As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’.",
+   "ans": "일찍이 1890년에 The Times 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다."
+  },
+  {
+   "k": "tr",
+   "q": "The introduction of large windows in palaces allowed rulers to literally look down upon their subjects, emphasizing their elevated position.",
+   "ans": "궁전에 큰 창문이 도입되면서 통치자들은 말 그대로 백성들을 내려다볼 수 있게 되었고, 이는 그들의 높은 지위를 강조했다."
+  },
+  {
+   "k": "tr",
+   "q": "Consider the Palace of Versailles: its Hall of Mirrors, lined with reflective surfaces, not only magnified the grandeur of the space but also placed the king at the center of a dazzling display, reinforcing his absolute authority.",
+   "ans": "베르사유 궁전을 생각해 보라. 반사되는 표면들로 둘러싸인 그곳의 거울의 방은 공간의 웅장함을 극대화했을 뿐 아니라 왕을 눈부신 장식의 중심에 두어 그의 절대 권력을 강화했다."
+  },
+  {
+   "k": "tr",
+   "q": "Courtiers and visitors were constantly aware of being observed, contributing to an atmosphere of careful obedience and respect.",
+   "ans": "신하와 방문객은 자신이 관찰당하고 있다는 것을 늘 의식했고, 이는 조심스러운 복종과 존경의 분위기에 기여했다."
+  },
+  {
+   "k": "tr",
+   "q": "As a political researcher in Germany, Noelle-Neumann observed that during election campaigns, certain views seemed to get more play than others, and sometimes people muted their opinions rather than talking about them, especially if those opinions were perceived to be unpopular.",
+   "ans": "독일의 정치 연구자로서 Noelle-Neumann은 선거 운동 기간 동안 어떤 견해들은 다른 견해들보다 더 많이 다루어지는 것처럼 보였고, 때때로 사람들은 특히 자신의 의견이 인기가 없다고 여겨질 때 그것에 대해 말하기보다 침묵한다는 것을 관찰했다."
+  },
+  {
+   "k": "tr",
+   "q": "The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet.",
+   "ans": "침묵의 나선은 자신의 의견이 인기 있다고 인식하는 사람들은 그것을 표현하는 반면, 자신의 의견이 인기 있다고 생각하지 않는 사람들은 침묵할 때 일어난다."
+  },
+  {
+   "k": "tr",
+   "q": "According to this theory, people are more apt to do these kinds of things when they perceive that others share their opinions.",
+   "ans": "이 이론에 따르면, 사람들은 다른 사람들이 자신의 의견을 공유한다고 인식할 때 이런 종류의 일을 더 하는 경향이 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Spatial distances can be given in terms of feet or meters or some other unit, and the physics will be the same regardless.",
+   "ans": "공간적 거리는 피트나 미터 또는 다른 어떤 단위로도 나타낼 수 있으며, 물리학은 그와 상관없이 똑같을 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "We further conclude that any feature depending on that choice, such as the particular numerical value assigned to the spatial separation between two locations, is not out there in the world apart from a choice of unit.",
+   "ans": "우리는 더 나아가, 두 위치 사이의 공간적 간격에 부여되는 특정한 수치처럼 그 선택에 따라 달라지는 어떤 특징도 단위의 선택과 별개로 세계에 존재하는 것은 아니라고 결론짓는다."
+  },
+  {
+   "k": "tr",
+   "q": "We conclude that the choice of scale is an arbitrary choice in description, and that any feature that depends on that choice is scale-dependent.",
+   "ans": "우리는 척도의 선택은 기술(記述)에서의 임의적인 선택이며, 그 선택에 따라 달라지는 어떤 특징도 척도에 의존한다고 결론짓는다."
+  },
+  {
+   "k": "tr",
+   "q": "Even though sea creatures live in it, they still need to take in water for their bodies to function properly.",
+   "ans": "바다 생물은 바닷물 속에 살지만, 그래도 몸이 제대로 기능하려면 물을 섭취해야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "If you put a tiny mountain of salt on a small plate, then add enough water to the side, making sure an edge touches the salt, the salt will absorb the water.",
+   "ans": "작은 접시에 조그만 소금 더미를 올려놓고 가장자리가 소금에 닿도록 하면서 옆에 충분한 물을 부으면, 소금이 물을 흡수할 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "On the other hand, if the amount of salt in the seawater is higher than the amount of salt in the body fluids of a sea animal, the extra salt in the water will draw fluids out of the creature’s body, causing it to dehydrate and shrink.",
+   "ans": "반면에 바닷물의 소금 양이 바다 동물 체액의 소금 양보다 많으면, 물속의 여분의 소금이 생물의 몸에서 체액을 빼내어 그것을 탈수시키고 쪼그라들게 할 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "In most butterflies the antennae end with a small club-shaped swelling, whereas in moths they are usually feathery or narrow to a fine tip.",
+   "ans": "대부분의 나비는 더듬이 끝이 작은 곤봉 모양으로 부풀어 있는 반면, 나방의 더듬이는 대개 깃털 모양이거나 끝으로 갈수록 가늘어진다."
+  },
+  {
+   "k": "tr",
+   "q": "Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view.",
+   "ans": "나비는 날개를 몸 위로 접은 채 쉬는 경향이 있는 반면, 나방은 대개 날개의 윗면이 다 보이게 펼친 채 쉰다."
+  },
+  {
+   "k": "tr",
+   "q": "The stereotypical differences, with moths cast as the gloomy, nocturnal cousins of colourful sun-loving butterflies are simply wrong.",
+   "ans": "나방을 화려한 색의 햇빛을 좋아하는 나비의 우울한 야행성 사촌으로 그리는 정형화된 차이는 그야말로 틀렸다."
+  },
+  {
+   "k": "tr",
+   "q": "There are numerous ways wildlife is managed, but they all imply stewardship and can be classified into two broad categories: active management and inactive management.",
+   "ans": "야생 생물이 관리되는 수많은 방법들이 있지만, 그것들은 모두 관리 책임을 수반하며 적극적 관리와 소극적 관리라는 두 가지 넓은 범주로 분류될 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "If population numbers are too low for the goal of management agencies, other active management can be incorporated, such as predator control to minimize neonatal deaths or habitat improvement to provide required cover for neonates from predators.",
+   "ans": "개체 수가 관리 기관의 목표에 비해 너무 적으면, 갓 태어난 개체의 죽음을 최소화하기 위한 포식자 통제나 갓 태어난 새끼들에게 포식자로부터 필요한 은신처를 제공하기 위한 서식지 개선 같은 다른 적극적 관리가 포함될 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "In such situations, management activities minimize external influences on populations and habitat, which often involves management of humans and not animals.",
+   "ans": "그러한 상황에서 관리 활동은 개체군과 서식지에 대한 외부의 영향을 최소화하는데, 그것은 흔히 동물이 아니라 인간에 대한 관리를 포함한다."
+  },
+  {
+   "k": "tr",
+   "q": "Sales are tied to the amount of a product supplied, which is directly dependent on the demand for that product.",
+   "ans": "판매량은 공급되는 제품의 양과 연결되어 있으며, 그것은 그 제품에 대한 수요에 직접적으로 달려 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Many strategies have been incorporated into product design and use to ensure that waste is inevitable, such as planned obsolescence, limited access to tools for repairs, and use of cheap materials.",
+   "ans": "계획적 노후화, 수리 도구에 대한 제한된 접근, 값싼 재료의 사용처럼 폐기를 불가피하게 만들기 위한 많은 전략이 제품 설계와 사용에 포함되어 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "With this transition of ownership, companies maintain profit by offering maintenance and repair services and are encouraged to develop long-lasting products.",
+   "ans": "이러한 소유권의 이전으로 기업은 유지·보수 서비스를 제공함으로써 이윤을 유지하고, 오래가는 제품을 개발하도록 장려된다."
+  },
+  {
+   "k": "tr",
+   "q": "Viewing time as a purchasable and consistent product cemented artificial views on time into our psyche, but every now and again we are forced to acknowledge this mistake.",
+   "ans": "시간을 구매할 수 있고 일정한 상품으로 보는 것은 인위적인 시간관을 우리 정신에 굳게 새겼지만, 때때로 우리는 이 잘못을 인정할 수밖에 없다."
+  },
+  {
+   "k": "tr",
+   "q": "Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century.",
+   "ans": "실제로 달의 중력이 제동 장치 역할을 하기 때문에 지구의 자전은 대체로 느려지고 있어서, 하루는 한 세기마다 약 1.7밀리초씩 길어지고 있다."
+  },
+  {
+   "k": "tr",
+   "q": "When events like this happen, a bunch of humans make the decision to add a small slice of time to your day, without your knowledge.",
+   "ans": "이런 일이 일어나면, 한 무리의 사람들이 여러분이 모르는 사이에 여러분의 하루에 작은 시간 조각을 더하기로 결정한다."
+  }
+ ]
+}

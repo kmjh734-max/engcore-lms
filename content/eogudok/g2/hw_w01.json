@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "spontaneously",
+   "ans": "자발적으로, 저절로"
+  },
+  {
+   "k": "meaning",
+   "q": "autonomy",
+   "ans": "자율성"
+  },
+  {
+   "k": "meaning",
+   "q": "accustomed",
+   "ans": "익숙한"
+  },
+  {
+   "k": "meaning",
+   "q": "carve",
+   "ans": "조각하다, 깎아 만들다"
+  },
+  {
+   "k": "meaning",
+   "q": "fertile",
+   "ans": "비옥한"
+  },
+  {
+   "k": "meaning",
+   "q": "worldview",
+   "ans": "세계관"
+  },
+  {
+   "k": "meaning",
+   "q": "repay",
+   "ans": "갚다, 상환하다"
+  },
+  {
+   "k": "meaning",
+   "q": "term",
+   "ans": "기간; 용어"
+  },
+  {
+   "k": "meaning",
+   "q": "unknowable",
+   "ans": "알 수 없는"
+  },
+  {
+   "k": "meaning",
+   "q": "worthwhile",
+   "ans": "할 가치가 있는"
+  },
+  {
+   "k": "meaning",
+   "q": "consideration",
+   "ans": "고려 (사항)"
+  },
+  {
+   "k": "meaning",
+   "q": "sustainability",
+   "ans": "지속 가능성"
+  },
+  {
+   "k": "meaning",
+   "q": "consumerism",
+   "ans": "소비주의"
+  },
+  {
+   "k": "meaning",
+   "q": "address",
+   "ans": "(문제 등을) 다루다"
+  },
+  {
+   "k": "meaning",
+   "q": "align",
+   "ans": "일치시키다"
+  },
+  {
+   "k": "meaning",
+   "q": "principle",
+   "ans": "원칙"
+  },
+  {
+   "k": "meaning",
+   "q": "roughly",
+   "ans": "대략"
+  },
+  {
+   "k": "meaning",
+   "q": "distribute",
+   "ans": "분포시키다, 나누어 주다"
+  },
+  {
+   "k": "meaning",
+   "q": "concentrate",
+   "ans": "집중시키다, 한곳에 모으다"
+  },
+  {
+   "k": "meaning",
+   "q": "sensory",
+   "ans": "감각의"
+  },
+  {
+   "k": "meaning",
+   "q": "extension",
+   "ans": "연장(선), 확장"
+  },
+  {
+   "k": "meaning",
+   "q": "detect",
+   "ans": "감지하다, 탐지하다"
+  },
+  {
+   "k": "meaning",
+   "q": "effectively",
+   "ans": "사실상; 효과적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "consistent",
+   "ans": "일관된"
+  },
+  {
+   "k": "meaning",
+   "q": "justify",
+   "ans": "정당화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "privilege",
+   "ans": "특권"
+  },
+  {
+   "k": "meaning",
+   "q": "assertion",
+   "ans": "주장"
+  },
+  {
+   "k": "meaning",
+   "q": "self-serving",
+   "ans": "자기 잇속만 차리는"
+  },
+  {
+   "k": "meaning",
+   "q": "inclusive",
+   "ans": "포용적인, 포괄적인"
+  },
+  {
+   "k": "meaning",
+   "q": "flawed",
+   "ans": "결함이 있는"
+  },
+  {
+   "k": "spell",
+   "q": "자발적으로, 저절로",
+   "ans": "spontaneously"
+  },
+  {
+   "k": "spell",
+   "q": "자율성",
+   "ans": "autonomy"
+  },
+  {
+   "k": "spell",
+   "q": "익숙한",
+   "ans": "accustomed"
+  },
+  {
+   "k": "spell",
+   "q": "조각하다, 깎아 만들다",
+   "ans": "carve"
+  },
+  {
+   "k": "spell",
+   "q": "비옥한",
+   "ans": "fertile"
+  },
+  {
+   "k": "spell",
+   "q": "세계관",
+   "ans": "worldview"
+  },
+  {
+   "k": "spell",
+   "q": "갚다, 상환하다",
+   "ans": "repay"
+  },
+  {
+   "k": "spell",
+   "q": "기간; 용어",
+   "ans": "term"
+  },
+  {
+   "k": "spell",
+   "q": "알 수 없는",
+   "ans": "unknowable"
+  },
+  {
+   "k": "spell",
+   "q": "할 가치가 있는",
+   "ans": "worthwhile"
+  },
+  {
+   "k": "spell",
+   "q": "고려 (사항)",
+   "ans": "consideration"
+  },
+  {
+   "k": "spell",
+   "q": "지속 가능성",
+   "ans": "sustainability"
+  },
+  {
+   "k": "spell",
+   "q": "소비주의",
+   "ans": "consumerism"
+  },
+  {
+   "k": "spell",
+   "q": "(문제 등을) 다루다",
+   "ans": "address"
+  },
+  {
+   "k": "spell",
+   "q": "일치시키다",
+   "ans": "align"
+  },
+  {
+   "k": "spell",
+   "q": "원칙",
+   "ans": "principle"
+  },
+  {
+   "k": "spell",
+   "q": "대략",
+   "ans": "roughly"
+  },
+  {
+   "k": "spell",
+   "q": "분포시키다, 나누어 주다",
+   "ans": "distribute"
+  },
+  {
+   "k": "spell",
+   "q": "집중시키다, 한곳에 모으다",
+   "ans": "concentrate"
+  },
+  {
+   "k": "spell",
+   "q": "감각의",
+   "ans": "sensory"
+  },
+  {
+   "k": "spell",
+   "q": "연장(선), 확장",
+   "ans": "extension"
+  },
+  {
+   "k": "spell",
+   "q": "감지하다, 탐지하다",
+   "ans": "detect"
+  },
+  {
+   "k": "spell",
+   "q": "사실상; 효과적으로",
+   "ans": "effectively"
+  },
+  {
+   "k": "spell",
+   "q": "일관된",
+   "ans": "consistent"
+  },
+  {
+   "k": "spell",
+   "q": "정당화하다",
+   "ans": "justify"
+  },
+  {
+   "k": "spell",
+   "q": "특권",
+   "ans": "privilege"
+  },
+  {
+   "k": "spell",
+   "q": "주장",
+   "ans": "assertion"
+  },
+  {
+   "k": "spell",
+   "q": "자기 잇속만 차리는",
+   "ans": "self-serving"
+  },
+  {
+   "k": "spell",
+   "q": "포용적인, 포괄적인",
+   "ans": "inclusive"
+  },
+  {
+   "k": "spell",
+   "q": "결함이 있는",
+   "ans": "flawed"
+  },
+  {
+   "k": "context",
+   "q": "Volunteers ____ gathered in the park after the storm and cleaned it up without anyone asking them.",
+   "hint": "s",
+   "ans": "spontaneously",
+   "ko": "자원봉사자들은 폭풍이 지나간 뒤 아무도 부탁하지 않았는데도 자발적으로 공원에 모여 그곳을 청소했다."
+  },
+  {
+   "k": "context",
+   "q": "Teenagers who are given more ____ in planning their own study schedules tend to stay motivated much longer than others.",
+   "hint": "a",
+   "ans": "autonomy",
+   "ko": "자신의 공부 일정을 계획하는 데 더 많은 자율성을 받은 십대들은 다른 아이들보다 훨씬 오래 의욕을 유지하는 경향이 있다."
+  },
+  {
+   "k": "context",
+   "q": "After living downtown for several years, my grandparents finally became ____ to the constant noise of traffic at night.",
+   "hint": "a",
+   "ans": "accustomed",
+   "ko": "시내에서 몇 년을 산 뒤, 우리 조부모님은 마침내 밤에 끊이지 않는 차 소리에 익숙해지셨다."
+  },
+  {
+   "k": "context",
+   "q": "The soil along the river was so ____ that farmers could harvest rice twice a year without any chemical fertilizers.",
+   "hint": "f",
+   "ans": "fertile",
+   "ko": "강을 따라 난 땅은 아주 비옥해서 농부들은 화학 비료 없이도 한 해에 두 번 벼를 수확할 수 있었다."
+  },
+  {
+   "k": "context",
+   "q": "When choosing a university for their children, many families take tuition into ____ before anything else, since it can be a heavy burden for years.",
+   "hint": "c",
+   "ans": "consideration",
+   "ko": "자녀의 대학을 고를 때 많은 가정은 무엇보다 먼저 학비를 고려하는데, 그것이 여러 해 동안 무거운 부담이 될 수 있기 때문이다."
+  },
+  {
+   "k": "context",
+   "q": "Scientists have installed special sensors along the coast to ____ even subtle changes in the temperature of the ocean.",
+   "hint": "d",
+   "ans": "detect",
+   "ko": "과학자들은 바닷물 온도의 작은 변화까지 감지하기 위해 해안을 따라 특수 센서를 설치했다."
+  },
+  {
+   "k": "context",
+   "q": "The new admission policy was criticized as ____ because it ignored the needs of students who live in remote rural areas and cannot easily afford private tutoring.",
+   "hint": "f",
+   "ans": "flawed",
+   "ko": "새 입학 정책은 외딴 시골 지역에 살며 사교육을 받기 어려운 학생들의 필요를 무시했기 때문에 결함이 있다는 비판을 받았다."
+  },
+  {
+   "k": "context",
+   "q": "The company tried to ____ its decision to close the factory by pointing to rising costs and falling demand for its products.",
+   "hint": "j",
+   "ans": "justify",
+   "ko": "그 회사는 늘어나는 비용과 줄어드는 제품 수요를 들어 공장을 닫기로 한 결정을 정당화하려 했다."
+  },
+  {
+   "k": "context",
+   "q": "Good teachers try to keep their classrooms ____, so that students from every background feel welcome and respected.",
+   "hint": "i",
+   "ans": "inclusive",
+   "ko": "좋은 교사는 어떤 배경의 학생이든 환영받고 존중받는다고 느끼도록 교실을 포용적으로 유지하려고 애쓴다."
+  },
+  {
+   "k": "context",
+   "q": "Many companies now try to ____ their business goals with the values of their customers, especially those of younger consumers.",
+   "hint": "a",
+   "ans": "align",
+   "ko": "오늘날 많은 회사들은 자신들의 사업 목표를 고객, 특히 젊은 소비자들의 가치관과 일치시키려고 애쓴다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The documents found in the basement of the old museum, which had been closed for decades, [ reveal / reveals ] how the town survived.",
+   "ans": "reveal"
+  },
+  {
+   "k": "pick",
+   "q": "The impact of the new regulations on small businesses that rely on foreign workers [ has / have ] been far greater than the government had anticipated when it first announced the plan.",
+   "ans": "has"
+  },
+  {
+   "k": "pick",
+   "q": "The sensors attached to the arms of the robot designed by the engineering team [ detects / detect ] even subtle variations in pressure and temperature.",
+   "ans": "detect"
+  },
+  {
+   "k": "pick",
+   "q": "Encouraging students to set their own goals instead of following detailed instructions from their teachers [ increase / increases ] their sense of autonomy.",
+   "ans": "increases"
+  },
+  {
+   "k": "pick",
+   "q": "What the researchers discovered after studying the sleeping patterns of thousands of teenagers [ was / were ] that most of them were chronically deprived of sleep.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Whether consumers will actually pay more for products that are made in environmentally sustainable ways [ remain / remains ] an open question for many companies that are struggling to compete with cheaper brands.",
+   "ans": "remains"
+  },
+  {
+   "k": "pick",
+   "q": "Content creators who [ address / addresses ] social issues such as climate change and inequality in their videos often attract a loyal audience.",
+   "ans": "address"
+  },
+  {
+   "k": "pick",
+   "q": "She is the only one of the young scientists in the lab who [ has / have ] published a paper in an international journal this year.",
+   "ans": "has"
+  },
+  {
+   "k": "pick",
+   "q": "Dr. Kim is one of the researchers who [ believes / believe ] that an octopus’s arms can make decisions without any help from its central brain, a view that remains controversial among biologists.",
+   "ans": "believe"
+  },
+  {
+   "k": "pick",
+   "q": "More than half of the neurons in an octopus’s body [ is / are ] distributed throughout its arms rather than concentrated in its brain.",
+   "ans": "are"
+  },
+  {
+   "k": "pick",
+   "q": "About two-thirds of the land in the river valley [ is / are ] fertile enough to grow rice without additional chemical fertilizers.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "Most of the advice that experienced teachers give to young parents [ focus / focuses ] on patience rather than on strict rules.",
+   "ans": "focuses"
+  },
+  {
+   "k": "pick",
+   "q": "The number of content creators who promote ethical consumerism on their channels [ has / have ] grown substantially over the past five years.",
+   "ans": "has"
+  },
+  {
+   "k": "pick",
+   "q": "A number of philosophers in ancient Greece who enjoyed high privilege in society [ was / were ] later criticized by historians for their self-serving views on slavery and inequality.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "The number of loans that banks refuse to approve during an economic crisis [ rise / rises ] sharply as the risk of not being repaid increases.",
+   "ans": "rises"
+  },
+  {
+   "k": "pick",
+   "q": "Each of the eight arms of an octopus [ contains / contain ] networks of nerve cells that can respond to sensory input without the brain.",
+   "ans": "contains"
+  },
+  {
+   "k": "pick",
+   "q": "Every parent and teacher at the meeting [ was / were ] asked to share ideas about how to give children more autonomy at school.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Every one of the proposals submitted by the students for the new park [ were / was ] evaluated carefully by the city council last week.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Neither the lender nor the borrowers [ was / were ] aware of the hidden costs that the lawyers had deliberately included in the long-term loan agreement.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "The philosopher, together with the students who followed him from Athens, [ was / were ] considered worthy of special privileges by the king.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Not only the parents but also their daughter [ want / wants ] to move to a quiet town with fertile soil.",
+   "ans": "wants"
+  },
+  {
+   "k": "pick",
+   "q": "Five years [ is / are ] too long a term for a small business to repay a loan with such a high rate of interest.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "The privileged in ancient societies [ was / were ] rarely forced to justify their positions to the people who worked for them.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "Two million dollars [ was / were ] the amount that the foundation spent on building inclusive playgrounds for children with disabilities.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "There [ is / are ] several reasons why lenders charge higher interest on loans whose terms extend far into the unknowable future, when economic conditions may have changed considerably.",
+   "ans": "are"
+  },
+  {
+   "k": "pick",
+   "q": "On the surface of each sucker [ lie / lies ] thousands of tiny sensory cells that detect chemical signals from the objects the octopus touches.",
+   "ans": "lie"
+  },
+  {
+   "k": "pick",
+   "q": "Rarely [ does / do ] parents who are accustomed to controlling every detail of their children’s lives allow them to make their own mistakes and learn from the consequences.",
+   "ans": "do"
+  },
+  {
+   "k": "pick",
+   "q": "Hidden inside the walls of the old castle [ was / were ] a collection of letters written by soldiers during the long war.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "The famous philosopher and teacher, who spent most of his life in Athens, [ was / were ] respected by both rulers and ordinary citizens.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Trial and error, rather than detailed instructions from adults, [ help / helps ] children learn how to solve unfamiliar problems on their own and develop genuine confidence.",
+   "ans": "helps"
+  },
+  {
+   "k": "ox",
+   "q": "The growing awareness of environmental issues among young consumers <u>have</u> compelled many companies to modify how they manufacture their products.",
+   "ans": "X → has"
+  },
+  {
+   "k": "ox",
+   "q": "Comparing your own progress with that of classmates who started much earlier <u>tends</u> to weaken your motivation and confidence.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "How octopuses gather chemical information through the suckers lining their arms <u>remain</u> a fascinating subject for marine biologists who investigate the evolution of intelligence in animals.",
+   "ans": "X → remains"
+  },
+  {
+   "k": "ox",
+   "q": "Children who <u>are</u> used to following detailed instructions from their parents often struggle to make decisions on their own as adults.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "He is one of the few philosophers in history who <u>has</u> openly tried to justify slavery and other forms of inequality.",
+   "ans": "X → have"
+  },
+  {
+   "k": "ox",
+   "q": "Nearly half of the money that the bank lent to small businesses last year <u>have</u> not yet been repaid.",
+   "ans": "X → has"
+  },
+  {
+   "k": "ox",
+   "q": "Some of the content creators who promote sustainable products online <u>receive</u> compensation from the companies that manufacture them.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The number of people who borrow money to pay for their education <u>are</u> increasing every year, according to a recent survey conducted by the national education ministry.",
+   "ans": "X → is"
+  },
+  {
+   "k": "ox",
+   "q": "A number of parents who attended the lecture on education <u>were</u> surprised by the idea that children should grow at their own pace rather than follow a fixed schedule.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Each of the volunteers who helped plant trees in the fertile valley <u>were</u> given a small gift by the local farmers.",
+   "ans": "X → was"
+  },
+  {
+   "k": "ox",
+   "q": "Every principle that guides the decisions of ethical content creators <u>reflects</u> their concern for society and the environment.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Either the students or their teacher <u>have</u> to explain to the principal why the experiment produced results that contradicted every previous study.",
+   "ans": "X → has"
+  },
+  {
+   "k": "ox",
+   "q": "The scientist, along with her assistants from the marine research center, <u>was</u> invited to present the findings at the conference.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Ten years <u>seem</u> like a very long term for a loan, but many families need that much time to repay it.",
+   "ans": "X → seems"
+  },
+  {
+   "k": "ox",
+   "q": "The elderly in this coastal village <u>rely</u> on a single physician who visits the area only twice a month.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "There <u>is</u> many people in the world who still believe that some groups deserve special privileges from birth, regardless of their abilities or contributions to society.",
+   "ans": "X → are"
+  },
+  {
+   "k": "ox",
+   "q": "Among the most important considerations for parents <u>are</u> the safety of their children and the quality of the teachers at school.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Rarely <u>does</u> young children who are given enough autonomy lose their curiosity about the world around them.",
+   "ans": "X → do"
+  },
+  {
+   "k": "ox",
+   "q": "Equally worthwhile <u>is</u> the effort that teachers make to understand the unique needs of each student in their class.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The poet and the novelist, who first met at a small café in Paris, <u>was</u> later remembered as the founders of a new literary movement.",
+   "ans": "X → were"
+  },
+  {
+   "k": "mcq",
+   "q": "The decision of many parents to plan every hour of their children’s day <u>①stems</u> from love. However, children who <u>②are</u> always told what to do soon lose their autonomy, and the number of teenagers who cannot make decisions on their own <u>③have</u> increased. Allowing children to make small mistakes <u>④helps</u> them learn, and what they need most <u>⑤is</u> the freedom to choose their own path.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Among the benefits of a long-term loan <u>①is</u> lower monthly payments and more time to repay the money. However, the risks that the lender <u>②takes</u> grow considerably larger as the term of the loan becomes longer and the future becomes harder to predict. That is why banks that <u>③lend</u> money for twenty years charge higher interest, and each of their customers <u>④has</u> to prove that he or she can pay it back. Twenty years <u>⑤is</u> a long time, after all, and nobody can predict what will happen to the economy.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Content creators who <u>①have</u> millions of followers can shape how their followers <u>②think</u> about social issues. Promoting sustainable products <u>③is</u> one way to use this influence, and a number of creators <u>④have</u> already done so. However, the values that a creator supports in public <u>⑤has</u> to be consistent with how he or she lives in private.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Research on octopuses <u>①shows</u> that their arms can act without detailed instructions from the brain. More than half of their neurons <u>②is</u> located in the arms, and each arm <u>③contains</u> its own network of nerve cells. The suckers that <u>④line</u> each arm detect chemical signals, so what an octopus touches <u>⑤tells</u> it a great deal about its surroundings.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Aristotle, together with many other thinkers of his time, <u>①was</u> accustomed to a world of privilege. The philosophers who <u>②enjoyed</u> high positions believed that they deserved the best things in life. To us, such an assertion <u>③seems</u> self-serving, and his ideas about slavery <u>④sounds</u> deeply flawed. Still, the influence of his works on the way modern philosophers think about ethics <u>⑤remains</u> enormous.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "There <u>①are</u> many practical ways in which teachers can make a classroom more inclusive for every student. Teachers who <u>②welcome</u> students from different backgrounds create a safe space for everyone. Giving each student a chance to speak in front of the class <u>③build</u> trust, and every student and teacher in such a classroom <u>④feels</u> respected. What matters most <u>⑤is</u> not strict rules but the relationships that students build with one another.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The sense of direction that children develop when they choose their own path <u>①are</u> valuable throughout life. Those who <u>②grow</u> up following others’ instructions, however, often feel lost as adults. Neither their parents nor their teachers <u>③realize</u> the seriousness of the problem until it is too late. Rarely <u>④does</u> a child who has never made a choice suddenly become independent, and the cost of this mistake <u>⑤is</u> high.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "The interest rate that a bank charges on a loan <u>①reflects</u> two very different kinds of cost. One is the risk that the borrower <u>②fails</u> to repay the money; the other is the cost of waiting before the lender can spend it. The longer the term, the higher the risk that the lender <u>③faces</u>, because the future <u>④is</u> unknowable. This is why a number of banks <u>⑤charges</u> more interest for long-term loans than for short-term ones.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Deep in the forests of the island <u>①live</u> several species of birds that scientists had never seen before. The discovery of these birds by a team of local volunteers <u>②have</u> surprised the scientific community. Each of the species <u>③has</u> distinctive feathers, and studying them <u>④helps</u> researchers understand how animals adapt to hostile environments. The rest of the island, which is covered with thick forests, <u>⑤remains</u> unexplored even today.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Social and environmental responsibility <u>①has</u> become a key issue for companies around the world. Consumers who <u>②care</u> about sustainability often choose products made in ethical ways, and the number of such consumers <u>③is</u> growing. Many companies, as well as their leaders, <u>④has</u> started to align their goals with these values and to publish detailed reports on their environmental impact. Addressing these concerns honestly <u>⑤is</u> no longer optional for any company that wants to keep its customers.",
+   "ans": "④"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "But if we, like carpenters, always try to “shape” children into our ideal image, they will gradually lose autonomy, becoming accustomed to following others’ instructions.",
+   "ans": "But if we, like carpenters, / always try to “shape” children / into our ideal image, / [they] will gradually lose autonomy, / becoming accustomed to / following others’ instructions. / 하지만 우리가 목수처럼 늘 아이들을 우리의 이상적인 모습으로 ‘만들려고’ 한다면, 그들은 다른 사람의 지시를 따르는 데 익숙해지면서 점차 자율성을 잃을 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Such children quickly lose their sense of direction as they grow, because they are used to being arranged for, rather than actively choosing their path.",
+   "ans": "[Such children] quickly lose their sense of direction / as they grow, / because they are used to being arranged for, / rather than actively choosing their path. / 그러한 아이들은 자라면서 방향 감각을 빠르게 잃는데, 능동적으로 자신의 길을 선택하기보다는 남이 정해 주는 것에 익숙하기 때문이다."
+  },
+  {
+   "k": "chunk",
+   "q": "The core of education starts with understanding life and helping children find their own “map” to find their direction in a complex world.",
+   "ans": "[The core of education] starts with / understanding life / and helping children find their own “map” / to find their direction / in a complex world. / 교육의 핵심은 삶을 이해하고, 아이들이 복잡한 세상에서 방향을 찾을 수 있도록 자신만의 ‘지도’를 찾게 돕는 것에서 시작된다."
+  },
+  {
+   "k": "chunk",
+   "q": "This rate tells us that the money lent has a cost that reflects the risk of you not being repaid and the opportunity cost of not spending that money yourself.",
+   "ans": "[This rate] tells us / that the money lent has a cost / that reflects the risk / of you not being repaid / and the opportunity cost / of not spending that money yourself. / 이 이자율은 빌려준 돈에 여러분이 돈을 돌려받지 못할 위험과 그 돈을 직접 쓰지 못하는 기회비용을 반영한 비용이 있다는 것을 알려 준다."
+  },
+  {
+   "k": "chunk",
+   "q": "As global awareness of social, environmental, and sustainability issues grows, many content creators are being called upon to consider the broader impact of their work.",
+   "ans": "As global awareness / of social, environmental, and sustainability issues / grows, / [many content creators] are being called upon / to consider the broader impact / of their work. / 사회, 환경, 지속 가능성 문제에 대한 전 세계적 인식이 커짐에 따라, 많은 콘텐츠 제작자들은 자기 작업의 더 폭넓은 영향을 고려하도록 요구받고 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Content creators have a platform that can influence their audience’s attitudes and behaviors, and they have a responsibility to use that platform for positive change.",
+   "ans": "[Content creators] have a platform / that can influence / their audience’s attitudes and behaviors, / and they have a responsibility / to use that platform / for positive change. / 콘텐츠 제작자들은 청중의 태도와 행동에 영향을 미칠 수 있는 플랫폼을 가지고 있으며, 그 플랫폼을 긍정적인 변화를 위해 사용할 책임이 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Ethical content creators not only focus on promoting their products or services but also consider the values and causes they support, ensuring that their content aligns with their social and environmental principles.",
+   "ans": "[Ethical content creators] not only focus on / promoting their products or services / but also consider the values and causes / they support, / ensuring that their content aligns with / their social and environmental principles. / 윤리적인 콘텐츠 제작자들은 자신의 제품이나 서비스를 홍보하는 데만 초점을 맞추는 것이 아니라 자신이 지지하는 가치와 대의도 고려하여, 자신의 콘텐츠가 자신의 사회적·환경적 원칙과 반드시 일치하도록 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally.",
+   "ans": "[Each arm] contains networks of nerve cells / capable of controlling complex movements / and responding to sensory input / locally. / 각 다리에는 복잡한 움직임을 제어하고 감각 입력에 그 자리에서 반응할 수 있는 신경 세포망이 들어 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch.",
+   "ans": "[Marine biologists / studying octopus behavior] have shown / that this allows the animal / to gather chemical information / through touch. / 문어의 행동을 연구하는 해양 생물학자들은 이것이 그 동물로 하여금 접촉을 통해 화학 정보를 모을 수 있게 해 준다는 것을 보여 주었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life.",
+   "ans": "Because of their practice of contemplation / for the highest human good, / [philosophers] were considered worthy / to have all the best things in life. / 인간의 최고선을 위해 사유를 실천했기 때문에, 철학자들은 삶의 가장 좋은 것들을 모두 가질 자격이 있다고 여겨졌다."
+  },
+  {
+   "k": "chunk",
+   "q": "It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception.",
+   "ans": "[It] serves us / to remember / that every great thinker is of her own time / and speaks to a particular audience, / and certainly Aristotle is no exception. / 모든 위대한 사상가는 자기 시대에 속하며 특정한 청중에게 말한다는 것을 기억하는 것이 우리에게 도움이 되는데, 분명 아리스토텔레스도 예외가 아니다."
+  },
+  {
+   "k": "chunk",
+   "q": "How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
+   "ans": "[How he understood right and good] is best taken / to be an indicator / of how the privileged elite / of ancient Greek society / tended to understand right and good. / 그가 옳음과 선을 이해한 방식은 고대 그리스 사회의 특권층 엘리트가 옳음과 선을 어떻게 이해하는 경향이 있었는지를 보여 주는 지표로 받아들이는 것이 가장 좋다."
+  },
+  {
+   "k": "arrange",
+   "ko": "아이들이 스스로 선택할 기회를 더 많이 가질수록, 그들은 어른이 되었을 때 더 독립적이 된다.",
+   "bogi": "the more independent / to make their own choices, / they become as adults / the more chances children have",
+   "ans": "The more chances children have to make their own choices, the more independent they become as adults.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "한 회사가 사회적 책임을 더 진지하게 받아들일수록, 젊은 소비자들은 그 회사의 제품을 더 깊이 신뢰한다.",
+   "bogi": "the more deeply young consumers / its social responsibility, / trust its products / the more seriously a company takes",
+   "ans": "The more seriously a company takes its social responsibility, the more deeply young consumers trust its products.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "대출 기간이 길수록, 은행이 고객에게 내라고 요구하는 이자율은 더 높아진다.",
+   "bogi": "the higher the interest rate / its customers to pay / the longer the term of a loan, / that the bank asks",
+   "ans": "The longer the term of a loan, the higher the interest rate that the bank asks its customers to pay.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 연구자들을 가장 놀라게 한 것은 그 문어가 다리만을 사용해 얼마나 빨리 먹이를 찾아내는가였다.",
+   "bogi": "was how quickly / using only its arms / what surprised the researchers most / the octopus found its food",
+   "ans": "What surprised the researchers most was how quickly the octopus found its food using only its arms.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "좋은 교사를 기억에 남게 만드는 것은 그 사람이 얼마나 많이 아는가가 아니라 학생들을 어떻게 대하는가이다.",
+   "bogi": "how he or she treats students / what makes a good teacher memorable / but / is not how much he or she knows",
+   "ans": "What makes a good teacher memorable is not how much he or she knows but how he or she treats students.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 도시를 살기 좋은 곳으로 만드는 것은 그곳의 공원과 도서관이 어디에 자리 잡고 있는가이다.",
+   "bogi": "a pleasant place to live / its parks and libraries are located / what makes the city / is where",
+   "ans": "What makes the city a pleasant place to live is where its parks and libraries are located.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 계곡의 토양은 매우 비옥해서, 그곳의 수확량은 이웃 지역들의 수확량보다 훨씬 많다.",
+   "bogi": "that of the neighboring regions / the soil in this valley is so fertile / is much larger than / that its harvest",
+   "ans": "The soil in this valley is so fertile that its harvest is much larger than that of the neighboring regions.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "현대 철학자들의 견해는 고대 그리스 특권층 엘리트들의 견해보다 훨씬 더 포용적이다.",
+   "bogi": "those of the privileged elite / are far more inclusive than / the views of modern philosophers / in ancient Greece",
+   "ans": "The views of modern philosophers are far more inclusive than those of the privileged elite in ancient Greece.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "혼자 공부하는 데 익숙한 학생들은 처음에는 모둠 활동에서 자신의 생각을 표현하는 것을 어려워할 수 있다.",
+   "bogi": "may find it hard / studying alone / in group activities at first / students who are used to / to express their ideas",
+   "ans": "Students who are used to studying alone may find it hard to express their ideas in group activities at first.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "모든 일에 대해 칭찬받는 데 익숙한 아이들은 실수를 하면 쉽게 포기하는 경향이 있다.",
+   "bogi": "for everything / tend to give up easily / when they make a mistake / children who are used to being praised",
+   "ans": "Children who are used to being praised for everything tend to give up easily when they make a mistake.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 계획은 비록 완벽해 보였지만, 실제로 실행되기 전에 고려해야 할 몇 가지 결함이 있었다.",
+   "bogi": "that had to be considered / perfect though / it had several flaws / before it was carried out / the plan seemed,",
+   "ans": "Perfect though the plan seemed, it had several flaws that had to be considered before it was carried out.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 자원봉사자들은 비록 어렸지만, 마을의 대부분의 어른들보다 그 문제를 더 깊이 이해했다.",
+   "bogi": "they understood the problem / the volunteers were, / more deeply than most of the adults in the village / young though",
+   "ans": "Young though the volunteers were, they understood the problem more deeply than most of the adults in the village.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Life is full of possibilities. If we, like gardeners, provide a suitable environment and let children grow at their own pace, they will spontaneously explore the world, developing curiosity, creativity, and independence. Such children love life, dare to challenge, and possess initiative. But if we, like carpenters, always try to “shape” children into our ideal image, they will gradually lose autonomy, becoming accustomed to following others’ instructions. Such children quickly lose their sense of direction as they grow, because they are used to being arranged for, rather than actively choosing their path. As parents, our role should be that of gardeners, providing sunlight, rain, and fertile soil, allowing children to grow naturally at their own pace. It should not be that of carpenters, trying to carve out a “perfect” piece according to our will. The core of education starts with understanding life and helping children find their own “map” to find their direction in a complex world.\n* initiative: 진취성",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Clear Rules Make Children More Confident",
+    "Why Parents Should Carefully Plan Their Children’s Future",
+    "Gardeners, Not Carpenters: Letting Children Grow",
+    "The Hidden Dangers of Too Much Freedom",
+    "How Creative Play Improves School Grades"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Life is full of possibilities. If we, like gardeners, provide a suitable environment and let children grow at their own pace, they will spontaneously explore the world, developing curiosity, creativity, and independence. Such children love life, dare to challenge, and possess initiative. But if we, like carpenters, always try to “shape” children into our ideal image, they will gradually lose autonomy, becoming accustomed to following others’ instructions. Such children quickly lose their sense of direction as they grow, because they are used to being arranged for, rather than actively choosing their path. As parents, our role should be that of gardeners, providing sunlight, rain, and fertile soil, allowing children to grow naturally at their own pace. It should not be that of carpenters, trying to carve out a “perfect” piece according to our will. The core of education starts with understanding life and helping children find their own “map” to find their direction in a complex world.\n* initiative: 진취성",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nChildren who are allowed to grow (A) ______ tend to become (B) ______, while those shaped by their parents tend to depend on others’ instructions.",
+   "choices": [
+    "freely … independent",
+    "slowly … obedient",
+    "freely … anxious",
+    "quickly … dependent",
+    "carefully … competitive"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Life is full of possibilities. If we, like gardeners, provide a suitable environment and let children grow at their own pace, they will spontaneously explore the world, developing curiosity, creativity, and independence. Such children love life, dare to challenge, and possess initiative. But if we, like carpenters, always try to “shape” children into our ideal image, they will gradually lose autonomy, becoming accustomed to following others’ instructions. Such children quickly lose their sense of direction as they grow, because they are used to being arranged for, rather than actively choosing their path. As parents, our role should be that of gardeners, providing sunlight, rain, and fertile soil, allowing children to grow naturally at their own pace. It should not be that of carpenters, trying to carve out a “perfect” piece according to our will. The core of education starts with understanding life and helping children find their own “map” to find their direction in a complex world.\n* initiative: 진취성",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "정원사 같은 부모는 아이에게 알맞은 환경을 마련해 준다.",
+    "목수 같은 부모는 아이를 자신의 이상에 맞춰 만들려 한다.",
+    "남의 지시를 따르는 데 익숙한 아이는 자율성을 잃어 간다.",
+    "필자는 교육의 핵심이 삶을 이해하는 데서 시작된다고 본다.",
+    "필자는 어른이 정한 길을 따를 때 진취성이 커진다고 본다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "To see how borrowing and lending changes a person’s worldview, consider what the rate of interest does to people’s perception of time. Imagine you are lending to somebody at an interest rate of 10 percent per year for five years. This rate tells us that the money lent has a cost that reflects the risk of you not being repaid and the opportunity cost of not spending that money yourself. The longer the term of the loan, the higher the chance you won’t be paid back because it is further into the future—which by definition is unknowable—and the longer you will have to wait before spending the money yourself. In order to make this worthwhile for the lender, money has to have a price—a cost to the borrower and income to the lender. This price factors in the value of time. To put it another way, a bird in the hand is worth two in the bush.\n* factor in: ~을 감안하다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the reasons why people borrow money from banks",
+    "how interest rates reflect the value of time",
+    "the dangers of lending money to close friends",
+    "ways to repay a long-term loan more quickly",
+    "the effect of saving money on future happiness"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "To see how borrowing and lending changes a person’s worldview, consider what the rate of interest does to people’s perception of time. Imagine you are lending to somebody at an interest rate of 10 percent per year for five years. This rate tells us that the money lent has a cost that reflects the risk of you not being repaid and the opportunity cost of not spending that money yourself. The longer the term of the loan, the higher the chance you won’t be paid back because it is further into the future—which by definition is unknowable—and the longer you will have to wait before spending the money yourself. In order to make this worthwhile for the lender, money has to have a price—a cost to the borrower and income to the lender. This price factors in the value of time. To put it another way, a bird in the hand is worth two in the bush.\n* factor in: ~을 감안하다",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "필자는 연 20퍼센트 이자율의 대출을 예로 든다.",
+    "이자율은 빌려준 사람이 감수하는 위험과 관계가 없다.",
+    "대출 기간이 길수록 돈을 돌려받을 가능성이 높아진다.",
+    "필자는 미래란 본래 알 수 없는 것이라고 말한다.",
+    "돈의 가격은 빌린 사람에게 수입이 된다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "To see how borrowing and lending changes a person’s worldview, consider what the rate of interest does to people’s perception of time. Imagine you are lending to somebody at an interest rate of 10 percent per year for five years. This rate tells us that the money lent has a cost that reflects the risk of you not being repaid and the opportunity cost of not spending that money yourself. The longer the term of the loan, the higher the chance you won’t be paid back because it is further into the future—which by definition is unknowable—and the longer you will have to wait before spending the money yourself. In order to make this worthwhile for the lender, money has to have a price—a cost to the borrower and income to the lender. This price factors in the value of time. To put it another way, a bird in the hand is worth two in the bush.\n* factor in: ~을 감안하다",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nMoney has a price because a lender must accept both the (A) ______ of the future and the cost of (B) ______ before using the money.",
+   "choices": [
+    "uncertainty … waiting",
+    "certainty … waiting",
+    "uncertainty … hurrying",
+    "stability … sharing",
+    "danger … refusing"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Social and environmental responsibility has become an increasingly important ethical consideration for content creators. As global awareness of social, environmental, and sustainability issues grows, many content creators are being called upon to consider the broader impact of their work. This includes addressing topics such as climate change, social justice, and ethical consumerism in their content. Content creators have a platform that can influence their audience’s attitudes and behaviors, and they have a responsibility to use that platform for positive change. For example, promoting environmentally sustainable products or supporting causes related to equality and justice can help raise awareness and drive meaningful social impact. Ethical content creators not only focus on promoting their products or services but also consider the values and causes they support, ensuring that their content aligns with their social and environmental principles.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the growing influence of advertising on young viewers",
+    "ways to earn more money as a content creator",
+    "the difficulty of measuring social impact online",
+    "why consumers distrust environmentally friendly products",
+    "content creators’ ethical responsibility to society"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Social and environmental responsibility has become an increasingly important ethical consideration for content creators. As global awareness of social, environmental, and sustainability issues grows, many content creators are being called upon to consider the broader impact of their work. This includes addressing topics such as climate change, social justice, and ethical consumerism in their content. Content creators have a platform that can influence their audience’s attitudes and behaviors, and they have a responsibility to use that platform for positive change. For example, promoting environmentally sustainable products or supporting causes related to equality and justice can help raise awareness and drive meaningful social impact. Ethical content creators not only focus on promoting their products or services but also consider the values and causes they support, ensuring that their content aligns with their social and environmental principles.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Creative Freedom Comes Before Everything",
+    "How to Gain Followers in a Short Time",
+    "Using Influence for Good: A Creator’s Duty",
+    "Why Online Platforms Need Stricter Laws",
+    "Ethical Shopping Is Too Expensive for Most"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Social and environmental responsibility has become an increasingly important ethical consideration for content creators. As global awareness of social, environmental, and sustainability issues grows, many content creators are being called upon to consider the broader impact of their work. This includes addressing topics such as climate change, social justice, and ethical consumerism in their content. Content creators have a platform that can influence their audience’s attitudes and behaviors, and they have a responsibility to use that platform for positive change. For example, promoting environmentally sustainable products or supporting causes related to equality and justice can help raise awareness and drive meaningful social impact. Ethical content creators not only focus on promoting their products or services but also consider the values and causes they support, ensuring that their content aligns with their social and environmental principles.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "사회·환경 문제에 대한 세계적 인식이 커지고 있다.",
+    "콘텐츠 제작자는 제품 홍보에만 집중하는 것이 바람직하다.",
+    "콘텐츠 제작자는 청중의 태도와 행동에 영향을 미칠 수 있다.",
+    "친환경 제품 홍보는 사회적 인식을 높이는 데 도움이 된다.",
+    "윤리적 제작자는 자신이 지지하는 가치와 대의도 고려한다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons. What makes this system unusual is where many of those neurons are located. More than half are distributed throughout the arms rather than concentrated entirely in the central brain. Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally. This means that many actions do not require detailed instructions from the brain itself. Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly. The suckers lining each arm play an important role in this process. These structures provide strong grip but also detect chemical signals on surfaces they contact. Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch. In practical terms, an octopus can effectively taste what it touches.\n* cephalopod: (오징어, 문어 등의) 두족류 동물 ** sucker: 빨판",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Octopuses Need Such Large Brains",
+    "The Strong Grip of the Octopus’s Suckers",
+    "How Octopuses Hide from Their Enemies",
+    "Arms That Think and Taste: The Octopus",
+    "Chemical Signals in the Deep Ocean"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons. What makes this system unusual is where many of those neurons are located. More than half are distributed throughout the arms rather than concentrated entirely in the central brain. Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally. This means that many actions do not require detailed instructions from the brain itself. Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly. The suckers lining each arm play an important role in this process. These structures provide strong grip but also detect chemical signals on surfaces they contact. Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch. In practical terms, an octopus can effectively taste what it touches.\n* cephalopod: (오징어, 문어 등의) 두족류 동물 ** sucker: 빨판",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "문어의 다리는 뇌의 지시 없이도 스스로 움직이고 감지한다.",
+    "문어는 다른 바다 동물보다 뇌가 커서 복잡한 행동을 할 수 있다.",
+    "문어의 빨판은 먹이를 붙잡는 데에만 쓰인다.",
+    "문어는 화학 신호를 이용해 다른 문어와 의사소통한다.",
+    "해양 생물의 신경계는 연구하기가 매우 어렵다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons. What makes this system unusual is where many of those neurons are located. More than half are distributed throughout the arms rather than concentrated entirely in the central brain. Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally. This means that many actions do not require detailed instructions from the brain itself. Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly. The suckers lining each arm play an important role in this process. These structures provide strong grip but also detect chemical signals on surfaces they contact. Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch. In practical terms, an octopus can effectively taste what it touches.\n* cephalopod: (오징어, 문어 등의) 두족류 동물 ** sucker: 빨판",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "문어는 대략 5억 개의 뉴런을 가지고 있다.",
+    "문어의 각 다리에는 신경 세포망이 들어 있다.",
+    "문어 뉴런의 절반 이상은 중앙의 뇌에 모여 있다.",
+    "빨판은 접촉한 표면의 화학적 신호를 감지한다.",
+    "문어는 사실상 자신이 만지는 것을 맛볼 수 있다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Consistent though he may be, some of Aristotle’s ideas meet us today as strange. He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence. Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life. Somehow that assertion seems oddly self-serving. It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception. Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today. How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good. As a result, for all it does well, it is also deeply flawed.\n* contemplation: 사유",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "아리스토텔레스의 윤리관은 오늘날에도 고치지 않고 그대로 따를 만하다.",
+    "위대한 사상가의 생각도 그가 살던 시대의 한계를 안고 있다.",
+    "철학자는 사회에서 특별한 대우를 받을 자격이 있다.",
+    "고대 그리스 사회는 오늘날보다 더 포용적이었다.",
+    "사상가의 생각은 시대나 청중과 상관없이 보편적이어야 한다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Consistent though he may be, some of Aristotle’s ideas meet us today as strange. He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence. Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life. Somehow that assertion seems oddly self-serving. It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception. Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today. How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good. As a result, for all it does well, it is also deeply flawed.\n* contemplation: 사유",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the role of slavery in the ancient Greek economy",
+    "why philosophers enjoyed great influence in politics",
+    "the value of contemplation in modern education",
+    "how Aristotle’s ideas spread across Europe",
+    "the limits of Aristotle’s ethics shaped by his era"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Consistent though he may be, some of Aristotle’s ideas meet us today as strange. He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence. Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life. Somehow that assertion seems oddly self-serving. It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception. Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today. How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good. As a result, for all it does well, it is also deeply flawed.\n* contemplation: 사유",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nAristotle’s view of the good life is (A) ______ in many ways, because it largely reflected the values of a (B) ______ group in ancient Greek society.",
+   "choices": [
+    "inclusive … powerless",
+    "admirable … poor",
+    "flawless … privileged",
+    "flawed … privileged",
+    "modern … large"
+   ],
+   "ans": "④"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "만약 우리가 늘 아이들을 우리의 이상적인 모습으로 만들려고 한다면, 그들은 점차 자율성을 잃을 것이다.",
+   "bogi": "they will gradually lose autonomy / into our ideal image, / if we always try / to shape children",
+   "ans": "If we always try to shape children into our ideal image, they will gradually lose autonomy.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그러한 아이들은 남이 정해 주는 것에 익숙하기 때문에 자라면서 방향 감각을 잃는다.",
+   "bogi": "because they are used to / their sense of direction as they grow, / such children lose / be arranged for",
+   "ans": "Such children lose their sense of direction as they grow, because they are used to being arranged for.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "부모로서 우리의 역할은 완벽한 작품을 깎아 만드는 목수의 역할이 아니라 정원사의 역할이어야 한다.",
+   "bogi": "rather than that of carpenters / our role should be / who carve out perfect pieces / as parents, / that of gardeners",
+   "ans": "As parents, our role should be that of gardeners rather than that of carpenters who carve out perfect pieces.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "빌리고 빌려주는 일이 한 사람의 세계관을 어떻게 바꾸는지 알려면, 이자율이 시간에 대한 사람들의 인식에 어떤 영향을 미치는지 생각해 보라.",
+   "bogi": "consider what the rate of interest does / to see how borrowing and lending / a person’s worldview, / changes / to people’s perception of time",
+   "ans": "To see how borrowing and lending changes a person’s worldview, consider what the rate of interest does to people’s perception of time.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 이자율은 빌려준 돈에 여러분이 돈을 돌려받지 못할 위험을 반영한 비용이 있다는 것을 알려 준다.",
+   "bogi": "that reflects the risk / this rate tells us / of you not being repaid / that the money lent / have a cost",
+   "ans": "This rate tells us that the money lent has a cost that reflects the risk of you not being repaid.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "사회적, 환경적 책임은 콘텐츠 제작자들에게 점점 더 중요한 윤리적 고려 사항이 되어 왔다.",
+   "bogi": "an increasingly important ethical consideration / for content creators / social and environmental responsibility / have become",
+   "ans": "Social and environmental responsibility has become an increasingly important ethical consideration for content creators.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이것은 자신의 콘텐츠에서 기후 변화, 사회 정의, 윤리적 소비주의와 같은 주제를 다루는 것을 포함한다.",
+   "bogi": "such as climate change, social justice, and ethical consumerism / this / in their content / include / address topics",
+   "ans": "This includes addressing topics such as climate change, social justice, and ethical consumerism in their content.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "윤리적인 콘텐츠 제작자들은 자신의 콘텐츠가 자신의 사회적·환경적 원칙과 반드시 일치하도록 한다.",
+   "bogi": "ensure that / with their social and environmental principles / ethical content creators / their content / align",
+   "ans": "Ethical content creators ensure that their content aligns with their social and environmental principles.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 뉴런들의 절반 이상이 중앙의 뇌에 전부 모여 있지 않고 다리 전체에 퍼져 있다.",
+   "bogi": "rather than concentrated entirely / more than half of the neurons / in the central brain / be distributed throughout the arms",
+   "ans": "More than half of the neurons are distributed throughout the arms rather than concentrated entirely in the central brain.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "각 다리에는 복잡한 움직임을 제어하고 감각 입력에 그 자리에서 반응할 수 있는 신경 세포망이 들어 있다.",
+   "bogi": "networks of nerve cells / and responding to sensory input locally / each arm / capable of controlling complex movements / contain",
+   "ans": "Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "문어의 행동을 연구하는 해양 생물학자들은 이것이 그 동물로 하여금 접촉을 통해 화학 정보를 모을 수 있게 해 준다는 것을 보여 주었다.",
+   "bogi": "that this allows the animal / marine biologists studying octopus behavior / to gather chemical information through touch / have shown",
+   "ans": "Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "모든 위대한 사상가는 자기 시대에 속하며 특정한 청중에게 말한다.",
+   "bogi": "and / every great thinker / speak to a particular audience / be of her own time",
+   "ans": "Every great thinker is of her own time and speaks to a particular audience.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그가 옳음과 선을 이해한 방식은 고대 그리스 사회의 특권층 엘리트가 옳음과 선을 어떻게 이해하는 경향이 있었는지를 보여 주는 지표로 받아들이는 것이 가장 좋다.",
+   "bogi": "of how the privileged elite of ancient Greek society / how he understood right and good / tended to understand right and good / be best taken to be an indicator",
+   "ans": "How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오래된 성의 벽 뒤에는 수백 년 전에 군인들이 쓴 편지 몇 통이 숨겨져 있었다.",
+   "bogi": "several letters / hidden behind the walls of the old castle / written by soldiers hundreds of years ago / be",
+   "ans": "Hidden behind the walls of the old castle were several letters written by soldiers hundreds of years ago.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The idea that parents should shape their children into an ideal image are still common in many societies around the world, despite growing evidence that it harms children.",
+   "ans": "are → is"
+  },
+  {
+   "k": "fix",
+   "q": "Allowing children to explore the world at their own pace and in their own way develop their curiosity and creativity.",
+   "ans": "develop → develops"
+  },
+  {
+   "k": "fix",
+   "q": "Many of the lenders who charges high interest rates claim that the risk of not being repaid justifies the price.",
+   "ans": "charges → charge"
+  },
+  {
+   "k": "fix",
+   "q": "The number of content creators who address social issues such as climate change have increased sharply in recent years, partly because audiences increasingly reward such content.",
+   "ans": "have → has"
+  },
+  {
+   "k": "fix",
+   "q": "Each of the eight arms of an octopus are able to taste the chemical signals on the surfaces it touches.",
+   "ans": "are → is"
+  },
+  {
+   "k": "fix",
+   "q": "Neither the teacher nor the students was aware that the experiment had been designed by a famous scientist.",
+   "ans": "was → were"
+  },
+  {
+   "k": "fix",
+   "q": "There is a number of reasons why some of Aristotle’s ideas seem strange and even flawed to modern readers.",
+   "ans": "is → are"
+  },
+  {
+   "k": "fix",
+   "q": "The privileged in ancient Greek society was considered worthy of enjoying all the best things in life.",
+   "ans": "was → were"
+  },
+  {
+   "k": "fix",
+   "q": "Rarely do a great thinker escape the influence of the time and society in which he or she lives.",
+   "ans": "do → does"
+  },
+  {
+   "k": "fix",
+   "q": "Much of the information that marine biologists have gathered about octopuses come from careful observation in the wild rather than from experiments conducted in laboratories.",
+   "ans": "come → comes"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "If we, like gardeners, provide a suitable environment and let children grow at their own pace, they will spontaneously explore the world, developing curiosity, creativity, and independence.",
+   "ans": "만약 우리가 정원사처럼 적절한 환경을 제공하고 아이들이 자신의 속도로 자라도록 둔다면, 그들은 호기심, 창의성, 독립심을 키우며 자연스럽게 세상을 탐구할 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "But if we, like carpenters, always try to “shape” children into our ideal image, they will gradually lose autonomy, becoming accustomed to following others’ instructions.",
+   "ans": "하지만 우리가 목수처럼 늘 아이들을 우리의 이상적인 모습으로 ‘만들려고’ 한다면, 그들은 다른 사람의 지시를 따르는 데 익숙해지면서 점차 자율성을 잃을 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Such children quickly lose their sense of direction as they grow, because they are used to being arranged for, rather than actively choosing their path.",
+   "ans": "그러한 아이들은 자라면서 방향 감각을 빠르게 잃는데, 능동적으로 자신의 길을 선택하기보다는 남이 정해 주는 것에 익숙하기 때문이다."
+  },
+  {
+   "k": "tr",
+   "q": "As parents, our role should be that of gardeners, providing sunlight, rain, and fertile soil, allowing children to grow naturally at their own pace.",
+   "ans": "부모로서 우리의 역할은 정원사의 역할이어야 하는데, 햇빛과 비와 비옥한 토양을 제공하여 아이들이 자신의 속도로 자연스럽게 자라도록 하는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "It should not be that of carpenters, trying to carve out a “perfect” piece according to our will.",
+   "ans": "그것은 우리의 뜻에 따라 ‘완벽한’ 작품을 깎아 만들려고 하는 목수의 역할이 되어서는 안 된다."
+  },
+  {
+   "k": "tr",
+   "q": "The core of education starts with understanding life and helping children find their own “map” to find their direction in a complex world.",
+   "ans": "교육의 핵심은 삶을 이해하고, 아이들이 복잡한 세상에서 방향을 찾을 수 있도록 자신만의 ‘지도’를 찾게 돕는 것에서 시작된다."
+  },
+  {
+   "k": "tr",
+   "q": "To see how borrowing and lending changes a person’s worldview, consider what the rate of interest does to people’s perception of time.",
+   "ans": "빌리고 빌려주는 일이 한 사람의 세계관을 어떻게 바꾸는지 알려면, 이자율이 시간에 대한 사람들의 인식에 어떤 영향을 미치는지 생각해 보라."
+  },
+  {
+   "k": "tr",
+   "q": "Imagine you are lending to somebody at an interest rate of 10 percent per year for five years.",
+   "ans": "여러분이 누군가에게 5년 동안 연 10퍼센트의 이자율로 돈을 빌려주고 있다고 상상해 보라."
+  },
+  {
+   "k": "tr",
+   "q": "This rate tells us that the money lent has a cost that reflects the risk of you not being repaid and the opportunity cost of not spending that money yourself.",
+   "ans": "이 이자율은 빌려준 돈에 여러분이 돈을 돌려받지 못할 위험과 그 돈을 직접 쓰지 못하는 기회비용을 반영한 비용이 있다는 것을 알려 준다."
+  },
+  {
+   "k": "tr",
+   "q": "The longer the term of the loan, the higher the chance you won’t be paid back because it is further into the future—which by definition is unknowable—and the longer you will have to wait before spending the money yourself.",
+   "ans": "대출 기간이 길수록, 그것이 더 먼 미래, 즉 본래 알 수 없는 미래의 일이기 때문에 여러분이 돈을 돌려받지 못할 가능성이 더 높아지고, 그 돈을 직접 쓰기 전에 기다려야 하는 시간도 더 길어진다."
+  },
+  {
+   "k": "tr",
+   "q": "In order to make this worthwhile for the lender, money has to have a price—a cost to the borrower and income to the lender.",
+   "ans": "빌려준 사람에게 이것을 할 만한 일로 만들려면, 돈은 가격, 즉 빌린 사람에게는 비용이자 빌려준 사람에게는 수입인 것을 가져야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "Social and environmental responsibility has become an increasingly important ethical consideration for content creators.",
+   "ans": "사회적, 환경적 책임은 콘텐츠 제작자들에게 점점 더 중요한 윤리적 고려 사항이 되어 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "As global awareness of social, environmental, and sustainability issues grows, many content creators are being called upon to consider the broader impact of their work.",
+   "ans": "사회, 환경, 지속 가능성 문제에 대한 전 세계적 인식이 커짐에 따라, 많은 콘텐츠 제작자들은 자기 작업의 더 폭넓은 영향을 고려하도록 요구받고 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Content creators have a platform that can influence their audience’s attitudes and behaviors, and they have a responsibility to use that platform for positive change.",
+   "ans": "콘텐츠 제작자들은 청중의 태도와 행동에 영향을 미칠 수 있는 플랫폼을 가지고 있으며, 그 플랫폼을 긍정적인 변화를 위해 사용할 책임이 있다."
+  },
+  {
+   "k": "tr",
+   "q": "For example, promoting environmentally sustainable products or supporting causes related to equality and justice can help raise awareness and drive meaningful social impact.",
+   "ans": "예를 들어, 환경적으로 지속 가능한 제품을 홍보하거나 평등과 정의에 관련된 대의를 지지하는 것은 인식을 높이고 의미 있는 사회적 영향을 이끌어 내는 데 도움이 될 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Ethical content creators not only focus on promoting their products or services but also consider the values and causes they support, ensuring that their content aligns with their social and environmental principles.",
+   "ans": "윤리적인 콘텐츠 제작자들은 자신의 제품이나 서비스를 홍보하는 데만 초점을 맞추는 것이 아니라 자신이 지지하는 가치와 대의도 고려하여, 자신의 콘텐츠가 자신의 사회적·환경적 원칙과 반드시 일치하도록 한다."
+  },
+  {
+   "k": "tr",
+   "q": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons.",
+   "ans": "두족류 신경 생물학에 관한 연구는 문어가 대략 5억 개의 뉴런을 가지고 있음을 시사한다."
+  },
+  {
+   "k": "tr",
+   "q": "What makes this system unusual is where many of those neurons are located.",
+   "ans": "이 체계를 특이하게 만드는 것은 그 뉴런들 중 다수가 어디에 위치해 있는가이다."
+  },
+  {
+   "k": "tr",
+   "q": "More than half are distributed throughout the arms rather than concentrated entirely in the central brain.",
+   "ans": "그 절반 이상이 중앙의 뇌에 전부 모여 있지 않고 다리 전체에 퍼져 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally.",
+   "ans": "각 다리에는 복잡한 움직임을 제어하고 감각 입력에 그 자리에서 반응할 수 있는 신경 세포망이 들어 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly.",
+   "ans": "대신에, 그 다리들은 환경과 직접 상호 작용하는, 대단히 유능한 신경계의 연장선으로서 작동한다."
+  },
+  {
+   "k": "tr",
+   "q": "These structures provide strong grip but also detect chemical signals on surfaces they contact.",
+   "ans": "이 구조들은 강하게 붙잡는 힘을 제공할 뿐 아니라 접촉하는 표면의 화학적 신호도 감지한다."
+  },
+  {
+   "k": "tr",
+   "q": "Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch.",
+   "ans": "문어의 행동을 연구하는 해양 생물학자들은 이것이 그 동물로 하여금 접촉을 통해 화학 정보를 모을 수 있게 해 준다는 것을 보여 주었다."
+  },
+  {
+   "k": "tr",
+   "q": "In practical terms, an octopus can effectively taste what it touches.",
+   "ans": "실질적으로 말하면, 문어는 사실상 자신이 만지는 것을 맛볼 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Consistent though he may be, some of Aristotle’s ideas meet us today as strange.",
+   "ans": "비록 그가 일관적일지라도, 아리스토텔레스의 생각 중 일부는 오늘날 우리에게 낯설게 다가온다."
+  },
+  {
+   "k": "tr",
+   "q": "He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence.",
+   "ans": "예를 들어 그는 노예 제도를 정당화하는 데 아무런 어려움이 없었고, 그의 시대에 철학자들은 높은 특권과 영향력을 지닌 지위를 누렸다."
+  },
+  {
+   "k": "tr",
+   "q": "Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life.",
+   "ans": "인간의 최고선을 위해 사유를 실천했기 때문에, 철학자들은 삶의 가장 좋은 것들을 모두 가질 자격이 있다고 여겨졌다."
+  },
+  {
+   "k": "tr",
+   "q": "It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception.",
+   "ans": "모든 위대한 사상가는 자기 시대에 속하며 특정한 청중에게 말한다는 것을 기억하는 것이 우리에게 도움이 되는데, 분명 아리스토텔레스도 예외가 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today.",
+   "ans": "그가 이해한 인간의 번영은 아마 오늘날 우리가 바라는 만큼 포용적인 것과는 거리가 멀 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
+   "ans": "그가 옳음과 선을 이해한 방식은 고대 그리스 사회의 특권층 엘리트가 옳음과 선을 어떻게 이해하는 경향이 있었는지를 보여 주는 지표로 받아들이는 것이 가장 좋다."
+  }
+ ]
+}

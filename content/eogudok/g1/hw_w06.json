@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "official",
+   "ans": "관리, 공무원"
+  },
+  {
+   "k": "meaning",
+   "q": "intellectual",
+   "ans": "지적인"
+  },
+  {
+   "k": "meaning",
+   "q": "leap",
+   "ans": "도약"
+  },
+  {
+   "k": "meaning",
+   "q": "independent",
+   "ans": "독립적인"
+  },
+  {
+   "k": "meaning",
+   "q": "record",
+   "ans": "기록하다"
+  },
+  {
+   "k": "meaning",
+   "q": "take ~ for granted",
+   "ans": "~을 당연하게 여기다"
+  },
+  {
+   "k": "meaning",
+   "q": "civilization",
+   "ans": "문명"
+  },
+  {
+   "k": "meaning",
+   "q": "reveal",
+   "ans": "드러내다, 보여 주다"
+  },
+  {
+   "k": "meaning",
+   "q": "antisocial",
+   "ans": "반사회적인"
+  },
+  {
+   "k": "meaning",
+   "q": "tendency",
+   "ans": "경향"
+  },
+  {
+   "k": "meaning",
+   "q": "emphasis",
+   "ans": "강조"
+  },
+  {
+   "k": "meaning",
+   "q": "take account of",
+   "ans": "~을 고려하다"
+  },
+  {
+   "k": "meaning",
+   "q": "evolution",
+   "ans": "진화"
+  },
+  {
+   "k": "meaning",
+   "q": "odor",
+   "ans": "냄새"
+  },
+  {
+   "k": "meaning",
+   "q": "identify",
+   "ans": "식별하다, 확인하다"
+  },
+  {
+   "k": "meaning",
+   "q": "familiar",
+   "ans": "익숙한, 친숙한"
+  },
+  {
+   "k": "meaning",
+   "q": "adapt",
+   "ans": "적응하다"
+  },
+  {
+   "k": "meaning",
+   "q": "circumstance",
+   "ans": "환경, 상황"
+  },
+  {
+   "k": "meaning",
+   "q": "adjust",
+   "ans": "맞추다, 조정하다"
+  },
+  {
+   "k": "meaning",
+   "q": "promising",
+   "ans": "유망한"
+  },
+  {
+   "k": "meaning",
+   "q": "discomfort",
+   "ans": "불편함"
+  },
+  {
+   "k": "meaning",
+   "q": "realism",
+   "ans": "사실주의"
+  },
+  {
+   "k": "meaning",
+   "q": "sculpture",
+   "ans": "조각(품)"
+  },
+  {
+   "k": "meaning",
+   "q": "recognizable",
+   "ans": "알아볼 수 있는"
+  },
+  {
+   "k": "meaning",
+   "q": "intentionally",
+   "ans": "의도적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "resemble",
+   "ans": "닮다"
+  },
+  {
+   "k": "meaning",
+   "q": "sufficiently",
+   "ans": "충분히"
+  },
+  {
+   "k": "meaning",
+   "q": "injure",
+   "ans": "다치게 하다"
+  },
+  {
+   "k": "meaning",
+   "q": "computation",
+   "ans": "계산"
+  },
+  {
+   "k": "meaning",
+   "q": "complexity",
+   "ans": "복잡성"
+  },
+  {
+   "k": "spell",
+   "q": "관리, 공무원",
+   "ans": "official"
+  },
+  {
+   "k": "spell",
+   "q": "지적인",
+   "ans": "intellectual"
+  },
+  {
+   "k": "spell",
+   "q": "도약",
+   "ans": "leap"
+  },
+  {
+   "k": "spell",
+   "q": "독립적인",
+   "ans": "independent"
+  },
+  {
+   "k": "spell",
+   "q": "기록하다",
+   "ans": "record"
+  },
+  {
+   "k": "spell",
+   "q": "~을 당연하게 여기다",
+   "ans": "take ~ for granted"
+  },
+  {
+   "k": "spell",
+   "q": "문명",
+   "ans": "civilization"
+  },
+  {
+   "k": "spell",
+   "q": "드러내다, 보여 주다",
+   "ans": "reveal"
+  },
+  {
+   "k": "spell",
+   "q": "반사회적인",
+   "ans": "antisocial"
+  },
+  {
+   "k": "spell",
+   "q": "경향",
+   "ans": "tendency"
+  },
+  {
+   "k": "spell",
+   "q": "강조",
+   "ans": "emphasis"
+  },
+  {
+   "k": "spell",
+   "q": "~을 고려하다",
+   "ans": "take account of"
+  },
+  {
+   "k": "spell",
+   "q": "진화",
+   "ans": "evolution"
+  },
+  {
+   "k": "spell",
+   "q": "냄새",
+   "ans": "odor"
+  },
+  {
+   "k": "spell",
+   "q": "식별하다, 확인하다",
+   "ans": "identify"
+  },
+  {
+   "k": "spell",
+   "q": "익숙한, 친숙한",
+   "ans": "familiar"
+  },
+  {
+   "k": "spell",
+   "q": "적응하다",
+   "ans": "adapt"
+  },
+  {
+   "k": "spell",
+   "q": "환경, 상황",
+   "ans": "circumstance"
+  },
+  {
+   "k": "spell",
+   "q": "맞추다, 조정하다",
+   "ans": "adjust"
+  },
+  {
+   "k": "spell",
+   "q": "유망한",
+   "ans": "promising"
+  },
+  {
+   "k": "spell",
+   "q": "불편함",
+   "ans": "discomfort"
+  },
+  {
+   "k": "spell",
+   "q": "사실주의",
+   "ans": "realism"
+  },
+  {
+   "k": "spell",
+   "q": "조각(품)",
+   "ans": "sculpture"
+  },
+  {
+   "k": "spell",
+   "q": "알아볼 수 있는",
+   "ans": "recognizable"
+  },
+  {
+   "k": "spell",
+   "q": "의도적으로",
+   "ans": "intentionally"
+  },
+  {
+   "k": "spell",
+   "q": "닮다",
+   "ans": "resemble"
+  },
+  {
+   "k": "spell",
+   "q": "충분히",
+   "ans": "sufficiently"
+  },
+  {
+   "k": "spell",
+   "q": "다치게 하다",
+   "ans": "injure"
+  },
+  {
+   "k": "spell",
+   "q": "계산",
+   "ans": "computation"
+  },
+  {
+   "k": "spell",
+   "q": "복잡성",
+   "ans": "complexity"
+  },
+  {
+   "k": "context",
+   "q": "At the end of the show, the magician finally ____ the secret behind his famous trick to the surprised audience.",
+   "hint": "r",
+   "ans": "revealed",
+   "ko": "공연이 끝날 무렵, 그 마술사는 마침내 놀란 관객들에게 자신의 유명한 마술 뒤에 숨은 비밀을 드러냈다."
+  },
+  {
+   "k": "context",
+   "q": "The police used security camera footage to ____ the man who had stolen bikes from the school parking lot.",
+   "hint": "i",
+   "ans": "identify",
+   "ko": "경찰은 학교 주차장에서 자전거를 훔친 남자를 확인하기 위해 보안 카메라 영상을 이용했다."
+  },
+  {
+   "k": "context",
+   "q": "Over millions of years of evolution, camels have ____ to desert life so well that they can go for days without drinking water.",
+   "hint": "a",
+   "ans": "adapted",
+   "ko": "수백만 년의 진화를 거치며 낙타는 사막 생활에 아주 잘 적응해서 물을 마시지 않고도 며칠을 지낼 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The young pianist showed ____ talent at the national contest, and many experts expect her to become a star.",
+   "hint": "p",
+   "ans": "promising",
+   "ko": "그 젊은 피아니스트는 전국 대회에서 유망한 재능을 보여 주었고, 많은 전문가들은 그녀가 스타가 될 것으로 기대한다."
+  },
+  {
+   "k": "context",
+   "q": "Wearing new shoes on a long hike can cause great ____, so it is better to break them in first.",
+   "hint": "d",
+   "ans": "discomfort",
+   "ko": "긴 하이킹에 새 신발을 신으면 큰 불편함이 생길 수 있으므로, 먼저 길들이는 것이 낫다."
+  },
+  {
+   "k": "context",
+   "q": "The writer ____ left the ending of the story open so that readers could imagine what happened next.",
+   "hint": "i",
+   "ans": "intentionally",
+   "ko": "그 작가는 독자들이 다음에 무슨 일이 일어났는지 상상할 수 있도록 의도적으로 이야기의 결말을 열어 두었다."
+  },
+  {
+   "k": "context",
+   "q": "Make sure the chicken is ____ cooked before you serve it, or it may make your guests sick.",
+   "hint": "s",
+   "ans": "sufficiently",
+   "ko": "닭고기를 내놓기 전에 충분히 익었는지 확인해라, 그렇지 않으면 손님들이 탈이 날 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Three people were seriously ____ in the car accident that happened on the icy road last night.",
+   "hint": "i",
+   "ans": "injured",
+   "ko": "어젯밤 빙판길에서 일어난 교통사고로 세 사람이 크게 다쳤다."
+  },
+  {
+   "k": "context",
+   "q": "Many of us take clean tap water for ____, but millions of people still cannot get it.",
+   "hint": "g",
+   "ans": "granted",
+   "ko": "우리 중 많은 사람들은 깨끗한 수돗물을 당연하게 여기지만, 수백만 명의 사람들은 여전히 그것을 얻지 못한다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ of the new tax system made it difficult for many small business owners to understand it.",
+   "hint": "c",
+   "ans": "complexity",
+   "ko": "새 세금 제도의 복잡성 때문에 많은 소상공인들이 그것을 이해하기 어려웠다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The [ rising / risen ] cost of food has forced many families to allocate less money to eating out and more to groceries.",
+   "ans": "rising"
+  },
+  {
+   "k": "pick",
+   "q": "The police finally found the [ stealing / stolen ] car parked behind an abandoned factory outside the city, but most of its expensive parts had already been removed.",
+   "ans": "stolen"
+  },
+  {
+   "k": "pick",
+   "q": "Parents should never leave a [ sleeping / slept ] baby alone in a car, even for a few minutes.",
+   "ans": "sleeping"
+  },
+  {
+   "k": "pick",
+   "q": "The man [ selling / sold ] fresh vegetables at the market every Sunday is my best friend’s father.",
+   "ans": "selling"
+  },
+  {
+   "k": "pick",
+   "q": "Most of the paintings [ displaying / displayed ] in the main hall were donated by prominent local artists last year.",
+   "ans": "displayed"
+  },
+  {
+   "k": "pick",
+   "q": "Students [ wishing / wished ] to join the robotics club must pass a rigorous test, as only twenty places are available this year.",
+   "ans": "wishing"
+  },
+  {
+   "k": "pick",
+   "q": "The ending of the novel was so [ disappointing / disappointed ] that many readers, who had waited three years for it, wrote angry reviews online and demanded a sequel.",
+   "ans": "disappointing"
+  },
+  {
+   "k": "pick",
+   "q": "The [ exciting / excited ] fans waited outside the stadium for hours, hoping to get the players’ autographs after the match.",
+   "ans": "excited"
+  },
+  {
+   "k": "pick",
+   "q": "Many students find history class [ bored / boring ] because they have to memorize so many arbitrary dates and names.",
+   "ans": "boring"
+  },
+  {
+   "k": "pick",
+   "q": "The noise from the construction site kept the baby [ crying / cried ] for almost an hour last night, so several residents filed a formal complaint with the city.",
+   "ans": "crying"
+  },
+  {
+   "k": "pick",
+   "q": "I had my old bike [ repairing / repaired ] at the shop near my school before the long cycling trip along the coast, which takes three days.",
+   "ans": "repaired"
+  },
+  {
+   "k": "pick",
+   "q": "When I walked into the gym, I heard my name [ calling / called ] through the speakers by the coach.",
+   "ans": "called"
+  },
+  {
+   "k": "pick",
+   "q": "[ Finishing / Finished ] her homework early, she went out to play badminton with her friends in the park.",
+   "ans": "Finishing"
+  },
+  {
+   "k": "pick",
+   "q": "[ Opening / Opened ] the door of the classroom, the teacher found that all the students had already gone home.",
+   "ans": "Opening"
+  },
+  {
+   "k": "pick",
+   "q": "[ Hear / Hearing ] the news of the approaching typhoon, many families canceled their trips to the island and took extra precautions.",
+   "ans": "Hearing"
+  },
+  {
+   "k": "pick",
+   "q": "[ Turned / Turning ] right at the next corner, you will find the post office, which is next to a small bakery famous for its fresh bread and cakes.",
+   "ans": "Turning"
+  },
+  {
+   "k": "pick",
+   "q": "[ Being / Been ] sick with a bad cold, Minho could not take part in the compulsory school marathon last Friday.",
+   "ans": "Being"
+  },
+  {
+   "k": "pick",
+   "q": "The girls walked along the beach for hours, [ collected / collecting ] colorful shells and stones for their art project.",
+   "ans": "collecting"
+  },
+  {
+   "k": "pick",
+   "q": "[ Building / Built ] more than five hundred years ago, the stone bridge is still used by local farmers every day, although it is now protected as a national treasure.",
+   "ans": "Built"
+  },
+  {
+   "k": "pick",
+   "q": "[ Surprised / Surprising ] by the sudden noise, the cat jumped off the table and hid under the sofa.",
+   "ans": "Surprised"
+  },
+  {
+   "k": "pick",
+   "q": "[ Damaged / Damaging ] by the strong wind, the old tree in front of the school had to be cut down.",
+   "ans": "Damaged"
+  },
+  {
+   "k": "pick",
+   "q": "[ Having lost / Having been lost ] his wallet on the subway, the man had to borrow money from a stranger to get home.",
+   "ans": "Having lost"
+  },
+  {
+   "k": "pick",
+   "q": "[ Not having / Having not ] enough money for a taxi, the students had to wait for the last bus in the freezing cold.",
+   "ans": "Not having"
+  },
+  {
+   "k": "pick",
+   "q": "[ Having been told / Having told ] about the change in the schedule, the students arrived at school an hour later than usual and found the gates still closed.",
+   "ans": "Having been told"
+  },
+  {
+   "k": "pick",
+   "q": "[ It / There ] being no bus after midnight, we had to take an expensive taxi home from the concert hall.",
+   "ans": "There"
+  },
+  {
+   "k": "pick",
+   "q": "My father fell asleep on the sofa with the TV [ turning / turned ] on, so I quietly turned it off and covered him with a warm blanket.",
+   "ans": "turned"
+  },
+  {
+   "k": "pick",
+   "q": "The runner crossed the finish line with both arms [ raising / raised ] high, smiling at the enthusiastic crowd.",
+   "ans": "raised"
+  },
+  {
+   "k": "pick",
+   "q": "While [ waiting / waited ] for the delayed train, the passengers watched the news on a large screen, and some of them complained to the staff.",
+   "ans": "waiting"
+  },
+  {
+   "k": "pick",
+   "q": "When [ asking / asked ] about her plans, the young singer said she wanted to study music at a prestigious school abroad.",
+   "ans": "asked"
+  },
+  {
+   "k": "pick",
+   "q": "If [ using / used ] properly, this small device can save a substantial amount of electricity in your home every month.",
+   "ans": "used"
+  },
+  {
+   "k": "ox",
+   "q": "The <u>damaging</u> bridge was closed to traffic for two months after the earthquake, and its condition deteriorated further during the rainy season.",
+   "ans": "X → damaged"
+  },
+  {
+   "k": "ox",
+   "q": "The <u>barking</u> dog next door woke up the whole family at five o’clock this morning.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The boy <u>wearing</u> a blue cap in the front row is the versatile captain of our school soccer team.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Most of the cars <u>producing</u> in this factory are exported to countries in Europe and Asia, where small electric cars are becoming prevalent.",
+   "ans": "X → produced"
+  },
+  {
+   "k": "ox",
+   "q": "The students were <u>shocked</u> to learn that their favorite teacher was moving to a prestigious school next semester.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The guest’s speech was so long and <u>bored</u> that many students fell asleep in their seats before it ended.",
+   "ans": "X → boring"
+  },
+  {
+   "k": "ox",
+   "q": "Late last night, I saw a stranger <u>stood</u> in front of our house for almost an hour, which made my whole family feel nervous and intimidated.",
+   "ans": "X → standing (stand)"
+  },
+  {
+   "k": "ox",
+   "q": "You should keep the front door <u>locked</u> while you are home alone at night, as a basic precaution.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Feeling</u> tired after the long and tedious trip, the family went straight to bed without eating dinner.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Walk</u> along the main street after school, I ran into an old friend from elementary school.",
+   "ans": "X → Walking"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Turned</u> to the left at the bank, you will see the bus stop in front of the library.",
+   "ans": "X → Turning"
+  },
+  {
+   "k": "ox",
+   "q": "The old man sat on the bench for hours, <u>feeding</u> bread to the pigeons that gathered around him, as he had done every afternoon since retiring from his job.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Shocking</u> by the bad news, the students could not say a word, and some of them were too overwhelmed to cry.",
+   "ans": "X → Shocked"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Covered</u> with thick snow, the mountain village looked like a scene from a fairy tale.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Having not slept</u> well, Jisu felt sleepy during the math test and could not concentrate on the sophisticated problems.",
+   "ans": "X → Not having slept"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Having finished</u> the science report a week early, the team spent the extra time making their presentation more coherent and persuasive for the judges at the contest.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "All things <u>considered</u>, the school festival this year was a great success for both students and parents.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "She was listening to music with her eyes <u>closing</u> when her mother called her for dinner.",
+   "ans": "X → closed"
+  },
+  {
+   "k": "ox",
+   "q": "While <u>cooked</u> dinner, my father always listens to old songs on the radio in the kitchen.",
+   "ans": "X → cooking"
+  },
+  {
+   "k": "ox",
+   "q": "Although <u>exhausted</u> after the long match, the players stayed to thank the fans who had come to the stadium despite the freezing weather and heavy snow.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "Last weekend, our class visited an organic farm <u>①located</u> near the river outside the city. We saw cows <u>②eating</u> grass in a wide field and a farmer <u>③carrying</u> a heavy basket of fresh eggs. <u>④Exciting</u> by everything we saw, we asked the farmer many questions about the daily work on the farm. The farmer answered them patiently, <u>⑤showing</u> us how to milk a cow by hand.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The festival <u>①held</u> in our town every autumn attracts thousands of visitors from all over the country. This year, the streets were <u>②decorating</u> with colorful lanterns, flowers, and food stands. Children <u>③wearing</u> traditional costumes danced in the square, and the visitors looked <u>④amazed</u> at the magnificent fireworks over the river. <u>⑤Tired</u> but happy, everyone went home late at night, talking about the best moments of the day.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Having lived</u> in a big city all her life, my cousin had never seen a real cow before. When she visited our village, she was <u>②surprised</u> by how quiet and dark the nights were. She spent hours <u>③watching</u> the stars, with her head <u>④resting</u> on a pillow on the grass. The trip was so <u>⑤interested</u> that she wants to come back and stay longer next summer.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The old bridge <u>①building</u> in 1920 is the oldest one in our city and one of its most prominent landmarks. <u>②Made</u> entirely of stone, it has survived many floods and even a serious earthquake. Today, people <u>③crossing</u> the bridge can see a small sign <u>④explaining</u> its long history. <u>⑤Seen</u> at night, the bridge looks even more beautiful with its lights reflected in the water.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "One rainy evening, a boy found a small dog <u>①lying</u> under a bench near the bus stop. Its fur was <u>②soaked</u> with rain, and it looked <u>③frightening</u> and hungry after a long day on the street. The boy spoke to it softly, <u>④holding</u> out a piece of bread from his school bag. <u>⑤Encouraged</u> by the boy’s kind voice, the dog slowly came closer and ate the bread.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Knowing not</u> what to do, the new student stood hesitantly at the door of the crowded cafeteria. A girl <u>②sitting</u> near the window waved, <u>③inviting</u> the newcomer to join her table. <u>④Relieved</u>, the new student walked over, and soon the two were talking like old friends, with their lunch <u>⑤left</u> almost untouched.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Our science teacher showed us a short documentary about active volcanoes in Indonesia and Iceland. We watched hot lava <u>①flowing</u> down the mountain, <u>②destroying</u> everything in its path. The scenes were so <u>③shocking</u> that some students deliberately looked away from the screen. <u>④Asking</u> about the film after class, many of them said it was the most <u>⑤interesting</u> lesson of the whole year.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandfather keeps an old watch <u>①given</u> to him by his father many years ago. He says the watch, <u>②repairing</u> many times over the years, still works perfectly and has retained its original beauty. When he winds it, he sits quietly with his eyes <u>③closed</u>, <u>④listening</u> to its soft ticking. <u>⑤Moved</u> by his story, I promised to take good care of the watch someday.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "There <u>①being</u> no more seats on the bus, we decided to walk to the museum. <u>②Walking</u> along the river, we enjoyed the cool breeze and the autumn leaves. When we arrived, we found the doors <u>③locked</u> because of a sudden power outage. <u>④Disappointed</u>, we sat on a bench, and while <u>⑤waited</u> for the power to return, we shared some snacks.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The documentary <u>①filmed</u> in the Arctic shows polar bears <u>②struggling</u> to find enough food. The melting ice has prolonged their search for food, and many bears look <u>③exhausting</u> after swimming long distances. <u>④Watching</u> the film, viewers realize how serious climate change is, and many of them leave the theater <u>⑤determined</u> to protect the environment.",
+   "ans": "③"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "From around 3000 BC, the Sumerian officials would mark their lists of goods on clay tablets.",
+   "ans": "From around 3000 BC, / [the Sumerian officials] would mark / their lists of goods / on clay tablets. / 기원전 3000년경부터, 수메르의 관리들은 점토판에 상품 목록을 표시하곤 했다."
+  },
+  {
+   "k": "chunk",
+   "q": "It is easy to take the emancipated number for granted as it is so deeply set into modern thought, but to the earliest civilizations it was intellectually new and extremely powerful.",
+   "ans": "[It] is easy / to take the emancipated number for granted / as it is so deeply set / into modern thought, / but to the earliest civilizations / it was intellectually new / and extremely powerful. / 해방된 숫자는 현대의 사고에 아주 깊이 자리 잡고 있어서 당연하게 여기기 쉽지만, 가장 이른 문명들에게 그것은 지적으로 새롭고 매우 강력한 것이었다."
+  },
+  {
+   "k": "chunk",
+   "q": "The emphasis on learning from the ingroup takes little account of individuals.",
+   "ans": "[The emphasis / on learning from the ingroup] takes little account / of individuals. / 내집단으로부터 배우는 것에 대한 강조는 개인을 거의 고려하지 않는다."
+  },
+  {
+   "k": "chunk",
+   "q": "Still, their dislike did not affect their tendency to copy ingroup behavior more closely than outgroup behavior.",
+   "ans": "Still, / [their dislike] did not affect / their tendency / to copy ingroup behavior / more closely / than outgroup behavior. / 그런데도 그들의 반감은 외집단의 행동보다 내집단의 행동을 더 가깝게 모방하는 그들의 경향에 영향을 주지 않았다."
+  },
+  {
+   "k": "chunk",
+   "q": "This is how evolution has shaped our brain: We respond to odors correctly in many different ways, but we are not well-equipped to talk about them.",
+   "ans": "[This] is how evolution has shaped our brain: / [We] respond to odors correctly / in many different ways, / but we are not well-equipped / to talk about them. / 이것이 진화가 우리의 뇌를 형성해 온 방식이다. 즉, 우리는 여러 다양한 방식으로 냄새에 올바르게 반응하지만, 그것에 관해 말할 준비는 잘 갖추어져 있지 않다."
+  },
+  {
+   "k": "chunk",
+   "q": "In one experiment the majority of participants was unable to name very common odors like beer, urine, roses, or motor oil.",
+   "ans": "In one experiment / [the majority of participants] was unable to name / very common odors / like beer, urine, roses, or motor oil. / 한 실험에서 참가자 대다수는 맥주, 소변, 장미, 모터오일 같은 매우 흔한 냄새의 이름을 대지 못했다."
+  },
+  {
+   "k": "chunk",
+   "q": "A particularly powerful way in which human beings adapt and adjust to their circumstances is by changing behaviors in light of the consequences that they yield.",
+   "ans": "[A particularly powerful way / in which human beings adapt and adjust / to their circumstances] is / by changing behaviors / in light of the consequences / that they yield. / 인간이 자신의 환경에 적응하고 맞춰 가는 특히 강력한 방법은 행동이 낳는 결과에 비추어 행동을 바꾸는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "A dancer who feels that a particular conditioning exercise is not giving any results is likely to give that exercise up in favor of another one that seems more promising.",
+   "ans": "[A dancer / who feels / that a particular conditioning exercise / is not giving any results] is likely to give that exercise up / in favor of another one / that seems more promising. / 특정한 컨디션 조절 운동이 아무 효과를 내지 못한다고 느끼는 무용수는 더 유망해 보이는 다른 운동을 택하고 그 운동을 그만둘 가능성이 크다."
+  },
+  {
+   "k": "chunk",
+   "q": "We can only surmise their quality based on tales such as that of Zeuxis and Parhassios, the obvious skill in ancient Greek sculpture, and in drawings that survive on ancient Greek pottery.",
+   "ans": "[We] can only surmise their quality / based on tales / such as that of Zeuxis and Parhassios, / the obvious skill in ancient Greek sculpture, / and in drawings / that survive on ancient Greek pottery. / 우리는 Zeuxis와 Parhassios의 이야기 같은 일화, 고대 그리스 조각에 분명히 드러나는 기량, 그리고 고대 그리스 도자기에 남아 있는 그림을 바탕으로 그것들의 수준을 짐작할 수 있을 뿐이다."
+  },
+  {
+   "k": "chunk",
+   "q": "They succeeded at making artwork that did not copy anything, thus demonstrating that the ancient Greek view of art as mimesis — simple copying — does not sufficiently define art.",
+   "ans": "[They] succeeded at making artwork / that did not copy anything, / thus demonstrating / that the ancient Greek view of art / as mimesis — simple copying — / does not sufficiently define art. / 그들은 아무것도 모방하지 않은 작품을 만드는 데 성공했고, 그리하여 예술을 모방, 즉 단순한 베끼기로 보는 고대 그리스의 관점이 예술을 충분히 정의하지 못한다는 것을 보여 주었다."
+  },
+  {
+   "k": "chunk",
+   "q": "The most powerful supercomputer on the planet cannot administer the enormous number of computations it takes to run, untethered, on two legs.",
+   "ans": "[The most powerful supercomputer / on the planet] cannot administer / the enormous number of computations / it takes / to run, untethered, on two legs. / 지구상에서 가장 강력한 슈퍼컴퓨터도 매인 데 없이 두 다리로 달리는 데 필요한 엄청난 수의 계산을 처리할 수 없다."
+  },
+  {
+   "k": "chunk",
+   "q": "On the one hand, running seems very easy, but that is only because our bodies are so very good at it.",
+   "ans": "On the one hand, / [running] seems very easy, / but that is only because / our bodies are so very good at it. / 한편으로 달리기는 매우 쉬워 보이지만, 그것은 단지 우리의 몸이 그것을 아주 잘하기 때문이다."
+  },
+  {
+   "k": "arrange",
+   "ko": "도서관 앞에서 전단지를 나눠 주고 있는 학생들은 환경 동아리 회원들이다.",
+   "bogi": "are members of the environmental club / handing out flyers / the students / in front of the library",
+   "ans": "The students handing out flyers in front of the library are members of the environmental club.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "공원 근처에 사는 사람들은 출근 전 매일 아침 호수 주변을 걷는 것을 즐긴다.",
+   "bogi": "enjoy walking around the lake / people / every morning before work / living near the park",
+   "ans": "People living near the park enjoy walking around the lake every morning before work.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "강을 따라 자라는 나무들은 여름에 산책하는 사람들에게 시원한 그늘을 만들어 준다.",
+   "bogi": "provide cool shade / growing along the river / the trees / for walkers in the summer",
+   "ans": "The trees growing along the river provide cool shade for walkers in the summer.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "관광객들은 현지 음식을 맛보고 사진을 찍으며 몇 시간 동안 오래된 시장을 돌아다녔다.",
+   "bogi": "tasting local food and taking pictures / the tourists walked around / for hours, / the old market",
+   "ans": "The tourists walked around the old market for hours, tasting local food and taking pictures.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 가수는 환하게 웃으며 콘서트의 마지막 노래를 부르면서 관객들에게 손을 흔들었다.",
+   "bogi": "singing the last song of the concert with a big smile / waved to the audience, / the singer",
+   "ans": "The singer waved to the audience, singing the last song of the concert with a big smile.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선수들은 빗속에서 자신들을 응원해 준 팬들에게 감사를 표하며 천천히 경기장을 떠났다.",
+   "bogi": "thanking the fans / the players left the field slowly, / who had cheered for them in the rain",
+   "ans": "The players left the field slowly, thanking the fans who had cheered for them in the rain.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "버스를 기다리는 동안, 그 학생들은 다가오는 시험과 주말 계획에 관해 이야기를 나누었다.",
+   "bogi": "the students talked about / while waiting for the bus, / the upcoming exam and their plans for the weekend",
+   "ans": "While waiting for the bus, the students talked about the upcoming exam and their plans for the weekend.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "요리하는 동안에는 절대로 부엌을 오래 비워 두지 마라, 불은 아주 빨리 날 수 있기 때문이다.",
+   "bogi": "never leave the kitchen / while cooking, / because a fire can start very quickly / for a long time,",
+   "ans": "While cooking, never leave the kitchen for a long time, because a fire can start very quickly.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 작은 마을에는 십 대들이 방과 후에 자유 시간을 보낼 안전한 장소가 없어서, 그들 중 많은 수가 그냥 집에 있는다.",
+   "bogi": "so many of them just stay home / there is no safe place / after school in the small town, / to spend their free time / for teenagers",
+   "ans": "There is no safe place for teenagers to spend their free time after school in the small town, so many of them just stay home.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "결승에서 그렇게 강한 팀에게 진 것을 부끄러워할 이유는 없다.",
+   "bogi": "of losing to such a formidable team / there is no reason / in the final / to feel ashamed",
+   "ans": "There is no reason to feel ashamed of losing to such a formidable team in the final.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "반려동물과 함께 자란 아이들은 다른 생명체를 더 배려할 가능성이 크다.",
+   "bogi": "are likely / children who grow up with pets / for other living things / to show more care",
+   "ans": "Children who grow up with pets are likely to show more care for other living things.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "물을 충분히 마시지 않는 사람들은 늦은 오후에 두통과 피로를 겪기 쉽다.",
+   "bogi": "to suffer from headaches and fatigue / people who do not drink enough water / in the late afternoon / are likely",
+   "ans": "People who do not drink enough water are likely to suffer from headaches and fatigue in the late afternoon.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "From around 3000 BC, the Sumerian officials would mark their lists of goods on clay tablets. If they wanted to record five fish, they would mark five pictures of a fish. Their first great intellectual leap came from separating the number from the object they were counting. In other words, they would represent five fish with a numeral for the number five alongside a symbol for the fish. If they wanted to describe five of something else, they realized they could keep the same numeral and trade the object symbol for a cow, or a jar of oil, or whatever else they were interested in. The Sumerians had developed the idea of an emancipated number, existing in its own right and independent of whatever it is being used to count. It is easy to take the emancipated number for granted as it is so deeply set into modern thought, but to the earliest civilizations it was intellectually new and extremely powerful.\n* numeral: 숫자 ** emancipated: 해방된",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the history of clay tablets in ancient trade",
+    "how the Sumerians raised fish and cattle",
+    "the Sumerian idea of numbers independent of objects",
+    "why ancient people drew such detailed pictures",
+    "the sudden decline of the great Sumerian civilization"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "From around 3000 BC, the Sumerian officials would mark their lists of goods on clay tablets. If they wanted to record five fish, they would mark five pictures of a fish. Their first great intellectual leap came from separating the number from the object they were counting. In other words, they would represent five fish with a numeral for the number five alongside a symbol for the fish. If they wanted to describe five of something else, they realized they could keep the same numeral and trade the object symbol for a cow, or a jar of oil, or whatever else they were interested in. The Sumerians had developed the idea of an emancipated number, existing in its own right and independent of whatever it is being used to count. It is easy to take the emancipated number for granted as it is so deeply set into modern thought, but to the earliest civilizations it was intellectually new and extremely powerful.\n* numeral: 숫자 ** emancipated: 해방된",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Five of Anything: The Birth of the Abstract Number",
+    "Clay Tablets: The Very First Writing Paper in Human History",
+    "How Ancient Officials Collected Taxes",
+    "Why Pictures Are Better Than Numbers",
+    "Trading Fish for Oil in the Ancient World"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "From around 3000 BC, the Sumerian officials would mark their lists of goods on clay tablets. If they wanted to record five fish, they would mark five pictures of a fish. Their first great intellectual leap came from separating the number from the object they were counting. In other words, they would represent five fish with a numeral for the number five alongside a symbol for the fish. If they wanted to describe five of something else, they realized they could keep the same numeral and trade the object symbol for a cow, or a jar of oil, or whatever else they were interested in. The Sumerians had developed the idea of an emancipated number, existing in its own right and independent of whatever it is being used to count. It is easy to take the emancipated number for granted as it is so deeply set into modern thought, but to the earliest civilizations it was intellectually new and extremely powerful.\n* numeral: 숫자 ** emancipated: 해방된",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "수메르 관리들은 점토판에 상품 목록을 표시했다.",
+    "처음에는 물고기 다섯 마리를 물고기 그림 다섯 개로 나타냈다.",
+    "같은 숫자에 대상 기호만 바꿔 다른 물건을 나타낼 수 있었다.",
+    "해방된 숫자 개념은 초기 문명에게도 익숙한 것이었다.",
+    "해방된 숫자는 현대의 사고에 깊이 자리 잡고 있다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The emphasis on learning from the ingroup takes little account of individuals. Amazingly, while we may dislike some of the people in our ingroup, we still copy them. Wilks, Kirby, and Nielsen studied copying behavior in the context of observing how to open a puzzle box. Ingroups and outgroups were distinguished in a minimal way, using simple color coding of wristbands. The children did not simply like all members of their ingroup; they disliked those who behaved in an antisocial fashion. Indeed, they liked these antisocial ingroup members less than the prosocial members of an outgroup. Still, their dislike did not affect their tendency to copy ingroup behavior more closely than outgroup behavior. This overimitation reveals that we are not copying in order to learn how to open a box most efficiently. We want to learn how to do it in the proper way — in other words, conforming to the rules and conventions of the ingroup. This will be appropriately demonstrated even by antisocial ingroup members.\n* distinguish: 식별하다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "아이들은 자신이 개인적으로 좋아하는 사람의 행동만 골라서 모방한다.",
+    "우리는 효율보다 내집단의 방식을 따르기 위해 그들을 모방한다.",
+    "외집단의 행동이 더 효율적이어서 더 자주 모방된다.",
+    "반사회적인 사람은 어느 집단에서나 쉽게 배제된다.",
+    "퍼즐 상자는 여럿이 함께 풀 때 더 빨리 열린다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The emphasis on learning from the ingroup takes little account of individuals. Amazingly, while we may dislike some of the people in our ingroup, we still copy them. Wilks, Kirby, and Nielsen studied copying behavior in the context of observing how to open a puzzle box. Ingroups and outgroups were distinguished in a minimal way, using simple color coding of wristbands. The children did not simply like all members of their ingroup; they disliked those who behaved in an antisocial fashion. Indeed, they liked these antisocial ingroup members less than the prosocial members of an outgroup. Still, their dislike did not affect their tendency to copy ingroup behavior more closely than outgroup behavior. This overimitation reveals that we are not copying in order to learn how to open a box most efficiently. We want to learn how to do it in the proper way — in other words, conforming to the rules and conventions of the ingroup. This will be appropriately demonstrated even by antisocial ingroup members.\n* distinguish: 식별하다",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "실험에서 내집단과 외집단은 입은 옷의 색으로 구분되었다.",
+    "아이들은 자기 내집단의 모든 구성원을 똑같이 좋아했다.",
+    "아이들은 자신이 싫어하는 구성원의 행동은 모방하지 않았다.",
+    "과잉 모방은 상자를 가장 빠르고 효율적으로 여는 방법을 배우기 위한 행동이다.",
+    "아이들은 반사회적인 내집단 구성원을 친사회적인 외집단 구성원보다 덜 좋아했다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Talking about what something smells like is the most basic way of talking about our olfactory experience, and even this most basic way of talking about smells is challenging. There are no words in the English language to describe smells in the same way in which “blue” or “green” describe colors. Instead, to talk about how something smells, we talk about the source of the odor. Things smell “flowery,” “fruity,” or “fishy.” Furthermore, even the most familiar odors are difficult to identify when they are not experienced in their usual context. In one experiment the majority of participants was unable to name very common odors like beer, urine, roses, or motor oil. Obviously, even those who couldn’t name any of these odors would drink the beer but not the urine or the motor oil. This is how evolution has shaped our brain: We respond to odors correctly in many different ways, but we are not well-equipped to talk about them.\n* olfactory: 후각의 ** urine: 소변",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how evolution improved our sense of taste",
+    "why colors are easier to see than smells",
+    "simple ways to train your sense of smell",
+    "the difficulty of describing smells in language",
+    "the long history of the words for colors in English"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Talking about what something smells like is the most basic way of talking about our olfactory experience, and even this most basic way of talking about smells is challenging. There are no words in the English language to describe smells in the same way in which “blue” or “green” describe colors. Instead, to talk about how something smells, we talk about the source of the odor. Things smell “flowery,” “fruity,” or “fishy.” Furthermore, even the most familiar odors are difficult to identify when they are not experienced in their usual context. In one experiment the majority of participants was unable to name very common odors like beer, urine, roses, or motor oil. Obviously, even those who couldn’t name any of these odors would drink the beer but not the urine or the motor oil. This is how evolution has shaped our brain: We respond to odors correctly in many different ways, but we are not well-equipped to talk about them.\n* olfactory: 후각의 ** urine: 소변",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "We Know Smells Well but Can’t Name Them",
+    "Blue or Green: Naming Colors Around the World",
+    "Beer, Roses, and Oil: The Best Smells",
+    "Train Your Nose in Just Ten Days",
+    "Why Animals Smell Better Than Humans"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Talking about what something smells like is the most basic way of talking about our olfactory experience, and even this most basic way of talking about smells is challenging. There are no words in the English language to describe smells in the same way in which “blue” or “green” describe colors. Instead, to talk about how something smells, we talk about the source of the odor. Things smell “flowery,” “fruity,” or “fishy.” Furthermore, even the most familiar odors are difficult to identify when they are not experienced in their usual context. In one experiment the majority of participants was unable to name very common odors like beer, urine, roses, or motor oil. Obviously, even those who couldn’t name any of these odors would drink the beer but not the urine or the motor oil. This is how evolution has shaped our brain: We respond to odors correctly in many different ways, but we are not well-equipped to talk about them.\n* olfactory: 후각의 ** urine: 소변",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nAlthough we (A) ______ to odors correctly in many ways, we have great difficulty (B) ______ them in words.",
+   "choices": [
+    "respond … ignoring",
+    "object … understanding",
+    "respond … describing",
+    "adapt … smelling",
+    "listen … naming"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "A particularly powerful way in which human beings adapt and adjust to their circumstances is by changing behaviors in light of the consequences that they yield. For instance, a child who gets praised by her teacher for doing an exercise correctly is likely to continue doing the exercise in that way. A dancer who feels that a particular conditioning exercise is not giving any results is likely to give that exercise up in favor of another one that seems more promising. In general, we tend to do things that bring us some kind of benefit or act in ways that help us avoid some kind of problem, discomfort, or disadvantage. We also tend to do fewer things (or stop doing things) that lead to problems, discomfort, or disadvantages, and we tend to avoid acting in ways that do not bring any benefit or reward.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "칭찬보다 꾸중이 아이들의 행동을 바꾸는 데 더 효과적이다.",
+    "효과가 없는 운동도 꾸준히 하면 결국 결과가 나온다.",
+    "새로운 운동은 전문가의 조언을 듣고 골라야 한다.",
+    "사람은 불편함을 견뎌야 진정으로 성장할 수 있다.",
+    "사람은 행동의 결과에 따라 행동을 바꾸며 환경에 적응한다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "A particularly powerful way in which human beings adapt and adjust to their circumstances is by changing behaviors in light of the consequences that they yield. For instance, a child who gets praised by her teacher for doing an exercise correctly is likely to continue doing the exercise in that way. A dancer who feels that a particular conditioning exercise is not giving any results is likely to give that exercise up in favor of another one that seems more promising. In general, we tend to do things that bring us some kind of benefit or act in ways that help us avoid some kind of problem, discomfort, or disadvantage. We also tend to do fewer things (or stop doing things) that lead to problems, discomfort, or disadvantages, and we tend to avoid acting in ways that do not bring any benefit or reward.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Dancers Train Harder Than Athletes",
+    "Results Shape What We Do Next",
+    "The Power of a Teacher’s Praise",
+    "Never Quit Your Exercise",
+    "Avoiding Problems Makes Us Weaker"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The ancient Greeks felt that the visual artist’s goal was to copy visual experience. This approach appears in the realism of ancient Greek sculpture and pottery. We must sadly note that, due to the action of time and weather, no paintings from ancient Greek artists exist today. We can only surmise their quality based on tales such as that of Zeuxis and Parhassios, the obvious skill in ancient Greek sculpture, and in drawings that survive on ancient Greek pottery. This definition of art as copying reality has a problem, though. Jackson Pollock, a leader in the New York School of the 1950’s, intentionally did not copy existing objects in his art. While painting these works, Pollock and his fellow artists would consciously avoid making marks or passages that resembled recognizable objects. They succeeded at making artwork that did not copy anything, thus demonstrating that the ancient Greek view of art as mimesis — simple copying — does not sufficiently define art.\n* surmise: 짐작하다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the techniques of ancient Greek pottery",
+    "why ancient Greek paintings disappeared",
+    "the life of Jackson Pollock in New York",
+    "the limits of defining art as copying reality",
+    "how bad weather slowly damages old works of art"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The ancient Greeks felt that the visual artist’s goal was to copy visual experience. This approach appears in the realism of ancient Greek sculpture and pottery. We must sadly note that, due to the action of time and weather, no paintings from ancient Greek artists exist today. We can only surmise their quality based on tales such as that of Zeuxis and Parhassios, the obvious skill in ancient Greek sculpture, and in drawings that survive on ancient Greek pottery. This definition of art as copying reality has a problem, though. Jackson Pollock, a leader in the New York School of the 1950’s, intentionally did not copy existing objects in his art. While painting these works, Pollock and his fellow artists would consciously avoid making marks or passages that resembled recognizable objects. They succeeded at making artwork that did not copy anything, thus demonstrating that the ancient Greek view of art as mimesis — simple copying — does not sufficiently define art.\n* surmise: 짐작하다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "고대 그리스인의 예술관은 조각과 도자기의 사실주의에 나타난다.",
+    "고대 그리스 화가들의 그림은 오늘날 남아 있지 않다.",
+    "Pollock은 1950년대 뉴욕파를 이끈 인물이었다.",
+    "필자는 모방만으로는 예술을 충분히 정의할 수 없다고 본다.",
+    "Pollock은 알아볼 수 있는 사물을 그리려고 애썼다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The ancient Greeks felt that the visual artist’s goal was to copy visual experience. This approach appears in the realism of ancient Greek sculpture and pottery. We must sadly note that, due to the action of time and weather, no paintings from ancient Greek artists exist today. We can only surmise their quality based on tales such as that of Zeuxis and Parhassios, the obvious skill in ancient Greek sculpture, and in drawings that survive on ancient Greek pottery. This definition of art as copying reality has a problem, though. Jackson Pollock, a leader in the New York School of the 1950’s, intentionally did not copy existing objects in his art. While painting these works, Pollock and his fellow artists would consciously avoid making marks or passages that resembled recognizable objects. They succeeded at making artwork that did not copy anything, thus demonstrating that the ancient Greek view of art as mimesis — simple copying — does not sufficiently define art.\n* surmise: 짐작하다",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nThe ancient Greeks saw art as (A) ______ reality, but artists like Pollock showed that art does not have to (B) ______ anything.",
+   "choices": [
+    "imitating … resemble",
+    "imitating … express",
+    "changing … resemble",
+    "inventing … represent",
+    "avoiding … copy"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "If our bodies know best, why are they easily injured when we do something so seemingly natural as running? On the one hand, running seems very easy, but that is only because our bodies are so very good at it. The most powerful supercomputer on the planet cannot administer the enormous number of computations it takes to run, untethered, on two legs. Wherever our running intelligence is, running is not all conscious to us and is so complicated that only the T-1000 Terminators of our imagination are able to do it. Because our running knowledge is buried so deeply within muscle fibres, cells and our DNA, we have to accept that we cannot fully explain its complexities. That doesn’t mean our bodies don’t know how to do it. We may feel our way towards understanding the alchemy of running by learning how to use our senses, getting them firing, and seeing what they are capable of, and accepting that our bodies know more about running than we ever will.\n* untether: 매인 줄을 풀다 ** alchemy: 연금술",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "달리기는 의식적으로 연습해야만 익힐 수 있는 기술이다.",
+    "달리기는 우리가 다 설명할 수 없을 만큼 복잡하며, 몸이 그것을 더 잘 안다.",
+    "슈퍼컴퓨터는 머지않아 달리기의 원리를 모두 밝혀낼 것이다.",
+    "부상을 막으려면 올바른 달리기 자세부터 철저히 배워야 한다.",
+    "달리기를 잘하려면 감각을 기르기보다 다리 근육을 단련하는 것이 훨씬 더 중요하다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "If our bodies know best, why are they easily injured when we do something so seemingly natural as running? On the one hand, running seems very easy, but that is only because our bodies are so very good at it. The most powerful supercomputer on the planet cannot administer the enormous number of computations it takes to run, untethered, on two legs. Wherever our running intelligence is, running is not all conscious to us and is so complicated that only the T-1000 Terminators of our imagination are able to do it. Because our running knowledge is buried so deeply within muscle fibres, cells and our DNA, we have to accept that we cannot fully explain its complexities. That doesn’t mean our bodies don’t know how to do it. We may feel our way towards understanding the alchemy of running by learning how to use our senses, getting them firing, and seeing what they are capable of, and accepting that our bodies know more about running than we ever will.\n* untether: 매인 줄을 풀다 ** alchemy: 연금술",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "달리기는 매우 단순해서 누구나 쉽게 설명할 수 있다.",
+    "가장 강력한 슈퍼컴퓨터는 달리기에 필요한 계산을 처리할 수 있다.",
+    "필자는 감각을 활용하는 법을 배우면 달리기를 이해하는 쪽으로 나아갈 수 있다고 본다.",
+    "우리는 달리는 동안 모든 동작을 의식하면서 움직인다.",
+    "필자는 달리기의 복잡한 원리를 머지않아 과학의 힘으로 완전히 설명할 수 있다고 본다."
+   ],
+   "ans": "③"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "다시 말해, 그들은 숫자 5를 나타내는 숫자를 물고기를 나타내는 기호 옆에 두어 물고기 다섯 마리를 나타내곤 했다.",
+   "bogi": "with a numeral for the number five / in other words, they would represent five fish / alongside a symbol for the fish",
+   "ans": "In other words, they would represent five fish with a numeral for the number five alongside a symbol for the fish.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "가장 이른 문명들에게 해방된 숫자는 지적으로 새롭고 매우 강력한 것이었다.",
+   "bogi": "the emancipated number / be intellectually new / to the earliest civilizations, / and extremely powerful",
+   "ans": "To the earliest civilizations, the emancipated number was intellectually new and extremely powerful.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "실제로 그들은 이 반사회적인 내집단 구성원들을 외집단의 친사회적인 구성원들보다 덜 좋아했다.",
+   "bogi": "less than / indeed, they liked / the prosocial members of an outgroup / these antisocial ingroup members",
+   "ans": "Indeed, they liked these antisocial ingroup members less than the prosocial members of an outgroup.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "Wilks, Kirby, Nielsen은 퍼즐 상자를 여는 방법을 관찰하는 맥락에서 모방 행동을 연구했다.",
+   "bogi": "in the context of / Wilks, Kirby, and Nielsen studied copying behavior / observe / how to open a puzzle box",
+   "ans": "Wilks, Kirby, and Nielsen studied copying behavior in the context of observing how to open a puzzle box.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "냄새의 이름을 대라는 요청을 받은 참가자들 대부분은 맥주나 장미 같은 흔한 냄새조차 알아맞히지 못했다.",
+   "bogi": "could not identify / asked to name the odors / even common smells like beer or roses / most of the participants",
+   "ans": "Most of the participants asked to name the odors could not identify even common smells like beer or roses.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "운동을 정확하게 한 것에 대해 선생님에게 칭찬받은 아이는 그런 방식으로 그것을 계속할 가능성이 크다.",
+   "bogi": "praised by her teacher / is likely to continue doing it / a child / for doing an exercise correctly / in that way",
+   "ans": "A child praised by her teacher for doing an exercise correctly is likely to continue doing it in that way.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "일반적으로, 우리는 어떤 종류의 이익을 가져다주는 일을 하는 경향이 있다.",
+   "bogi": "that bring us / in general, we tend / some kind of benefit / do things",
+   "ans": "In general, we tend to do things that bring us some kind of benefit.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "Jackson Pollock은 자신의 예술에서 의도적으로 존재하는 사물을 모방하지 않았다.",
+   "bogi": "in his art / Jackson Pollock intentionally did not copy / exist objects",
+   "ans": "Jackson Pollock intentionally did not copy existing objects in his art.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "고대 그리스 도자기에 남아 있는 그림들은 그 시대 화가들의 뛰어난 기량을 보여 준다.",
+   "bogi": "on ancient Greek pottery / the drawings / show the great skill / survive / of the painters of that time",
+   "ans": "The drawings surviving on ancient Greek pottery show the great skill of the painters of that time.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "달리기는 단지 우리의 몸이 그것을 아주 잘하기 때문에 매우 쉬워 보인다.",
+   "bogi": "only because / running seems very easy / our bodies are so very good at it",
+   "ans": "Running seems very easy only because our bodies are so very good at it.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "창밖을 바라보며, 그 노인은 어린 시절에 살던 작은 마을을 떠올렸다.",
+   "bogi": "the old man remembered / where he had lived as a child / look out the window, / the small village",
+   "ans": "Looking out the window, the old man remembered the small village where he had lived as a child.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "지진으로 무너진 건물들은 2년 안에 튼튼한 새 자재로 다시 지어졌다.",
+   "bogi": "with strong new materials / the buildings / destroy by the earthquake / were rebuilt / within two years",
+   "ans": "The buildings destroyed by the earthquake were rebuilt with strong new materials within two years.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "마지막 버스가 떠나 버려서, 우리는 차가운 빗속에서 집까지 내내 걸어가야 했다.",
+   "bogi": "we had to walk all the way home / the last bus / in the cold rain / having left,",
+   "ans": "The last bus having left, we had to walk all the way home in the cold rain.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생들은 문을 닫은 채로 회의를 해서, 밖에 있는 누구도 그들의 대화를 들을 수 없었다.",
+   "bogi": "with the door / so nobody outside could hear their conversation / the students held the meeting / close",
+   "ans": "The students held the meeting with the door closed, so nobody outside could hear their conversation.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The students worked at the school cafeteria on weekends receive a small payment from the school.",
+   "ans": "worked → working"
+  },
+  {
+   "k": "fix",
+   "q": "Many of the toys selling at the market were made by hand by local artists in the village, and tourists often buy them as souvenirs for their families.",
+   "ans": "selling → sold"
+  },
+  {
+   "k": "fix",
+   "q": "The results of the survey were very surprised to the skeptical teachers who had expected very different answers.",
+   "ans": "surprised → surprising"
+  },
+  {
+   "k": "fix",
+   "q": "I had my eyes test at the hospital because I could not see the board clearly.",
+   "ans": "test → tested"
+  },
+  {
+   "k": "fix",
+   "q": "Felt hungry after the long and tedious hike, the members of the club stopped at a small restaurant by the road.",
+   "ans": "Felt → Feeling"
+  },
+  {
+   "k": "fix",
+   "q": "Writing in a hurry, the letter was full of spelling mistakes and was hard to read.",
+   "ans": "Writing → Written"
+  },
+  {
+   "k": "fix",
+   "q": "Having not finished his homework, the boy could not go out to play with his friends after dinner.",
+   "ans": "Having not finished → Not having finished"
+  },
+  {
+   "k": "fix",
+   "q": "She was sitting on the sofa with her legs crossing, reading a magazine about travel in Europe.",
+   "ans": "crossing → crossed"
+  },
+  {
+   "k": "fix",
+   "q": "After finished the final exam, the students went to the beach to celebrate the end of the semester.",
+   "ans": "finished → finishing"
+  },
+  {
+   "k": "fix",
+   "q": "Most of the parents felt confusing by the new mandatory rules about using smartphones during lunch breaks.",
+   "ans": "confusing → confused"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "If they wanted to record five fish, they would mark five pictures of a fish.",
+   "ans": "물고기 다섯 마리를 기록하고 싶으면, 그들은 물고기 그림 다섯 개를 표시하곤 했다."
+  },
+  {
+   "k": "tr",
+   "q": "Their first great intellectual leap came from separating the number from the object they were counting.",
+   "ans": "그들의 첫 번째 위대한 지적 도약은 숫자를 그들이 세고 있던 대상과 분리하는 데서 나왔다."
+  },
+  {
+   "k": "tr",
+   "q": "If they wanted to describe five of something else, they realized they could keep the same numeral and trade the object symbol for a cow, or a jar of oil, or whatever else they were interested in.",
+   "ans": "다른 무언가 다섯 개를 나타내고 싶을 때, 그들은 같은 숫자를 그대로 두고 대상 기호를 소나 기름 한 단지, 또는 그 밖에 관심 있는 무엇으로든 바꿀 수 있다는 것을 깨달았다."
+  },
+  {
+   "k": "tr",
+   "q": "The Sumerians had developed the idea of an emancipated number, existing in its own right and independent of whatever it is being used to count.",
+   "ans": "수메르인들은 해방된 숫자, 즉 무엇을 세는 데 쓰이든 상관없이 그 자체로 존재하는 숫자의 개념을 발전시켰다."
+  },
+  {
+   "k": "tr",
+   "q": "It is easy to take the emancipated number for granted as it is so deeply set into modern thought, but to the earliest civilizations it was intellectually new and extremely powerful.",
+   "ans": "해방된 숫자는 현대의 사고에 아주 깊이 자리 잡고 있어서 당연하게 여기기 쉽지만, 가장 이른 문명들에게 그것은 지적으로 새롭고 매우 강력한 것이었다."
+  },
+  {
+   "k": "tr",
+   "q": "Amazingly, while we may dislike some of the people in our ingroup, we still copy them.",
+   "ans": "놀랍게도, 우리는 내집단의 일부 사람들을 싫어할 수도 있지만, 그래도 여전히 그들을 모방한다."
+  },
+  {
+   "k": "tr",
+   "q": "Wilks, Kirby, and Nielsen studied copying behavior in the context of observing how to open a puzzle box.",
+   "ans": "Wilks, Kirby, Nielsen은 퍼즐 상자를 여는 방법을 관찰하는 맥락에서 모방 행동을 연구했다."
+  },
+  {
+   "k": "tr",
+   "q": "The children did not simply like all members of their ingroup; they disliked those who behaved in an antisocial fashion.",
+   "ans": "아이들은 단순히 자기 내집단의 모든 구성원을 좋아한 것이 아니었다. 그들은 반사회적인 방식으로 행동한 구성원들을 싫어했다."
+  },
+  {
+   "k": "tr",
+   "q": "This overimitation reveals that we are not copying in order to learn how to open a box most efficiently.",
+   "ans": "이 과잉 모방은 우리가 상자를 가장 효율적으로 여는 방법을 배우기 위해 모방하는 것이 아님을 보여 준다."
+  },
+  {
+   "k": "tr",
+   "q": "We want to learn how to do it in the proper way — in other words, conforming to the rules and conventions of the ingroup.",
+   "ans": "우리는 그것을 적절한 방식으로, 다시 말해 내집단의 규칙과 관습을 따르면서 하는 방법을 배우고 싶어 한다."
+  },
+  {
+   "k": "tr",
+   "q": "Talking about what something smells like is the most basic way of talking about our olfactory experience, and even this most basic way of talking about smells is challenging.",
+   "ans": "어떤 것이 무슨 냄새가 나는지 이야기하는 것은 우리의 후각 경험을 이야기하는 가장 기본적인 방식인데, 냄새를 이야기하는 이 가장 기본적인 방식조차 어렵다."
+  },
+  {
+   "k": "tr",
+   "q": "There are no words in the English language to describe smells in the same way in which “blue” or “green” describe colors.",
+   "ans": "영어에는 ‘파랑’이나 ‘초록’이 색을 묘사하는 것과 같은 방식으로 냄새를 묘사할 단어가 없다."
+  },
+  {
+   "k": "tr",
+   "q": "Instead, to talk about how something smells, we talk about the source of the odor.",
+   "ans": "대신, 어떤 것의 냄새가 어떤지 이야기하기 위해 우리는 그 냄새의 근원에 관해 이야기한다."
+  },
+  {
+   "k": "tr",
+   "q": "In one experiment the majority of participants was unable to name very common odors like beer, urine, roses, or motor oil.",
+   "ans": "한 실험에서 참가자 대다수는 맥주, 소변, 장미, 모터오일 같은 매우 흔한 냄새의 이름을 대지 못했다."
+  },
+  {
+   "k": "tr",
+   "q": "This is how evolution has shaped our brain: We respond to odors correctly in many different ways, but we are not well-equipped to talk about them.",
+   "ans": "이것이 진화가 우리의 뇌를 형성해 온 방식이다. 즉, 우리는 여러 다양한 방식으로 냄새에 올바르게 반응하지만, 그것에 관해 말할 준비는 잘 갖추어져 있지 않다."
+  },
+  {
+   "k": "tr",
+   "q": "A particularly powerful way in which human beings adapt and adjust to their circumstances is by changing behaviors in light of the consequences that they yield.",
+   "ans": "인간이 자신의 환경에 적응하고 맞춰 가는 특히 강력한 방법은 행동이 낳는 결과에 비추어 행동을 바꾸는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "For instance, a child who gets praised by her teacher for doing an exercise correctly is likely to continue doing the exercise in that way.",
+   "ans": "예를 들어, 운동을 정확하게 한 것에 대해 선생님에게 칭찬받는 아이는 그런 방식으로 그 운동을 계속할 가능성이 크다."
+  },
+  {
+   "k": "tr",
+   "q": "A dancer who feels that a particular conditioning exercise is not giving any results is likely to give that exercise up in favor of another one that seems more promising.",
+   "ans": "특정한 컨디션 조절 운동이 아무 효과를 내지 못한다고 느끼는 무용수는 더 유망해 보이는 다른 운동을 택하고 그 운동을 그만둘 가능성이 크다."
+  },
+  {
+   "k": "tr",
+   "q": "In general, we tend to do things that bring us some kind of benefit or act in ways that help us avoid some kind of problem, discomfort, or disadvantage.",
+   "ans": "일반적으로, 우리는 어떤 종류의 이익을 가져다주는 일을 하거나, 어떤 종류의 문제나 불편함, 불리함을 피하도록 돕는 방식으로 행동하는 경향이 있다."
+  },
+  {
+   "k": "tr",
+   "q": "We also tend to do fewer things (or stop doing things) that lead to problems, discomfort, or disadvantages, and we tend to avoid acting in ways that do not bring any benefit or reward.",
+   "ans": "우리는 또한 문제나 불편함, 불리함으로 이어지는 일은 덜 하고(또는 그만두고), 아무런 이익이나 보상을 가져다주지 않는 방식으로 행동하는 것을 피하는 경향이 있다."
+  },
+  {
+   "k": "tr",
+   "q": "The ancient Greeks felt that the visual artist’s goal was to copy visual experience.",
+   "ans": "고대 그리스인들은 시각 예술가의 목표가 시각적 경험을 모방하는 것이라고 생각했다."
+  },
+  {
+   "k": "tr",
+   "q": "We can only surmise their quality based on tales such as that of Zeuxis and Parhassios, the obvious skill in ancient Greek sculpture, and in drawings that survive on ancient Greek pottery.",
+   "ans": "우리는 Zeuxis와 Parhassios의 이야기 같은 일화, 고대 그리스 조각에 분명히 드러나는 기량, 그리고 고대 그리스 도자기에 남아 있는 그림을 바탕으로 그것들의 수준을 짐작할 수 있을 뿐이다."
+  },
+  {
+   "k": "tr",
+   "q": "Jackson Pollock, a leader in the New York School of the 1950’s, intentionally did not copy existing objects in his art.",
+   "ans": "1950년대 뉴욕파의 지도자였던 Jackson Pollock은 자신의 예술에서 의도적으로 존재하는 사물을 모방하지 않았다."
+  },
+  {
+   "k": "tr",
+   "q": "While painting these works, Pollock and his fellow artists would consciously avoid making marks or passages that resembled recognizable objects.",
+   "ans": "이 작품들을 그리는 동안 Pollock과 동료 예술가들은 알아볼 수 있는 사물을 닮은 흔적이나 부분을 만드는 것을 의식적으로 피하곤 했다."
+  },
+  {
+   "k": "tr",
+   "q": "They succeeded at making artwork that did not copy anything, thus demonstrating that the ancient Greek view of art as mimesis — simple copying — does not sufficiently define art.",
+   "ans": "그들은 아무것도 모방하지 않은 작품을 만드는 데 성공했고, 그리하여 예술을 모방, 즉 단순한 베끼기로 보는 고대 그리스의 관점이 예술을 충분히 정의하지 못한다는 것을 보여 주었다."
+  },
+  {
+   "k": "tr",
+   "q": "If our bodies know best, why are they easily injured when we do something so seemingly natural as running?",
+   "ans": "우리의 몸이 가장 잘 안다면, 왜 우리가 달리기처럼 겉보기에 아주 자연스러운 일을 할 때 몸은 쉽게 다치는가?"
+  },
+  {
+   "k": "tr",
+   "q": "The most powerful supercomputer on the planet cannot administer the enormous number of computations it takes to run, untethered, on two legs.",
+   "ans": "지구상에서 가장 강력한 슈퍼컴퓨터도 매인 데 없이 두 다리로 달리는 데 필요한 엄청난 수의 계산을 처리할 수 없다."
+  },
+  {
+   "k": "tr",
+   "q": "Wherever our running intelligence is, running is not all conscious to us and is so complicated that only the T-1000 Terminators of our imagination are able to do it.",
+   "ans": "우리의 달리기 지능이 어디에 있든, 달리기는 우리에게 전부 의식되는 것이 아니며, 너무 복잡해서 우리 상상 속의 T-1000 터미네이터만이 그것을 할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Because our running knowledge is buried so deeply within muscle fibres, cells and our DNA, we have to accept that we cannot fully explain its complexities.",
+   "ans": "우리의 달리기 지식은 근육 섬유, 세포, 그리고 우리의 DNA 속에 아주 깊이 묻혀 있기 때문에, 우리는 그것의 복잡성을 완전히 설명할 수 없다는 것을 받아들여야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "We may feel our way towards understanding the alchemy of running by learning how to use our senses, getting them firing, and seeing what they are capable of, and accepting that our bodies know more about running than we ever will.",
+   "ans": "우리는 감각을 사용하는 법을 배우고, 감각을 활성화하고, 감각이 무엇을 할 수 있는지 보고, 우리의 몸이 우리가 앞으로 알게 될 것보다 달리기에 대해 더 많이 안다는 것을 받아들임으로써 달리기의 연금술을 더듬더듬 이해해 나갈 수 있을 것이다."
+  }
+ ]
+}

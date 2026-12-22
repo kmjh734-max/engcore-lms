@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "assume",
+   "ans": "가정하다"
+  },
+  {
+   "k": "meaning",
+   "q": "productive",
+   "ans": "생산적인"
+  },
+  {
+   "k": "meaning",
+   "q": "efficient",
+   "ans": "효율적인"
+  },
+  {
+   "k": "meaning",
+   "q": "logical",
+   "ans": "논리적인"
+  },
+  {
+   "k": "meaning",
+   "q": "fallacy",
+   "ans": "오류"
+  },
+  {
+   "k": "meaning",
+   "q": "composition",
+   "ans": "구성"
+  },
+  {
+   "k": "meaning",
+   "q": "interact",
+   "ans": "상호작용하다"
+  },
+  {
+   "k": "meaning",
+   "q": "administrator",
+   "ans": "관리자, 행정 담당자"
+  },
+  {
+   "k": "meaning",
+   "q": "assemble",
+   "ans": "(사람·부품을) 모으다, 조립하다"
+  },
+  {
+   "k": "meaning",
+   "q": "excel",
+   "ans": "뛰어나다"
+  },
+  {
+   "k": "meaning",
+   "q": "evolve",
+   "ans": "진화시키다, 진화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "rehearse",
+   "ans": "예행연습하다"
+  },
+  {
+   "k": "meaning",
+   "q": "forthcoming",
+   "ans": "다가오는"
+  },
+  {
+   "k": "meaning",
+   "q": "penalty",
+   "ans": "불이익, 벌"
+  },
+  {
+   "k": "meaning",
+   "q": "authentic",
+   "ans": "진짜의"
+  },
+  {
+   "k": "meaning",
+   "q": "self-restraint",
+   "ans": "자제, 자기 절제"
+  },
+  {
+   "k": "meaning",
+   "q": "substitute",
+   "ans": "대체물; 대신하다"
+  },
+  {
+   "k": "meaning",
+   "q": "incentive",
+   "ans": "동기, 유인"
+  },
+  {
+   "k": "meaning",
+   "q": "objective",
+   "ans": "객관적인"
+  },
+  {
+   "k": "meaning",
+   "q": "subjective",
+   "ans": "주관적인"
+  },
+  {
+   "k": "meaning",
+   "q": "overestimate",
+   "ans": "과대평가하다"
+  },
+  {
+   "k": "meaning",
+   "q": "optimistic",
+   "ans": "낙관적인"
+  },
+  {
+   "k": "meaning",
+   "q": "significant",
+   "ans": "상당한, 중요한"
+  },
+  {
+   "k": "meaning",
+   "q": "convert",
+   "ans": "전환하다, 바꾸다"
+  },
+  {
+   "k": "meaning",
+   "q": "reinvest",
+   "ans": "재투자하다"
+  },
+  {
+   "k": "meaning",
+   "q": "innovation",
+   "ans": "혁신"
+  },
+  {
+   "k": "meaning",
+   "q": "unify",
+   "ans": "통합하다"
+  },
+  {
+   "k": "meaning",
+   "q": "foundation",
+   "ans": "토대, 기초"
+  },
+  {
+   "k": "meaning",
+   "q": "incredible",
+   "ans": "놀라운"
+  },
+  {
+   "k": "meaning",
+   "q": "distant",
+   "ans": "먼"
+  },
+  {
+   "k": "spell",
+   "q": "가정하다",
+   "ans": "assume"
+  },
+  {
+   "k": "spell",
+   "q": "생산적인",
+   "ans": "productive"
+  },
+  {
+   "k": "spell",
+   "q": "효율적인",
+   "ans": "efficient"
+  },
+  {
+   "k": "spell",
+   "q": "논리적인",
+   "ans": "logical"
+  },
+  {
+   "k": "spell",
+   "q": "오류",
+   "ans": "fallacy"
+  },
+  {
+   "k": "spell",
+   "q": "구성",
+   "ans": "composition"
+  },
+  {
+   "k": "spell",
+   "q": "상호작용하다",
+   "ans": "interact"
+  },
+  {
+   "k": "spell",
+   "q": "관리자, 행정 담당자",
+   "ans": "administrator"
+  },
+  {
+   "k": "spell",
+   "q": "(사람·부품을) 모으다, 조립하다",
+   "ans": "assemble"
+  },
+  {
+   "k": "spell",
+   "q": "뛰어나다",
+   "ans": "excel"
+  },
+  {
+   "k": "spell",
+   "q": "진화시키다, 진화하다",
+   "ans": "evolve"
+  },
+  {
+   "k": "spell",
+   "q": "예행연습하다",
+   "ans": "rehearse"
+  },
+  {
+   "k": "spell",
+   "q": "다가오는",
+   "ans": "forthcoming"
+  },
+  {
+   "k": "spell",
+   "q": "불이익, 벌",
+   "ans": "penalty"
+  },
+  {
+   "k": "spell",
+   "q": "진짜의",
+   "ans": "authentic"
+  },
+  {
+   "k": "spell",
+   "q": "자제, 자기 절제",
+   "ans": "self-restraint"
+  },
+  {
+   "k": "spell",
+   "q": "대체물; 대신하다",
+   "ans": "substitute"
+  },
+  {
+   "k": "spell",
+   "q": "동기, 유인",
+   "ans": "incentive"
+  },
+  {
+   "k": "spell",
+   "q": "객관적인",
+   "ans": "objective"
+  },
+  {
+   "k": "spell",
+   "q": "주관적인",
+   "ans": "subjective"
+  },
+  {
+   "k": "spell",
+   "q": "과대평가하다",
+   "ans": "overestimate"
+  },
+  {
+   "k": "spell",
+   "q": "낙관적인",
+   "ans": "optimistic"
+  },
+  {
+   "k": "spell",
+   "q": "상당한, 중요한",
+   "ans": "significant"
+  },
+  {
+   "k": "spell",
+   "q": "전환하다, 바꾸다",
+   "ans": "convert"
+  },
+  {
+   "k": "spell",
+   "q": "재투자하다",
+   "ans": "reinvest"
+  },
+  {
+   "k": "spell",
+   "q": "혁신",
+   "ans": "innovation"
+  },
+  {
+   "k": "spell",
+   "q": "통합하다",
+   "ans": "unify"
+  },
+  {
+   "k": "spell",
+   "q": "토대, 기초",
+   "ans": "foundation"
+  },
+  {
+   "k": "spell",
+   "q": "놀라운",
+   "ans": "incredible"
+  },
+  {
+   "k": "spell",
+   "q": "먼",
+   "ans": "distant"
+  },
+  {
+   "k": "context",
+   "q": "Many first-year students wrongly ____ that the final exam will be easy simply because the midterm was not very difficult.",
+   "hint": "a",
+   "ans": "assume",
+   "ko": "많은 1학년 학생들은 중간고사가 그리 어렵지 않았다는 이유만으로 기말고사도 쉬울 것이라고 잘못 가정한다."
+  },
+  {
+   "k": "context",
+   "q": "Thanks to new software, the factory has become far more ____, producing twice as many cars with the same number of workers.",
+   "hint": "e",
+   "ans": "efficient",
+   "ko": "새 소프트웨어 덕분에 그 공장은 훨씬 더 효율적이 되어, 같은 수의 노동자로 두 배나 많은 자동차를 생산하고 있다."
+  },
+  {
+   "k": "context",
+   "q": "Children who ____ with classmates from diverse backgrounds tend to develop stronger communication skills and greater empathy.",
+   "hint": "i",
+   "ans": "interact",
+   "ko": "다양한 배경의 반 친구들과 상호작용하는 아이들은 더 강한 의사소통 능력과 더 큰 공감 능력을 키우는 경향이 있다."
+  },
+  {
+   "k": "context",
+   "q": "The curator asked several experts to verify whether the ancient manuscript kept in the archive was ____ or a clever copy.",
+   "hint": "a",
+   "ans": "authentic",
+   "ko": "그 큐레이터는 여러 전문가에게 기록 보관소에 보관된 고대 필사본이 진짜인지 정교한 복제품인지 확인해 달라고 요청했다."
+  },
+  {
+   "k": "context",
+   "q": "Some parents offer money as an ____ to encourage their children to read more books during the summer vacation.",
+   "hint": "i",
+   "ans": "incentive",
+   "ko": "어떤 부모들은 여름 방학 동안 자녀가 책을 더 많이 읽도록 격려하기 위해 돈을 동기로 내건다."
+  },
+  {
+   "k": "context",
+   "q": "Judges at the prestigious competition must stay ____ and evaluate each performance without being influenced by their personal feelings.",
+   "hint": "o",
+   "ans": "objective",
+   "ko": "그 권위 있는 대회의 심사위원들은 객관적인 태도를 유지하고 개인적인 감정에 휘둘리지 않고 각 공연을 평가해야 한다."
+  },
+  {
+   "k": "context",
+   "q": "Many investors tend to ____ the profits they will make from new technologies and underestimate the risks involved.",
+   "hint": "o",
+   "ans": "overestimate",
+   "ko": "많은 투자자들은 새로운 기술로 얻을 이익을 과대평가하고 그에 따르는 위험은 과소평가하는 경향이 있다."
+  },
+  {
+   "k": "context",
+   "q": "Despite the immense cost of the project, most residents remained ____ that the new subway line would improve their daily lives.",
+   "hint": "o",
+   "ans": "optimistic",
+   "ko": "그 사업의 막대한 비용에도 불구하고, 대부분의 주민들은 새 지하철 노선이 자신들의 일상생활을 개선할 것이라고 여전히 낙관했다."
+  },
+  {
+   "k": "context",
+   "q": "The recipe lists every amount in ounces, so I had to ____ all the measurements to grams before I started cooking.",
+   "hint": "c",
+   "ans": "convert",
+   "ko": "그 요리법은 모든 양을 온스로 적어 놓아서, 나는 요리를 시작하기 전에 모든 분량을 그램으로 바꿔야 했다."
+  },
+  {
+   "k": "context",
+   "q": "Regular reading in early childhood lays a solid ____ for the language skills that students need later in school.",
+   "hint": "f",
+   "ans": "foundation",
+   "ko": "어린 시절의 규칙적인 독서는 학생들이 나중에 학교에서 필요로 하는 언어 능력의 튼튼한 토대를 마련해 준다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "Never [ has the municipal government / the municipal government has ] allocated so much money to the restoration of historic buildings in the old district.",
+   "ans": "has the municipal government"
+  },
+  {
+   "k": "pick",
+   "q": "Little [ the young engineers realized / did the young engineers realize ] that the prototype they had assembled in a garage would eventually change the entire industry.",
+   "ans": "did the young engineers realize"
+  },
+  {
+   "k": "pick",
+   "q": "Under no circumstances [ applicants should / should applicants ] submit their essays after the deadline, as late submissions will not be evaluated by the committee or returned to the students.",
+   "ans": "should applicants"
+  },
+  {
+   "k": "pick",
+   "q": "Only after the inspectors had thoroughly checked every wall of the damaged building [ the residents were / were the residents ] allowed to return to their homes.",
+   "ans": "were the residents"
+  },
+  {
+   "k": "pick",
+   "q": "Only by comparing data collected from thousands of patients [ researchers can / can researchers ] determine whether the new treatment is truly effective.",
+   "ans": "can researchers"
+  },
+  {
+   "k": "pick",
+   "q": "Only when the team members began to interact more openly [ did the project / the project did ] start to make real progress toward its goal of launching the product.",
+   "ans": "did the project"
+  },
+  {
+   "k": "pick",
+   "q": "Not until the final results were published [ the scientists noticed / did the scientists notice ] the significant error in their calculations, which had been repeated in every report since the study began.",
+   "ans": "did the scientists notice"
+  },
+  {
+   "k": "pick",
+   "q": "No sooner had the new game console gone on sale [ when / than ] thousands of customers lined up in front of stores across the country, some of whom had waited all night.",
+   "ans": "than"
+  },
+  {
+   "k": "pick",
+   "q": "Hardly had the speaker finished her presentation [ when / than ] the audience began to ask questions about the innovation she had described and how it could be applied in their own companies.",
+   "ans": "when"
+  },
+  {
+   "k": "pick",
+   "q": "Along the walls of the museum’s main hall, which was recently renovated, [ hang / hangs ] portraits of the scientists who founded the institute.",
+   "ans": "hang"
+  },
+  {
+   "k": "pick",
+   "q": "Deep inside the ancient cave [ lives / live ] several species of blind fish that have evolved without any sunlight for millions of years, according to biologists who explored the cave.",
+   "ans": "live"
+  },
+  {
+   "k": "pick",
+   "q": "On the top shelf of the old bookcase in the archive [ was / were ] a collection of letters written by a renowned astronomer who had observed Orion for forty years.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "So convincing [ the evidence was / was the evidence ] presented by the researchers that even the most skeptical critics changed their minds.",
+   "ans": "was the evidence"
+  },
+  {
+   "k": "pick",
+   "q": "Buried beneath the floor of the ancient temple [ was / were ] dozens of clay pots that archaeologists believe were used in religious ceremonies more than two thousand years ago.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "Equally significant [ is / are ] the fact that the new currency reduced transaction costs for small companies across the region, allowing them to compete with much larger international firms.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "The administrator did not notice the error in the test results, and [ neither did / so did ] the head of IT, who assumed someone else was in charge.",
+   "ans": "neither did"
+  },
+  {
+   "k": "pick",
+   "q": "People who play the lottery are often optimistic about winning, and [ so are / so do ] those who invest all their savings in risky stocks.",
+   "ans": "so are"
+  },
+  {
+   "k": "pick",
+   "q": "Humans excel at imagining future events, and [ so are / so do ] some animals, such as crows, which can plan how to obtain food later.",
+   "ans": "so do"
+  },
+  {
+   "k": "pick",
+   "q": "There [ seem / seems ] to be several reasons why people overestimate the likelihood of rare events such as plane crashes, even when they know the real statistics.",
+   "ans": "seem"
+  },
+  {
+   "k": "pick",
+   "q": "There [ is / are ] a growing body of evidence suggesting that the brain uses the same regions to imagine a scene as to view one, as several brain-imaging studies have shown.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "There [ used to being / used to be ] a small observatory on the hill where local students could look at distant stars through a large telescope donated by a retired astronomer.",
+   "ans": "used to be"
+  },
+  {
+   "k": "pick",
+   "q": "The researchers wanted to find out [ why do people / why people ] treat a one-percent chance as if it were much more likely, even after the real odds are explained.",
+   "ans": "why people"
+  },
+  {
+   "k": "pick",
+   "q": "Nobody on the team could explain [ how the error was / how was the error ] discovered so late in the development of the prototype.",
+   "ans": "how the error was"
+  },
+  {
+   "k": "pick",
+   "q": "The survey asked hundreds of investors [ whether they / did they ] believed that a common currency would help their businesses grow over the next decade.",
+   "ans": "whether they"
+  },
+  {
+   "k": "pick",
+   "q": "[ Do you think why / Why do you think ] some highly skilled teams fail even when every member is productive and efficient and the project has enough funding?",
+   "ans": "Why do you think"
+  },
+  {
+   "k": "pick",
+   "q": "[ What do you suppose / Do you suppose what ] the astronomers will discover when the new telescope begins collecting light from distant galaxies?",
+   "ans": "What do you suppose"
+  },
+  {
+   "k": "pick",
+   "q": "[ Do you know who / Who do you know ] was in charge of collating the test results before the product was released to the public?",
+   "ans": "Do you know who"
+  },
+  {
+   "k": "pick",
+   "q": "It was [ so an incredible / such an incredible ] discovery that astronomers from around the world gathered at the observatory to study the data together for several weeks.",
+   "ans": "such an incredible"
+  },
+  {
+   "k": "pick",
+   "q": "The new conference hall is [ enough large / large enough ] to hold all the delegates from the twenty countries that share the common currency, along with hundreds of journalists.",
+   "ans": "large enough"
+  },
+  {
+   "k": "pick",
+   "q": "Few investors realize [ how quickly / how quick ] small transaction costs can add up when funds are converted between different currencies every month.",
+   "ans": "how quickly"
+  },
+  {
+   "k": "ox",
+   "q": "Seldom <u>do investors consider</u> how much they lose to transaction costs when they convert funds between currencies, even though these costs can add up to a significant amount every year.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Rarely <u>the team members discussed</u> their roles openly, so nobody noticed that two people were doing the same task.",
+   "ans": "X → did the team members discuss"
+  },
+  {
+   "k": "ox",
+   "q": "Only after the prototype had failed several tests <u>did the engineers realize</u> that the team lacked a stable center and that nobody was in charge of the final decision.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Not until the results were announced <u>the investors understood</u> how badly they had overestimated their chances of success.",
+   "ans": "X → did the investors understand"
+  },
+  {
+   "k": "ox",
+   "q": "No sooner had the astronomer pointed the telescope at the sky <u>when</u> a bright light appeared near the constellation.",
+   "ans": "X → than"
+  },
+  {
+   "k": "ox",
+   "q": "Among the most significant innovations of the last century <u>is</u> the ability to send information instantly across the world.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "In the corner of the laboratory <u>was</u> several prototypes that the engineers had assembled during the previous year.",
+   "ans": "X → were"
+  },
+  {
+   "k": "ox",
+   "q": "So efficient <u>was</u> the new system that the company was able to reinvest its savings in research within a year.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The administrator didn’t check the data, and <u>neither the head of IT did</u>, so the error went unnoticed for weeks.",
+   "ans": "X → neither did the head of IT"
+  },
+  {
+   "k": "ox",
+   "q": "There <u>seem</u> to be a common belief among lottery players that their chances of winning are much higher than they are, even though the odds are printed on every ticket.",
+   "ans": "X → seems"
+  },
+  {
+   "k": "ox",
+   "q": "The professor asked the students <u>what they had learned</u> from the experiment on visual imagery that they had conducted in the laboratory last week.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Nobody knows <u>what caused</u> the sudden failure of the satellite shortly after it was launched into orbit from the space center in southern France.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The manager wondered <u>why did the two skilled workers</u> assume that the other was in charge of the task.",
+   "ans": "X → why the two skilled workers"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Who do you think</u> should be responsible for collating the test results before the product is released?",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Do you think what</u> the government should do first to reduce the transaction costs of small companies?",
+   "ans": "X → What do you think"
+  },
+  {
+   "k": "ox",
+   "q": "It was <u>so complex a problem</u> that even experienced economists could not agree on how to solve it.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The conference hall was <u>enough spacious</u> to hold all the delegates who had come from more than twenty countries.",
+   "ans": "X → spacious enough"
+  },
+  {
+   "k": "ox",
+   "q": "Few people realize <u>how distant</u> the stars in Orion’s belt really are from our planet, even though they can easily see them at night.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Under no circumstances <u>you should share</u> your password with anyone, even if the person claims to work for the bank.",
+   "ans": "X → should you share"
+  },
+  {
+   "k": "ox",
+   "q": "Little <u>did the players know</u> that the odds of winning the national lottery were roughly one in 175 million, far lower than they had imagined.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "Rarely <u>①do people stop</u> to think carefully about how they make important decisions about money, health, and safety. When they face a choice, they <u>②often rely</u> on feelings rather than numbers. Only after they lose money <u>③do they realize</u> how badly they misjudged the odds, and there <u>④seems</u> to be many reasons for this. Psychologists who study decision making want to know <u>⑤why people overestimate</u> rare events such as plane crashes.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Never <u>①the company has</u> spent so much on transaction costs as it did last year. Not until the managers studied the budget <u>②did they notice</u> how much money was lost when funds were converted. So significant <u>③was</u> the loss that they decided to use a single currency, and so <u>④did</u> their main partners. Now the managers wonder <u>⑤how much they will save</u> next year if their other partners join the system.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "In the center of the old observatory <u>①stands</u> a telescope that is more than a century old. Through it, several generations of astronomers <u>②have watched</u> distant stars and recorded how their light changes. Do you know <u>③how far does the light travel</u> before it reaches the lens? Few visitors realize <u>④how long</u> the journey takes, and so <u>⑤incredible</u> is the fact that many of them cannot believe it.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "When we assemble a team, we often assume that skilled members will make a skilled team. Hardly <u>①had</u> the new team started working on the prototype <u>②when</u> serious problems appeared in the test results. Neither the administrator nor the engineers <u>③knew</u> who was in charge of the test results. Only after a month <u>④did</u> the leader see the problem, and then the leader asked the team <u>⑤what should they do</u> to fix it.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "There <u>①are</u> many barriers to trade between countries, and transaction costs are among the most significant. Many small companies that sell their products abroad want to know <u>②how can they reduce</u> these costs. Only by using a common currency <u>③can they save</u> a large amount of money. So great <u>④are</u> the savings that the companies can reinvest them in innovation, which <u>⑤benefits</u> the whole economy.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Humans excel at visual imagery, and this ability has helped our species survive for thousands of years. Inside our brains <u>①is</u> a model of the world in which we can rehearse future actions. Little <u>②did</u> early scientists know that the brain uses the same regions to imagine a scene as to see one. Do you know <u>③why is this ability</u> limited even though it is so useful for planning? Not until we feel hungry <u>④do we notice</u> that imagining a feast is not enough, and <u>⑤such a wise limit</u> keeps us alive.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Low-probability events, such as winning the lottery, <u>①tend</u> to factor more into our decisions than they should. Rarely <u>②do</u> lottery players consider the real odds, and few of them know <u>③how small</u> the chance of winning is. There <u>④are</u> many studies on this, and in one of them the researchers asked <u>⑤why did people</u> buy so many tickets.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "At the edge of the small town <u>①stand</u> an old library that was built by the town’s founder. Inside it <u>②are</u> thousands of books that were donated by local families over the past two centuries. Never <u>③have</u> the townspeople allowed it to close, and so important <u>④is</u> the library to them that they raise money for it every year. Visitors who come from other cities often ask the librarian <u>⑤how old</u> the building really is.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Our brains <u>①evolved</u> the ability to create a mental model of the world. Only in this model <u>②can we</u> rehearse forthcoming actions without the risks of doing them in the real world. If such models were perfect, we would have no reason to find real food, and neither <u>③would</u> any other animal. <u>④Do you think what would</u> happen to a hungry animal that could satisfy itself with imagination alone? Few people realize <u>⑤how quickly</u> such an animal would starve in the wild.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The light from distant stars <u>①takes</u> hundreds or even thousands of years to reach our planet. When we look at Betelgeuse, so far away <u>②the star is</u> that we see it as it was six hundred years ago. Beyond it <u>③lie</u> the even more distant stars in Orion’s belt, whose light left them a thousand years ago. Few people realize <u>④how much</u> history is stored in starlight, and <u>⑤such a gift</u> helps us understand the universe.",
+   "ans": "②"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "We can sometimes assume that the whole will be as good as each of its parts.",
+   "ans": "[We] can sometimes assume / that the whole will be as good / as each of its parts. / 우리는 때때로 전체가 그것의 각 부분만큼 좋을 것이라고 가정할 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "It might seem logical to assume that, as a result, the startup will be productive and efficient, too ― but this isn’t necessarily true.",
+   "ans": "[It] might seem logical / to assume / that, as a result, / the startup will be productive and efficient, too / ― but this isn’t necessarily true. / 그 결과 그 스타트업도 생산적이고 효율적일 것이라고 가정하는 것이 논리적으로 보일지도 모르지만, 이것이 반드시 사실인 것은 아니다."
+  },
+  {
+   "k": "chunk",
+   "q": "Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center.",
+   "ans": "Equally, / [a unit composed of good people] / can still be working / on a doomed project, / and a project composed of good ideas / may lack a stable center. / 마찬가지로, 좋은 사람들로 구성된 부서도 여전히 운이 다한 프로젝트를 진행하고 있을 수 있으며, 좋은 아이디어들로 구성된 프로젝트도 안정적인 중심이 없을 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Our brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world.",
+   "ans": "[Our brains] evolved this ability / to create an internal mental picture / or model of the world / in which we can rehearse forthcoming actions, / without the risks or the penalties / of doing them in the real world. / 우리의 뇌는 세상에 대한 내적인 마음속 그림이나 모델을 만드는 이 능력을 진화시켰는데, 그 안에서 우리는 다가올 행동을 실제 세계에서 하는 것의 위험이나 불이익 없이 예행연습할 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast.",
+   "ans": "If your internal model of the world / were a perfect substitute, / then anytime you felt hungry / [you] could simply imagine yourself / at a banquet, / consuming a feast. / 만약 세상에 대한 여러분의 내적 모델이 완벽한 대체물이라면, 배가 고플 때마다 여러분은 그저 연회에서 진수성찬을 먹고 있는 자신을 상상하기만 하면 될 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Low-probability events tend to factor more into decisions than they should.",
+   "ans": "[Low-probability events] tend to factor more / into decisions / than they should. / 낮은 확률 사건들은 그래야 하는 것보다 더 크게 의사 결정에 반영되는 경향이 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices.",
+   "ans": "[Many of the barriers to trade] exist / not because of a lack of markets or customers, / but because there are major barriers / to getting products to market / at competitive prices. / 무역에 대한 장벽 중 많은 것은 시장이나 고객이 부족해서가 아니라 경쟁력 있는 가격으로 상품을 시장에 내놓는 데 큰 장벽이 있기 때문에 존재한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation.",
+   "ans": "[Having a common currency] means / that many of those transaction costs disappear / and the savings can be reinvested / back into firms’ productivity and innovation. / 공동 통화를 갖는다는 것은 그러한 거래 비용 중 많은 것이 사라지고, 절약된 돈이 기업의 생산성과 혁신에 다시 투자될 수 있다는 것을 의미한다."
+  },
+  {
+   "k": "chunk",
+   "q": "By unifying some of the currencies, whole economies benefit and grow more than they would as independents.",
+   "ans": "By unifying some of the currencies, / [whole economies] benefit and grow more / than they would as independents. / 일부 통화를 통합함으로써, 경제 전체가 이익을 얻고 각자 독립적으로 있을 때보다 더 많이 성장한다."
+  },
+  {
+   "k": "chunk",
+   "q": "The light from even our nearest stellar neighbour takes four years to reach us.",
+   "ans": "[The light / from even our nearest stellar neighbour] / takes four years / to reach us. / 우리와 가장 가까운 이웃 별에서 오는 빛조차 우리에게 도달하는 데 4년이 걸린다."
+  },
+  {
+   "k": "chunk",
+   "q": "If you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years.",
+   "ans": "If you look at the bright star Betelgeuse, / which glows in the Orion constellation, / [you] wind time back / more than six hundred years. / 오리온자리에서 빛나는 밝은 별 베텔게우스를 보면, 여러분은 시간을 600년 넘게 되감는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us.",
+   "ans": "[Their light], / familiar to generations of humans, / has travelled at least 1,000 years / to reach us. / 여러 세대의 인류에게 친숙한 그 별들의 빛은 우리에게 도달하기 위해 적어도 1,000년을 이동해 왔다."
+  },
+  {
+   "k": "arrange",
+   "ko": "새로운 언어를 배우기 시작할 때 나이가 어릴수록, 그것을 원어민처럼 발음하기가 더 쉬워진다.",
+   "bogi": "the easier it becomes / when you start learning a new language, / the younger you are / to pronounce it like a native speaker",
+   "ans": "The younger you are when you start learning a new language, the easier it becomes to pronounce it like a native speaker.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "한 팀의 구성원들이 더 자주 소통할수록, 그 팀이 같은 일을 두 번 할 가능성은 더 적어진다.",
+   "bogi": "the less likely the team is / the more often / to do the same task twice / the members of a team communicate,",
+   "ans": "The more often the members of a team communicate, the less likely the team is to do the same task twice.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 관리자는 모든 시제품이 시장에 출시되기 전에 꼼꼼히 시험되도록 확실히 했다.",
+   "bogi": "before it was released to the market / saw to it / that every prototype was carefully tested / the manager",
+   "ans": "The manager saw to it that every prototype was carefully tested before it was released to the market.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "주최 측은 다른 나라에서 온 참가자들이 자기 나라 통화를 쉽게 바꿀 수 있도록 확실히 했다.",
+   "bogi": "could easily convert their currency / the organizers saw to it / from other countries / that participants",
+   "ans": "The organizers saw to it that participants from other countries could easily convert their currency.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 프로젝트는 잘 진행되고 있는 것처럼 보였지만, 팀은 구성원들이 서로 어떻게 상호작용하는지를 확인하지 않았었다.",
+   "bogi": "but the team had not checked / seemed like it was going well, / with each other / the project / how its members interacted",
+   "ans": "The project seemed like it was going well, but the team had not checked how its members interacted with each other.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "실제 확률은 아주 낮았지만, 그 사고는 마치 언제라도 다시 일어날 수 있을 것처럼 느껴졌다.",
+   "bogi": "the accident seemed like / although the real probability was very low, / at any moment / it could happen again",
+   "ans": "Although the real probability was very low, the accident seemed like it could happen again at any moment.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "세 가지 핵심 기술 ― 읽기, 쓰기, 말하기 ― 은 모든 과목에서 성공하는 데 꼭 필요하다.",
+   "bogi": "are essential / three key skills / for success in every subject / ― reading, writing, and speaking ―",
+   "ans": "Three key skills ― reading, writing, and speaking ― are essential for success in every subject.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "가장 가까운 별조차 ― 태양을 빼면 ― 우리로부터 4광년 넘게 떨어져 있다.",
+   "bogi": "is more than four light-years away / ― apart from the Sun ― / from us / even the nearest star",
+   "ans": "Even the nearest star ― apart from the Sun ― is more than four light-years away from us.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "거래 비용 ― 돈을 바꾸고 지급하는 데 드는 비용 ― 은 작은 회사들에게 큰 부담이 될 수 있다.",
+   "bogi": "can be a heavy burden / ― the costs of converting and paying money ― / transaction costs / for small companies",
+   "ans": "Transaction costs ― the costs of converting and paying money ― can be a heavy burden for small companies.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "수년간의 시행착오 끝에, 그 회사는 마침내 모든 직원이 의지할 수 있는 안정적인 체계를 만들었다.",
+   "bogi": "the company finally built / that every employee could depend on / after years of trial and error, / a stable system",
+   "ans": "After years of trial and error, the company finally built a stable system that every employee could depend on.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 천문학자는 지역 학교의 학생들이 밤에 그 안에서 연구할 수 있는 작은 관측소를 세웠다.",
+   "bogi": "that students from local schools / the astronomer set up / could work in at night / a small observatory",
+   "ans": "The astronomer set up a small observatory that students from local schools could work in at night.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "뇌가 미래의 이미지를 어떻게 만들어 내는가는 많은 과학자들이 수십 년 동안 궁금해해 온 질문이다.",
+   "bogi": "is a question / for decades / how the brain creates images of the future / that many scientists have wondered about",
+   "ans": "How the brain creates images of the future is a question that many scientists have wondered about for decades.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "We can sometimes assume that the whole will be as good as each of its parts. Suppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient. It might seem logical to assume that, as a result, the startup will be productive and efficient, too ― but this isn’t necessarily true. The fallacy of composition fails to allow for how the different “parts” interact with each other ― if, for example, your efficient administrator and your highly skilled head of IT each assumes the other is in charge of collating prototype test results, then you have a problem. Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center. When assembling a team with a common goal, always check the overall view as well as the individuals involved.\n* collate: 대조 확인하다 ** prototype: 시제품 *** doomed: 운이 다한",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "유능한 사람만 모으면 팀은 저절로 좋은 성과를 낸다.",
+    "부분이 좋다고 해서 전체도 반드시 좋은 것은 아니다.",
+    "팀원 각자의 능력보다 팀장의 판단이 더 중요하다.",
+    "좋은 아이디어가 많을수록 프로젝트는 더 안정된다.",
+    "새 회사는 경험 많은 관리자를 가장 먼저 뽑아야 한다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "We can sometimes assume that the whole will be as good as each of its parts. Suppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient. It might seem logical to assume that, as a result, the startup will be productive and efficient, too ― but this isn’t necessarily true. The fallacy of composition fails to allow for how the different “parts” interact with each other ― if, for example, your efficient administrator and your highly skilled head of IT each assumes the other is in charge of collating prototype test results, then you have a problem. Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center. When assembling a team with a common goal, always check the overall view as well as the individuals involved.\n* collate: 대조 확인하다 ** prototype: 시제품 *** doomed: 운이 다한",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Hire the Best People, and Success Will Follow",
+    "Why Startups Fail Without Good Ideas",
+    "The Secret of Efficient Administrators",
+    "Good Parts Do Not Always Make a Good Whole",
+    "How to Test Prototypes More Quickly"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "We can sometimes assume that the whole will be as good as each of its parts. Suppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient. It might seem logical to assume that, as a result, the startup will be productive and efficient, too ― but this isn’t necessarily true. The fallacy of composition fails to allow for how the different “parts” interact with each other ― if, for example, your efficient administrator and your highly skilled head of IT each assumes the other is in charge of collating prototype test results, then you have a problem. Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center. When assembling a team with a common goal, always check the overall view as well as the individuals involved.\n* collate: 대조 확인하다 ** prototype: 시제품 *** doomed: 운이 다한",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "필자는 전체가 늘 각 부분만큼 좋다고 본다.",
+    "필자는 스타트업을 예로 들어 설명한다.",
+    "두 사람이 서로 상대가 일을 맡았다고 여기면 문제가 생긴다.",
+    "좋은 사람들로 이루어진 부서도 실패할 프로젝트를 할 수 있다.",
+    "필자는 팀을 꾸릴 때 전체적인 모습도 보라고 조언한다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Humans excel at visual imagery. Our brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world. There are even hints from brain-imaging studies by Harvard University psychologist Steve Kosslyn showing that your brain uses the same regions to imagine a scene as when you actually view one. But evolution has seen to it that such internally generated representations are never as authentic as the real thing. This is a wise bit of self-restraint on your genes’ part. If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast. You would have no incentive to find real food and would soon starve to death. As the Bard said, “You cannot cloy the hungry edge of appetite by bare imagination of a feast.”\n* cloy: 배부르게 하다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "상상력이 풍부할수록 위험한 행동을 피하기가 쉽다.",
+    "머릿속 연습은 실제 연습보다 언제나 더 효과적이다.",
+    "배고픔은 상상만으로도 충분히 달랠 수 있다.",
+    "뇌는 상상과 실제를 전혀 다른 방식으로 처리한다.",
+    "상상이 실제를 대신하지 못하는 것이 생존을 돕는다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Humans excel at visual imagery. Our brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world. There are even hints from brain-imaging studies by Harvard University psychologist Steve Kosslyn showing that your brain uses the same regions to imagine a scene as when you actually view one. But evolution has seen to it that such internally generated representations are never as authentic as the real thing. This is a wise bit of self-restraint on your genes’ part. If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast. You would have no incentive to find real food and would soon starve to death. As the Bard said, “You cannot cloy the hungry edge of appetite by bare imagination of a feast.”\n* cloy: 배부르게 하다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the dangers of rehearsing risky actions in the real world",
+    "how brain-imaging studies changed modern psychology",
+    "why imagined experiences cannot fully replace real ones",
+    "the role of Shakespeare in the study of the brain",
+    "ways to control hunger through visual imagery"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Humans excel at visual imagery. Our brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world. There are even hints from brain-imaging studies by Harvard University psychologist Steve Kosslyn showing that your brain uses the same regions to imagine a scene as when you actually view one. But evolution has seen to it that such internally generated representations are never as authentic as the real thing. This is a wise bit of self-restraint on your genes’ part. If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast. You would have no incentive to find real food and would soon starve to death. As the Bard said, “You cannot cloy the hungry edge of appetite by bare imagination of a feast.”\n* cloy: 배부르게 하다",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "인간은 시각적 상상에 매우 서투른 편이다.",
+    "뇌가 상상과 보기에 같은 영역을 쓴다는 단서가 있다.",
+    "진화는 상상 속 표상을 실제만큼 진짜인 것으로 만들었다.",
+    "상상 속 연회만으로도 굶주림을 피할 수 있다.",
+    "필자는 상상을 줄여야 더 건강해진다고 주장한다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "For each objective probability ― from one percent to 100 percent ― we want to know the subjective probability weight. When we make decisions, do we treat a one-percent chance just like one percent, or like something else? Events that could happen but aren’t likely ― low-probability events ― can be defined as probabilities up to about 25 percent. Low-probability events tend to factor more into decisions than they should. That is, an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring. We overestimate the likelihood of these low-probability events. In general, the smaller the probability, the more we overestimate its likelihood. For example, people who play the lottery are often optimistic about winning. However, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "people’s tendency to overestimate low-probability events",
+    "the mathematical methods that are used to calculate probability",
+    "why lottery players rarely buy more than one ticket",
+    "the benefits of making decisions based on feelings",
+    "how high-probability events shape our daily habits"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "For each objective probability ― from one percent to 100 percent ― we want to know the subjective probability weight. When we make decisions, do we treat a one-percent chance just like one percent, or like something else? Events that could happen but aren’t likely ― low-probability events ― can be defined as probabilities up to about 25 percent. Low-probability events tend to factor more into decisions than they should. That is, an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring. We overestimate the likelihood of these low-probability events. In general, the smaller the probability, the more we overestimate its likelihood. For example, people who play the lottery are often optimistic about winning. However, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Trust Your Instincts When Making Decisions",
+    "The Lottery: A Smart Way to Get Rich",
+    "How Numbers Make Us Better Decision Makers",
+    "Big Risks Deserve More Attention Than Small Ones",
+    "Why a Tiny Chance Feels Bigger Than It Is"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "For each objective probability ― from one percent to 100 percent ― we want to know the subjective probability weight. When we make decisions, do we treat a one-percent chance just like one percent, or like something else? Events that could happen but aren’t likely ― low-probability events ― can be defined as probabilities up to about 25 percent. Low-probability events tend to factor more into decisions than they should. That is, an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring. We overestimate the likelihood of these low-probability events. In general, the smaller the probability, the more we overestimate its likelihood. For example, people who play the lottery are often optimistic about winning. However, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nPeople tend to (A) ______ the chances of rare events, which is why lottery players are often (B) ______ about winning.",
+   "choices": [
+    "underestimate … realistic",
+    "ignore … anxious",
+    "calculate … careful",
+    "overestimate … optimistic",
+    "overestimate … pessimistic"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices. Transaction costs are significant for companies ― not only the straight exchange costs, but also the cost of converting, paying, and hedging funds just to pay for the goods and services. Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation. Basically, useless costs turn into productive costs ― with longer-term benefits to the whole economy. By unifying some of the currencies, whole economies benefit and grow more than they would as independents. So a common currency provides for a strong economic foundation that all can benefit from.\n* hedge: 헤지 거래를 하다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "무역 장벽은 주로 고객이 부족해서 생긴다.",
+    "기업은 거래 비용을 줄이려면 해외 시장을 피해야 한다.",
+    "공동 통화는 거래 비용을 줄여 경제 전체에 이익을 준다.",
+    "각 나라는 자기 통화를 지켜야 경제가 독립적으로 자란다.",
+    "절약한 돈은 혁신보다 저축에 쓰는 것이 바람직하다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices. Transaction costs are significant for companies ― not only the straight exchange costs, but also the cost of converting, paying, and hedging funds just to pay for the goods and services. Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation. Basically, useless costs turn into productive costs ― with longer-term benefits to the whole economy. By unifying some of the currencies, whole economies benefit and grow more than they would as independents. So a common currency provides for a strong economic foundation that all can benefit from.\n* hedge: 헤지 거래를 하다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "The Hidden Dangers of Foreign Trade",
+    "One Currency, Lower Costs, Stronger Economies",
+    "Why Small Firms Need More Customers in Foreign Markets",
+    "How to Profit from Changing Exchange Rates",
+    "Innovation Begins with Higher Prices"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices. Transaction costs are significant for companies ― not only the straight exchange costs, but also the cost of converting, paying, and hedging funds just to pay for the goods and services. Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation. Basically, useless costs turn into productive costs ― with longer-term benefits to the whole economy. By unifying some of the currencies, whole economies benefit and grow more than they would as independents. So a common currency provides for a strong economic foundation that all can benefit from.\n* hedge: 헤지 거래를 하다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "무역 장벽의 상당수는 경쟁력 있는 가격 문제에서 생긴다.",
+    "거래 비용에는 자금을 바꾸고 지급하는 비용도 들어간다.",
+    "공동 통화를 쓰면 많은 거래 비용이 사라진다.",
+    "절약된 돈은 기업의 생산성과 혁신에 다시 투자될 수 있다.",
+    "통화를 통합하면 각 나라 경제의 성장이 느려진다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The light from even our nearest stellar neighbour takes four years to reach us. When we look at the stars, we are looking back in time. This is an incredible gift. We can see parts of space, parts of our universe, as they were many years ago. The further we can collect light from, the further back in time we can look. If you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years. Its reddish glow started its journey to Earth in the Middle Ages. The stars in Orion’s belt are even further away. Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us. This means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past, thousands or millions or billions of years ago.\n* stellar: 별의 ** constellation: 별자리",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "가까운 별일수록 더 밝게 빛난다.",
+    "별빛은 시간이 흐를수록 점점 약해진다.",
+    "중세 사람들은 별을 보고 미래를 점쳤다.",
+    "먼 별의 빛을 보면 우주의 과거를 알 수 있다.",
+    "오리온자리는 인류가 가장 처음 발견한 별자리이다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The light from even our nearest stellar neighbour takes four years to reach us. When we look at the stars, we are looking back in time. This is an incredible gift. We can see parts of space, parts of our universe, as they were many years ago. The further we can collect light from, the further back in time we can look. If you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years. Its reddish glow started its journey to Earth in the Middle Ages. The stars in Orion’s belt are even further away. Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us. This means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past, thousands or millions or billions of years ago.\n* stellar: 별의 ** constellation: 별자리",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how starlight lets us see the universe’s past",
+    "the reasons why some stars glow red",
+    "the history of the Orion constellation",
+    "the speed of light compared with sound",
+    "why most astronomers prefer to study nearby stars"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The light from even our nearest stellar neighbour takes four years to reach us. When we look at the stars, we are looking back in time. This is an incredible gift. We can see parts of space, parts of our universe, as they were many years ago. The further we can collect light from, the further back in time we can look. If you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years. Its reddish glow started its journey to Earth in the Middle Ages. The stars in Orion’s belt are even further away. Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us. This means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past, thousands or millions or billions of years ago.\n* stellar: 별의 ** constellation: 별자리",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "가장 가까운 별의 빛도 우리에게 오는 데 4년이 걸린다.",
+    "더 먼 곳의 빛을 모을수록 더 먼 과거를 볼 수 있다.",
+    "베텔게우스의 빛은 약 100년 전에 지구를 향해 출발했다.",
+    "오리온자리 벨트의 별들은 베텔게우스보다 더 멀리 있다.",
+    "오리온자리 벨트의 별빛은 적어도 1,000년을 이동해 왔다."
+   ],
+   "ans": "③"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "우리는 때때로 전체가 그것의 각 부분만큼 좋을 것이라고 가정할 수 있다.",
+   "bogi": "as each of its parts / we can sometimes assume / will be as good / that the whole",
+   "ans": "We can sometimes assume that the whole will be as good as each of its parts.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "여러분이 영입한 모든 사람이 생산적이고 효율적이라는 것을 안다고 가정해 보라.",
+   "bogi": "be productive and efficient / suppose you know / you’ve brought on board / that everyone",
+   "ans": "Suppose you know that everyone you’ve brought on board is productive and efficient.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "합성의 오류는 서로 다른 ‘부분들’이 서로 어떻게 상호작용하는지를 고려하지 못한다.",
+   "bogi": "fails to allow for / the fallacy of composition / interact with each other / how the different “parts”",
+   "ans": "The fallacy of composition fails to allow for how the different “parts” interact with each other.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "개개인뿐 아니라 전체적인 모습을 확인하고 나서야 비로소 여러분은 강한 팀을 꾸릴 수 있다.",
+   "bogi": "as well as the individuals / only after / a strong team / can you assemble / check the overall view",
+   "ans": "Only after checking the overall view as well as the individuals can you assemble a strong team.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리의 뇌는 다가올 행동을 예행연습할 수 있는 세상의 내적 모델을 만드는 능력을 진화시켰다.",
+   "bogi": "in which we can rehearse forthcoming actions / our brains evolved / of the world / the ability to create an internal model",
+   "ans": "Our brains evolved the ability to create an internal model of the world in which we can rehearse forthcoming actions.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "여러분의 뇌는 실제로 장면을 볼 때와 같은 영역을 사용하여 장면을 상상한다.",
+   "bogi": "as when you actually view one / your brain / to imagine a scene / use the same regions",
+   "ans": "Your brain uses the same regions to imagine a scene as when you actually view one.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "진수성찬을 상상하는 것만으로 배고픔을 채우기에 충분하다면, 우리는 결코 진짜 음식을 찾지 않을 것이다.",
+   "bogi": "were enough to satisfy our hunger / never would we / look for real food if imagining a feast",
+   "ans": "Never would we look for real food if imagining a feast were enough to satisfy our hunger.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리는 의사 결정을 할 때 1퍼센트의 가능성을 그대로 1퍼센트로 취급하는지 궁금하다.",
+   "bogi": "when we make decisions / we wonder / just like one percent / whether we treat a one-percent chance",
+   "ans": "We wonder whether we treat a one-percent chance just like one percent when we make decisions.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "복권을 사는 사람들은 흔히 당첨에 대해 낙관적이며, 위험한 주식에 투자하는 사람들도 그렇다.",
+   "bogi": "and so are those / are often optimistic about winning, / who invest in risky stocks / people who play the lottery",
+   "ans": "People who play the lottery are often optimistic about winning, and so are those who invest in risky stocks.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "공동 통화를 갖는다는 것은 그러한 거래 비용 중 많은 것이 사라지고 절약된 돈이 다시 투자될 수 있다는 것을 의미한다.",
+   "bogi": "that many of those transaction costs / and the savings can be reinvested / having a common currency / mean / disappear",
+   "ans": "Having a common currency means that many of those transaction costs disappear and the savings can be reinvested.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "일부 통화를 통합함으로써, 경제 전체가 이익을 얻고 각자 독립적으로 있을 때보다 더 많이 성장한다.",
+   "bogi": "than they would as independents / by / whole economies benefit and grow more / unify some of the currencies,",
+   "ans": "By unifying some of the currencies, whole economies benefit and grow more than they would as independents.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리와 가장 가까운 이웃 별에서 오는 빛조차 우리에게 도달하는 데 4년이 걸린다.",
+   "bogi": "four years to reach us / the light from / take / even our nearest stellar neighbour",
+   "ans": "The light from even our nearest stellar neighbour takes four years to reach us.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 더 먼 곳에서 빛을 모을 수 있을수록, 우리는 시간을 더 멀리 거슬러 볼 수 있다.",
+   "bogi": "the further back in time / we can collect light from, / the further / we can look",
+   "ans": "The further we can collect light from, the further back in time we can look.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 천문학자는 그 빛이 지구에 도달하는 데 얼마나 오래 걸렸는지 정확히 계산할 수 있었다.",
+   "bogi": "the light / take to reach Earth / how long / had / the astronomer was able to calculate exactly",
+   "ans": "The astronomer was able to calculate exactly how long the light had taken to reach Earth.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "Rarely do the members of a skilled team discusses how their roles interact, so problems often go unnoticed for months.",
+   "ans": "discusses → discuss"
+  },
+  {
+   "k": "fix",
+   "q": "Only after the project had failed did the manager realized that nobody had checked the overall view of the team, even though everyone was highly skilled.",
+   "ans": "realized → realize"
+  },
+  {
+   "k": "fix",
+   "q": "Not until the final report was published the public learned how much money had been wasted on the doomed project.",
+   "ans": "the public learned → did the public learn"
+  },
+  {
+   "k": "fix",
+   "q": "No sooner had the investors bought the lottery tickets when they began to imagine how they would spend the prize money.",
+   "ans": "when → than"
+  },
+  {
+   "k": "fix",
+   "q": "Inside the old observatory on the hill stands two telescopes that astronomers once used to study the stars in Orion’s belt during the long winter nights.",
+   "ans": "stands → stand"
+  },
+  {
+   "k": "fix",
+   "q": "So incredible were the discovery that astronomers from around the world came to see the images of the distant galaxy captured by the new telescope.",
+   "ans": "were → was"
+  },
+  {
+   "k": "fix",
+   "q": "The administrator didn’t check the prototype test results, and neither didn’t the head of IT, so the problem went unnoticed.",
+   "ans": "neither didn’t → neither did"
+  },
+  {
+   "k": "fix",
+   "q": "The researchers tried to find out why do people overestimate the likelihood of rare events such as plane crashes.",
+   "ans": "why do people overestimate → why people overestimate"
+  },
+  {
+   "k": "fix",
+   "q": "Do you think what the company should do first to reduce the transaction costs of converting funds between different currencies every month?",
+   "ans": "Do you think what → What do you think"
+  },
+  {
+   "k": "fix",
+   "q": "The new telescope is enough powerful to collect light that started its journey to Earth in the Middle Ages, more than six hundred years ago.",
+   "ans": "enough powerful → powerful enough"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "We can sometimes assume that the whole will be as good as each of its parts.",
+   "ans": "우리는 때때로 전체가 그것의 각 부분만큼 좋을 것이라고 가정할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Suppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient.",
+   "ans": "예를 들어, 여러분이 한 스타트업을 책임지고 있고, 여러분이 영입한 모든 사람이 생산적이고 효율적이라는 것을 알고 있다고 가정해 보자."
+  },
+  {
+   "k": "tr",
+   "q": "It might seem logical to assume that, as a result, the startup will be productive and efficient, too ― but this isn’t necessarily true.",
+   "ans": "그 결과 그 스타트업도 생산적이고 효율적일 것이라고 가정하는 것이 논리적으로 보일지도 모르지만, 이것이 반드시 사실인 것은 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "The fallacy of composition fails to allow for how the different “parts” interact with each other ― if, for example, your efficient administrator and your highly skilled head of IT each assumes the other is in charge of collating prototype test results, then you have a problem.",
+   "ans": "합성의 오류는 서로 다른 ‘부분들’이 서로 어떻게 상호작용하는지를 고려하지 못하는데, 예를 들어 여러분의 효율적인 관리자와 매우 숙련된 IT 책임자가 각자 상대방이 시제품 시험 결과를 대조 확인하는 일을 맡고 있다고 가정한다면, 여러분에게는 문제가 생긴다."
+  },
+  {
+   "k": "tr",
+   "q": "Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center.",
+   "ans": "마찬가지로, 좋은 사람들로 구성된 부서도 여전히 운이 다한 프로젝트를 진행하고 있을 수 있으며, 좋은 아이디어들로 구성된 프로젝트도 안정적인 중심이 없을 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "When assembling a team with a common goal, always check the overall view as well as the individuals involved.",
+   "ans": "공동의 목표를 가진 팀을 꾸릴 때는, 관련된 개인들뿐 아니라 전체적인 모습도 항상 확인하라."
+  },
+  {
+   "k": "tr",
+   "q": "Our brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world.",
+   "ans": "우리의 뇌는 세상에 대한 내적인 마음속 그림이나 모델을 만드는 이 능력을 진화시켰는데, 그 안에서 우리는 다가올 행동을 실제 세계에서 하는 것의 위험이나 불이익 없이 예행연습할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "There are even hints from brain-imaging studies by Harvard University psychologist Steve Kosslyn showing that your brain uses the same regions to imagine a scene as when you actually view one.",
+   "ans": "하버드 대학교 심리학자 Steve Kosslyn의 뇌 영상 연구에서 나온, 여러분의 뇌가 실제로 장면을 볼 때와 같은 영역을 사용하여 장면을 상상한다는 것을 보여 주는 단서들도 있다."
+  },
+  {
+   "k": "tr",
+   "q": "But evolution has seen to it that such internally generated representations are never as authentic as the real thing.",
+   "ans": "그러나 진화는 그러한 내적으로 생성된 표상들이 결코 실제만큼 진짜일 수는 없도록 해 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast.",
+   "ans": "만약 세상에 대한 여러분의 내적 모델이 완벽한 대체물이라면, 배가 고플 때마다 여러분은 그저 연회에서 진수성찬을 먹고 있는 자신을 상상하기만 하면 될 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "You would have no incentive to find real food and would soon starve to death.",
+   "ans": "여러분은 진짜 음식을 찾을 동기가 없을 것이고 곧 굶어 죽을 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "As the Bard said, “You cannot cloy the hungry edge of appetite by bare imagination of a feast.”",
+   "ans": "그 시인(셰익스피어)이 말했듯이, “진수성찬을 상상하기만 해서는 배고픈 식욕을 채울 수 없다.”"
+  },
+  {
+   "k": "tr",
+   "q": "When we make decisions, do we treat a one-percent chance just like one percent, or like something else?",
+   "ans": "우리가 의사 결정을 할 때, 우리는 1퍼센트의 가능성을 단순히 1퍼센트로 취급하는가, 아니면 다른 것으로 취급하는가?"
+  },
+  {
+   "k": "tr",
+   "q": "Events that could happen but aren’t likely ― low-probability events ― can be defined as probabilities up to about 25 percent.",
+   "ans": "일어날 수는 있지만 그럴 것 같지 않은 사건들, 즉 낮은 확률 사건들은 대략 25퍼센트까지의 확률로 정의될 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Low-probability events tend to factor more into decisions than they should.",
+   "ans": "낮은 확률 사건들은 그래야 하는 것보다 더 크게 의사 결정에 반영되는 경향이 있다."
+  },
+  {
+   "k": "tr",
+   "q": "That is, an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring.",
+   "ans": "즉, 객관적으로 1퍼센트의 발생 가능성을 가진 사건이 주관적으로는 5퍼센트의 발생 가능성을 가진 것처럼 보일 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "In general, the smaller the probability, the more we overestimate its likelihood.",
+   "ans": "일반적으로, 확률이 더 작을수록 우리는 그것의 가능성을 더 과대평가한다."
+  },
+  {
+   "k": "tr",
+   "q": "However, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million.",
+   "ans": "그러나 가장 규모가 크고 가장 인기 있는 미국 복권에 단 한 장의 표가 당첨될 가능성은 1억 7,500만 분의 1 정도이다."
+  },
+  {
+   "k": "tr",
+   "q": "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices.",
+   "ans": "무역에 대한 장벽 중 많은 것은 시장이나 고객이 부족해서가 아니라 경쟁력 있는 가격으로 상품을 시장에 내놓는 데 큰 장벽이 있기 때문에 존재한다."
+  },
+  {
+   "k": "tr",
+   "q": "Transaction costs are significant for companies ― not only the straight exchange costs, but also the cost of converting, paying, and hedging funds just to pay for the goods and services.",
+   "ans": "거래 비용은 기업에 상당한 부담인데, 직접적인 교환 비용뿐 아니라 상품과 서비스의 값을 치르기 위해 자금을 바꾸고, 지급하고, 헤지 거래를 하는 비용도 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation.",
+   "ans": "공동 통화를 갖는다는 것은 그러한 거래 비용 중 많은 것이 사라지고, 절약된 돈이 기업의 생산성과 혁신에 다시 투자될 수 있다는 것을 의미한다."
+  },
+  {
+   "k": "tr",
+   "q": "Basically, useless costs turn into productive costs ― with longer-term benefits to the whole economy.",
+   "ans": "기본적으로, 쓸모없는 비용이 생산적인 비용으로 바뀌며, 경제 전체에 더 장기적인 이익을 가져다준다."
+  },
+  {
+   "k": "tr",
+   "q": "By unifying some of the currencies, whole economies benefit and grow more than they would as independents.",
+   "ans": "일부 통화를 통합함으로써, 경제 전체가 이익을 얻고 각자 독립적으로 있을 때보다 더 많이 성장한다."
+  },
+  {
+   "k": "tr",
+   "q": "So a common currency provides for a strong economic foundation that all can benefit from.",
+   "ans": "그러므로 공동 통화는 모두가 이익을 얻을 수 있는 강력한 경제적 토대를 제공한다."
+  },
+  {
+   "k": "tr",
+   "q": "The light from even our nearest stellar neighbour takes four years to reach us.",
+   "ans": "우리와 가장 가까운 이웃 별에서 오는 빛조차 우리에게 도달하는 데 4년이 걸린다."
+  },
+  {
+   "k": "tr",
+   "q": "We can see parts of space, parts of our universe, as they were many years ago.",
+   "ans": "우리는 우주의 일부, 즉 우리 우주의 부분들을 여러 해 전의 모습 그대로 볼 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "The further we can collect light from, the further back in time we can look.",
+   "ans": "우리가 더 먼 곳에서 빛을 모을 수 있을수록, 우리는 시간을 더 멀리 거슬러 볼 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "If you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years.",
+   "ans": "오리온자리에서 빛나는 밝은 별 베텔게우스를 보면, 여러분은 시간을 600년 넘게 되감는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us.",
+   "ans": "여러 세대의 인류에게 친숙한 그 별들의 빛은 우리에게 도달하기 위해 적어도 1,000년을 이동해 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "This means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past, thousands or millions or billions of years ago.",
+   "ans": "이것은 우리가 우주의 더 먼 부분들을 과거의 모습, 즉 수천, 수백만, 수십억 년 전의 모습 그대로 볼 수 있기 때문에 우주의 역사를 이해할 기회를 가진다는 것을 의미한다."
+  }
+ ]
+}

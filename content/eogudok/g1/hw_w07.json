@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "evident",
+   "ans": "분명한"
+  },
+  {
+   "k": "meaning",
+   "q": "adopt",
+   "ans": "채택하다"
+  },
+  {
+   "k": "meaning",
+   "q": "outcome",
+   "ans": "결과"
+  },
+  {
+   "k": "meaning",
+   "q": "notification",
+   "ans": "알림"
+  },
+  {
+   "k": "meaning",
+   "q": "implement",
+   "ans": "실행하다"
+  },
+  {
+   "k": "meaning",
+   "q": "clarity",
+   "ans": "명료함"
+  },
+  {
+   "k": "meaning",
+   "q": "boundary",
+   "ans": "경계"
+  },
+  {
+   "k": "meaning",
+   "q": "hemisphere",
+   "ans": "(지구의) 반구"
+  },
+  {
+   "k": "meaning",
+   "q": "intensively",
+   "ans": "집중적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "crucially",
+   "ans": "결정적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "associate",
+   "ans": "연관 짓다"
+  },
+  {
+   "k": "meaning",
+   "q": "overnight",
+   "ans": "하룻밤 사이에"
+  },
+  {
+   "k": "meaning",
+   "q": "visualize",
+   "ans": "시각화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "explicitly",
+   "ans": "명시적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "consciousness",
+   "ans": "의식"
+  },
+  {
+   "k": "meaning",
+   "q": "access",
+   "ans": "접근하다"
+  },
+  {
+   "k": "meaning",
+   "q": "criterion",
+   "ans": "기준 (복수 criteria)"
+  },
+  {
+   "k": "meaning",
+   "q": "religiously",
+   "ans": "꼬박꼬박, 착실히"
+  },
+  {
+   "k": "meaning",
+   "q": "encounter",
+   "ans": "마주치다"
+  },
+  {
+   "k": "meaning",
+   "q": "prescribe",
+   "ans": "처방하다"
+  },
+  {
+   "k": "meaning",
+   "q": "thoroughly",
+   "ans": "철저히"
+  },
+  {
+   "k": "meaning",
+   "q": "distinct",
+   "ans": "별개의, 뚜렷한"
+  },
+  {
+   "k": "meaning",
+   "q": "promotion",
+   "ans": "홍보"
+  },
+  {
+   "k": "meaning",
+   "q": "objective",
+   "ans": "목표"
+  },
+  {
+   "k": "meaning",
+   "q": "spoil",
+   "ans": "망치다"
+  },
+  {
+   "k": "meaning",
+   "q": "irrelevant",
+   "ans": "무관한"
+  },
+  {
+   "k": "meaning",
+   "q": "confirm",
+   "ans": "확증하다"
+  },
+  {
+   "k": "meaning",
+   "q": "revolutionary",
+   "ans": "혁명적인"
+  },
+  {
+   "k": "meaning",
+   "q": "objection",
+   "ans": "반대"
+  },
+  {
+   "k": "meaning",
+   "q": "measurement",
+   "ans": "측정"
+  },
+  {
+   "k": "spell",
+   "q": "분명한",
+   "ans": "evident"
+  },
+  {
+   "k": "spell",
+   "q": "채택하다",
+   "ans": "adopt"
+  },
+  {
+   "k": "spell",
+   "q": "결과",
+   "ans": "outcome"
+  },
+  {
+   "k": "spell",
+   "q": "알림",
+   "ans": "notification"
+  },
+  {
+   "k": "spell",
+   "q": "실행하다",
+   "ans": "implement"
+  },
+  {
+   "k": "spell",
+   "q": "명료함",
+   "ans": "clarity"
+  },
+  {
+   "k": "spell",
+   "q": "경계",
+   "ans": "boundary"
+  },
+  {
+   "k": "spell",
+   "q": "(지구의) 반구",
+   "ans": "hemisphere"
+  },
+  {
+   "k": "spell",
+   "q": "집중적으로",
+   "ans": "intensively"
+  },
+  {
+   "k": "spell",
+   "q": "결정적으로",
+   "ans": "crucially"
+  },
+  {
+   "k": "spell",
+   "q": "연관 짓다",
+   "ans": "associate"
+  },
+  {
+   "k": "spell",
+   "q": "하룻밤 사이에",
+   "ans": "overnight"
+  },
+  {
+   "k": "spell",
+   "q": "시각화하다",
+   "ans": "visualize"
+  },
+  {
+   "k": "spell",
+   "q": "명시적으로",
+   "ans": "explicitly"
+  },
+  {
+   "k": "spell",
+   "q": "의식",
+   "ans": "consciousness"
+  },
+  {
+   "k": "spell",
+   "q": "접근하다",
+   "ans": "access"
+  },
+  {
+   "k": "spell",
+   "q": "기준",
+   "ans": "criterion"
+  },
+  {
+   "k": "spell",
+   "q": "꼬박꼬박, 착실히",
+   "ans": "religiously"
+  },
+  {
+   "k": "spell",
+   "q": "마주치다",
+   "ans": "encounter"
+  },
+  {
+   "k": "spell",
+   "q": "처방하다",
+   "ans": "prescribe"
+  },
+  {
+   "k": "spell",
+   "q": "철저히",
+   "ans": "thoroughly"
+  },
+  {
+   "k": "spell",
+   "q": "별개의, 뚜렷한",
+   "ans": "distinct"
+  },
+  {
+   "k": "spell",
+   "q": "홍보",
+   "ans": "promotion"
+  },
+  {
+   "k": "spell",
+   "q": "목표",
+   "ans": "objective"
+  },
+  {
+   "k": "spell",
+   "q": "망치다",
+   "ans": "spoil"
+  },
+  {
+   "k": "spell",
+   "q": "무관한",
+   "ans": "irrelevant"
+  },
+  {
+   "k": "spell",
+   "q": "확증하다",
+   "ans": "confirm"
+  },
+  {
+   "k": "spell",
+   "q": "혁명적인",
+   "ans": "revolutionary"
+  },
+  {
+   "k": "spell",
+   "q": "반대",
+   "ans": "objection"
+  },
+  {
+   "k": "spell",
+   "q": "측정",
+   "ans": "measurement"
+  },
+  {
+   "k": "context",
+   "q": "It soon became ____ that the new student had a great talent for drawing and design.",
+   "hint": "e",
+   "ans": "evident",
+   "ko": "그 새 학생이 그림과 디자인에 큰 재능이 있다는 것이 곧 분명해졌다."
+  },
+  {
+   "k": "context",
+   "q": "Many companies around the world have ____ a four-day work week, and their workers say they are happier and more productive.",
+   "hint": "a",
+   "ans": "adopted",
+   "ko": "세계의 많은 회사들이 주 4일 근무제를 채택했고, 그곳 직원들은 더 행복하고 생산적이라고 말한다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ of the election surprised everyone, because the young candidate won by a large margin.",
+   "hint": "o",
+   "ans": "outcome",
+   "ko": "그 선거의 결과는 모두를 놀라게 했는데, 그 젊은 후보가 큰 차이로 이겼기 때문이다."
+  },
+  {
+   "k": "context",
+   "q": "Good friends respect each other’s personal ____ and never read each other’s messages without asking.",
+   "hint": "b",
+   "ans": "boundaries",
+   "ko": "좋은 친구들은 서로의 개인적인 경계를 존중하고 묻지 않고는 절대 서로의 메시지를 읽지 않는다."
+  },
+  {
+   "k": "context",
+   "q": "Success rarely happens ____; most great achievements are the result of years of hard work.",
+   "hint": "o",
+   "ans": "overnight",
+   "ko": "성공은 하룻밤 사이에 일어나는 일이 거의 없다. 대부분의 위대한 성취는 여러 해 동안 열심히 노력한 결과이다."
+  },
+  {
+   "k": "context",
+   "q": "Because Australia lies in the Southern ____, its summer begins in December while Korea is still in the middle of winter.",
+   "hint": "h",
+   "ans": "hemisphere",
+   "ko": "호주는 남반구에 있기 때문에, 한국이 아직 한겨울일 때 12월에 여름이 시작된다."
+  },
+  {
+   "k": "context",
+   "q": "The doctor ____ some medicine for my cough and told me to drink plenty of warm water.",
+   "hint": "p",
+   "ans": "prescribed",
+   "ko": "의사는 내 기침에 약을 처방해 주고 따뜻한 물을 많이 마시라고 말했다."
+  },
+  {
+   "k": "context",
+   "q": "The detective examined the room so ____ that not even a single hair escaped her attention.",
+   "hint": "t",
+   "ans": "thoroughly",
+   "ko": "그 형사는 방을 아주 철저히 조사해서 머리카락 한 올조차 놓치지 않았다."
+  },
+  {
+   "k": "context",
+   "q": "Too much sugar can ____ the taste of the soup, so add only a small amount at a time.",
+   "hint": "s",
+   "ans": "spoil",
+   "ko": "설탕이 너무 많으면 수프의 맛을 망칠 수 있으므로, 한 번에 조금씩만 넣어라."
+  },
+  {
+   "k": "context",
+   "q": "Several parents raised ____ to the plan to build a large parking lot next to the school.",
+   "hint": "o",
+   "ans": "objections",
+   "ko": "몇몇 학부모들이 학교 옆에 큰 주차장을 짓겠다는 계획에 반대를 제기했다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "It is almost impossible [ for / of ] beginners to read this sophisticated novel without a good dictionary, because the author deliberately uses many rare and old-fashioned expressions.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "The river was too deep and fast [ for / of ] the children to cross safely without an adult’s help, so the hikers had to find another route through the forest.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "It is common [ of / for ] new employees to feel intimidated during their first week at a big company.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "It was brave [ for / of ] the young boy to jump into the cold river to save the drowning puppy.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "It was silly [ of / for ] me to believe that I could finish the whole project in a single night without any help.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "It was considerate [ of / for ] her to save a seat for me at the crowded concert hall.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "My parents were worried about [ my / I ] going out alone so late at night, so they insisted that I take every precaution, such as carrying a fully charged phone.",
+   "ans": "my"
+  },
+  {
+   "k": "pick",
+   "q": "The teacher did not mind [ we / our ] leaving the classroom a few minutes early to catch the last bus.",
+   "ans": "our"
+  },
+  {
+   "k": "pick",
+   "q": "Everyone in the class was proud of [ he / his ] being chosen as the captain of the national youth team, which is a prestigious honor.",
+   "ans": "his"
+  },
+  {
+   "k": "pick",
+   "q": "The ancient city seems [ to be / to have been ] destroyed by a huge earthquake about two thousand years ago.",
+   "ans": "to have been"
+  },
+  {
+   "k": "pick",
+   "q": "The old man is believed [ to have worked / to work ] as a sailor for thirty years when he was young.",
+   "ans": "to have worked"
+  },
+  {
+   "k": "pick",
+   "q": "Judging from their sunburned faces, the campers seem [ to spend / to have spent ] a lot of time at the beach last week.",
+   "ans": "to have spent"
+  },
+  {
+   "k": "pick",
+   "q": "The student admitted [ having taken / to have taken ] the money from the classroom’s charity box last Friday and promised to return it to the teacher the next morning.",
+   "ans": "having taken"
+  },
+  {
+   "k": "pick",
+   "q": "I regret [ having spent / to have spent ] so much money on expensive clothes that I never wear.",
+   "ans": "having spent"
+  },
+  {
+   "k": "pick",
+   "q": "She is proud of [ to have won / having won ] the national piano competition when she was only twelve years old.",
+   "ans": "having won"
+  },
+  {
+   "k": "pick",
+   "q": "The broken printer in the teachers’ office needs [ to repair / to be repaired ] before the final exams next week, or the teachers cannot print the tests on time.",
+   "ans": "to be repaired"
+  },
+  {
+   "k": "pick",
+   "q": "All the reports are expected [ to submit / to be submitted ] online by midnight on Friday, and late submissions will not be accepted.",
+   "ans": "to be submitted"
+  },
+  {
+   "k": "pick",
+   "q": "Old documents need [ to be kept / to keep ] in a cool, dry place to prevent damage.",
+   "ans": "to be kept"
+  },
+  {
+   "k": "pick",
+   "q": "Nobody likes [ being laughed / laughing ] at in front of the class, so good teachers try not to intimidate students who are hesitant to answer questions.",
+   "ans": "being laughed"
+  },
+  {
+   "k": "pick",
+   "q": "The famous singer was angry about [ following / being followed ] by reporters everywhere during her vacation in the countryside.",
+   "ans": "being followed"
+  },
+  {
+   "k": "pick",
+   "q": "The boy denied [ having helped / having been helped ] by his older brother with his science homework, but his teacher remained skeptical.",
+   "ans": "having been helped"
+  },
+  {
+   "k": "pick",
+   "q": "I felt guilty for [ not calling / calling not ] my grandmother on her birthday, so I visited her the next weekend with flowers.",
+   "ans": "not calling"
+  },
+  {
+   "k": "pick",
+   "q": "The doctor warned the patient [ to lift not / not to lift ] anything heavy for at least two weeks after the surgery.",
+   "ans": "not to lift"
+  },
+  {
+   "k": "pick",
+   "q": "The coach was disappointed with the players for [ not following / following not ] the strategy during the second half of the match.",
+   "ans": "not following"
+  },
+  {
+   "k": "pick",
+   "q": "The [ discovery / discovering ] of a new kind of dinosaur in the desert fascinated scientists around the world, and it may prolong the debate about how dinosaurs evolved.",
+   "ans": "discovery"
+  },
+  {
+   "k": "pick",
+   "q": "[ Protection / Protecting ] the old trees in the park is the main goal of the new volunteer group, which meets every Saturday.",
+   "ans": "Protecting"
+  },
+  {
+   "k": "pick",
+   "q": "The [ inventing / invention ] of the printing press made books much cheaper and easier to get for ordinary people.",
+   "ans": "invention"
+  },
+  {
+   "k": "pick",
+   "q": "My little brother seems [ to be / to have been ] very enthusiastic about the school trip to the zoo tomorrow, and he has already packed his bag.",
+   "ans": "to be"
+  },
+  {
+   "k": "pick",
+   "q": "The two girls seem [ to know / to have known ] each other for years, because they talk like old friends.",
+   "ans": "to have known"
+  },
+  {
+   "k": "pick",
+   "q": "The store seems [ to have closed / to close ] early yesterday because of the heavy snowstorm that hit the city.",
+   "ans": "to have closed"
+  },
+  {
+   "k": "ox",
+   "q": "It is important <u>of</u> young people to learn how to manage their money wisely.",
+   "ans": "X → for"
+  },
+  {
+   "k": "ox",
+   "q": "The box was too heavy <u>for</u> my little sister to lift by herself, so I helped her carry it upstairs.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "It was very nice <u>of</u> your parents to invite me to such a magnificent dinner on my birthday, even though they were busy.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "It was rude <u>for</u> the man to cut in line in front of the elderly woman at the bank.",
+   "ans": "X → of"
+  },
+  {
+   "k": "ox",
+   "q": "Do you mind <u>my</u> using your laptop for a few minutes, since mine has suddenly stopped working and I need to submit a substantial report by noon?",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The coach complained about <u>they</u> being late for practice three times this week.",
+   "ans": "X → their (them)"
+  },
+  {
+   "k": "ox",
+   "q": "The rare painting is said <u>to be stolen</u> from the museum about fifty years ago, and it has never been found despite a rigorous search by the police.",
+   "ans": "X → to have been stolen"
+  },
+  {
+   "k": "ox",
+   "q": "The young pianist seems <u>to have practiced</u> very hard, because she made no mistakes in yesterday’s concert.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "He is ashamed of <u>having told</u> a lie to his best friend last month, so he wrote a sincere letter of apology.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "She denied <u>to have read</u> my diary, but I knew she was lying because my bookmark had moved.",
+   "ans": "X → having read"
+  },
+  {
+   "k": "ox",
+   "q": "The windows of our classroom need <u>to clean</u> before the parents visit the school next week.",
+   "ans": "X → to be cleaned (cleaning)"
+  },
+  {
+   "k": "ox",
+   "q": "This old bridge is expected <u>to be replaced</u> with a new one by the end of next year.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Most students hate <u>being asked</u> difficult questions in front of the whole class, especially when they have not prepared.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The little boy was afraid of <u>leaving</u> alone at home while his parents were away on a business trip.",
+   "ans": "X → being left"
+  },
+  {
+   "k": "ox",
+   "q": "The guide told us <u>not to feed</u> the animals in the zoo, because human food could make them seriously sick and the rule is mandatory for all visitors.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "I am sorry for <u>telling not</u> you the truth about what happened at school yesterday, but I was afraid that the news would overwhelm you.",
+   "ans": "X → not telling"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Collect</u> stamps from different countries has been my hobby since I was in elementary school.",
+   "ans": "X → Collecting (To collect)"
+  },
+  {
+   "k": "ox",
+   "q": "The <u>arrival</u> of spring brought many tourists to the small mountain village famous for its cherry blossoms.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "My grandparents seem <u>to enjoy</u> their quiet life in the countryside these days, growing vegetables in the garden.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The thief seems <u>to enter</u> the house through the kitchen window last night while the family was asleep.",
+   "ans": "X → to have entered"
+  },
+  {
+   "k": "mcq",
+   "q": "It was difficult <u>①for</u> me to wake up early this morning because I had stayed up late. My alarm clock seems <u>②to break</u> during the night, so it did not ring at all. I hate <u>③being</u> late for school, so I ran all the way without stopping. It was kind <u>④of</u> my homeroom teacher <u>⑤not to scold</u> me in front of the class.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The old castle near our town is believed <u>①to have been built</u> in the 14th century. These days, it needs <u>②to be repaired</u> because of the damage from heavy rain and strong winds. The city is worried about <u>③its</u> walls falling down, so visitors are asked <u>④to touch not</u> the old stones. The <u>⑤repair</u> of the castle is expected to take at least three years.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "It was foolish <u>①for</u> my brother to leave his new bike unlocked outside the convenience store. When he came out ten minutes later, it seemed <u>②to have been stolen</u>. He regretted <u>③not having locked</u> it, and he was upset about <u>④being</u> scolded by our parents that evening. Now he never forgets <u>⑤to lock</u> his bike, even when he stops for just a minute.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Many students dislike <u>①being compared</u> with their classmates or siblings, and constant comparison can seriously hinder their growth. It is natural <u>②for</u> them <u>③to feel</u> hurt when their parents mention someone else’s grades. Parents should avoid <u>④making</u> such comparisons, and the <u>⑤encourage</u> of each child’s own strengths is much more helpful for building confidence.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The famous scientist is said <u>①to have discovered</u> a new star when she was only twenty. She was proud of <u>②having been</u> invited to give a lecture at a prestigious university. Her students were surprised at <u>③she</u> refusing a large prize later, but she always told them <u>④not to work</u> only for money or fame. Her <u>⑤discovery</u> still inspires many young people who dream of exploring the distant corners of space.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Not knowing</u> anyone at the new school, Jisu felt lonely and anxious during the first week. It was kind <u>②of</u> a classmate <u>③to invite</u> Jisu to join the school reading club. Now Jisu enjoys <u>④being asked</u> for book recommendations by other members and seems <u>⑤to make</u> many friends since joining it.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The old bridge over the river needs <u>①to rebuild</u> because it has deteriorated badly over the years. Engineers are worried about <u>②its</u> being unsafe in strong winds and heavy snow. It is necessary <u>③for</u> the city <u>④to close</u> the bridge until the work is completely done. The <u>⑤construction</u> of the new bridge will start next month and will require a formidable amount of money.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandmother seems <u>①to have been</u> a great dancer when she was young. She often talks about <u>②having performed</u> on stage in front of thousands of enthusiastic people. She still enjoys <u>③being watched</u> when she dances at family parties, and her graceful movements are still exquisite. It is hard <u>④of</u> me <u>⑤to believe</u> that she is already over eighty years old.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "It is important <u>①for</u> children to read books every day, even for a short time. However, many parents complain about <u>②they</u> spending too much time on smartphones and games. Experts advise parents <u>③not to force</u> children to read difficult books, because tedious stories can make reading a chore. Instead, children should be allowed <u>④to choose</u> their own books, and <u>⑤reading</u> together as a family can also help.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The students were excited about <u>①being chosen</u> to perform a play at the school festival. They practiced hard for weeks, but the main actor seemed <u>②to have caught</u> a bad cold the night before. It was wise <u>③for</u> the teacher <u>④to prepare</u> another student as a backup. Thanks to the teacher’s quick <u>⑤decision</u>, the show went on without any problems.",
+   "ans": "③"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
+   "ans": "[It] is evident / through various case studies / that adopting digital minimalism / can lead to improved mental health outcomes. / 여러 사례 연구를 통해 디지털 미니멀리즘을 받아들이는 것이 정신 건강 결과의 개선으로 이어질 수 있다는 것이 분명하다."
+  },
+  {
+   "k": "chunk",
+   "q": "By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being.",
+   "ans": "By reducing the constant stream / of information and notifications, / [individuals] were able to focus more / on meaningful interactions and activities / that promoted well-being. / 끊임없이 밀려드는 정보와 알림을 줄임으로써, 사람들은 의미 있는 상호 작용과 행복을 증진하는 활동에 더 집중할 수 있었다."
+  },
+  {
+   "k": "chunk",
+   "q": "If someone is really concerned about their dog’s smell they can use waterless shampoo and thoroughly brush their dog every day but keep the baths down to once or twice a week at most.",
+   "ans": "If someone is really concerned / about their dog’s smell / [they] can use waterless shampoo / and thoroughly brush their dog every day / but keep the baths down / to once or twice a week at most. / 누군가 자기 개의 냄새가 정말 걱정된다면, 물 없이 쓰는 샴푸를 사용하고 매일 개를 꼼꼼히 빗질해 주되, 목욕은 많아야 일주일에 한두 번으로 줄일 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Unless they have a skin condition for which a vet has prescribed medicated baths, most dogs don’t need to be bathed on a regular basis.",
+   "ans": "Unless they have a skin condition / for which a vet has prescribed medicated baths, / [most dogs] don’t need to be bathed / on a regular basis. / 수의사가 약용 목욕을 처방한 피부 질환이 있지 않다면, 대부분의 개는 정기적으로 목욕시킬 필요가 없다."
+  },
+  {
+   "k": "chunk",
+   "q": "During the Ice Age, not only was the planet much colder, with ice sheets covering much of what we call the northern hemisphere today, but, crucially, it was much drier.",
+   "ans": "During the Ice Age, / not only was [the planet] much colder, / with ice sheets covering much of / what we call the northern hemisphere today, / but, crucially, / it was much drier. / 빙하기 동안 지구는 오늘날 우리가 북반구라고 부르는 곳의 대부분을 빙상이 덮고 있을 만큼 훨씬 더 추웠을 뿐만 아니라, 결정적으로 훨씬 더 건조했다."
+  },
+  {
+   "k": "chunk",
+   "q": "This didn’t happen overnight; it probably took thousands of years, with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.",
+   "ans": "[This] didn’t happen overnight; / it probably took thousands of years, / with hunter-gatherers foraging and hunting, / while doing a little side hustle / in farming. / 이것은 하룻밤 사이에 일어나지 않았다. 아마도 수렵 채집인들이 채집과 사냥을 하면서 농사를 약간 부업으로 하는 가운데 수천 년이 걸렸을 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory.",
+   "ans": "[The big difference / between working and long-term memory] is / that we are explicitly aware of the information / in working memory, / but we are not able to directly access / the information in our long-term memory. / 작업 기억과 장기 기억의 큰 차이는 우리가 작업 기억 속의 정보는 명시적으로 인식하지만, 장기 기억 속의 정보에는 직접 접근할 수 없다는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off.",
+   "ans": "However, / if I asked you / to list all the actors, / [you] would use your working memory / to retrieve them one by one / and reel them off. / 하지만 내가 여러분에게 모든 배우의 이름을 대 보라고 요청한다면, 여러분은 작업 기억을 이용해 그들을 하나씩 생각해 내고 술술 말할 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "The objective is to complete a 9×9 grid, starting from a few given numbers or clues, while ensuring that each row, each column and each 3×3 block contains all the digits from 1 to 9 once and only once.",
+   "ans": "[The objective] is to complete a 9×9 grid, / starting from a few given numbers or clues, / while ensuring / that each row, each column and each 3×3 block / contains all the digits from 1 to 9 / once and only once. / 목표는 몇 개의 주어진 숫자나 단서에서 시작하여, 각 행, 각 열, 각 3×3 블록이 1부터 9까지의 모든 숫자를 한 번씩만 포함하도록 하면서 9×9 격자를 완성하는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Could you imagine the promotion of an exhibition in the National Gallery with the slogan ‘No art involved, just painting and sculpture’?",
+   "ans": "Could [you] imagine / the promotion of an exhibition / in the National Gallery / with the slogan / ‘No art involved, just painting and sculpture’? / ‘예술은 없음, 그저 그림과 조각뿐’이라는 구호로 국립 미술관의 전시회를 홍보하는 것을 상상할 수 있겠는가?"
+  },
+  {
+   "k": "chunk",
+   "q": "He concluded that the view of the universe accepted at the time — that the Sun traveled around Earth — was wrong, and that it was in fact Earth that traveled around the Sun.",
+   "ans": "[He] concluded / that the view of the universe / accepted at the time / — that the Sun traveled around Earth — / was wrong, / and that it was in fact Earth / that traveled around the Sun. / 그는 그 당시 받아들여진 우주관, 즉 태양이 지구 주위를 돈다는 것이 틀렸고, 사실은 지구가 태양 주위를 돈다고 결론지었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Using a telescope, the Italian scientist Galileo Galilei discovered the four largest moons of Jupiter and observed craters on Earth’s Moon.",
+   "ans": "Using a telescope, / [the Italian scientist Galileo Galilei] discovered / the four largest moons of Jupiter / and observed craters / on Earth’s Moon. / 망원경을 사용하여, 이탈리아 과학자 Galileo Galilei는 목성의 가장 큰 위성 네 개를 발견했고 지구의 달에 있는 분화구를 관찰했다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 강의는 너무 빨라서 대부분의 신입생들은 필기를 하지 않고는 따라갈 수 없었다.",
+   "bogi": "to follow without taking notes / the lecture was too fast / for most of the new students",
+   "ans": "The lecture was too fast for most of the new students to follow without taking notes.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 영화관의 화면은 너무 작아서 뒷줄에 앉은 사람들은 자막을 읽을 수 없었다.",
+   "bogi": "to read the subtitles / for people in the back rows / the screen of the theater / was too small",
+   "ans": "The screen of the theater was too small for people in the back rows to read the subtitles.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 소식은 너무 놀라워서 처음에는 아무도 믿을 수 없었고, 그래서 기자는 웹사이트에 기사를 올리기 전에 그것을 두 번 확인했다.",
+   "bogi": "so the reporter checked it twice / the news was too surprising / before publishing the article on the website / for anyone to believe at first,",
+   "ans": "The news was too surprising for anyone to believe at first, so the reporter checked it twice before publishing the article on the website.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "어린아이들이 매일 밤 같은 시간에 잠자리에 드는 것은 중요하다.",
+   "bogi": "to go to bed / it is important / at the same time every night / for young children",
+   "ans": "It is important for young children to go to bed at the same time every night.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "운전자들이 고속도로에서 운전하는 동안 휴대폰을 사용하는 것은 위험하다.",
+   "bogi": "while they are driving on the highway / for drivers / it is dangerous / to use their phones",
+   "ans": "It is dangerous for drivers to use their phones while they are driving on the highway.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생들이 하루에 새 단어 50개를 외우면서 그중 일부를 잊지 않기란 쉽지 않다.",
+   "bogi": "without forgetting some of them / to memorize fifty new words a day / it is not easy / for students",
+   "ans": "It is not easy for students to memorize fifty new words a day without forgetting some of them.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 동아리는 학교 축제에서 중고 책을 팔아 지역 아동 병원을 위한 돈을 모았는데, 그 축제에는 근처 마을에서 500명이 넘는 방문객이 왔다.",
+   "bogi": "at the school festival, / the club raised money for the local children’s hospital / which attracted more than five hundred visitors from nearby towns / by selling used books",
+   "ans": "The club raised money for the local children’s hospital by selling used books at the school festival, which attracted more than five hundred visitors from nearby towns.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "너는 매일 밤 조금씩 복습함으로써 시험 전에 느끼는 스트레스를 줄일 수 있다.",
+   "bogi": "by reviewing a little every night / you can reduce / the stress you feel before exams",
+   "ans": "You can reduce the stress you feel before exams by reviewing a little every night.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 팀이 결승전에서 이기도록 도운 것은 바로 코치의 차분한 말이었다.",
+   "bogi": "that helped the team win / it was / the final match / the coach’s calm words",
+   "ans": "It was the coach’s calm words that helped the team win the final match.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 처음으로 영어 소설을 처음부터 끝까지 읽은 것은 바로 지난 겨울 방학 동안이었다.",
+   "bogi": "that I first read an English novel / it was / from beginning to end / during last winter vacation",
+   "ans": "It was during last winter vacation that I first read an English novel from beginning to end.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 낡은 차는 전국을 가로지르는 긴 여행에 가져갈 만큼 믿을 만하지 않아서, 우리는 대신 새 차를 빌리기로 했다.",
+   "bogi": "to take on a long trip across the country, / the old car was not / so we decided to rent a new one instead / reliable enough",
+   "ans": "The old car was not reliable enough to take on a long trip across the country, so we decided to rent a new one instead.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 소녀는 혼자서 지하철을 타고 할머니 댁에 갈 만큼 충분히 나이가 들었다.",
+   "bogi": "to take the subway alone / old enough / the girl is / to her grandmother’s house",
+   "ans": "The girl is old enough to take the subway alone to her grandmother’s house.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes. For instance, a study conducted by researchers at Stanford University found that participants who limited their use of social media and digital devices reported lower levels of stress, anxiety, and depression. By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being. In another case, a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques, such as setting boundaries for phone usage and practicing mindfulness. As a result, he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and clarity.\n* insomnia: 불면증",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "스마트폰은 업무 효율을 높이는 데 꼭 필요한 도구이다.",
+    "소셜 미디어는 인간관계를 넓히는 데 무척 유용하다.",
+    "불면증은 규칙적인 운동으로만 치료할 수 있다.",
+    "디지털 미니멀리즘은 정신 건강을 개선하는 데 도움이 된다.",
+    "디지털 기기는 어릴 때부터 자주 써서 익숙해지는 것이 좋다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes. For instance, a study conducted by researchers at Stanford University found that participants who limited their use of social media and digital devices reported lower levels of stress, anxiety, and depression. By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being. In another case, a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques, such as setting boundaries for phone usage and practicing mindfulness. As a result, he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and clarity.\n* insomnia: 불면증",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "The Future of Smartphone Technology",
+    "Less Screen Time, Better Mental Health",
+    "How Social Media Builds Lasting Friendships",
+    "Working Longer Hours Without Burnout",
+    "Why Notifications Keep Us Informed"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes. For instance, a study conducted by researchers at Stanford University found that participants who limited their use of social media and digital devices reported lower levels of stress, anxiety, and depression. By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being. In another case, a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques, such as setting boundaries for phone usage and practicing mindfulness. As a result, he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and clarity.\n* insomnia: 불면증",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "Stanford 대학 연구자들이 디지털 기기 사용에 관한 연구를 했다.",
+    "사용을 제한한 참가자들은 우울감이 줄었다고 보고했다.",
+    "알림을 줄이자 의미 있는 활동에 더 집중할 수 있었다.",
+    "한 직장인은 디지털 미니멀리즘으로 수면의 질이 좋아졌다.",
+    "한 직장인은 휴대폰을 아예 쓰지 않음으로써 큰 효과를 보았다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Our number one criterion for how we care for our pets should be, “Is this what they actually need? How is it impacting them?” rather than, “What do I want?” For example, we have encountered many dog owners who bathe their dogs religiously multiple times a week because they want to avoid the ‘doggy’ smell, but veterinary dermatologists warn against such practices, as they are not good for a dog’s skin. If someone is really concerned about their dog’s smell they can use waterless shampoo and thoroughly brush their dog every day but keep the baths down to once or twice a week at most. Unless they have a skin condition for which a vet has prescribed medicated baths, most dogs don’t need to be bathed on a regular basis. Even dogs with thick, heavy coats generally only need baths every 6 to 8 weeks.\n* veterinary dermatologist: 수의 피부과 전문의",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "개는 냄새를 없애기 위해 되도록 자주 목욕시켜야 한다.",
+    "반려동물의 피부 질환은 집에서 치료하는 것이 좋다.",
+    "반려동물은 주인의 바람보다 실제 필요에 맞게 돌봐야 한다.",
+    "개를 키우려면 먼저 기본적인 수의학 지식을 꼭 갖춰야 한다.",
+    "털이 두꺼운 개는 매주 반려동물 미용실에 데려가야 한다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Our number one criterion for how we care for our pets should be, “Is this what they actually need? How is it impacting them?” rather than, “What do I want?” For example, we have encountered many dog owners who bathe their dogs religiously multiple times a week because they want to avoid the ‘doggy’ smell, but veterinary dermatologists warn against such practices, as they are not good for a dog’s skin. If someone is really concerned about their dog’s smell they can use waterless shampoo and thoroughly brush their dog every day but keep the baths down to once or twice a week at most. Unless they have a skin condition for which a vet has prescribed medicated baths, most dogs don’t need to be bathed on a regular basis. Even dogs with thick, heavy coats generally only need baths every 6 to 8 weeks.\n* veterinary dermatologist: 수의 피부과 전문의",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "물 없이 쓰는 샴푸와 매일 빗질로 냄새를 관리할 수 있다.",
+    "수의 피부과 전문의는 일주일에 여러 번 목욕시키라고 권한다.",
+    "모든 개는 정기적으로 약용 목욕을 해야 한다.",
+    "털이 두꺼운 개는 일주일마다 목욕이 필요하다.",
+    "필자는 주인이 원하는 것을 먼저 생각하라고 한다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "During the Ice Age, not only was the planet much colder, with ice sheets covering much of what we call the northern hemisphere today, but, crucially, it was much drier. In Ireland, we often associate the cold with the wet but if it is really cold, there is far less evaporation, fewer clouds, and less rain. Our world in the Ice Age was cold and dry, meaning it was difficult for plants to grow. In this type of climate, farming isn’t an option: it’s too risky to depend on any one piece of land to produce the energy you need. As the temperature rose and the ice caps melted, we experienced a sudden explosion of life. The world got warmer and wetter, and people started to live around places where they could make food grow most intensively. This didn’t happen overnight; it probably took thousands of years, with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.\n* evaporation: 증발 ** forage: 채집하다 *** side hustle: 부업",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how hunter-gatherers survived without fire",
+    "why farming started after the Ice Age ended",
+    "the causes of heavy rain in Ireland today",
+    "the dangers of farming in very hot climates",
+    "why the ice sheets are melting faster today"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "During the Ice Age, not only was the planet much colder, with ice sheets covering much of what we call the northern hemisphere today, but, crucially, it was much drier. In Ireland, we often associate the cold with the wet but if it is really cold, there is far less evaporation, fewer clouds, and less rain. Our world in the Ice Age was cold and dry, meaning it was difficult for plants to grow. In this type of climate, farming isn’t an option: it’s too risky to depend on any one piece of land to produce the energy you need. As the temperature rose and the ice caps melted, we experienced a sudden explosion of life. The world got warmer and wetter, and people started to live around places where they could make food grow most intensively. This didn’t happen overnight; it probably took thousands of years, with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.\n* evaporation: 증발 ** forage: 채집하다 *** side hustle: 부업",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "빙하기에는 오늘날 북반구의 대부분이 빙상으로 덮여 있었다.",
+    "정말 추우면 증발이 줄어 구름과 비가 적다.",
+    "빙하기에 한 땅에 의존해 에너지를 얻는 것은 위험했다.",
+    "빙하기에는 날씨가 추웠지만 비가 많이 내렸다.",
+    "농경 생활로 바뀌는 데는 아마 수천 년이 걸렸을 것이다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "During the Ice Age, not only was the planet much colder, with ice sheets covering much of what we call the northern hemisphere today, but, crucially, it was much drier. In Ireland, we often associate the cold with the wet but if it is really cold, there is far less evaporation, fewer clouds, and less rain. Our world in the Ice Age was cold and dry, meaning it was difficult for plants to grow. In this type of climate, farming isn’t an option: it’s too risky to depend on any one piece of land to produce the energy you need. As the temperature rose and the ice caps melted, we experienced a sudden explosion of life. The world got warmer and wetter, and people started to live around places where they could make food grow most intensively. This didn’t happen overnight; it probably took thousands of years, with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.\n* evaporation: 증발 ** forage: 채집하다 *** side hustle: 부업",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nBecause the Ice Age was cold and (A) ______, farming was too risky, and it developed only (B) ______ as the world became warmer and wetter.",
+   "choices": [
+    "dry … gradually",
+    "wet … gradually",
+    "dry … suddenly",
+    "windy … quickly",
+    "wet … overnight"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory. We access long-term memory by bringing the information into working memory. For example, right now you are not aware of all the actors you have ever seen. They are stored in your long-term memory outside your consciousness. However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off. Your working memory can access your long-term memory and bring those memories to awareness. But remember it has a limit of seven items or chunks. Each actor would be an item. Try and hold all the actors you know in your explicit awareness. You might try to visualize a large group of them. But you still would only be aware of a few actors at any one time.\n* retrieve: 생각해 내다 ** reel off: 술술 말하다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "작업 기억은 한계 없이 많은 정보를 한꺼번에 담을 수 있다.",
+    "배우의 이름은 장기 기억에 저장되지 않는다.",
+    "장기 기억은 작업 기억보다 훨씬 쉽게 잊힌다.",
+    "기억력을 높이려면 모든 정보를 그림으로 바꿔야 한다.",
+    "장기 기억의 정보는 작업 기억으로 불러와야 인식할 수 있다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory. We access long-term memory by bringing the information into working memory. For example, right now you are not aware of all the actors you have ever seen. They are stored in your long-term memory outside your consciousness. However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off. Your working memory can access your long-term memory and bring those memories to awareness. But remember it has a limit of seven items or chunks. Each actor would be an item. Try and hold all the actors you know in your explicit awareness. You might try to visualize a large group of them. But you still would only be aware of a few actors at any one time.\n* retrieve: 생각해 내다 ** reel off: 술술 말하다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Famous Actors and Their Secret Lives",
+    "Why We Forget Names So Easily",
+    "How We Reach the Memories We Store",
+    "Training Your Brain to Remember More",
+    "The Danger of Too Much Information"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The central concerns of mathematics are not numbers, but patterns, structures, symmetries and connections. Take, for example, the Sudoku puzzles that appear daily in newspapers. The objective is to complete a 9×9 grid, starting from a few given numbers or clues, while ensuring that each row, each column and each 3×3 block contains all the digits from 1 to 9 once and only once. But the numerical values of the digits are irrelevant; what is important is that there are nine distinct symbols. They could be nine letters or nine shapes. It’s the pattern that matters. One Irish daily paper publishes these puzzles with the statement ‘There’s no maths involved, simply use reasoning and logic!’ It seems that even the idea that something might be spoiled by mathematics is enough to scare off potential solvers! Could you imagine the promotion of an exhibition in the National Gallery with the slogan ‘No art involved, just painting and sculpture’? If you can do Sudoku, you can do maths!\n* symmetry: 대칭 ** grid: 격자",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "스도쿠는 수학 실력과는 전혀 관계없는 놀이이다.",
+    "신문은 독자를 위해 퍼즐을 매일 실어야 한다.",
+    "예술 전시회는 쉬운 구호로 홍보해야 한다.",
+    "숫자의 값을 정확히 계산하는 것이 수학의 목적이다.",
+    "수학의 핵심은 숫자가 아니라 패턴과 구조이다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The central concerns of mathematics are not numbers, but patterns, structures, symmetries and connections. Take, for example, the Sudoku puzzles that appear daily in newspapers. The objective is to complete a 9×9 grid, starting from a few given numbers or clues, while ensuring that each row, each column and each 3×3 block contains all the digits from 1 to 9 once and only once. But the numerical values of the digits are irrelevant; what is important is that there are nine distinct symbols. They could be nine letters or nine shapes. It’s the pattern that matters. One Irish daily paper publishes these puzzles with the statement ‘There’s no maths involved, simply use reasoning and logic!’ It seems that even the idea that something might be spoiled by mathematics is enough to scare off potential solvers! Could you imagine the promotion of an exhibition in the National Gallery with the slogan ‘No art involved, just painting and sculpture’? If you can do Sudoku, you can do maths!\n* symmetry: 대칭 ** grid: 격자",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Sudoku Shows What Maths Is Really About",
+    "Why Bigger Numbers Make Puzzles So Difficult",
+    "The Art of Painting and Sculpture",
+    "Newspapers That Changed the World",
+    "Logic Without Patterns: A New Game"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The central concerns of mathematics are not numbers, but patterns, structures, symmetries and connections. Take, for example, the Sudoku puzzles that appear daily in newspapers. The objective is to complete a 9×9 grid, starting from a few given numbers or clues, while ensuring that each row, each column and each 3×3 block contains all the digits from 1 to 9 once and only once. But the numerical values of the digits are irrelevant; what is important is that there are nine distinct symbols. They could be nine letters or nine shapes. It’s the pattern that matters. One Irish daily paper publishes these puzzles with the statement ‘There’s no maths involved, simply use reasoning and logic!’ It seems that even the idea that something might be spoiled by mathematics is enough to scare off potential solvers! Could you imagine the promotion of an exhibition in the National Gallery with the slogan ‘No art involved, just painting and sculpture’? If you can do Sudoku, you can do maths!\n* symmetry: 대칭 ** grid: 격자",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "스도쿠는 몇 개의 주어진 숫자나 단서에서 시작하여 푼다.",
+    "각 행과 열에는 1부터 9까지의 숫자가 한 번씩만 들어가야 한다.",
+    "스도쿠의 숫자를 다른 기호로 바꾸면 퍼즐이 성립하지 않는다.",
+    "한 신문은 스도쿠에 수학이 필요 없다고 소개했다.",
+    "필자는 스도쿠를 할 수 있으면 수학도 할 수 있다고 본다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Even before telescopes existed, people looked out into space and tried to understand the universe. The Egyptians, Babylonians, Greeks, and Maya were among the first peoples to map the movements of the stars. In Europe, a 16th-century Polish mathematician named Nicolaus Copernicus put forth a revolutionary idea. Copernicus watched the stars and took measurements by eye. He concluded that the view of the universe accepted at the time — that the Sun traveled around Earth — was wrong, and that it was in fact Earth that traveled around the Sun. Despite widespread objections to his ideas, he published his theory in a book. Later astronomers built on Copernicus’ work. Technological improvements led to the development of the telescope in the early 17th century. Using a telescope, the Italian scientist Galileo Galilei discovered the four largest moons of Jupiter and observed craters on Earth’s Moon. He also confirmed that Copernicus’ theory was correct. Over the centuries, scientific discoveries and information from telescopes advanced our knowledge of how the universe works.\n* crater: 분화구",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "why the Maya suddenly stopped watching the stars",
+    "the life of Galileo as a young mathematician",
+    "simple ways to build a telescope at home",
+    "how our view of the universe changed over time",
+    "the reasons people objected to modern science"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Even before telescopes existed, people looked out into space and tried to understand the universe. The Egyptians, Babylonians, Greeks, and Maya were among the first peoples to map the movements of the stars. In Europe, a 16th-century Polish mathematician named Nicolaus Copernicus put forth a revolutionary idea. Copernicus watched the stars and took measurements by eye. He concluded that the view of the universe accepted at the time — that the Sun traveled around Earth — was wrong, and that it was in fact Earth that traveled around the Sun. Despite widespread objections to his ideas, he published his theory in a book. Later astronomers built on Copernicus’ work. Technological improvements led to the development of the telescope in the early 17th century. Using a telescope, the Italian scientist Galileo Galilei discovered the four largest moons of Jupiter and observed craters on Earth’s Moon. He also confirmed that Copernicus’ theory was correct. Over the centuries, scientific discoveries and information from telescopes advanced our knowledge of how the universe works.\n* crater: 분화구",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "Copernicus는 이탈리아 출신의 과학자였다.",
+    "Galileo는 Copernicus의 이론을 확인했다.",
+    "Copernicus는 망원경으로 별을 관측했다.",
+    "망원경은 16세기 초에 처음 개발되었다.",
+    "Copernicus의 생각은 처음부터 널리 받아들여졌다."
+   ],
+   "ans": "②"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "디지털 기기 사용을 제한한 참가자들은 더 낮은 수준의 스트레스와 불안을 보고했다.",
+   "bogi": "lower levels of stress and anxiety / participants who / report / limited their use of digital devices",
+   "ans": "Participants who limited their use of digital devices reported lower levels of stress and anxiety.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 직장인은 휴대폰 사용에 경계를 정하고 마음 챙김을 실천함으로써 디지털 미니멀리즘 기법을 실행했다.",
+   "bogi": "and practicing mindfulness / the professional implemented digital minimalism techniques / by setting boundaries for phone usage",
+   "ans": "The professional implemented digital minimalism techniques by setting boundaries for phone usage and practicing mindfulness.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "수의사가 약용 목욕을 처방하지 않았다면, 대부분의 개는 정기적으로 목욕시킬 필요가 없다.",
+   "bogi": "most dogs don’t need / be bathed / unless a vet has prescribed medicated baths, / on a regular basis",
+   "ans": "Unless a vet has prescribed medicated baths, most dogs don’t need to be bathed on a regular basis.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "털이 두껍고 무거운 개들조차도 대개 6주에서 8주마다 한 번 목욕하면 된다.",
+   "bogi": "generally only need baths / even dogs with thick, heavy coats / every 6 to 8 weeks",
+   "ans": "Even dogs with thick, heavy coats generally only need baths every 6 to 8 weeks.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "기온이 오르고 만년설이 녹으면서, 우리는 생명의 갑작스러운 폭발을 경험했다.",
+   "bogi": "we experienced / as the temperature rose / a sudden explosion of life / and the ice caps melted,",
+   "ans": "As the temperature rose and the ice caps melted, we experienced a sudden explosion of life.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "사람들은 식량을 가장 집약적으로 자라게 할 수 있는 곳 주변에 살기 시작했다.",
+   "bogi": "where they could make food / people started / grow most intensively / to live around places",
+   "ans": "People started to live around places where they could make food grow most intensively.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "여러분의 작업 기억은 장기 기억에 접근하여 그 기억들을 인식으로 불러올 수 있다.",
+   "bogi": "and bring those memories to awareness / your working memory / can access your long-term memory",
+   "ans": "Your working memory can access your long-term memory and bring those memories to awareness.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "작업 기억은 너무 작아서 우리가 아는 모든 배우를 한꺼번에 담을 수 없다.",
+   "bogi": "for us / working memory is too small / at one time / hold all the actors we know",
+   "ans": "Working memory is too small for us to hold all the actors we know at one time.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "수학의 주요 관심사는 숫자가 아니라 패턴, 구조, 대칭, 그리고 연결이다.",
+   "bogi": "but patterns, structures, symmetries and connections / the central concerns of mathematics / are not numbers,",
+   "ans": "The central concerns of mathematics are not numbers, but patterns, structures, symmetries and connections.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "스도쿠에서 중요한 것은 바로 숫자의 값이 아니라 패턴이다.",
+   "bogi": "but the pattern / it is not the values of the digits / in Sudoku / that matter",
+   "ans": "It is not the values of the digits but the pattern that matters in Sudoku.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "망원경이 존재하기도 전에, 사람들은 우주를 내다보며 우주를 이해하려고 노력했다.",
+   "bogi": "and tried / even before telescopes existed, / understand the universe / people looked out into space",
+   "ans": "Even before telescopes existed, people looked out into space and tried to understand the universe.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "Copernicus는 망원경의 도움 없이 맨눈으로 별을 관측했던 것으로 알려져 있다.",
+   "bogi": "by eye / Copernicus is known / to have / observe the stars / without the help of a telescope",
+   "ans": "Copernicus is known to have observed the stars by eye without the help of a telescope.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 수줍은 학생은 반 전체 앞에서 비웃음을 당하는 것을 두려워했다.",
+   "bogi": "in front of the whole class / the shy student was afraid of / laugh at",
+   "ans": "The shy student was afraid of being laughed at in front of the whole class.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 선수들은 긴 비행 뒤에 몹시 피곤했던 것 같아서, 감독은 오전 연습을 취소했다.",
+   "bogi": "after the long flight, / the players seem / to have / be very tired / so the coach canceled the morning practice",
+   "ans": "The players seem to have been very tired after the long flight, so the coach canceled the morning practice.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "It was very thoughtful for you to bring flowers for our teacher on her last day at school, and she kept them on her desk for a week.",
+   "ans": "for → of"
+  },
+  {
+   "k": "fix",
+   "q": "It is difficult of foreign students to understand the local accent during their first few months here.",
+   "ans": "of → for"
+  },
+  {
+   "k": "fix",
+   "q": "The teacher was angry about we talking loudly during the school assembly this morning, when a prominent scientist was giving a speech to the whole school.",
+   "ans": "we → our (us)"
+  },
+  {
+   "k": "fix",
+   "q": "The old painting seems to be painted by a famous artist about three hundred years ago, but some experts are still skeptical about it.",
+   "ans": "to be painted → to have been painted"
+  },
+  {
+   "k": "fix",
+   "q": "She regrets not to have studied harder for the entrance exam when she had the chance.",
+   "ans": "not to have studied → not having studied"
+  },
+  {
+   "k": "fix",
+   "q": "All the garbage on the beach needs to collect before the summer festival begins next weekend.",
+   "ans": "to collect → to be collected (collecting)"
+  },
+  {
+   "k": "fix",
+   "q": "Many workers complained about treating unfairly by the new manager at the factory, so they asked the union to tackle the problem.",
+   "ans": "treating → being treated"
+  },
+  {
+   "k": "fix",
+   "q": "The teacher told us to talk not during the exam, even if we had finished early.",
+   "ans": "to talk not → not to talk"
+  },
+  {
+   "k": "fix",
+   "q": "The disappear of honeybees could cause serious problems for farmers, because many crops depend on them.",
+   "ans": "disappear → disappearance"
+  },
+  {
+   "k": "fix",
+   "q": "The two old friends seem to meet each other at the airport by chance last month, after spending almost twenty years apart in different countries.",
+   "ans": "to meet → to have met"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
+   "ans": "여러 사례 연구를 통해 디지털 미니멀리즘을 받아들이는 것이 정신 건강 결과의 개선으로 이어질 수 있다는 것이 분명하다."
+  },
+  {
+   "k": "tr",
+   "q": "For instance, a study conducted by researchers at Stanford University found that participants who limited their use of social media and digital devices reported lower levels of stress, anxiety, and depression.",
+   "ans": "예를 들어, Stanford 대학의 연구자들이 수행한 한 연구는 소셜 미디어와 디지털 기기 사용을 제한한 참가자들이 더 낮은 수준의 스트레스, 불안, 우울을 보고했다는 것을 발견했다."
+  },
+  {
+   "k": "tr",
+   "q": "By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being.",
+   "ans": "끊임없이 밀려드는 정보와 알림을 줄임으로써, 사람들은 의미 있는 상호 작용과 행복을 증진하는 활동에 더 집중할 수 있었다."
+  },
+  {
+   "k": "tr",
+   "q": "In another case, a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques, such as setting boundaries for phone usage and practicing mindfulness.",
+   "ans": "또 다른 사례에서, 번아웃과 불면증으로 고생하던 한 기업 직장인은 휴대폰 사용에 경계를 정하고 마음 챙김을 실천하는 것 같은 디지털 미니멀리즘 기법을 실행했다."
+  },
+  {
+   "k": "tr",
+   "q": "As a result, he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and clarity.",
+   "ans": "그 결과, 그는 수면의 질이 좋아지고 스트레스 수준이 줄었으며, 새로이 평온함과 명료함을 느끼게 되었다."
+  },
+  {
+   "k": "tr",
+   "q": "Our number one criterion for how we care for our pets should be, “Is this what they actually need? How is it impacting them?” rather than, “What do I want?”",
+   "ans": "우리가 반려동물을 돌보는 방식에 대한 첫 번째 기준은 “내가 무엇을 원하는가?”가 아니라 “이것이 그들이 실제로 필요로 하는 것인가? 이것이 그들에게 어떤 영향을 주는가?”가 되어야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "For example, we have encountered many dog owners who bathe their dogs religiously multiple times a week because they want to avoid the ‘doggy’ smell, but veterinary dermatologists warn against such practices, as they are not good for a dog’s skin.",
+   "ans": "예를 들어, 우리는 ‘개 냄새’를 피하고 싶어서 일주일에 여러 번 꼬박꼬박 개를 목욕시키는 많은 개 주인들을 만나 왔지만, 수의 피부과 전문의들은 그런 관행이 개의 피부에 좋지 않기 때문에 그것에 대해 경고한다."
+  },
+  {
+   "k": "tr",
+   "q": "If someone is really concerned about their dog’s smell they can use waterless shampoo and thoroughly brush their dog every day but keep the baths down to once or twice a week at most.",
+   "ans": "누군가 자기 개의 냄새가 정말 걱정된다면, 물 없이 쓰는 샴푸를 사용하고 매일 개를 꼼꼼히 빗질해 주되, 목욕은 많아야 일주일에 한두 번으로 줄일 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Unless they have a skin condition for which a vet has prescribed medicated baths, most dogs don’t need to be bathed on a regular basis.",
+   "ans": "수의사가 약용 목욕을 처방한 피부 질환이 있지 않다면, 대부분의 개는 정기적으로 목욕시킬 필요가 없다."
+  },
+  {
+   "k": "tr",
+   "q": "Even dogs with thick, heavy coats generally only need baths every 6 to 8 weeks.",
+   "ans": "털이 두껍고 무거운 개들조차도 대개 6주에서 8주마다 한 번 목욕하면 된다."
+  },
+  {
+   "k": "tr",
+   "q": "During the Ice Age, not only was the planet much colder, with ice sheets covering much of what we call the northern hemisphere today, but, crucially, it was much drier.",
+   "ans": "빙하기 동안 지구는 오늘날 우리가 북반구라고 부르는 곳의 대부분을 빙상이 덮고 있을 만큼 훨씬 더 추웠을 뿐만 아니라, 결정적으로 훨씬 더 건조했다."
+  },
+  {
+   "k": "tr",
+   "q": "In Ireland, we often associate the cold with the wet but if it is really cold, there is far less evaporation, fewer clouds, and less rain.",
+   "ans": "아일랜드에서 우리는 흔히 추위를 습기와 연관 짓지만, 정말 추우면 증발이 훨씬 적고 구름도 더 적으며 비도 더 적게 내린다."
+  },
+  {
+   "k": "tr",
+   "q": "As the temperature rose and the ice caps melted, we experienced a sudden explosion of life.",
+   "ans": "기온이 오르고 만년설이 녹으면서, 우리는 생명의 갑작스러운 폭발을 경험했다."
+  },
+  {
+   "k": "tr",
+   "q": "The world got warmer and wetter, and people started to live around places where they could make food grow most intensively.",
+   "ans": "세상은 더 따뜻하고 습해졌고, 사람들은 식량을 가장 집약적으로 자라게 할 수 있는 곳 주변에 살기 시작했다."
+  },
+  {
+   "k": "tr",
+   "q": "This didn’t happen overnight; it probably took thousands of years, with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.",
+   "ans": "이것은 하룻밤 사이에 일어나지 않았다. 아마도 수렵 채집인들이 채집과 사냥을 하면서 농사를 약간 부업으로 하는 가운데 수천 년이 걸렸을 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory.",
+   "ans": "작업 기억과 장기 기억의 큰 차이는 우리가 작업 기억 속의 정보는 명시적으로 인식하지만, 장기 기억 속의 정보에는 직접 접근할 수 없다는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "For example, right now you are not aware of all the actors you have ever seen.",
+   "ans": "예를 들어, 지금 여러분은 여태껏 본 모든 배우를 인식하고 있지 않다."
+  },
+  {
+   "k": "tr",
+   "q": "However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off.",
+   "ans": "하지만 내가 여러분에게 모든 배우의 이름을 대 보라고 요청한다면, 여러분은 작업 기억을 이용해 그들을 하나씩 생각해 내고 술술 말할 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "But remember it has a limit of seven items or chunks.",
+   "ans": "하지만 그것에는 일곱 개의 항목 또는 덩어리라는 한계가 있다는 것을 기억하라."
+  },
+  {
+   "k": "tr",
+   "q": "But you still would only be aware of a few actors at any one time.",
+   "ans": "하지만 여러분은 여전히 어느 한 시점에 몇 명의 배우만 인식하게 될 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "The central concerns of mathematics are not numbers, but patterns, structures, symmetries and connections.",
+   "ans": "수학의 주요 관심사는 숫자가 아니라 패턴, 구조, 대칭, 그리고 연결이다."
+  },
+  {
+   "k": "tr",
+   "q": "The objective is to complete a 9×9 grid, starting from a few given numbers or clues, while ensuring that each row, each column and each 3×3 block contains all the digits from 1 to 9 once and only once.",
+   "ans": "목표는 몇 개의 주어진 숫자나 단서에서 시작하여, 각 행, 각 열, 각 3×3 블록이 1부터 9까지의 모든 숫자를 한 번씩만 포함하도록 하면서 9×9 격자를 완성하는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "But the numerical values of the digits are irrelevant; what is important is that there are nine distinct symbols.",
+   "ans": "하지만 숫자의 수치적 값은 상관이 없다. 중요한 것은 서로 다른 아홉 개의 기호가 있다는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "One Irish daily paper publishes these puzzles with the statement ‘There’s no maths involved, simply use reasoning and logic!’",
+   "ans": "한 아일랜드 일간지는 ‘수학은 필요 없음, 그저 추론과 논리를 사용하라!’라는 문구와 함께 이 퍼즐을 싣는다."
+  },
+  {
+   "k": "tr",
+   "q": "Could you imagine the promotion of an exhibition in the National Gallery with the slogan ‘No art involved, just painting and sculpture’?",
+   "ans": "‘예술은 없음, 그저 그림과 조각뿐’이라는 구호로 국립 미술관의 전시회를 홍보하는 것을 상상할 수 있겠는가?"
+  },
+  {
+   "k": "tr",
+   "q": "The Egyptians, Babylonians, Greeks, and Maya were among the first peoples to map the movements of the stars.",
+   "ans": "이집트인, 바빌로니아인, 그리스인, 마야인은 별들의 움직임을 지도로 만든 최초의 민족에 속했다."
+  },
+  {
+   "k": "tr",
+   "q": "In Europe, a 16th-century Polish mathematician named Nicolaus Copernicus put forth a revolutionary idea.",
+   "ans": "유럽에서는 Nicolaus Copernicus라는 16세기 폴란드 수학자가 혁명적인 생각을 내놓았다."
+  },
+  {
+   "k": "tr",
+   "q": "He concluded that the view of the universe accepted at the time — that the Sun traveled around Earth — was wrong, and that it was in fact Earth that traveled around the Sun.",
+   "ans": "그는 그 당시 받아들여진 우주관, 즉 태양이 지구 주위를 돈다는 것이 틀렸고, 사실은 지구가 태양 주위를 돈다고 결론지었다."
+  },
+  {
+   "k": "tr",
+   "q": "Despite widespread objections to his ideas, he published his theory in a book.",
+   "ans": "그의 생각에 대한 널리 퍼진 반대에도 불구하고, 그는 자신의 이론을 책으로 펴냈다."
+  },
+  {
+   "k": "tr",
+   "q": "Using a telescope, the Italian scientist Galileo Galilei discovered the four largest moons of Jupiter and observed craters on Earth’s Moon.",
+   "ans": "망원경을 사용하여, 이탈리아 과학자 Galileo Galilei는 목성의 가장 큰 위성 네 개를 발견했고 지구의 달에 있는 분화구를 관찰했다."
+  }
+ ]
+}

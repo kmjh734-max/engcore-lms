@@ -2,6 +2,7 @@ import "server-only";
 import { promises as fs } from "fs";
 import path from "path";
 import { isMiddleSchoolOpen } from "@/lib/middle-school/queries";
+import { EG_HW_PARTS, type EgHw, type EgHwCounts } from "./hw-parts";
 
 /**
  * 어구독 (겨울주간지) — 검수를 마친 완성본을 주차 조각으로 나눠 둔 것(content/eogudok)을 읽는다.
@@ -43,6 +44,23 @@ async function readJson<T>(g: EgGrade, file: string): Promise<T> {
 
 export const loadEgMeta = (g: EgGrade) => readJson<EgMeta>(g, "meta.json");
 export const loadEgTest = (g: EgGrade, w: number) => readJson<EgTest>(g, `test_w${String(w).padStart(2, "0")}.json`);
+/** 그 주 숙제 은행이 아직 없으면 null */
+export async function loadEgHw(g: EgGrade, w: number): Promise<EgHw | null> {
+  try {
+    return await readJson<EgHw>(g, `hw_w${String(w).padStart(2, "0")}.json`);
+  } catch {
+    return null;
+  }
+}
+/** 숙제 은행이 있는 주와 파트별 문항 수 — 화면에서 「숙제」 단추·최대값에 쓴다 */
+export async function loadEgHwCounts(g: EgGrade): Promise<Record<number, EgHwCounts>> {
+  const out: Record<number, EgHwCounts> = {};
+  for (let w = 1; w <= 12; w++) {
+    const hw = await loadEgHw(g, w);
+    if (hw) out[w] = Object.fromEntries(EG_HW_PARTS.map((p) => [p, hw[p]?.length ?? 0])) as EgHwCounts;
+  }
+  return out;
+}
 
 type BookJson = { head: string; pages: { week: number; html: string }[] };
 type AnswersJson = { head: string; ahead: string; blocks: Record<string, string> };

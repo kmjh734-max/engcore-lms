@@ -1,0 +1,1378 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "imaginary",
+   "ans": "상상의, 가상의"
+  },
+  {
+   "k": "meaning",
+   "q": "disrupt",
+   "ans": "방해하다, 지장을 주다"
+  },
+  {
+   "k": "meaning",
+   "q": "causal",
+   "ans": "인과 관계의"
+  },
+  {
+   "k": "meaning",
+   "q": "exhibit",
+   "ans": "(감정 · 특성을) 보이다, 드러내다"
+  },
+  {
+   "k": "meaning",
+   "q": "avoidance",
+   "ans": "회피"
+  },
+  {
+   "k": "meaning",
+   "q": "liberation",
+   "ans": "해방"
+  },
+  {
+   "k": "meaning",
+   "q": "aesthetic",
+   "ans": "미적인; 미학"
+  },
+  {
+   "k": "meaning",
+   "q": "degrade",
+   "ans": "격하하다, 깎아내리다"
+  },
+  {
+   "k": "meaning",
+   "q": "dismiss",
+   "ans": "일축하다, 무시하다"
+  },
+  {
+   "k": "meaning",
+   "q": "prevalent",
+   "ans": "널리 퍼진, 지배적인"
+  },
+  {
+   "k": "meaning",
+   "q": "contemporary",
+   "ans": "현대의, 동시대의"
+  },
+  {
+   "k": "meaning",
+   "q": "internalize",
+   "ans": "내면화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "intensify",
+   "ans": "강화하다, 심화시키다"
+  },
+  {
+   "k": "meaning",
+   "q": "underappreciated",
+   "ans": "과소평가된, 진가를 인정받지 못한"
+  },
+  {
+   "k": "meaning",
+   "q": "medieval",
+   "ans": "중세의"
+  },
+  {
+   "k": "meaning",
+   "q": "infrastructure",
+   "ans": "기반 시설"
+  },
+  {
+   "k": "meaning",
+   "q": "persistence",
+   "ans": "지속(성)"
+  },
+  {
+   "k": "meaning",
+   "q": "predict",
+   "ans": "예측하다"
+  },
+  {
+   "k": "meaning",
+   "q": "impactful",
+   "ans": "영향력이 큰"
+  },
+  {
+   "k": "meaning",
+   "q": "trigger",
+   "ans": "유발하다, 일으키다"
+  },
+  {
+   "k": "meaning",
+   "q": "alter",
+   "ans": "바꾸다, 변경하다"
+  },
+  {
+   "k": "meaning",
+   "q": "priority",
+   "ans": "우선순위"
+  },
+  {
+   "k": "meaning",
+   "q": "disturbance",
+   "ans": "방해, 교란"
+  },
+  {
+   "k": "meaning",
+   "q": "particle",
+   "ans": "입자"
+  },
+  {
+   "k": "meaning",
+   "q": "stability",
+   "ans": "안정(성)"
+  },
+  {
+   "k": "meaning",
+   "q": "complexity",
+   "ans": "복잡성"
+  },
+  {
+   "k": "meaning",
+   "q": "migratory",
+   "ans": "이주하는, 이동하는"
+  },
+  {
+   "k": "meaning",
+   "q": "cognitive",
+   "ans": "인지의"
+  },
+  {
+   "k": "meaning",
+   "q": "fundamental",
+   "ans": "근본적인"
+  },
+  {
+   "k": "meaning",
+   "q": "uncertainty",
+   "ans": "불확실성"
+  },
+  {
+   "k": "spell",
+   "q": "상상의, 가상의",
+   "ans": "imaginary"
+  },
+  {
+   "k": "spell",
+   "q": "방해하다, 지장을 주다",
+   "ans": "disrupt"
+  },
+  {
+   "k": "spell",
+   "q": "인과 관계의",
+   "ans": "causal"
+  },
+  {
+   "k": "spell",
+   "q": "(감정 · 특성을) 보이다, 드러내다",
+   "ans": "exhibit"
+  },
+  {
+   "k": "spell",
+   "q": "회피",
+   "ans": "avoidance"
+  },
+  {
+   "k": "spell",
+   "q": "해방",
+   "ans": "liberation"
+  },
+  {
+   "k": "spell",
+   "q": "미적인; 미학",
+   "ans": "aesthetic"
+  },
+  {
+   "k": "spell",
+   "q": "격하하다, 깎아내리다",
+   "ans": "degrade"
+  },
+  {
+   "k": "spell",
+   "q": "일축하다, 무시하다",
+   "ans": "dismiss"
+  },
+  {
+   "k": "spell",
+   "q": "널리 퍼진, 지배적인",
+   "ans": "prevalent"
+  },
+  {
+   "k": "spell",
+   "q": "현대의, 동시대의",
+   "ans": "contemporary"
+  },
+  {
+   "k": "spell",
+   "q": "내면화하다",
+   "ans": "internalize"
+  },
+  {
+   "k": "spell",
+   "q": "강화하다, 심화시키다",
+   "ans": "intensify"
+  },
+  {
+   "k": "spell",
+   "q": "과소평가된, 진가를 인정받지 못한",
+   "ans": "underappreciated"
+  },
+  {
+   "k": "spell",
+   "q": "중세의",
+   "ans": "medieval"
+  },
+  {
+   "k": "spell",
+   "q": "기반 시설",
+   "ans": "infrastructure"
+  },
+  {
+   "k": "spell",
+   "q": "지속(성)",
+   "ans": "persistence"
+  },
+  {
+   "k": "spell",
+   "q": "예측하다",
+   "ans": "predict"
+  },
+  {
+   "k": "spell",
+   "q": "영향력이 큰",
+   "ans": "impactful"
+  },
+  {
+   "k": "spell",
+   "q": "유발하다, 일으키다",
+   "ans": "trigger"
+  },
+  {
+   "k": "spell",
+   "q": "바꾸다, 변경하다",
+   "ans": "alter"
+  },
+  {
+   "k": "spell",
+   "q": "우선순위",
+   "ans": "priority"
+  },
+  {
+   "k": "spell",
+   "q": "방해, 교란",
+   "ans": "disturbance"
+  },
+  {
+   "k": "spell",
+   "q": "입자",
+   "ans": "particle"
+  },
+  {
+   "k": "spell",
+   "q": "안정(성)",
+   "ans": "stability"
+  },
+  {
+   "k": "spell",
+   "q": "복잡성",
+   "ans": "complexity"
+  },
+  {
+   "k": "spell",
+   "q": "이주하는, 이동하는",
+   "ans": "migratory"
+  },
+  {
+   "k": "spell",
+   "q": "인지의",
+   "ans": "cognitive"
+  },
+  {
+   "k": "spell",
+   "q": "근본적인",
+   "ans": "fundamental"
+  },
+  {
+   "k": "spell",
+   "q": "불확실성",
+   "ans": "uncertainty"
+  },
+  {
+   "k": "context",
+   "q": "A sudden power failure ____ the final exam, so the students had to take it again the following week.",
+   "hint": "d",
+   "ans": "disrupted",
+   "ko": "갑작스러운 정전으로 기말시험이 중단되어, 학생들은 그다음 주에 시험을 다시 봐야 했다."
+  },
+  {
+   "k": "context",
+   "q": "Scientists have not yet found a clear ____ link between eating late at night and gaining weight.",
+   "hint": "c",
+   "ans": "causal",
+   "ko": "과학자들은 밤늦게 먹는 것과 체중 증가 사이의 분명한 인과 관계를 아직 찾지 못했다."
+  },
+  {
+   "k": "context",
+   "q": "The manager ____ the complaint as unimportant, but within a month dozens of customers had stopped using the service.",
+   "hint": "d",
+   "ans": "dismissed",
+   "ko": "그 관리자는 그 불만을 대수롭지 않다고 일축했지만, 한 달 안에 수십 명의 고객이 그 서비스를 끊었다."
+  },
+  {
+   "k": "context",
+   "q": "Short-term jobs without health insurance have become ____ among young workers in many large cities over the past decade.",
+   "hint": "p",
+   "ans": "prevalent",
+   "ko": "지난 10년 동안 많은 대도시의 젊은 노동자들 사이에서 건강 보험이 없는 단기 일자리가 널리 퍼졌다."
+  },
+  {
+   "k": "context",
+   "q": "The government decided to invest heavily in ____, such as roads, bridges, and high-speed internet, to attract new businesses and young families to rural areas.",
+   "hint": "i",
+   "ans": "infrastructure",
+   "ko": "정부는 시골 지역에 새 기업과 젊은 가족들을 끌어들이려고 도로, 다리, 초고속 인터넷 같은 기반 시설에 많은 돈을 투자하기로 했다."
+  },
+  {
+   "k": "context",
+   "q": "Even a small rise in ocean temperatures can ____ a chain reaction that leads to the melting of huge sheets of ice in the Arctic and Antarctica.",
+   "hint": "t",
+   "ans": "trigger",
+   "ko": "바다 온도가 조금만 올라도 북극과 남극의 거대한 빙상이 녹는 연쇄 반응을 일으킬 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "When money is limited, families must decide which expenses are a ____ and which ones can wait until later.",
+   "hint": "p",
+   "ans": "priority",
+   "ko": "돈이 한정되어 있을 때, 가족들은 어떤 지출이 우선이고 어떤 지출은 나중으로 미룰 수 있는지 정해야 한다."
+  },
+  {
+   "k": "context",
+   "q": "As people grow older, their ____ abilities, such as memory and attention, may slowly decline unless they keep their brains active.",
+   "hint": "c",
+   "ans": "cognitive",
+   "ko": "사람은 나이가 들면서 두뇌를 활발히 쓰지 않으면 기억력과 주의력 같은 인지 능력이 서서히 떨어질 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ of the tax system makes it difficult for ordinary citizens to fill out their forms without professional help.",
+   "hint": "c",
+   "ans": "complexity",
+   "ko": "세금 제도의 복잡성 때문에 일반 시민들은 전문가의 도움 없이 서류를 작성하기 어렵다."
+  },
+  {
+   "k": "context",
+   "q": "The long ____ about the results of the election made many investors reluctant to put money into new projects.",
+   "hint": "u",
+   "ans": "uncertainty",
+   "ko": "선거 결과에 대한 오랜 불확실성 때문에 많은 투자자들이 새 사업에 돈을 넣기를 꺼렸다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The new legislation makes [ possible / it possible ] for workers to take paid leave when their young children are sick.",
+   "ans": "it possible"
+  },
+  {
+   "k": "pick",
+   "q": "[ To predict / Predict ] exactly when a volcano will erupt remains one of the hardest tasks for geologists, despite unprecedented advances in monitoring technology over the past few decades.",
+   "ans": "To predict"
+  },
+  {
+   "k": "pick",
+   "q": "It is essential [ verifying / to verify ] the source of any information before you share it with others on social media.",
+   "ans": "to verify"
+  },
+  {
+   "k": "pick",
+   "q": "After searching for months in the overpriced metropolitan housing market, the young couple finally found an affordable apartment [ to live / to live in ] near a subway station downtown.",
+   "ans": "to live in"
+  },
+  {
+   "k": "pick",
+   "q": "The company’s controversial plan [ expanding / to expand ] its factories overseas has raised concerns among local workers who fear losing their jobs to cheaper labor in other countries.",
+   "ans": "to expand"
+  },
+  {
+   "k": "pick",
+   "q": "Most people never get the chance [ to visit / visiting ] the deep sea, but new cameras allow us to observe creatures that live there in complete darkness.",
+   "ans": "to visit"
+  },
+  {
+   "k": "pick",
+   "q": "[ Facilitate / To facilitate ] communication between departments, the company introduced a new online platform for sharing files and schedules.",
+   "ans": "To facilitate"
+  },
+  {
+   "k": "pick",
+   "q": "The tourists were shocked [ learning / to learn ] that the famous medieval castle had been closed for prolonged repairs during their visit.",
+   "ans": "to learn"
+  },
+  {
+   "k": "pick",
+   "q": "The scientist spent ten years developing the vaccine, only [ to discover / discovering ] that another research team had already published nearly identical results in a prestigious medical journal.",
+   "ans": "to discover"
+  },
+  {
+   "k": "pick",
+   "q": "Reading novels written by authors from many different cultures [ helps / help ] teenagers develop empathy for people whose lives and values are very different from their own.",
+   "ans": "helps"
+  },
+  {
+   "k": "pick",
+   "q": "Instead of [ relying / rely ] on memory alone, experienced doctors carefully check every patient’s records before prescribing any medicine.",
+   "ans": "relying"
+  },
+  {
+   "k": "pick",
+   "q": "Many people are worried about [ to lose / losing ] their jobs as artificial intelligence takes over tasks that once required skilled human workers with years of training.",
+   "ans": "losing"
+  },
+  {
+   "k": "pick",
+   "q": "After months of negotiation, the union and the company reached a consensus and agreed [ to extend / extending ] the contract for another two years.",
+   "ans": "to extend"
+  },
+  {
+   "k": "pick",
+   "q": "Some patients fail [ taking / to take ] their medicine regularly because they cannot afford the high prices that pharmacies charge for it.",
+   "ans": "to take"
+  },
+  {
+   "k": "pick",
+   "q": "The young athlete hopes [ to compete / competing ] in the Olympics, so she trains six hours a day despite a minor injury to her knee that has not fully healed.",
+   "ans": "to compete"
+  },
+  {
+   "k": "pick",
+   "q": "The city council is considering [ to introduce / introducing ] a tax on plastic bags, a scheme that has already succeeded in reducing waste in several European countries.",
+   "ans": "introducing"
+  },
+  {
+   "k": "pick",
+   "q": "The suspect denied [ having / to have ] any contact with the victim, although several witnesses said they had seen the two together.",
+   "ans": "having"
+  },
+  {
+   "k": "pick",
+   "q": "Many experts suggest [ limiting / to limit ] the use of smartphones in classrooms because it can disrupt students’ concentration.",
+   "ans": "limiting"
+  },
+  {
+   "k": "pick",
+   "q": "Please remember [ to turn / turning ] off all the equipment and lock the door when you leave the laboratory tonight.",
+   "ans": "to turn"
+  },
+  {
+   "k": "pick",
+   "q": "I will never forget [ to see / seeing ] the northern lights for the first time during my trip to Finland with my family when I was ten.",
+   "ans": "seeing"
+  },
+  {
+   "k": "pick",
+   "q": "The taxi driver stopped [ asking / to ask ] a police officer for directions because the new hotel was not on the map.",
+   "ans": "to ask"
+  },
+  {
+   "k": "pick",
+   "q": "Many volunteers in our community are devoted to [ teach / teaching ] children from low-income families who cannot afford private lessons after school.",
+   "ans": "teaching"
+  },
+  {
+   "k": "pick",
+   "q": "Having grown up in a remote mountain village, my grandparents are used to [ walk / walking ] long distances every day.",
+   "ans": "walking"
+  },
+  {
+   "k": "pick",
+   "q": "Most of the residents objected to [ building / build ] a large waste facility so close to the elementary school, citing the risk of respiratory diseases among young children.",
+   "ans": "building"
+  },
+  {
+   "k": "pick",
+   "q": "It was careless [ of / for ] the delivery worker to leave the truck unlocked with so many valuable packages inside.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "It is almost impossible [ of / for ] small farmers to compete with large agricultural companies that receive generous subsidies from the government.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "Many elderly people have difficulty [ using / to use ] online banking services because the menus on the screen are too complicated to follow without help from their children or grandchildren.",
+   "ans": "using"
+  },
+  {
+   "k": "pick",
+   "q": "The new documentary about the history of medieval cities is well worth [ to watch / watching ] for anyone interested in architecture or in the daily lives of people in the past.",
+   "ans": "watching"
+  },
+  {
+   "k": "pick",
+   "q": "The ancient manuscript, which was discovered in a cave in northern Spain last year, is believed [ to have been written / to write ] by a monk in the tenth century.",
+   "ans": "to have been written"
+  },
+  {
+   "k": "pick",
+   "q": "The famous singer avoided [ being recognized / recognizing ] at the airport by wearing a hat, a mask, and dark glasses.",
+   "ans": "being recognized"
+  },
+  {
+   "k": "ox",
+   "q": "<u>To finish</u> the entire project by Friday seemed impossible, so the team asked the manager for an extension of one more week to verify the data.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The heavy fog made <u>it</u> dangerous for small boats to leave the harbor, so the coast guard issued a mandatory order canceling all fishing trips.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The museum is looking for volunteers <u>to guide</u> visitors through its new exhibition on contemporary art, which opens next month.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The new employees had nobody <u>to talk</u> when they faced problems during their first weeks at the company, so many of them quit within a year.",
+   "ans": "X → to talk to (with)"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Protect</u> their crops from frost, farmers in the valley cover the fields with plastic sheets every night in early spring.",
+   "ans": "X → To protect"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Collecting</u> stamps from different countries was my grandfather’s favorite hobby for more than fifty years.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Learning the names of all the plants in the botanical garden <u>were</u> harder than the children had expected.",
+   "ans": "X → was"
+  },
+  {
+   "k": "ox",
+   "q": "The company denied <u>to release</u> any harmful pollutants into the river, but the test results compiled by independent scientists from the local university suggested otherwise.",
+   "ans": "X → releasing"
+  },
+  {
+   "k": "ox",
+   "q": "Many students postpone <u>doing</u> their homework until the night before it is due, which only intensifies their stress.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "After years of rigorous practice, she finally managed <u>to finish</u> the marathon in under four hours.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The engineers refused <u>approving</u> the new design for the bridge because it did not meet the strict safety criteria set by the national government last year.",
+   "ans": "X → to approve"
+  },
+  {
+   "k": "ox",
+   "q": "I remember <u>to meet</u> her at an international conference in Busan several years ago, but I can’t recall her name.",
+   "ans": "X → meeting"
+  },
+  {
+   "k": "ox",
+   "q": "Don’t forget <u>to bring</u> your student ID card, which is mandatory for entering the exam room.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "We regret <u>to inform</u> you that your application for the scholarship has not been accepted this year because of the unusually large number of applicants.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Many parents object to <u>let</u> their children use smartphones before they turn twelve, arguing that the devices hinder healthy development.",
+   "ans": "X → letting"
+  },
+  {
+   "k": "ox",
+   "q": "My father used to <u>walk</u> to work every day before he bought his first car, which he still keeps in perfect condition in the garage behind our house.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "It was very considerate <u>for</u> you to help the elderly woman carry her heavy bags up the subway stairs.",
+   "ans": "X → of"
+  },
+  {
+   "k": "ox",
+   "q": "The bridge was too narrow for two trucks <u>to pass</u> each other safely, so the city decided to widen it as part of a new infrastructure initiative.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The scientists could not help <u>to admire</u> the beauty of the coral reef that they had come to study.",
+   "ans": "X → admiring"
+  },
+  {
+   "k": "ox",
+   "q": "The athlete is said <u>to have broken</u> the national record three times before she turned twenty, an unprecedented achievement in the history of the sport in her country.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "Many students find <u>①it</u> hard to concentrate at home, where phones and family members constantly distract them. Some of them go to the library <u>②to study</u>, but others prefer <u>③to working</u> in cafés. Studying in a noisy place <u>④seems</u> strange, but some research suggests that a little background noise can help people <u>⑤focus</u>.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The city decided <u>①to build</u> a new park in the crowded downtown area. <u>②Creating</u> green spaces in big cities is important, and the mayor is committed to <u>③making</u> the city cleaner. Many residents are looking forward to <u>④walking</u> in the park, but some think the cost is too high for the city <u>⑤to pay it</u>.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Watch</u> the sunrise from the top of the mountain was the best part of our trip. We had <u>②decided</u> to leave the hotel at three in the morning, and nobody regretted <u>③getting</u> up so early. On the way down, we stopped <u>④to take</u> pictures of the valley, and our guide kept <u>⑤telling</u> us stories about the area.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Our teacher encourages us <u>①to read</u> newspapers every day, even if we have only ten minutes to spare. She believes that reading about current events helps students <u>②understand</u> the complicated world around them. At first, I found it difficult <u>③to follow</u> the long articles, but I soon got used to <u>④read</u> them, and now I enjoy <u>⑤discussing</u> the news with my friends.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "It was brave <u>①of</u> the young firefighter to enter the burning building before the other rescue workers arrived. He was not afraid of <u>②risk</u> his life to save the child trapped inside. Everyone was relieved <u>③to hear</u> that both of them were safe, and the mayor promised <u>④to give</u> him an award. He says that he will never forget <u>⑤seeing</u> the child’s smile when they finally reached the street.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Scientists have long tried <u>①to understand</u> why some birds travel thousands of kilometers every year. These migratory birds seem <u>②knowing</u> exactly where to go, even when they fly at night. Some researchers believe that the birds use the Earth’s magnetic field <u>③to find</u> their way, while others think they remember <u>④seeing</u> certain landmarks. More long-term studies are needed <u>⑤to confirm</u> these ideas before scientists can reach a consensus.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①To protect</u> the old buildings in the town center, the city has banned cars on weekends. At first, many shop owners were against <u>②closing</u> the streets, fearing <u>③losing</u> customers. However, the number of visitors has increased, and most shop owners now admit <u>④to be</u> wrong about the plan. They also enjoy <u>⑤seeing</u> families walking safely in streets that used to be filled with cars.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Many people avoid <u>①to talk</u> about money with their friends, even when they are facing serious financial problems. However, experts say that discussing personal finances openly <u>②helps</u> people make better decisions. It is important <u>③for</u> young people to learn how to manage money, and parents should not hesitate <u>④to share</u> their own experiences. Learning from small mistakes early can prevent bigger ones later, so it is worth <u>⑤trying</u>.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Most of us have trouble <u>①remembering</u> the names of people we meet only once. One useful way <u>②to remember</u> a name is to repeat it several times during the conversation. Another is <u>③to connect</u> the name with something familiar, such as a famous person or a place you know. Practicing these methods <u>④makes</u> a substantial difference, so it is worth <u>⑤to try</u> them at your next party.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The ancient city is believed <u>①to have been destroyed</u> by a huge earthquake about two thousand years ago. Archaeologists spent years <u>②digging</u> through layers of ash and stone, and they finally succeeded in <u>③discover</u> a temple full of gold objects. They hope <u>④to find</u> more clues about daily life there, and they are planning <u>⑤to open</u> a museum next to the site.",
+   "ans": "③"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "That is, even though a child knows that monsters are not real, the thought of a monster under a bed might be enough to make a child refuse to go into his room at night.",
+   "ans": "That is, / even though a child knows / that monsters are not real, / [the thought of a monster under a bed] might be enough / to make a child refuse / to go into his room / at night. / 즉, 아이가 괴물이 진짜가 아니라는 것을 알더라도, 침대 밑에 괴물이 있다는 생각만으로도 아이가 밤에 자기 방에 들어가기를 거부하게 만들기에 충분할 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Indeed, research shows that children have a more difficult time displaying their understanding of the causal relations between imagination and reality when they are asked to pretend or imagine scary things, like monsters.",
+   "ans": "Indeed, / [research] shows / that children have a more difficult time / displaying their understanding / of the causal relations / between imagination and reality / when they are asked / to pretend or imagine scary things, / like monsters. / 실제로 연구에 따르면, 아이들은 괴물처럼 무서운 것을 가장하거나 상상해 보라는 요청을 받을 때 상상과 현실 사이의 인과 관계에 대한 이해를 드러내는 데 더 어려움을 겪는다."
+  },
+  {
+   "k": "chunk",
+   "q": "Although there is presently a flowering of work on everyday aesthetics, the possibility of aesthetic gratification in ordinary objects and events has long been recognized, even if degraded and dismissed by prevalent philosophical theory.",
+   "ans": "Although there is presently / a flowering of work on everyday aesthetics, / [the possibility of aesthetic gratification / in ordinary objects and events] / has long been recognized, / even if degraded and dismissed / by prevalent philosophical theory. / 현재 일상 미학에 관한 연구가 꽃피고 있지만, 평범한 사물과 사건에서 미적 만족을 얻을 가능성은, 비록 지배적인 철학 이론에 의해 격하되고 일축되기는 했어도, 오래전부터 인정되어 왔다."
+  },
+  {
+   "k": "chunk",
+   "q": "In that book Dewey argued against the separation of art from life by basing aesthetic experience on the biological and cultural conditions of human life.",
+   "ans": "In that book / [Dewey] argued against / the separation of art from life / by basing aesthetic experience / on the biological and cultural conditions / of human life. / 그 책에서 Dewey는 미적 경험의 바탕을 인간 삶의 생물학적, 문화적 조건에 둠으로써 예술을 삶에서 분리하는 것에 반대했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The ancient medieval squares in places like Marrakesh and Siena are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years.",
+   "ans": "[The ancient medieval squares / in places like Marrakesh and Siena] / are still places / where stuff is sold every day, / even if the stuff itself has changed / over the last five hundred years. / Marrakesh와 Siena 같은 곳의 오래된 중세 광장들은, 비록 지난 500년 동안 물건 자체는 바뀌었어도, 여전히 매일 물건이 팔리는 장소이다."
+  },
+  {
+   "k": "chunk",
+   "q": "As she pointed out, the great advantage of a city architecture is its ability to support change in uses, and Jacobs correctly predicted the persistence of the city itself, unlike those who predicted the rise of the Internet would mean the death of the city.",
+   "ans": "As she pointed out, / [the great advantage of a city architecture] / is its ability to support change in uses, / and [Jacobs] correctly predicted / the persistence of the city itself, / unlike those who predicted / the rise of the Internet / would mean the death of the city. / 그녀가 지적했듯이 도시 건축의 큰 장점은 용도의 변화를 뒷받침하는 능력이며, Jacobs는 인터넷의 등장이 도시의 죽음을 의미할 것이라고 예측한 사람들과 달리 도시 자체가 지속될 것을 정확히 예측했다."
+  },
+  {
+   "k": "chunk",
+   "q": "Peering at the genes of Arabidopsis thaliana, a weedy plant in the mustard family and the lab rat of the plant biology world, researchers saw that touch quietly triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth.",
+   "ans": "Peering at the genes / of Arabidopsis thaliana, / a weedy plant in the mustard family / and the lab rat of the plant biology world, / [researchers] saw / that touch quietly triggered / such a dramatic response / in their hormones and gene expression / that it could substantially inhibit their growth. / 겨자과의 잡초 같은 식물이자 식물생물학계의 실험용 쥐인 Arabidopsis thaliana의 유전자를 들여다보면서, 연구자들은 접촉이 그 식물의 호르몬과 유전자 발현에 아주 극적인 반응을 조용히 일으켜 성장을 상당히 억제할 수 있다는 것을 알게 되었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Clearly, the plant was reorganizing its priorities to deal with the disturbance, and rerouting energy away from the hard work of getting taller.",
+   "ans": "Clearly, / [the plant] was reorganizing its priorities / to deal with the disturbance, / and rerouting energy / away from the hard work / of getting taller. / 분명히 그 식물은 그 방해에 대처하려고 우선순위를 재조정하고, 키가 더 자라는 힘든 일에서 에너지를 다른 곳으로 돌리고 있었다."
+  },
+  {
+   "k": "chunk",
+   "q": "As people find themselves regularly on the move, we are experiencing a phase shift like when matter transitions from solid to liquid to gas: molecules heat up and loosen from one another, vibrating more rapidly.",
+   "ans": "As people find themselves / regularly on the move, / [we] are experiencing a phase shift / like when matter transitions / from solid to liquid to gas: / molecules heat up / and loosen from one another, / vibrating more rapidly. / 사람들이 자주 이동하게 되면서, 우리는 물질이 고체에서 액체로, 다시 기체로 바뀔 때와 같은 상태 변화를 겪고 있는데, 분자들이 뜨거워져 서로 느슨해지면서 더 빠르게 진동하는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Instead, the complexity of today’s world makes it increasingly difficult to settle permanently anywhere.",
+   "ans": "Instead, / [the complexity of today’s world] makes it / increasingly difficult / to settle permanently anywhere. / 오히려 오늘날 세계의 복잡성 때문에 어디에든 영구히 정착하는 것이 점점 더 어려워지고 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Most important, people prefer to develop meanings that are shared with other people.",
+   "ans": "Most important, / [people] prefer / to develop meanings / that are shared with other people. / 가장 중요하게도, 사람들은 다른 사람들과 공유되는 의미를 만들어 가는 것을 선호한다."
+  },
+  {
+   "k": "chunk",
+   "q": "People lack a shared social understanding, normally developed from membership in a stable group.",
+   "ans": "[People] lack a shared social understanding, / normally developed / from membership in a stable group. / 사람들에게는 보통 안정된 집단의 구성원이 됨으로써 생기는 공유된 사회적 이해가 없다."
+  },
+  {
+   "k": "arrange",
+   "ko": "온라인 지도는 관광객들이 낯선 대도시 지역에서 길을 찾는 것을 훨씬 더 쉽게 만들었다.",
+   "bogi": "to find their way around unfamiliar metropolitan areas / online maps / for tourists / have made it much easier",
+   "ans": "Online maps have made it much easier for tourists to find their way around unfamiliar metropolitan areas.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "새로운 엄격한 기준은 작은 기업들이 정부 보조금을 받기 어렵게 만든다.",
+   "bogi": "to obtain government subsidies / make it difficult / the rigorous new criteria / for small businesses",
+   "ans": "The rigorous new criteria make it difficult for small businesses to obtain government subsidies.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "공사장에서 끊임없이 들려오는 소음 때문에 나는 어젯밤 예비 보고서에 집중할 수 없었다.",
+   "bogi": "to concentrate on my preliminary report last night / made it impossible / constant noise from the construction site / for me",
+   "ans": "Constant noise from the construction site made it impossible for me to concentrate on my preliminary report last night.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "갓 구운 빵 냄새는 배고픈 여행자들이 그 작은 빵집 앞에 멈춰 서게 하기에 충분했다.",
+   "bogi": "stop at the small bakery / was enough / the smell of fresh bread / to make the hungry travelers",
+   "ans": "The smell of fresh bread was enough to make the hungry travelers stop at the small bakery.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "10분 동안 바깥 공기를 쐬는 것만으로도 지친 학생들이 다시 공부할 준비가 되었다고 느끼게 하기에 충분할 수 있다.",
+   "bogi": "feel ready to study again / to make tired students / ten minutes of fresh air / can be enough",
+   "ans": "Ten minutes of fresh air can be enough to make tired students feel ready to study again.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "규칙적인 운동은 심장에 도움이 되며, 채소와 생선이 풍부한 식단도 그렇다.",
+   "bogi": "as is a diet / regular exercise is beneficial for your heart, / rich in vegetables and fish",
+   "ans": "Regular exercise is beneficial for your heart, as is a diet rich in vegetables and fish.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "정직함은 어떤 우정에서든 꼭 필요하며, 작은 실수를 용서하는 능력도 그렇다.",
+   "bogi": "as is the ability / integrity is essential in any friendship, / to forgive small mistakes",
+   "ans": "Integrity is essential in any friendship, as is the ability to forgive small mistakes.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그녀의 성공 비결은 타고난 재능이 아니라 수년간의 엄격한 연습에 있다.",
+   "bogi": "but in years of rigorous practice / not in natural talent / the secret of her success lies",
+   "ans": "The secret of her success lies not in natural talent but in years of rigorous practice.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "행복은 비싼 물건을 가지는 데서가 아니라 사랑하는 사람들과 시간을 보내는 데서 찾을 수 있다.",
+   "bogi": "but in spending time with the people you love / is found / not in owning expensive things / happiness",
+   "ans": "Happiness is found not in owning expensive things but in spending time with the people you love.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "진짜 문제는 돈이 부족한 데 있는 것이 아니라 예산이 배정되는 방식에 있다.",
+   "bogi": "but in the way / the real problem lies / the budget is allocated / not in the lack of money",
+   "ans": "The real problem lies not in the lack of money but in the way the budget is allocated.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "밝은 색으로 칠해져서, 그 오래된 학교 건물은 이제 사진을 찍고 싶어 하는 많은 관광객을 끌어들인다.",
+   "bogi": "now attracts many tourists / painted in bright colors, / who want to take pictures / the old school building",
+   "ans": "Painted in bright colors, the old school building now attracts many tourists who want to take pictures.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "사고 소식에 충격을 받아, 학생들은 반 친구를 위해 기도하려고 강당에 모였다.",
+   "bogi": "to pray for their classmate / shocked by the news of the accident, / gathered in the hall / the students",
+   "ans": "Shocked by the news of the accident, the students gathered in the hall to pray for their classmate.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Research shows that, by age three, children understand that imaginary objects do not come to life. This is especially clear with respect to everyday objects — children know that even though they imagine a pencil in an empty box, the box will remain empty. However, emotion can sometimes disrupt this understanding, or at least its expression. That is, even though a child knows that monsters are not real, the thought of a monster under a bed might be enough to make a child refuse to go into his room at night. Indeed, research shows that children have a more difficult time displaying their understanding of the causal relations between imagination and reality when they are asked to pretend or imagine scary things, like monsters. In one study, preschool children were shown an empty box and were asked to imagine a monster inside. All children agreed that the box was empty. However, when they were left alone with the box they exhibited fear and avoidance of it.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the age at which children begin to imagine objects",
+    "how emotion can disrupt children’s grasp of reality",
+    "why young children enjoy stories about monsters",
+    "ways parents can help children overcome their fear of the dark",
+    "the role of memory in children’s pretend play"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Research shows that, by age three, children understand that imaginary objects do not come to life. This is especially clear with respect to everyday objects — children know that even though they imagine a pencil in an empty box, the box will remain empty. However, emotion can sometimes disrupt this understanding, or at least its expression. That is, even though a child knows that monsters are not real, the thought of a monster under a bed might be enough to make a child refuse to go into his room at night. Indeed, research shows that children have a more difficult time displaying their understanding of the causal relations between imagination and reality when they are asked to pretend or imagine scary things, like monsters. In one study, preschool children were shown an empty box and were asked to imagine a monster inside. All children agreed that the box was empty. However, when they were left alone with the box they exhibited fear and avoidance of it.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Imaginary Friends: Why Children Need Them",
+    "Pencils and Boxes: Testing Children’s Memory",
+    "Brave Preschoolers Who Fear Nothing at All",
+    "When Fear Beats Knowledge: Imagination and Emotion",
+    "How Three-Year-Olds Learn to Count Objects in Boxes"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Research shows that, by age three, children understand that imaginary objects do not come to life. This is especially clear with respect to everyday objects — children know that even though they imagine a pencil in an empty box, the box will remain empty. However, emotion can sometimes disrupt this understanding, or at least its expression. That is, even though a child knows that monsters are not real, the thought of a monster under a bed might be enough to make a child refuse to go into his room at night. Indeed, research shows that children have a more difficult time displaying their understanding of the causal relations between imagination and reality when they are asked to pretend or imagine scary things, like monsters. In one study, preschool children were shown an empty box and were asked to imagine a monster inside. All children agreed that the box was empty. However, when they were left alone with the box they exhibited fear and avoidance of it.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "세 살 아이들은 상상한 물건이 실제로 나타날 수 있다고 믿는다.",
+    "아이들은 빈 상자에 연필을 상상해도 상자가 비어 있으리라는 것을 안다.",
+    "괴물이 진짜가 아님을 알아도 아이는 방에 들어가기를 거부할 수 있다.",
+    "실험에서 모든 아이들이 상자가 비어 있다는 데 동의했다.",
+    "상자와 홀로 남겨진 아이들은 그 상자를 두려워하고 피했다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Perhaps the best-known development to emerge from the liberation and expansion of aesthetic experience is the aesthetics of everyday life. Although there is presently a flowering of work on everyday aesthetics, the possibility of aesthetic gratification in ordinary objects and events has long been recognized, even if degraded and dismissed by prevalent philosophical theory. Widely valued by poets, especially Romantic poets and those in Asian traditions, the aesthetic in everyday situations has also been recognized by novelists. It may be most convenient, though, to locate its contemporary intellectual origins in John Dewey’s Art as Experience. In that book Dewey argued against the separation of art from life by basing aesthetic experience on the biological and cultural conditions of human life. He located the aesthetic, not in an internalized awareness of sensation and feeling but in “a complete interpenetration of self and the world of objects and events.” Further, Dewey maintained that “the aesthetic is the clarified and intensified development of traits that belong to every normally complete experience.”\n* gratification: 만족감 ** interpenetration: 상호 침투",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "일상의 미학은 최근에 와서야 처음 생겨난 개념이다.",
+    "낭만주의 시인들만이 일상 속 아름다움을 인정해 왔다.",
+    "미적 경험은 개인의 내면 감각에서만 나올 수 있다.",
+    "예술은 일상과 완전히 분리되어야 비로소 참된 가치를 지닌다.",
+    "Dewey는 미적인 것을 일상의 완전한 경험 속에서 찾았다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Perhaps the best-known development to emerge from the liberation and expansion of aesthetic experience is the aesthetics of everyday life. Although there is presently a flowering of work on everyday aesthetics, the possibility of aesthetic gratification in ordinary objects and events has long been recognized, even if degraded and dismissed by prevalent philosophical theory. Widely valued by poets, especially Romantic poets and those in Asian traditions, the aesthetic in everyday situations has also been recognized by novelists. It may be most convenient, though, to locate its contemporary intellectual origins in John Dewey’s Art as Experience. In that book Dewey argued against the separation of art from life by basing aesthetic experience on the biological and cultural conditions of human life. He located the aesthetic, not in an internalized awareness of sensation and feeling but in “a complete interpenetration of self and the world of objects and events.” Further, Dewey maintained that “the aesthetic is the clarified and intensified development of traits that belong to every normally complete experience.”\n* gratification: 만족감 ** interpenetration: 상호 침투",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "일상의 미학에 관한 연구는 오늘날 거의 이루어지지 않고 있다.",
+    "일상 속 미적 만족은 지배적인 철학 이론에서 늘 높이 평가되었다.",
+    "아시아 전통의 시인들도 일상 속 미적인 것을 가치 있게 여겼다.",
+    "Dewey는 미적 경험이 생물학적 조건과 무관하다고 보았다.",
+    "Dewey는 미적인 것을 감각과 감정의 내적 인식에서 찾았다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Perhaps the best-known development to emerge from the liberation and expansion of aesthetic experience is the aesthetics of everyday life. Although there is presently a flowering of work on everyday aesthetics, the possibility of aesthetic gratification in ordinary objects and events has long been recognized, even if degraded and dismissed by prevalent philosophical theory. Widely valued by poets, especially Romantic poets and those in Asian traditions, the aesthetic in everyday situations has also been recognized by novelists. It may be most convenient, though, to locate its contemporary intellectual origins in John Dewey’s Art as Experience. In that book Dewey argued against the separation of art from life by basing aesthetic experience on the biological and cultural conditions of human life. He located the aesthetic, not in an internalized awareness of sensation and feeling but in “a complete interpenetration of self and the world of objects and events.” Further, Dewey maintained that “the aesthetic is the clarified and intensified development of traits that belong to every normally complete experience.”\n* gratification: 만족감 ** interpenetration: 상호 침투",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nLong recognized but often (A) ______ by philosophers, everyday aesthetics found its modern roots in Dewey, who placed the aesthetic in (B) ______ experience rather than in inner feeling alone.",
+   "choices": [
+    "praised … artistic",
+    "dismissed … ordinary",
+    "studied … private",
+    "ignored … imaginary",
+    "celebrated … scientific"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "One easily underappreciated feature of a city street or square is its “future-proof” nature. The ancient medieval squares in places like Marrakesh and Siena are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years. The city square is a fairly future-proof technology, as is the shopping street, even in an age of online shopping. For example, the same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea. The same infrastructure supports evolving uses. Jane Jacobs, the great prophet of the city economy, made much of this fact in her books, including The Death and Life of Great American Cities and The Nature of Economies. As she pointed out, the great advantage of a city architecture is its ability to support change in uses, and Jacobs correctly predicted the persistence of the city itself, unlike those who predicted the rise of the Internet would mean the death of the city.\n* buggy: 마차 ** prophet: 예언자",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the decline of medieval squares in modern cities",
+    "why online shopping threatens traditional markets",
+    "the architecture of famous squares in Europe and Africa",
+    "the ability of city spaces to adapt to new uses",
+    "Jane Jacobs’ criticism of modern city planning"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "One easily underappreciated feature of a city street or square is its “future-proof” nature. The ancient medieval squares in places like Marrakesh and Siena are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years. The city square is a fairly future-proof technology, as is the shopping street, even in an age of online shopping. For example, the same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea. The same infrastructure supports evolving uses. Jane Jacobs, the great prophet of the city economy, made much of this fact in her books, including The Death and Life of Great American Cities and The Nature of Economies. As she pointed out, the great advantage of a city architecture is its ability to support change in uses, and Jacobs correctly predicted the persistence of the city itself, unlike those who predicted the rise of the Internet would mean the death of the city.\n* buggy: 마차 ** prophet: 예언자",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Old Squares, New Uses: The Lasting Power of City Spaces",
+    "The Internet Will Soon Replace Our City Streets and Squares",
+    "Why Typewriter Shops Disappeared Forever",
+    "Bubble Tea: A Sweet New Trend in Medieval Towns",
+    "Jane Jacobs and the Death of the Modern City"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "One easily underappreciated feature of a city street or square is its “future-proof” nature. The ancient medieval squares in places like Marrakesh and Siena are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years. The city square is a fairly future-proof technology, as is the shopping street, even in an age of online shopping. For example, the same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea. The same infrastructure supports evolving uses. Jane Jacobs, the great prophet of the city economy, made much of this fact in her books, including The Death and Life of Great American Cities and The Nature of Economies. As she pointed out, the great advantage of a city architecture is its ability to support change in uses, and Jacobs correctly predicted the persistence of the city itself, unlike those who predicted the rise of the Internet would mean the death of the city.\n* buggy: 마차 ** prophet: 예언자",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "Marrakesh와 Siena의 중세 광장에서는 지금도 매일 물건이 팔린다.",
+    "광장에서 팔리는 물건은 지난 500년 동안 달라졌다.",
+    "같은 기반 시설이 변화하는 용도를 뒷받침한다.",
+    "Jane Jacobs는 도시 경제에 관한 여러 권의 책을 썼다.",
+    "Jane Jacobs는 인터넷이 도시의 죽음을 가져오리라고 예측했다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "The genomics revolution made it possible to see just how impactful touch is to plants on a deeper level. Peering at the genes of Arabidopsis thaliana, a weedy plant in the mustard family and the lab rat of the plant biology world, researchers saw that touch quietly triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth. They stroked the arabidopsis with soft paintbrushes, and then analyzed the plants’ genetic responses. Within thirty minutes of being touched, 10 percent of the plant’s genome was altered. Clearly, the plant was reorganizing its priorities to deal with the disturbance, and rerouting energy away from the hard work of getting taller. Touched multiple times, arabidopsis cut its upward growth rate by as much as 30 percent.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "식물은 사람의 손길을 전혀 느끼지 못한다.",
+    "부드러운 접촉은 식물이 더 빨리 자라도록 돕는다.",
+    "접촉은 식물의 유전자 발현을 바꾸어 성장을 억제할 수 있다.",
+    "식물의 키는 유전자보다 햇빛과 물의 양에 더 크게 좌우된다.",
+    "유전체학은 식물보다 동물을 연구하는 데 더 유용하다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "The genomics revolution made it possible to see just how impactful touch is to plants on a deeper level. Peering at the genes of Arabidopsis thaliana, a weedy plant in the mustard family and the lab rat of the plant biology world, researchers saw that touch quietly triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth. They stroked the arabidopsis with soft paintbrushes, and then analyzed the plants’ genetic responses. Within thirty minutes of being touched, 10 percent of the plant’s genome was altered. Clearly, the plant was reorganizing its priorities to deal with the disturbance, and rerouting energy away from the hard work of getting taller. Touched multiple times, arabidopsis cut its upward growth rate by as much as 30 percent.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Paintbrushes: The New Tool for Growing Taller Plants",
+    "A Gentle Touch, a Big Change: How Plants React",
+    "Why Weeds Always Grow Faster Than Crops",
+    "The Mustard Family and Its Many Surprising Uses",
+    "How Lab Rats Help Scientists Study Plant Genes"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "The genomics revolution made it possible to see just how impactful touch is to plants on a deeper level. Peering at the genes of Arabidopsis thaliana, a weedy plant in the mustard family and the lab rat of the plant biology world, researchers saw that touch quietly triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth. They stroked the arabidopsis with soft paintbrushes, and then analyzed the plants’ genetic responses. Within thirty minutes of being touched, 10 percent of the plant’s genome was altered. Clearly, the plant was reorganizing its priorities to deal with the disturbance, and rerouting energy away from the hard work of getting taller. Touched multiple times, arabidopsis cut its upward growth rate by as much as 30 percent.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "Arabidopsis는 겨자과에 속하는 키 큰 나무이다.",
+    "연구자들은 금속 막대로 식물을 문질러 반응을 보았다.",
+    "접촉하고 하루가 지나서야 유전체에 변화가 나타났다.",
+    "접촉 후 30분 안에 식물 유전체의 10퍼센트가 바뀌었다.",
+    "여러 번 접촉된 식물은 위로 자라는 속도가 오히려 빨라졌다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Human geography is becoming unclear. As people find themselves regularly on the move, we are experiencing a phase shift like when matter transitions from solid to liquid to gas: molecules heat up and loosen from one another, vibrating more rapidly. One might even say that humans are becoming like particles in quantum physics, their velocity and location always in flux. It would be nice to return to some form of stability, but that’s not how things work in a quantum world. Instead, the complexity of today’s world makes it increasingly difficult to settle permanently anywhere. Highly paid digital nomads and billionaires with multiple passports as well as migratory workers are all part of the diverse and growing global demographic of quantum people.\n* quantum physics: 양자 물리학 ** velocity: 속도 *** flux: 끊임없는 변화",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the growing mobility of people in a complex world",
+    "the rules of quantum physics in everyday life",
+    "the benefits of having multiple passports",
+    "why digital nomads earn more money than other workers",
+    "how heat changes solids into liquids and gases"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Human geography is becoming unclear. As people find themselves regularly on the move, we are experiencing a phase shift like when matter transitions from solid to liquid to gas: molecules heat up and loosen from one another, vibrating more rapidly. One might even say that humans are becoming like particles in quantum physics, their velocity and location always in flux. It would be nice to return to some form of stability, but that’s not how things work in a quantum world. Instead, the complexity of today’s world makes it increasingly difficult to settle permanently anywhere. Highly paid digital nomads and billionaires with multiple passports as well as migratory workers are all part of the diverse and growing global demographic of quantum people.\n* quantum physics: 양자 물리학 ** velocity: 속도 *** flux: 끊임없는 변화",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "사람들은 결국 한곳에 정착하는 안정된 삶으로 돌아갈 것이다.",
+    "디지털 유목민은 이주 노동자보다 국경을 훨씬 더 자유롭게 넘나든다.",
+    "국경을 넘는 이동은 법으로 더 엄격히 제한되어야 한다.",
+    "물리학 이론은 인간 사회를 설명하는 데 아무 쓸모가 없다.",
+    "오늘날 사람들은 늘 이동하며 한곳에 영구히 정착하기 어려워졌다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Human geography is becoming unclear. As people find themselves regularly on the move, we are experiencing a phase shift like when matter transitions from solid to liquid to gas: molecules heat up and loosen from one another, vibrating more rapidly. One might even say that humans are becoming like particles in quantum physics, their velocity and location always in flux. It would be nice to return to some form of stability, but that’s not how things work in a quantum world. Instead, the complexity of today’s world makes it increasingly difficult to settle permanently anywhere. Highly paid digital nomads and billionaires with multiple passports as well as migratory workers are all part of the diverse and growing global demographic of quantum people.\n* quantum physics: 양자 물리학 ** velocity: 속도 *** flux: 끊임없는 변화",
+   "q": "글에서 humans are becoming like particles in quantum physics가 의미하는 바로 가장 적절한 것은?",
+   "choices": [
+    "사람들이 점점 더 작은 공동체로 나뉘고 있다.",
+    "사람들이 과학 지식을 예전보다 훨씬 더 많이 갖게 되었다.",
+    "사람들의 위치와 이동이 늘 바뀌어 한곳에 고정되지 않는다.",
+    "사람들이 서로 다른 언어를 점점 더 많이 배우고 있다.",
+    "사람들이 더 빠른 교통수단을 원하게 되었다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties. Most important, people prefer to develop meanings that are shared with other people. For example, if in a given year more people accept offers of admission than a college expects, quite a few students end up living in dorm lounges or campus hotels. It is easy to understand why living in the lounge is problematic (no closet, for one thing). But what is wrong with a room at campus hotels? After all, students in a hotel get private bathrooms, their own TV, and larger rooms. In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year; they must wait in uncertainty before finding their social niche. The uncertainty itself is the problem. People lack a shared social understanding, normally developed from membership in a stable group.\n* niche: 적소, 적당한 장소",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Campus Hotels: Luxury for Lucky Students",
+    "Uncertainty, Not Comfort, Is the Real Problem",
+    "How Colleges Choose Their New Students Each Year",
+    "Private Bathrooms Make College Students Happier",
+    "Living Alone: The Key to Becoming Independent"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties. Most important, people prefer to develop meanings that are shared with other people. For example, if in a given year more people accept offers of admission than a college expects, quite a few students end up living in dorm lounges or campus hotels. It is easy to understand why living in the lounge is problematic (no closet, for one thing). But what is wrong with a room at campus hotels? After all, students in a hotel get private bathrooms, their own TV, and larger rooms. In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year; they must wait in uncertainty before finding their social niche. The uncertainty itself is the problem. People lack a shared social understanding, normally developed from membership in a stable group.\n* niche: 적소, 적당한 장소",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "대학 기숙사의 시설을 개선해야 학생들이 만족한다.",
+    "호텔 방은 라운지보다 학생들에게 더 큰 불편을 준다.",
+    "학생들은 혼자 지낼 때 새 환경에 더 빨리 적응한다.",
+    "사람들은 안정된 집단에서 공유된 이해를 얻기를 원한다.",
+    "대학은 입학할 학생 수를 해마다 정확히 예측할 수 있다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties. Most important, people prefer to develop meanings that are shared with other people. For example, if in a given year more people accept offers of admission than a college expects, quite a few students end up living in dorm lounges or campus hotels. It is easy to understand why living in the lounge is problematic (no closet, for one thing). But what is wrong with a room at campus hotels? After all, students in a hotel get private bathrooms, their own TV, and larger rooms. In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year; they must wait in uncertainty before finding their social niche. The uncertainty itself is the problem. People lack a shared social understanding, normally developed from membership in a stable group.\n* niche: 적소, 적당한 장소",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "대학의 예상보다 적은 학생이 입학하면 일부 학생이 호텔에서 지낸다.",
+    "라운지 생활의 문제 중 하나는 옷장이 없다는 것이다.",
+    "호텔에 사는 학생들은 개인 욕실과 더 넓은 방을 얻는다.",
+    "호텔에 사는 학생들은 안정된 집단의 일원이 되지 못한다.",
+    "공유된 사회적 이해는 보통 안정된 집단의 구성원이 됨으로써 생겨난다."
+   ],
+   "ans": "①"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "아이들은 빈 상자 속에 연필을 상상하더라도 상자가 비어 있으리라는 것을 안다.",
+   "bogi": "the box will remain empty / children know that / they imagine a pencil in an empty box, / even though",
+   "ans": "Children know that even though they imagine a pencil in an empty box, the box will remain empty.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "아이들은 상상과 현실 사이의 인과 관계에 대한 이해를 드러내는 데 더 어려움을 겪는다.",
+   "bogi": "of the causal relations between imagination and reality / have a more difficult time / display their understanding / children",
+   "ans": "Children have a more difficult time displaying their understanding of the causal relations between imagination and reality.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "미취학 아동들은 빈 상자를 보았고, 그 안에 괴물이 있다고 상상해 보라는 요청을 받았다.",
+   "bogi": "imagine a monster inside / were shown an empty box / preschool children / and were asked",
+   "ans": "Preschool children were shown an empty box and were asked to imagine a monster inside.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그것의 현대적인 지적 기원을 John Dewey의 『Art as Experience』에서 찾는 것이 가장 편리할 것이다.",
+   "bogi": "in John Dewey’s Art as Experience / it may be most convenient / its contemporary intellectual origins / locate",
+   "ans": "It may be most convenient to locate its contemporary intellectual origins in John Dewey’s Art as Experience.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "아마도 미적 경험의 해방과 확장에서 나온 가장 잘 알려진 발전은 일상의 미학일 것이다.",
+   "bogi": "is the aesthetics of everyday life / emerge from the liberation and expansion of aesthetic experience / perhaps the best-known development",
+   "ans": "Perhaps the best-known development to emerge from the liberation and expansion of aesthetic experience is the aesthetics of everyday life.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "한때 마차 채찍과 타자기를 팔던 바로 그 상점이 지금은 고장 난 전화기를 고치고 버블티를 팔지도 모른다.",
+   "bogi": "might now repair damaged phones / that once sold buggy whips and typewriters / and sell bubble tea / the same physical store",
+   "ans": "The same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "Jacobs는 인터넷의 등장이 도시의 죽음을 의미할 것이라고 예측한 사람들과 달리, 도시 자체가 지속될 것을 정확히 예측했다.",
+   "bogi": "unlike those who predicted / the persistence of the city itself, / Jacobs correctly predicted / the rise of the Internet would mean the death of the city",
+   "ans": "Jacobs correctly predicted the persistence of the city itself, unlike those who predicted the rise of the Internet would mean the death of the city.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "접촉된 지 30분 안에 그 식물 유전체의 10퍼센트가 바뀌었다.",
+   "bogi": "10 percent of the plant’s genome was altered / within thirty minutes of / touch,",
+   "ans": "Within thirty minutes of being touched, 10 percent of the plant’s genome was altered.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 식물은 우선순위를 재조정하여, 키가 더 자라는 힘든 일에서 에너지를 다른 곳으로 돌리고 있었다.",
+   "bogi": "away from the hard work of / the plant was reorganizing its priorities / get taller / and rerouting energy",
+   "ans": "The plant was reorganizing its priorities and rerouting energy away from the hard work of getting taller.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "어떤 형태의 안정으로 돌아간다면 좋겠지만, 양자 세계에서는 일이 그렇게 돌아가지 않는다.",
+   "bogi": "but that’s not how things work / it would be nice / in a quantum world / to return to some form of stability,",
+   "ans": "It would be nice to return to some form of stability, but that’s not how things work in a quantum world.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "오늘날 세계의 복잡성은 어디에든 영구히 정착하는 것을 점점 더 어렵게 만든다.",
+   "bogi": "to settle permanently anywhere / the complexity of today’s world / makes it increasingly difficult",
+   "ans": "The complexity of today’s world makes it increasingly difficult to settle permanently anywhere.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "가장 중요하게도, 사람들은 다른 사람들과 공유되는 의미를 만들어 가는 것을 선호한다.",
+   "bogi": "that are shared with other people / most important, people prefer / develop meanings",
+   "ans": "Most important, people prefer to develop meanings that are shared with other people.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 2주 동안 해외여행을 하는 동안 내 화분에 물을 주다니 이웃은 사려 깊었다.",
+   "bogi": "to water my plants / it was thoughtful of my neighbor / while I was traveling abroad for two weeks",
+   "ans": "It was thoughtful of my neighbor to water my plants while I was traveling abroad for two weeks.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 가수는 전 세계에 생중계된 공연 전에 연습을 더 하지 않았던 것을 후회한다.",
+   "bogi": "which was broadcast live around the world / the singer regrets / not practice more before the concert,",
+   "ans": "The singer regrets not having practiced more before the concert, which was broadcast live around the world.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The government decided raising the tax on cigarettes substantially to discourage teenagers from smoking.",
+   "ans": "raising → to raise"
+  },
+  {
+   "k": "fix",
+   "q": "Many students have trouble to fall asleep before important exams because of the anxiety and stress they feel.",
+   "ans": "to fall → falling"
+  },
+  {
+   "k": "fix",
+   "q": "It is almost impossible of small shops to survive in this area because the rent has tripled in only five years and customers now prefer large malls.",
+   "ans": "of → for"
+  },
+  {
+   "k": "fix",
+   "q": "The famous scientist is said to discover the cure while she was working in a small laboratory in Paris.",
+   "ans": "to discover → to have discovered"
+  },
+  {
+   "k": "fix",
+   "q": "Would you mind to open the window? The air in this classroom is too stuffy for students to concentrate.",
+   "ans": "to open → opening"
+  },
+  {
+   "k": "fix",
+   "q": "When it comes to protect the environment, small actions such as recycling and saving energy can make a substantial difference.",
+   "ans": "protect → protecting"
+  },
+  {
+   "k": "fix",
+   "q": "Learning a new language as an adult require a great deal of patience, motivation, and daily practice.",
+   "ans": "require → requires"
+  },
+  {
+   "k": "fix",
+   "q": "I stopped to eat fast food after my doctor warned me that my cholesterol level was dangerously high.",
+   "ans": "to eat → eating"
+  },
+  {
+   "k": "fix",
+   "q": "The children in the shelter had no toys to play, so they made up their own games with stones and sticks they found in the yard.",
+   "ans": "to play → to play with"
+  },
+  {
+   "k": "fix",
+   "q": "The documentary about the refugees was so moving that many viewers could not help cry during the last scene.",
+   "ans": "cry → crying"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "This is especially clear with respect to everyday objects — children know that even though they imagine a pencil in an empty box, the box will remain empty.",
+   "ans": "이것은 일상의 물건에 관해서 특히 분명한데, 아이들은 빈 상자 안에 연필을 상상하더라도 상자가 여전히 비어 있으리라는 것을 안다."
+  },
+  {
+   "k": "tr",
+   "q": "However, emotion can sometimes disrupt this understanding, or at least its expression.",
+   "ans": "그러나 감정은 때때로 이러한 이해를, 또는 적어도 그 이해의 표현을 방해할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "That is, even though a child knows that monsters are not real, the thought of a monster under a bed might be enough to make a child refuse to go into his room at night.",
+   "ans": "즉, 아이가 괴물이 진짜가 아니라는 것을 알더라도, 침대 밑에 괴물이 있다는 생각만으로도 아이가 밤에 자기 방에 들어가기를 거부하게 만들기에 충분할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Indeed, research shows that children have a more difficult time displaying their understanding of the causal relations between imagination and reality when they are asked to pretend or imagine scary things, like monsters.",
+   "ans": "실제로 연구에 따르면, 아이들은 괴물처럼 무서운 것을 가장하거나 상상해 보라는 요청을 받을 때 상상과 현실 사이의 인과 관계에 대한 이해를 드러내는 데 더 어려움을 겪는다."
+  },
+  {
+   "k": "tr",
+   "q": "In one study, preschool children were shown an empty box and were asked to imagine a monster inside.",
+   "ans": "한 연구에서 미취학 아동들은 빈 상자를 보았고, 그 안에 괴물이 있다고 상상해 보라는 요청을 받았다."
+  },
+  {
+   "k": "tr",
+   "q": "All children agreed that the box was empty.",
+   "ans": "모든 아이들이 상자가 비어 있다는 데 동의했다."
+  },
+  {
+   "k": "tr",
+   "q": "However, when they were left alone with the box they exhibited fear and avoidance of it.",
+   "ans": "그러나 상자와 단둘이 남겨지자 아이들은 그 상자에 대한 두려움과 회피를 드러냈다."
+  },
+  {
+   "k": "tr",
+   "q": "Perhaps the best-known development to emerge from the liberation and expansion of aesthetic experience is the aesthetics of everyday life.",
+   "ans": "아마도 미적 경험의 해방과 확장에서 나온 가장 잘 알려진 발전은 일상의 미학일 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Although there is presently a flowering of work on everyday aesthetics, the possibility of aesthetic gratification in ordinary objects and events has long been recognized, even if degraded and dismissed by prevalent philosophical theory.",
+   "ans": "현재 일상 미학에 관한 연구가 꽃피고 있지만, 평범한 사물과 사건에서 미적 만족을 얻을 가능성은, 비록 지배적인 철학 이론에 의해 격하되고 일축되기는 했어도, 오래전부터 인정되어 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "It may be most convenient, though, to locate its contemporary intellectual origins in John Dewey’s Art as Experience.",
+   "ans": "하지만 그것의 현대적인 지적 기원을 John Dewey의 『Art as Experience』에서 찾는 것이 가장 편리할 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "In that book Dewey argued against the separation of art from life by basing aesthetic experience on the biological and cultural conditions of human life.",
+   "ans": "그 책에서 Dewey는 미적 경험의 바탕을 인간 삶의 생물학적, 문화적 조건에 둠으로써 예술을 삶에서 분리하는 것에 반대했다."
+  },
+  {
+   "k": "tr",
+   "q": "Further, Dewey maintained that “the aesthetic is the clarified and intensified development of traits that belong to every normally complete experience.”",
+   "ans": "더 나아가 Dewey는 “미적인 것은 모든 정상적으로 완전한 경험에 속하는 특성들이 분명해지고 강화되어 발전한 것이다.”라고 주장했다."
+  },
+  {
+   "k": "tr",
+   "q": "The ancient medieval squares in places like Marrakesh and Siena are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years.",
+   "ans": "Marrakesh와 Siena 같은 곳의 오래된 중세 광장들은, 비록 지난 500년 동안 물건 자체는 바뀌었어도, 여전히 매일 물건이 팔리는 장소이다."
+  },
+  {
+   "k": "tr",
+   "q": "For example, the same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea.",
+   "ans": "예를 들어, 한때 마차 채찍과 타자기를 팔던 바로 그 상점이 지금은 고장 난 전화기를 고치고 버블티를 팔지도 모른다."
+  },
+  {
+   "k": "tr",
+   "q": "The same infrastructure supports evolving uses.",
+   "ans": "같은 기반 시설이 변화하는 용도를 뒷받침한다."
+  },
+  {
+   "k": "tr",
+   "q": "Jane Jacobs, the great prophet of the city economy, made much of this fact in her books, including The Death and Life of Great American Cities and The Nature of Economies.",
+   "ans": "도시 경제의 위대한 예언자인 Jane Jacobs는 『The Death and Life of Great American Cities』와 『The Nature of Economies』를 비롯한 자신의 책에서 이 사실을 중요하게 다루었다."
+  },
+  {
+   "k": "tr",
+   "q": "As she pointed out, the great advantage of a city architecture is its ability to support change in uses, and Jacobs correctly predicted the persistence of the city itself, unlike those who predicted the rise of the Internet would mean the death of the city.",
+   "ans": "그녀가 지적했듯이 도시 건축의 큰 장점은 용도의 변화를 뒷받침하는 능력이며, Jacobs는 인터넷의 등장이 도시의 죽음을 의미할 것이라고 예측한 사람들과 달리 도시 자체가 지속될 것을 정확히 예측했다."
+  },
+  {
+   "k": "tr",
+   "q": "Peering at the genes of Arabidopsis thaliana, a weedy plant in the mustard family and the lab rat of the plant biology world, researchers saw that touch quietly triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth.",
+   "ans": "겨자과의 잡초 같은 식물이자 식물생물학계의 실험용 쥐인 Arabidopsis thaliana의 유전자를 들여다보면서, 연구자들은 접촉이 그 식물의 호르몬과 유전자 발현에 아주 극적인 반응을 조용히 일으켜 성장을 상당히 억제할 수 있다는 것을 알게 되었다."
+  },
+  {
+   "k": "tr",
+   "q": "They stroked the arabidopsis with soft paintbrushes, and then analyzed the plants’ genetic responses.",
+   "ans": "그들은 부드러운 붓으로 애기장대를 쓰다듬은 다음, 그 식물들의 유전적 반응을 분석했다."
+  },
+  {
+   "k": "tr",
+   "q": "Within thirty minutes of being touched, 10 percent of the plant’s genome was altered.",
+   "ans": "접촉된 지 30분 안에 그 식물 유전체의 10퍼센트가 바뀌었다."
+  },
+  {
+   "k": "tr",
+   "q": "Clearly, the plant was reorganizing its priorities to deal with the disturbance, and rerouting energy away from the hard work of getting taller.",
+   "ans": "분명히 그 식물은 그 방해에 대처하려고 우선순위를 재조정하고, 키가 더 자라는 힘든 일에서 에너지를 다른 곳으로 돌리고 있었다."
+  },
+  {
+   "k": "tr",
+   "q": "Touched multiple times, arabidopsis cut its upward growth rate by as much as 30 percent.",
+   "ans": "여러 번 접촉되자 애기장대는 위로 자라는 성장률을 최대 30퍼센트까지 줄였다."
+  },
+  {
+   "k": "tr",
+   "q": "Human geography is becoming unclear.",
+   "ans": "인문 지리가 불분명해지고 있다."
+  },
+  {
+   "k": "tr",
+   "q": "As people find themselves regularly on the move, we are experiencing a phase shift like when matter transitions from solid to liquid to gas: molecules heat up and loosen from one another, vibrating more rapidly.",
+   "ans": "사람들이 자주 이동하게 되면서, 우리는 물질이 고체에서 액체로, 다시 기체로 바뀔 때와 같은 상태 변화를 겪고 있는데, 분자들이 뜨거워져 서로 느슨해지면서 더 빠르게 진동하는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "It would be nice to return to some form of stability, but that’s not how things work in a quantum world.",
+   "ans": "어떤 형태의 안정으로 돌아간다면 좋겠지만, 양자 세계에서는 일이 그렇게 돌아가지 않는다."
+  },
+  {
+   "k": "tr",
+   "q": "Instead, the complexity of today’s world makes it increasingly difficult to settle permanently anywhere.",
+   "ans": "오히려 오늘날 세계의 복잡성 때문에 어디에든 영구히 정착하는 것이 점점 더 어려워지고 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Highly paid digital nomads and billionaires with multiple passports as well as migratory workers are all part of the diverse and growing global demographic of quantum people.",
+   "ans": "이주 노동자뿐 아니라 높은 보수를 받는 디지털 유목민과 여러 개의 여권을 가진 억만장자들도 모두 다양하고 점점 늘어나는 전 세계 ‘양자 인류’ 인구 집단의 일부이다."
+  },
+  {
+   "k": "tr",
+   "q": "Most important, people prefer to develop meanings that are shared with other people.",
+   "ans": "가장 중요하게도, 사람들은 다른 사람들과 공유되는 의미를 만들어 가는 것을 선호한다."
+  },
+  {
+   "k": "tr",
+   "q": "The uncertainty itself is the problem.",
+   "ans": "불확실성 그 자체가 문제이다."
+  },
+  {
+   "k": "tr",
+   "q": "People lack a shared social understanding, normally developed from membership in a stable group.",
+   "ans": "사람들에게는 보통 안정된 집단의 구성원이 됨으로써 생기는 공유된 사회적 이해가 없다."
+  }
+ ]
+}

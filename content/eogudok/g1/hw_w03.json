@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "eventually",
+   "ans": "결국"
+  },
+  {
+   "k": "meaning",
+   "q": "automatically",
+   "ans": "자동으로"
+  },
+  {
+   "k": "meaning",
+   "q": "value",
+   "ans": "가치, 가치관"
+  },
+  {
+   "k": "meaning",
+   "q": "fine-tune",
+   "ans": "세밀하게 다듬다"
+  },
+  {
+   "k": "meaning",
+   "q": "encouragement",
+   "ans": "격려"
+  },
+  {
+   "k": "meaning",
+   "q": "peer",
+   "ans": "또래"
+  },
+  {
+   "k": "meaning",
+   "q": "capture",
+   "ans": "(관심을) 사로잡다"
+  },
+  {
+   "k": "meaning",
+   "q": "classical",
+   "ans": "고전적인"
+  },
+  {
+   "k": "meaning",
+   "q": "encounter",
+   "ans": "마주하다"
+  },
+  {
+   "k": "meaning",
+   "q": "evaluate",
+   "ans": "평가하다"
+  },
+  {
+   "k": "meaning",
+   "q": "justification",
+   "ans": "정당화"
+  },
+  {
+   "k": "meaning",
+   "q": "statement",
+   "ans": "진술"
+  },
+  {
+   "k": "meaning",
+   "q": "achieve",
+   "ans": "성취하다"
+  },
+  {
+   "k": "meaning",
+   "q": "self-defense",
+   "ans": "자기방어"
+  },
+  {
+   "k": "meaning",
+   "q": "challenging",
+   "ans": "어려운, 도전적인"
+  },
+  {
+   "k": "meaning",
+   "q": "insight",
+   "ans": "통찰(력)"
+  },
+  {
+   "k": "meaning",
+   "q": "enhance",
+   "ans": "높이다, 향상시키다"
+  },
+  {
+   "k": "meaning",
+   "q": "potentially",
+   "ans": "잠재적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "outcome",
+   "ans": "결과"
+  },
+  {
+   "k": "meaning",
+   "q": "breadth",
+   "ans": "폭, 넓이"
+  },
+  {
+   "k": "meaning",
+   "q": "scope",
+   "ans": "범위"
+  },
+  {
+   "k": "meaning",
+   "q": "likewise",
+   "ans": "마찬가지로"
+  },
+  {
+   "k": "meaning",
+   "q": "shame",
+   "ans": "수치심"
+  },
+  {
+   "k": "meaning",
+   "q": "guilt",
+   "ans": "죄책감"
+  },
+  {
+   "k": "meaning",
+   "q": "apologize",
+   "ans": "사과하다"
+  },
+  {
+   "k": "meaning",
+   "q": "motivator",
+   "ans": "동기 요인"
+  },
+  {
+   "k": "meaning",
+   "q": "destructive",
+   "ans": "파괴적인"
+  },
+  {
+   "k": "meaning",
+   "q": "immediately",
+   "ans": "즉시, 곧바로"
+  },
+  {
+   "k": "meaning",
+   "q": "incredibly",
+   "ans": "믿을 수 없을 만큼"
+  },
+  {
+   "k": "meaning",
+   "q": "baseline",
+   "ans": "기준선"
+  },
+  {
+   "k": "spell",
+   "q": "결국",
+   "ans": "eventually"
+  },
+  {
+   "k": "spell",
+   "q": "자동으로",
+   "ans": "automatically"
+  },
+  {
+   "k": "spell",
+   "q": "가치, 가치관",
+   "ans": "value"
+  },
+  {
+   "k": "spell",
+   "q": "세밀하게 다듬다",
+   "ans": "fine-tune"
+  },
+  {
+   "k": "spell",
+   "q": "격려",
+   "ans": "encouragement"
+  },
+  {
+   "k": "spell",
+   "q": "또래",
+   "ans": "peer"
+  },
+  {
+   "k": "spell",
+   "q": "(관심을) 사로잡다",
+   "ans": "capture"
+  },
+  {
+   "k": "spell",
+   "q": "고전적인",
+   "ans": "classical"
+  },
+  {
+   "k": "spell",
+   "q": "마주하다",
+   "ans": "encounter"
+  },
+  {
+   "k": "spell",
+   "q": "평가하다",
+   "ans": "evaluate"
+  },
+  {
+   "k": "spell",
+   "q": "정당화",
+   "ans": "justification"
+  },
+  {
+   "k": "spell",
+   "q": "진술",
+   "ans": "statement"
+  },
+  {
+   "k": "spell",
+   "q": "성취하다",
+   "ans": "achieve"
+  },
+  {
+   "k": "spell",
+   "q": "자기방어",
+   "ans": "self-defense"
+  },
+  {
+   "k": "spell",
+   "q": "어려운, 도전적인",
+   "ans": "challenging"
+  },
+  {
+   "k": "spell",
+   "q": "통찰(력)",
+   "ans": "insight"
+  },
+  {
+   "k": "spell",
+   "q": "높이다, 향상시키다",
+   "ans": "enhance"
+  },
+  {
+   "k": "spell",
+   "q": "잠재적으로",
+   "ans": "potentially"
+  },
+  {
+   "k": "spell",
+   "q": "결과",
+   "ans": "outcome"
+  },
+  {
+   "k": "spell",
+   "q": "폭, 넓이",
+   "ans": "breadth"
+  },
+  {
+   "k": "spell",
+   "q": "범위",
+   "ans": "scope"
+  },
+  {
+   "k": "spell",
+   "q": "마찬가지로",
+   "ans": "likewise"
+  },
+  {
+   "k": "spell",
+   "q": "수치심",
+   "ans": "shame"
+  },
+  {
+   "k": "spell",
+   "q": "죄책감",
+   "ans": "guilt"
+  },
+  {
+   "k": "spell",
+   "q": "사과하다",
+   "ans": "apologize"
+  },
+  {
+   "k": "spell",
+   "q": "동기 요인",
+   "ans": "motivator"
+  },
+  {
+   "k": "spell",
+   "q": "파괴적인",
+   "ans": "destructive"
+  },
+  {
+   "k": "spell",
+   "q": "즉시, 곧바로",
+   "ans": "immediately"
+  },
+  {
+   "k": "spell",
+   "q": "믿을 수 없을 만큼",
+   "ans": "incredibly"
+  },
+  {
+   "k": "spell",
+   "q": "기준선",
+   "ans": "baseline"
+  },
+  {
+   "k": "context",
+   "q": "With the constant ____ of their coach, the young swimmers finally broke the national record last summer.",
+   "hint": "e",
+   "ans": "encouragement",
+   "ko": "코치의 끊임없는 격려 덕분에 그 어린 수영 선수들은 지난여름 마침내 국가 기록을 깼다."
+  },
+  {
+   "k": "context",
+   "q": "Teenagers are often more influenced by their ____ than by their parents when they decide what to wear.",
+   "hint": "p",
+   "ans": "peers",
+   "ko": "십 대들은 무엇을 입을지 정할 때 흔히 부모보다 또래에게 더 많은 영향을 받는다."
+  },
+  {
+   "k": "context",
+   "q": "The colorful pictures in the book quickly ____ the attention of the young children in the library.",
+   "hint": "c",
+   "ans": "captured",
+   "ko": "그 책의 화려한 그림들은 도서관에 있던 어린아이들의 관심을 금세 사로잡았다."
+  },
+  {
+   "k": "context",
+   "q": "The judges will ____ each student’s project on the basis of creativity, clarity, and the quality of research.",
+   "hint": "e",
+   "ans": "evaluate",
+   "ko": "심사위원들은 창의성, 명료성, 연구의 질을 바탕으로 각 학생의 과제를 평가할 것이다."
+  },
+  {
+   "k": "context",
+   "q": "With hard work and a clear plan, you can ____ goals that once seemed impossible to reach.",
+   "hint": "a",
+   "ans": "achieve",
+   "ko": "열심히 노력하고 분명한 계획을 세우면, 한때 이루기 불가능해 보였던 목표도 성취할 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The old fisherman’s stories gave the young writer a deep ____ into the lives of people living by the sea.",
+   "hint": "i",
+   "ans": "insight",
+   "ko": "그 늙은 어부의 이야기는 그 젊은 작가에게 바닷가에 사는 사람들의 삶에 대한 깊은 통찰을 주었다."
+  },
+  {
+   "k": "context",
+   "q": "Adding fresh herbs and a little lemon juice can greatly ____ the flavor of simple dishes like grilled fish.",
+   "hint": "e",
+   "ans": "enhance",
+   "ko": "신선한 허브와 레몬즙을 조금 넣으면 구운 생선 같은 간단한 요리의 맛을 크게 높일 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "No one could predict the ____ of the election until the last votes were counted late at night.",
+   "hint": "o",
+   "ans": "outcome",
+   "ko": "밤늦게 마지막 표가 집계될 때까지 아무도 그 선거의 결과를 예측할 수 없었다."
+  },
+  {
+   "k": "context",
+   "q": "After breaking the window with a ball, the boys knocked on the neighbor’s door to ____ for the damage.",
+   "hint": "a",
+   "ans": "apologize",
+   "ko": "공으로 창문을 깬 뒤, 그 소년들은 피해에 대해 사과하려고 이웃집 문을 두드렸다."
+  },
+  {
+   "k": "context",
+   "q": "The typhoon was so ____ that it damaged hundreds of houses and left thousands of people homeless.",
+   "hint": "d",
+   "ans": "destructive",
+   "ko": "그 태풍은 매우 파괴적이어서 수백 채의 집을 망가뜨리고 수천 명의 사람들을 집 없이 만들었다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "Never [ has the school library / the school library has ] been so crowded as it was during the week before the final exams, when students competed for seats.",
+   "ans": "has the school library"
+  },
+  {
+   "k": "pick",
+   "q": "Seldom [ the old man leaves / does the old man leave ] his small apartment on the fifth floor, even on sunny days when his neighbors invite him out for a walk in the park.",
+   "ans": "does the old man leave"
+  },
+  {
+   "k": "pick",
+   "q": "Rarely [ do teenagers / teenagers do ] admit that they are influenced by their peers when they choose clothes.",
+   "ans": "do teenagers"
+  },
+  {
+   "k": "pick",
+   "q": "Only after the doctor explained the results of the preliminary tests [ did the patient understand / the patient understood ] how serious the illness was.",
+   "ans": "did the patient understand"
+  },
+  {
+   "k": "pick",
+   "q": "Only by practicing every day for months [ can you / you can ] achieve the level of skill needed to play in the highly acclaimed school orchestra.",
+   "ans": "can you"
+  },
+  {
+   "k": "pick",
+   "q": "Only then [ I realized / did I realize ] that the encouragement of my peers had helped me more than any textbook.",
+   "ans": "did I realize"
+  },
+  {
+   "k": "pick",
+   "q": "Not until the final whistle blew [ did the fans believe / the fans believed ] that their small team had beaten the national champions in such a dramatic way.",
+   "ans": "did the fans believe"
+  },
+  {
+   "k": "pick",
+   "q": "Hardly [ the train had / had the train ] left the station when the heavy snow began to fall and covered the tracks.",
+   "ans": "had the train"
+  },
+  {
+   "k": "pick",
+   "q": "Not until I apologized to my friend [ I felt / did I feel ] free from the guilt that had troubled me for weeks and damaged my concentration at school.",
+   "ans": "did I feel"
+  },
+  {
+   "k": "pick",
+   "q": "On top of the hill near our village [ stand / stands ] an old lighthouse that once guided fishing boats safely into the harbor during violent storms.",
+   "ans": "stands"
+  },
+  {
+   "k": "pick",
+   "q": "Inside the wooden box under my grandmother’s bed [ was / were ] dozens of letters written by her friends during the war.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "Along the narrow road to the school [ grow / grows ] beautiful cherry trees that the first graduates planted about fifty years ago to celebrate the opening of their campus.",
+   "ans": "grow"
+  },
+  {
+   "k": "pick",
+   "q": "So challenging [ was the final question / the final question was ] that only two students in the whole school solved it correctly.",
+   "ans": "was the final question"
+  },
+  {
+   "k": "pick",
+   "q": "So destructive [ the storms were / were the storms ] last summer that many farmers in the region lost almost all of their crops and needed substantial financial support from the government.",
+   "ans": "were the storms"
+  },
+  {
+   "k": "pick",
+   "q": "So beautiful [ were / was ] the songs of the birds in the forest that the hikers stopped to listen for a while.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "My father enjoys reading classical novels before going to bed, and so [ is / does ] my mother.",
+   "ans": "does"
+  },
+  {
+   "k": "pick",
+   "q": "The new students didn’t know where the science lab was, and neither [ did / didn’t ] their homeroom teacher, who had just joined the school.",
+   "ans": "did"
+  },
+  {
+   "k": "pick",
+   "q": "I can’t understand why the meeting was canceled, and neither [ my classmates can / can my classmates ], so we are going to ask the principal.",
+   "ans": "can my classmates"
+  },
+  {
+   "k": "pick",
+   "q": "There [ are / is ] a lot of evidence that a good night’s sleep enhances memory and concentration in teenagers.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "Here [ comes / come ] the volunteers who spent the whole weekend cleaning the beach near the old harbor.",
+   "ans": "come"
+  },
+  {
+   "k": "pick",
+   "q": "There [ seem / seems ] to be several reasons why students feel exhausted on Monday mornings, according to a survey by the municipal education office.",
+   "ans": "seem"
+  },
+  {
+   "k": "pick",
+   "q": "The curator asked the visitors [ whether they had / whether had they ] ever seen a manuscript written more than a thousand years ago by Buddhist monks.",
+   "ans": "whether they had"
+  },
+  {
+   "k": "pick",
+   "q": "I still don’t understand [ what does the author want / what the author wants ] to say in the last chapter of this novel.",
+   "ans": "what the author wants"
+  },
+  {
+   "k": "pick",
+   "q": "Could you tell me [ how long it takes / how long does it take ] to get to the museum from here by subway?",
+   "ans": "how long it takes"
+  },
+  {
+   "k": "pick",
+   "q": "[ Do you think who / Who do you think ] will win the singing contest at this year’s school festival?",
+   "ans": "Who do you think"
+  },
+  {
+   "k": "pick",
+   "q": "[ What do you know / Do you know what ] the most common cause of traffic accidents in big cities is?",
+   "ans": "Do you know what"
+  },
+  {
+   "k": "pick",
+   "q": "How long [ do you think the repairs will take / do you think will the repairs take ] after the strong earthquake damaged the old bridge?",
+   "ans": "do you think the repairs will take"
+  },
+  {
+   "k": "pick",
+   "q": "It was [ such a / so a ] challenging task that even the most experienced engineers needed several weeks to complete the inspection of the old tunnel.",
+   "ans": "such a"
+  },
+  {
+   "k": "pick",
+   "q": "The old bridge is not [ strong enough / enough strong ] to support heavy trucks, so the municipal government plans to rebuild it with substantial funding next year.",
+   "ans": "strong enough"
+  },
+  {
+   "k": "pick",
+   "q": "The teacher gave [ such clear an explanation / so clear an explanation ] that every student understood the difficult concept at once.",
+   "ans": "so clear an explanation"
+  },
+  {
+   "k": "ox",
+   "q": "Rarely <u>the city experiences</u> such heavy snow in early November, so many drivers were not prepared, and traffic congestion lasted for hours on the main roads.",
+   "ans": "X → does the city experience"
+  },
+  {
+   "k": "ox",
+   "q": "Little <u>did the students expect</u> that the guest speaker would be a highly acclaimed scientist who had won many international awards for her research on climate change.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Only when the lights went out <u>did the audience notice</u> the tiny stars that the artist had painted on the ceiling of the concert hall.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Only by listening carefully to others <u>we can</u> understand why they hold such different values and beliefs about important social issues.",
+   "ans": "X → can we"
+  },
+  {
+   "k": "ox",
+   "q": "Not until the teacher called his name <u>did the boy realize</u> that he had fallen asleep in class.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Hardly <u>we had arrived</u> at the beach when it started to rain heavily.",
+   "ans": "X → had we arrived"
+  },
+  {
+   "k": "ox",
+   "q": "At the bottom of the old well <u>was found</u> several coins that were more than two hundred years old.",
+   "ans": "X → were found"
+  },
+  {
+   "k": "ox",
+   "q": "Behind the main building of the school <u>lies</u> a small garden where students grow vegetables in spring.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "So nervous <u>was the young pianist</u> that her hands were shaking before the concert, even though she had practiced the piece for months.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "So crowded <u>the stadium was</u> on the day of the final that many fans had to watch the game outside.",
+   "ans": "X → was the stadium"
+  },
+  {
+   "k": "ox",
+   "q": "My sister likes classical music, and so <u>do I</u>, so we often go to concerts together on weekends.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Our team couldn’t solve the last problem, and neither <u>could not</u> the other teams in the contest.",
+   "ans": "X → could"
+  },
+  {
+   "k": "ox",
+   "q": "There <u>is</u> several ways to enhance your creativity, such as reading widely and meeting enthusiastic people from different fields.",
+   "ans": "X → are"
+  },
+  {
+   "k": "ox",
+   "q": "Here <u>comes</u> the bus that goes directly to the airport, so we don’t have to change at the station.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "I wonder <u>whether the store is</u> still open at this hour, because I need to buy some milk for breakfast.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The police officer asked me <u>where was I</u> when the accident happened on the main road near the construction site last night.",
+   "ans": "X → where I was"
+  },
+  {
+   "k": "ox",
+   "q": "<u>What do you think</u> is the most destructive habit that many teenagers develop during their prolonged use of smartphones?",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Do you think why</u> so many students feel stressed during the week before their final exams?",
+   "ans": "X → Why do you think"
+  },
+  {
+   "k": "ox",
+   "q": "The young boy was not <u>old enough</u> to watch the movie, so his parents chose a different one.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The festival was <u>so a great success</u> that the municipal government decided to hold it again next spring with even more participants.",
+   "ans": "X → such a great success"
+  },
+  {
+   "k": "mcq",
+   "q": "Never <u>①have I seen</u> my little brother so excited as he was during our family trip to the science museum last weekend. There <u>②were</u> so many hands-on activities in the space exhibition that he refused to leave. Only after the museum finally closed its doors <u>③we went</u> home, and on the way he kept asking me <u>④what I liked</u> most about the exhibition. I told him that I loved the planetarium show, and so <u>⑤did</u> he.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Children learn values in much the same way <u>①they learn</u> to drive or cook, through practice and gentle reminders from a patient coach. Only with the steady guidance of their parents <u>②they can</u> focus on what is truly important in life. There <u>③are</u> many other coaches around them, such as the media and their peers, who constantly compete for their attention. If parents refuse to coach their children, who <u>④do you think</u> will do it for them? It is <u>⑤such an</u> important job that parents should never be afraid to take it on.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "In the corner of my grandmother’s small living room <u>①stands</u> an old wooden piano that her parents bought for her seventy years ago. Seldom <u>②does she play</u> it these days, but she once told me <u>③how she learned</u> to play it from a strict but patient teacher in her village. Her teacher was so encouraging that she practiced for hours every day, and so <u>④did</u> her two younger sisters. Not until she turned eighty <u>⑤she stopped</u> taking piano lessons.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Do you know <u>①why do so many people</u> keep scrolling on social media long after they have stopped enjoying it? When you open an app, your dopamine levels <u>②rise</u> incredibly fast, and you immediately feel pleasure. Rarely <u>③do people notice</u> what happens next: the level quickly drops below the baseline in order to restore balance. So strong <u>④is this effect</u> that many users feel even worse than they did before they started. Little <u>⑤do they realize</u> how much time and energy they have lost.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "We like to believe that we are in a market for ideas, but in practice most of us are in a market for justifications. Seldom <u>①do we look</u> for facts to figure out <u>②what we should</u> believe about important issues. Usually we already know <u>③what we believe</u> before we start reading or listening to others. There <u>④is</u> many statements that we collect only to justify those beliefs, just as a lawyer does in court. Only by treating language with greater respect <u>⑤can we</u> achieve more than simple self-defense.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "On the wall of our classroom <u>①hangs</u> two old maps that show how dramatically our town has changed over the past century. Our history teacher asked us <u>②which map we liked</u> better and why we thought so. So different <u>③are the two maps</u> that it is hard to believe they show exactly the same place. There <u>④is</u> a small river running through the center of the old map, but neither the river nor the traditional market <u>⑤appears</u> on the new one.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Suppose you have been working on a challenging technological problem for many years. Perhaps you <u>①have never found</u> the answer while sitting at your desk, no matter how hard you tried. Rarely <u>②do such eureka moments</u> come when we expect them; instead, they often appear while we are relaxing. So important <u>③breadth of experience is</u> that a narrow range of interests can seriously limit your imagination. Do you know <u>④how great inventors</u> found their best ideas? Many of them say that only when they stopped thinking about the problem <u>⑤did</u> the solution finally come.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Our town library is not big <u>①enough</u> for all the students who want to study there after school and on weekends. Rarely <u>②is there</u> an empty seat in the reading room after school. What students need most <u>③is</u> a quiet and comfortable place to study near their homes. Only after hundreds of parents signed a petition <u>④the mayor decided</u> to build a new library near the train station. Do you know <u>⑤when it will open</u> to the public?",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Here <u>①come</u> the students who won first prize in the national science contest with their project on recycling plastic waste. Not until the results were officially announced on the stage <u>②they believed</u> that they had really won. So proud <u>③were their teachers</u> that some of them cried with joy in front of the audience. Hardly <u>④had the ceremony</u> begun when the students ran onto the stage to receive their medals. Who <u>⑤do you think</u> was the happiest person in the hall that day?",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Shame is about who we are, while guilt is about <u>①what we do</u> or fail to do in our daily lives. Rarely <u>②does shame help</u> us change for the better, but guilt often does. When we apologize to a friend or make amends, it is usually guilt that <u>③motivates</u> us to act. Little <u>④did I know</u> how powerful this uncomfortable feeling was until I read about recent research on emotions. Do you know <u>⑤what does the research show</u> about shame? It corrodes the part of us that believes we can change.",
+   "ans": "⑤"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "You practiced while someone coached you, reminding you what to do until you were able to coach yourself and then, eventually, do it automatically.",
+   "ans": "[You] practiced / while someone coached you, / reminding you what to do / until you were able to coach yourself / and then, eventually, / do it automatically. / 누군가가 당신을 지도하며 무엇을 해야 할지 일깨워 주는 동안 당신은 연습했고, 그러다 스스로를 지도할 수 있게 되었으며, 결국에는 그것을 자동으로 하게 되었다."
+  },
+  {
+   "k": "chunk",
+   "q": "If you don’t coach your child, she will find her coaches elsewhere and be guided by the values of the media, her peers and anyone else who captures her interest.",
+   "ans": "If you don’t coach your child, / [she] will find her coaches elsewhere / and be guided by the values / of the media, her peers / and anyone else / who captures her interest. / 당신이 아이를 지도하지 않으면, 아이는 다른 곳에서 코치를 찾아 미디어, 또래, 그리고 자신의 관심을 사로잡는 다른 누구든 그들의 가치관에 이끌릴 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "We shop for words not because they contain ideas, but because they contain stories about ideas.",
+   "ans": "[We] shop for words / not because they contain ideas, / but because they contain stories / about ideas. / 우리는 단어들이 아이디어를 담고 있어서가 아니라 아이디어에 관한 이야기를 담고 있어서 그것들을 쇼핑한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Often we are not seeking statements as facts to help us figure out what we should believe.",
+   "ans": "Often / [we] are not seeking statements / as facts / to help us figure out / what we should believe. / 흔히 우리는 무엇을 믿어야 할지 알아내는 데 도움이 될 사실로서의 진술을 찾고 있는 것이 아니다."
+  },
+  {
+   "k": "chunk",
+   "q": "By treating language with greater respect, we can achieve more than simple self-defense.",
+   "ans": "By treating language / with greater respect, / [we] can achieve more / than simple self-defense. / 언어를 더 큰 존중으로 대함으로써 우리는 단순한 자기방어 이상의 것을 이룰 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "In that case, chances are that creative solutions to the problem could suddenly pop up in your mind when you are relaxed.",
+   "ans": "In that case, / chances are / that [creative solutions to the problem] / could suddenly pop up / in your mind / when you are relaxed. / 그런 경우, 당신이 편안할 때 아마도 그 문제에 대한 창의적인 해결책이 갑자기 떠오를 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "To enhance spontaneous creativity, therefore, one must pay attention to the things that could potentially lead to valuable outcomes.",
+   "ans": "To enhance spontaneous creativity, / therefore, / [one] must pay attention / to the things / that could potentially lead / to valuable outcomes. / 따라서 자연 발생적인 창의성을 키우려면, 잠재적으로 가치 있는 결과로 이어질 수 있는 것들에 주의를 기울여야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "If your experience is limited to a narrow range of topics, then the scope of your imagination will likewise be narrow, which would be harmful to creativity.",
+   "ans": "If your experience is limited / to a narrow range of topics, / then [the scope of your imagination] / will likewise be narrow, / which would be harmful / to creativity. / 경험이 좁은 범위의 주제에 국한된다면, 상상력의 범위도 마찬가지로 좁아질 것이고, 이는 창의성에 해로울 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "When we apologize for something we’ve done, make amends to others, or change a behavior that we don’t feel good about, guilt is most often the motivator.",
+   "ans": "When we apologize / for something we’ve done, / make amends to others, / or change a behavior / that we don’t feel good about, / [guilt] is most often the motivator. / 우리가 자신이 한 일에 대해 사과하거나, 다른 사람에게 보상하거나, 마음이 편치 않은 행동을 바꿀 때, 그 동기 요인은 대개 죄책감이다."
+  },
+  {
+   "k": "chunk",
+   "q": "In fact, in my research, I found that shame corrodes the part of us that believes we can change and do better.",
+   "ans": "In fact, / in my research, / [I] found / that shame corrodes the part of us / that believes / we can change and do better. / 사실 나는 연구에서 수치심이 우리가 변하고 더 잘할 수 있다고 믿는 우리 안의 부분을 좀먹는다는 것을 발견했다."
+  },
+  {
+   "k": "chunk",
+   "q": "Your brain and body are always seeking something called ‘homeostasis’, which simply means balance.",
+   "ans": "[Your brain and body] are always seeking / something called ‘homeostasis’, / which simply means balance. / 당신의 뇌와 몸은 늘 ‘항상성’이라 불리는 것을 추구하는데, 이는 단순히 균형을 뜻한다."
+  },
+  {
+   "k": "chunk",
+   "q": "In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling.",
+   "ans": "In order to achieve homeostasis, / or balance, / [the dopamine] then has to quickly drop / an equal amount / below your baseline level / in order to rebalance, / making you feel even worse / than before you started scrolling. / 항상성, 즉 균형을 이루기 위해 도파민은 그다음 다시 균형을 맞추려고 당신의 기준선 아래로 같은 양만큼 빠르게 떨어져야 하고, 그 결과 당신은 스크롤을 시작하기 전보다 기분이 훨씬 더 나빠진다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 안내원은 그 오래된 성이 왜 산꼭대기에 지어졌는지 우리에게 설명해 주었다.",
+   "bogi": "had been built on top of the mountain / the guide explained to us / why the old castle",
+   "ans": "The guide explained to us why the old castle had been built on top of the mountain.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "과학자들은 우리가 밤에 자는 동안 뇌가 어떻게 기억을 저장하는지 아직 완전히 이해하지 못한다.",
+   "bogi": "while we are sleeping at night / scientists still do not fully understand / how the brain stores memories",
+   "ans": "Scientists still do not fully understand how the brain stores memories while we are sleeping at night.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 상을 받고 싶어서가 아니라 남을 돕는 것이 즐거워서 그 봉사 활동에 참여했다.",
+   "bogi": "but because I enjoyed helping others / I joined the volunteer program / not because / I wanted an award",
+   "ans": "I joined the volunteer program not because I wanted an award but because I enjoyed helping others.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 사람들이 그 오래된 책을 읽는 것은 그것이 유명해서가 아니라 삶에 대한 깊은 통찰을 주기 때문이다.",
+   "bogi": "not because it is famous / many people read the old book / but because it offers / deep insights into life",
+   "ans": "Many people read the old book not because it is famous but because it offers deep insights into life.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 팀이 이기기 위해 정말 필요한 것은 더 나은 선수가 아니라 서로에 대한 더 많은 신뢰이다.",
+   "bogi": "is not better players / what our team really needs to win / but more trust in each other",
+   "ans": "What our team really needs to win is not better players but more trust in each other.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 과학자들이 그 동굴에서 발견한 것은 만 년도 더 전에 그려진 그림이었다.",
+   "bogi": "was a painting / what the scientists discovered in the cave / drawn more than ten thousand years ago",
+   "ans": "What the scientists discovered in the cave was a painting drawn more than ten thousand years ago.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "네가 매일 밤 충분히 잔다면, 아마 수업 시간에 훨씬 더 잘 집중할 수 있을 것이다.",
+   "bogi": "you will concentrate much better in class / if you get enough sleep every night, / chances are that",
+   "ans": "If you get enough sleep every night, chances are that you will concentrate much better in class.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "다른 나라에서 온 사람들과 이야기하면, 아마 너는 세상을 보는 새로운 방법을 발견할 것이다.",
+   "bogi": "chances are that / of seeing the world / if you talk with people from other countries, / you will discover new ways",
+   "ans": "If you talk with people from other countries, chances are that you will discover new ways of seeing the world.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "갑작스러운 정전은 몇 시간 동안 도시 전체를 어둠에 빠뜨려, 사람들이 양초와 손전등을 찾게 만들었다.",
+   "bogi": "making people / the sudden power failure / search for candles and flashlights / left the whole city in darkness for several hours,",
+   "ans": "The sudden power failure left the whole city in darkness for several hours, making people search for candles and flashlights.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선생님의 따뜻한 격려는 학생들에게 자신감을 주어, 그들이 더 어려운 문제에 도전하게 만들었다.",
+   "bogi": "making them try / the teacher’s warm encouragement / more challenging problems / gave the students confidence,",
+   "ans": "The teacher’s warm encouragement gave the students confidence, making them try more challenging problems.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "예비 실험의 결과를 꼼꼼히 평가한 뒤에야 그 연구자들은 자신들의 심각한 실수를 발견했다.",
+   "bogi": "did the researchers discover / only after carefully evaluating / their serious mistake / the results of the preliminary experiment",
+   "ans": "Only after carefully evaluating the results of the preliminary experiment did the researchers discover their serious mistake.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오래된 다리 아래로 맑은 강이 흐르는데, 여름이면 많은 아이들이 그곳에서 수영한다.",
+   "bogi": "where many children swim in summer / flows a clear river / under the old bridge",
+   "ans": "Under the old bridge flows a clear river where many children swim in summer.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Remember how you learned to drive or cook? You practiced while someone coached you, reminding you what to do until you were able to coach yourself and then, eventually, do it automatically. Children learn values much the same way. They practice different kinds of behavior, while, you, as coach, help focus their attention on what is important and on fine-tuning important skills. You support them with your praise, encouragement and gentle reminders. If you don’t coach your child, she will find her coaches elsewhere and be guided by the values of the media, her peers and anyone else who captures her interest. So, step up to the plate, don’t be afraid and help your child learn how to be a good person, step by step.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "How to Teach Teenagers to Drive Safely",
+    "Parents as Coaches: Teaching Children Values",
+    "Why Children Should Choose Their Own Coaches",
+    "The Positive Influence of Media on Values",
+    "Cooking Together: A Fun Family Activity"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Remember how you learned to drive or cook? You practiced while someone coached you, reminding you what to do until you were able to coach yourself and then, eventually, do it automatically. Children learn values much the same way. They practice different kinds of behavior, while, you, as coach, help focus their attention on what is important and on fine-tuning important skills. You support them with your praise, encouragement and gentle reminders. If you don’t coach your child, she will find her coaches elsewhere and be guided by the values of the media, her peers and anyone else who captures her interest. So, step up to the plate, don’t be afraid and help your child learn how to be a good person, step by step.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nJust as we learn practical skills with the help of a coach, children learn (A) ______ best when their parents actively (B) ______ them.",
+   "choices": [
+    "rules … punish",
+    "skills … test",
+    "values … ignore",
+    "values … guide",
+    "habits … compare"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Remember how you learned to drive or cook? You practiced while someone coached you, reminding you what to do until you were able to coach yourself and then, eventually, do it automatically. Children learn values much the same way. They practice different kinds of behavior, while, you, as coach, help focus their attention on what is important and on fine-tuning important skills. You support them with your praise, encouragement and gentle reminders. If you don’t coach your child, she will find her coaches elsewhere and be guided by the values of the media, her peers and anyone else who captures her interest. So, step up to the plate, don’t be afraid and help your child learn how to be a good person, step by step.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "사람들은 누군가의 지도를 받으며 운전이나 요리를 배운다.",
+    "아이들은 여러 종류의 행동을 연습하며 가치관을 배운다.",
+    "부모는 칭찬과 격려로 아이를 지지할 수 있다.",
+    "부모가 지도하지 않으면 아이는 다른 곳에서 코치를 찾는다.",
+    "필자는 아이 스스로 가치관을 세우도록 두라고 말한다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "A classical ideal of truth and knowledge is the concept of a market for ideas: as thinking individuals, we encounter competing ideas, we evaluate them for their best fit to reality, and then let the best and brightest facts form the basis of our beliefs. That would be the scientist’s way, in theory at least. But in practice, most of the time we are in a market for justifications. We shop for words not because they contain ideas, but because they contain stories about ideas. Often we are not seeking statements as facts to help us figure out what we should believe. Usually we already know what we believe. What we seek are statements to justify those beliefs — the lawyer’s way. Language might be good for this function but we can use it to do better. By treating language with greater respect, we can achieve more than simple self-defense.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the scientist’s way of testing new theories",
+    "how markets decide the prices of ideas",
+    "our tendency to use words to justify our beliefs",
+    "why lawyers are better speakers than scientists",
+    "the importance of learning many foreign languages"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "A classical ideal of truth and knowledge is the concept of a market for ideas: as thinking individuals, we encounter competing ideas, we evaluate them for their best fit to reality, and then let the best and brightest facts form the basis of our beliefs. That would be the scientist’s way, in theory at least. But in practice, most of the time we are in a market for justifications. We shop for words not because they contain ideas, but because they contain stories about ideas. Often we are not seeking statements as facts to help us figure out what we should believe. Usually we already know what we believe. What we seek are statements to justify those beliefs — the lawyer’s way. Language might be good for this function but we can use it to do better. By treating language with greater respect, we can achieve more than simple self-defense.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "진리의 고전적 이상은 아이디어 시장이라는 개념이다.",
+    "우리는 대개 무엇을 믿을지 정하려고 사실을 찾는다.",
+    "필자는 실제로 우리가 과학자처럼 생각한다고 본다.",
+    "필자는 언어로는 단순한 자기방어조차 할 수 없다고 말한다.",
+    "변호사는 경쟁하는 아이디어를 공정하게 평가한다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "A classical ideal of truth and knowledge is the concept of a market for ideas: as thinking individuals, we encounter competing ideas, we evaluate them for their best fit to reality, and then let the best and brightest facts form the basis of our beliefs. That would be the scientist’s way, in theory at least. But in practice, most of the time we are in a market for justifications. We shop for words not because they contain ideas, but because they contain stories about ideas. Often we are not seeking statements as facts to help us figure out what we should believe. Usually we already know what we believe. What we seek are statements to justify those beliefs — the lawyer’s way. Language might be good for this function but we can use it to do better. By treating language with greater respect, we can achieve more than simple self-defense.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "The Scientist’s Way: Always Doubt Yourself",
+    "Shopping for Words to Defend What We Believe",
+    "Lawyers and Scientists: Rivals in the Market",
+    "Why Language Is Useless for Finding Truth",
+    "How to Win Every Argument with Facts"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Suppose you have been working on the solution to a challenging technological problem for many years. Let’s also suppose that you have been paying attention to whatever else you have encountered that might be related to the problem. In that case, chances are that creative solutions to the problem could suddenly pop up in your mind when you are relaxed. Such “eureka moments” (when great insights lead to discovery or invention) often take place at unexpected times. To enhance spontaneous creativity, therefore, one must pay attention to the things that could potentially lead to valuable outcomes. This does not mean that you must narrow down your interest to one specific topic. On the contrary, breadth of experience is the key to creativity. If your experience is limited to a narrow range of topics, then the scope of your imagination will likewise be narrow, which would be harmful to creativity.\n* spontaneous: 자연 발생적인",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Focus on One Topic to Become an Expert",
+    "Why Relaxing Wastes Precious Research Time",
+    "The History of Great Technological Inventions",
+    "Broad Experience: The Seed of Sudden Insight",
+    "Eureka Moments Happen Only in the Lab"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Suppose you have been working on the solution to a challenging technological problem for many years. Let’s also suppose that you have been paying attention to whatever else you have encountered that might be related to the problem. In that case, chances are that creative solutions to the problem could suddenly pop up in your mind when you are relaxed. Such “eureka moments” (when great insights lead to discovery or invention) often take place at unexpected times. To enhance spontaneous creativity, therefore, one must pay attention to the things that could potentially lead to valuable outcomes. This does not mean that you must narrow down your interest to one specific topic. On the contrary, breadth of experience is the key to creativity. If your experience is limited to a narrow range of topics, then the scope of your imagination will likewise be narrow, which would be harmful to creativity.\n* spontaneous: 자연 발생적인",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "오랜 연구 뒤 편안할 때 해결책이 떠오를 수 있다.",
+    "유레카 순간은 흔히 예상치 못한 때 찾아온다.",
+    "창의성을 키우려면 관심을 한 주제로 좁혀야 한다.",
+    "경험의 폭은 창의성의 핵심이다.",
+    "경험이 좁으면 상상력의 범위도 좁아진다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Suppose you have been working on the solution to a challenging technological problem for many years. Let’s also suppose that you have been paying attention to whatever else you have encountered that might be related to the problem. In that case, chances are that creative solutions to the problem could suddenly pop up in your mind when you are relaxed. Such “eureka moments” (when great insights lead to discovery or invention) often take place at unexpected times. To enhance spontaneous creativity, therefore, one must pay attention to the things that could potentially lead to valuable outcomes. This does not mean that you must narrow down your interest to one specific topic. On the contrary, breadth of experience is the key to creativity. If your experience is limited to a narrow range of topics, then the scope of your imagination will likewise be narrow, which would be harmful to creativity.\n* spontaneous: 자연 발생적인",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nCreative insights often come (A) ______, and a (B) ______ range of experience helps them happen.",
+   "choices": [
+    "unexpectedly … wide",
+    "regularly … narrow",
+    "unexpectedly … narrow",
+    "slowly … limited",
+    "rarely … specific"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Shame is about who we are, and guilt is about our behaviors. We feel guilty when we hold up something we’ve done or failed to do against the kind of person we want to be. It’s an uncomfortable feeling, but one that’s helpful. When we apologize for something we’ve done, make amends to others, or change a behavior that we don’t feel good about, guilt is most often the motivator. Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive. When we see people apologize, make amends, or replace negative behaviors with more positive ones, guilt is often the motivator, not shame. In fact, in my research, I found that shame corrodes the part of us that believes we can change and do better.\n* amends: 보상, 배상 ** corrode: 좀먹다, 약화시키다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "수치심을 느껴야만 사람은 진정으로 변할 수 있다.",
+    "사과는 상대가 원할 때만 하는 것이 좋다.",
+    "부정적인 감정은 모두 남에게 숨기는 것이 바람직하다.",
+    "죄책감과 수치심은 결국 같은 감정이다.",
+    "죄책감은 불편하지만 더 나은 행동을 이끈다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Shame is about who we are, and guilt is about our behaviors. We feel guilty when we hold up something we’ve done or failed to do against the kind of person we want to be. It’s an uncomfortable feeling, but one that’s helpful. When we apologize for something we’ve done, make amends to others, or change a behavior that we don’t feel good about, guilt is most often the motivator. Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive. When we see people apologize, make amends, or replace negative behaviors with more positive ones, guilt is often the motivator, not shame. In fact, in my research, I found that shame corrodes the part of us that believes we can change and do better.\n* amends: 보상, 배상 ** corrode: 좀먹다, 약화시키다",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "shame은 우리의 행동에 관한 감정이다.",
+    "guilt는 불편하지만 도움이 되는 감정이다.",
+    "guilt의 효과는 대개 파괴적이다.",
+    "필자는 shame이 변화의 동기가 된다고 보았다.",
+    "필자는 연구 없이 경험만으로 결론을 내렸다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Shame is about who we are, and guilt is about our behaviors. We feel guilty when we hold up something we’ve done or failed to do against the kind of person we want to be. It’s an uncomfortable feeling, but one that’s helpful. When we apologize for something we’ve done, make amends to others, or change a behavior that we don’t feel good about, guilt is most often the motivator. Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive. When we see people apologize, make amends, or replace negative behaviors with more positive ones, guilt is often the motivator, not shame. In fact, in my research, I found that shame corrodes the part of us that believes we can change and do better.\n* amends: 보상, 배상 ** corrode: 좀먹다, 약화시키다",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nWhile shame is about (A) ______ we are and often harms us, guilt focuses on our (B) ______ and can help us change.",
+   "choices": [
+    "what … feelings",
+    "who … friends",
+    "how … appearance",
+    "who … behaviors",
+    "where … beliefs"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Let’s look at what is occurring in your brain when scrolling on social media, a quick dopamine activity. You open your social media apps and immediately you notice you feel really good, your dopamine levels increase incredibly fast and pleasure is experienced in your brain. The challenge this creates is as with everything in our universe: as the laws of physics explain, ‘what goes up, must come down’. Your brain and body are always seeking something called ‘homeostasis’, which simply means balance. With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?’ In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "도파민이 빠르게 오르면 곧 기준선 아래로 떨어진다.",
+    "소셜 미디어는 사람들을 서로 더 가깝게 이어 준다.",
+    "도파민 수치는 꾸준한 운동으로만 높일 수 있다.",
+    "뇌는 균형보다 즐거움을 더 중요하게 여긴다.",
+    "물리 법칙은 뇌의 활동과 아무 관계가 없다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Let’s look at what is occurring in your brain when scrolling on social media, a quick dopamine activity. You open your social media apps and immediately you notice you feel really good, your dopamine levels increase incredibly fast and pleasure is experienced in your brain. The challenge this creates is as with everything in our universe: as the laws of physics explain, ‘what goes up, must come down’. Your brain and body are always seeking something called ‘homeostasis’, which simply means balance. With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?’ In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "소셜 미디어 앱을 열면 곧바로 기분이 좋아진다.",
+    "스크롤할 때 도파민 수치가 매우 빠르게 오른다.",
+    "뇌와 몸은 늘 항상성, 즉 균형을 추구한다.",
+    "결국 스크롤 전보다 기분이 더 나빠질 수 있다.",
+    "도파민은 기준선 아래로는 결코 떨어지지 않는다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Let’s look at what is occurring in your brain when scrolling on social media, a quick dopamine activity. You open your social media apps and immediately you notice you feel really good, your dopamine levels increase incredibly fast and pleasure is experienced in your brain. The challenge this creates is as with everything in our universe: as the laws of physics explain, ‘what goes up, must come down’. Your brain and body are always seeking something called ‘homeostasis’, which simply means balance. With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?’ In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the benefits of using social media every day",
+    "why the laws of physics do not apply to the brain",
+    "how scrolling raises and then lowers our mood",
+    "ways to keep dopamine levels high all day",
+    "the history of social media apps"
+   ],
+   "ans": "③"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "그러니 나서서, 두려워하지 말고, 아이가 한 걸음씩 좋은 사람이 되는 법을 배우도록 도와라.",
+   "bogi": "help your child learn / so, step up to the plate, / how to be a good person, step by step / don’t be afraid and",
+   "ans": "So, step up to the plate, don’t be afraid and help your child learn how to be a good person, step by step.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "당신은 칭찬, 격려, 그리고 부드럽게 일깨워 주는 말로 아이들을 지지한다.",
+   "bogi": "encouragement and gentle reminders / you support them / with your praise,",
+   "ans": "You support them with your praise, encouragement and gentle reminders.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "흔히 우리는 무엇을 믿어야 할지 알아내는 데 도움이 될 사실로서의 진술을 찾고 있는 것이 아니다.",
+   "bogi": "to help us figure out / often we are not seeking / what we should believe / statements as facts",
+   "ans": "Often we are not seeking statements as facts to help us figure out what we should believe.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "언어는 이런 기능에 알맞을지도 모르지만, 우리는 그것을 이용해 더 잘할 수 있다.",
+   "bogi": "to do better / language might be good / but we can use it / for this function",
+   "ans": "Language might be good for this function but we can use it to do better.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이는 당신의 관심을 하나의 특정 주제로 좁혀야 한다는 것을 의미하지 않는다.",
+   "bogi": "to one specific topic / this does not mean / you must narrow down your interest / that",
+   "ans": "This does not mean that you must narrow down your interest to one specific topic.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "반대로, 경험의 폭이 창의성의 핵심이다.",
+   "bogi": "the key to creativity / on the contrary, / breadth of experience / be",
+   "ans": "On the contrary, breadth of experience is the key to creativity.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "죄책감은 수치심만큼 강력하지만, 수치심이 흔히 파괴적인 반면 죄책감의 효과는 흔히 긍정적이다.",
+   "bogi": "while shame often is destructive / guilt is just as powerful as shame, / but its effect is often positive",
+   "ans": "Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "수치심은 우리가 누구인가에 관한 것이고, 죄책감은 우리의 행동에 관한 것이다.",
+   "bogi": "and guilt is about / who we are, / shame is about / our behaviors",
+   "ans": "Shame is about who we are, and guilt is about our behaviors.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "빠른 도파민 활동인 소셜 미디어 스크롤을 할 때 당신의 뇌에서 무슨 일이 일어나고 있는지 살펴보자.",
+   "bogi": "when scrolling on social media, / let’s look at / a quick dopamine activity / what is occurring in your brain",
+   "ans": "Let’s look at what is occurring in your brain when scrolling on social media, a quick dopamine activity.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "당신의 뇌와 몸은 늘 ‘항상성’이라 불리는 것을 추구하는데, 이는 단순히 균형을 뜻한다.",
+   "bogi": "which simply mean balance / your brain and body are always seeking / something call ‘homeostasis’,",
+   "ans": "Your brain and body are always seeking something called ‘homeostasis’, which simply means balance.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 우리 교장 선생님이 졸업식에서 하신 연설만큼 감동적인 연설을 한 번도 들어 본 적이 없다.",
+   "bogi": "such a moving speech / never have I heard / at the graduation ceremony / as the one our principal gave",
+   "ans": "Never have I heard such a moving speech as the one our principal gave at the graduation ceremony.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "날씨가 다시 따뜻해지고 나서야 그 새들은 북쪽으로 돌아갔다.",
+   "bogi": "did the birds return / to the north / only when the weather / become warm again",
+   "ans": "Only when the weather became warm again did the birds return to the north.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "너는 올해 학교 축제에서 어느 동아리가 가장 인기 있을 거라고 생각하니?",
+   "bogi": "will be the most popular / which club / at this year’s school festival / do you think",
+   "ans": "Which club do you think will be the most popular at this year’s school festival?",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "산꼭대기에서 본 풍경이 너무 아름다워서 우리는 한동안 말을 할 수 없었다.",
+   "bogi": "so beautiful / the view from the top of the mountain / that we could not speak for a while / be",
+   "ans": "So beautiful was the view from the top of the mountain that we could not speak for a while.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "Never I have seen so many stars in the sky as on the night we camped in the desert.",
+   "ans": "I have seen → have I seen"
+  },
+  {
+   "k": "fix",
+   "q": "The tourists asked the police officer how could they get to the old palace before it closed for renovation.",
+   "ans": "how could they → how they could"
+  },
+  {
+   "k": "fix",
+   "q": "Only after I read the book for the third time I understood why the main character made such a painful choice at the end of the novel.",
+   "ans": "I understood → did I understand"
+  },
+  {
+   "k": "fix",
+   "q": "In the middle of the lake lie a small island where hundreds of birds build their nests every spring, attracting enthusiastic photographers from all over the country.",
+   "ans": "lie → lies"
+  },
+  {
+   "k": "fix",
+   "q": "My brother doesn’t like spicy food, and neither does not my father, so we rarely eat at the popular Thai restaurant near the municipal stadium.",
+   "ans": "neither does not → neither does"
+  },
+  {
+   "k": "fix",
+   "q": "So exciting the game was that none of the fans left the stadium until the very end.",
+   "ans": "the game was → was the game"
+  },
+  {
+   "k": "fix",
+   "q": "Do you think what the most important quality of a good leader is in a time of crisis?",
+   "ans": "Do you think what → What do you think"
+  },
+  {
+   "k": "fix",
+   "q": "It was so an interesting lecture that the students asked the professor many questions about the evolution of human language afterward.",
+   "ans": "so an interesting → such an interesting"
+  },
+  {
+   "k": "fix",
+   "q": "There is a number of reasons why breadth of experience is important for creative thinking, as many psychologists have pointed out in their research.",
+   "ans": "is → are"
+  },
+  {
+   "k": "fix",
+   "q": "Not until the bus left the station the girl realized that she had left her bag on the bench.",
+   "ans": "the girl realized → did the girl realize"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "Remember how you learned to drive or cook?",
+   "ans": "당신이 운전이나 요리를 어떻게 배웠는지 기억하는가?"
+  },
+  {
+   "k": "tr",
+   "q": "You practiced while someone coached you, reminding you what to do until you were able to coach yourself and then, eventually, do it automatically.",
+   "ans": "누군가가 당신을 지도하며 무엇을 해야 할지 일깨워 주는 동안 당신은 연습했고, 그러다 스스로를 지도할 수 있게 되었으며, 결국에는 그것을 자동으로 하게 되었다."
+  },
+  {
+   "k": "tr",
+   "q": "They practice different kinds of behavior, while, you, as coach, help focus their attention on what is important and on fine-tuning important skills.",
+   "ans": "아이들은 여러 종류의 행동을 연습하고, 그동안 코치로서 당신은 아이들이 중요한 것과 중요한 기술을 세밀하게 다듬는 일에 주의를 집중하도록 돕는다."
+  },
+  {
+   "k": "tr",
+   "q": "You support them with your praise, encouragement and gentle reminders.",
+   "ans": "당신은 칭찬, 격려, 그리고 부드럽게 일깨워 주는 말로 아이들을 지지한다."
+  },
+  {
+   "k": "tr",
+   "q": "If you don’t coach your child, she will find her coaches elsewhere and be guided by the values of the media, her peers and anyone else who captures her interest.",
+   "ans": "당신이 아이를 지도하지 않으면, 아이는 다른 곳에서 코치를 찾아 미디어, 또래, 그리고 자신의 관심을 사로잡는 다른 누구든 그들의 가치관에 이끌릴 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "So, step up to the plate, don’t be afraid and help your child learn how to be a good person, step by step.",
+   "ans": "그러니 나서서, 두려워하지 말고, 아이가 한 걸음씩 좋은 사람이 되는 법을 배우도록 도와라."
+  },
+  {
+   "k": "tr",
+   "q": "A classical ideal of truth and knowledge is the concept of a market for ideas: as thinking individuals, we encounter competing ideas, we evaluate them for their best fit to reality, and then let the best and brightest facts form the basis of our beliefs.",
+   "ans": "진리와 지식에 대한 고전적인 이상은 아이디어 시장이라는 개념인데, 즉 생각하는 개인으로서 우리는 경쟁하는 아이디어들을 마주하고, 그것들이 현실에 가장 잘 맞는지 평가한 다음, 가장 훌륭하고 뛰어난 사실들이 우리 신념의 기초를 이루게 한다는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "But in practice, most of the time we are in a market for justifications.",
+   "ans": "그러나 실제로는 대부분의 경우 우리는 정당화의 시장에 있다."
+  },
+  {
+   "k": "tr",
+   "q": "We shop for words not because they contain ideas, but because they contain stories about ideas.",
+   "ans": "우리는 단어들이 아이디어를 담고 있어서가 아니라 아이디어에 관한 이야기를 담고 있어서 그것들을 쇼핑한다."
+  },
+  {
+   "k": "tr",
+   "q": "Often we are not seeking statements as facts to help us figure out what we should believe.",
+   "ans": "흔히 우리는 무엇을 믿어야 할지 알아내는 데 도움이 될 사실로서의 진술을 찾고 있는 것이 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "What we seek are statements to justify those beliefs — the lawyer’s way.",
+   "ans": "우리가 찾는 것은 그러한 신념들을 정당화할 진술들, 즉 변호사의 방식이다."
+  },
+  {
+   "k": "tr",
+   "q": "By treating language with greater respect, we can achieve more than simple self-defense.",
+   "ans": "언어를 더 큰 존중으로 대함으로써 우리는 단순한 자기방어 이상의 것을 이룰 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Suppose you have been working on the solution to a challenging technological problem for many years.",
+   "ans": "당신이 수년간 어려운 기술 문제에 대한 해결책을 연구해 왔다고 가정해 보라."
+  },
+  {
+   "k": "tr",
+   "q": "Let’s also suppose that you have been paying attention to whatever else you have encountered that might be related to the problem.",
+   "ans": "또한 그 문제와 관련이 있을지도 모르는, 당신이 마주해 온 다른 모든 것에도 주의를 기울여 왔다고 가정해 보자."
+  },
+  {
+   "k": "tr",
+   "q": "In that case, chances are that creative solutions to the problem could suddenly pop up in your mind when you are relaxed.",
+   "ans": "그런 경우, 당신이 편안할 때 아마도 그 문제에 대한 창의적인 해결책이 갑자기 떠오를 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Such “eureka moments” (when great insights lead to discovery or invention) often take place at unexpected times.",
+   "ans": "그러한 ‘유레카 순간’(훌륭한 통찰력이 발견이나 발명으로 이어질 때)은 종종 예상치 못한 때 일어난다."
+  },
+  {
+   "k": "tr",
+   "q": "To enhance spontaneous creativity, therefore, one must pay attention to the things that could potentially lead to valuable outcomes.",
+   "ans": "따라서 자연 발생적인 창의성을 키우려면, 잠재적으로 가치 있는 결과로 이어질 수 있는 것들에 주의를 기울여야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "If your experience is limited to a narrow range of topics, then the scope of your imagination will likewise be narrow, which would be harmful to creativity.",
+   "ans": "경험이 좁은 범위의 주제에 국한된다면, 상상력의 범위도 마찬가지로 좁아질 것이고, 이는 창의성에 해로울 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Shame is about who we are, and guilt is about our behaviors.",
+   "ans": "수치심은 우리가 누구인가에 관한 것이고, 죄책감은 우리의 행동에 관한 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "We feel guilty when we hold up something we’ve done or failed to do against the kind of person we want to be.",
+   "ans": "우리는 자신이 했거나 하지 못한 일을 우리가 되고 싶은 사람의 모습에 비추어 볼 때 죄책감을 느낀다."
+  },
+  {
+   "k": "tr",
+   "q": "When we apologize for something we’ve done, make amends to others, or change a behavior that we don’t feel good about, guilt is most often the motivator.",
+   "ans": "우리가 자신이 한 일에 대해 사과하거나, 다른 사람에게 보상하거나, 마음이 편치 않은 행동을 바꿀 때, 그 동기 요인은 대개 죄책감이다."
+  },
+  {
+   "k": "tr",
+   "q": "Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive.",
+   "ans": "죄책감은 수치심만큼 강력하지만, 수치심이 흔히 파괴적인 반면 죄책감의 효과는 흔히 긍정적이다."
+  },
+  {
+   "k": "tr",
+   "q": "When we see people apologize, make amends, or replace negative behaviors with more positive ones, guilt is often the motivator, not shame.",
+   "ans": "사람들이 사과하거나, 보상하거나, 부정적인 행동을 더 긍정적인 행동으로 바꾸는 것을 볼 때, 그 동기 요인은 흔히 수치심이 아니라 죄책감이다."
+  },
+  {
+   "k": "tr",
+   "q": "In fact, in my research, I found that shame corrodes the part of us that believes we can change and do better.",
+   "ans": "사실 나는 연구에서 수치심이 우리가 변하고 더 잘할 수 있다고 믿는 우리 안의 부분을 좀먹는다는 것을 발견했다."
+  },
+  {
+   "k": "tr",
+   "q": "Let’s look at what is occurring in your brain when scrolling on social media, a quick dopamine activity.",
+   "ans": "빠른 도파민 활동인 소셜 미디어 스크롤을 할 때 당신의 뇌에서 무슨 일이 일어나고 있는지 살펴보자."
+  },
+  {
+   "k": "tr",
+   "q": "You open your social media apps and immediately you notice you feel really good, your dopamine levels increase incredibly fast and pleasure is experienced in your brain.",
+   "ans": "소셜 미디어 앱을 열면 당신은 곧바로 기분이 정말 좋다는 것을 알아차리는데, 도파민 수치가 믿을 수 없을 만큼 빠르게 올라가고 뇌에서 쾌감이 느껴진다."
+  },
+  {
+   "k": "tr",
+   "q": "The challenge this creates is as with everything in our universe: as the laws of physics explain, ‘what goes up, must come down’.",
+   "ans": "이것이 만들어 내는 문제는 우리 우주의 모든 것과 마찬가지인데, 물리 법칙이 설명하듯 ‘올라간 것은 반드시 내려온다’는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Your brain and body are always seeking something called ‘homeostasis’, which simply means balance.",
+   "ans": "당신의 뇌와 몸은 늘 ‘항상성’이라 불리는 것을 추구하는데, 이는 단순히 균형을 뜻한다."
+  },
+  {
+   "k": "tr",
+   "q": "With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?’",
+   "ans": "이것을 염두에 두고 보면, 소셜 미디어를 스크롤할 때 도파민 수치가 믿을 수 없을 만큼 빠르게 올라가면 뇌는 ‘와, 내 도파민 수치가 어떻게 이렇게 높지?’라고 생각한다."
+  },
+  {
+   "k": "tr",
+   "q": "In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling.",
+   "ans": "항상성, 즉 균형을 이루기 위해 도파민은 그다음 다시 균형을 맞추려고 당신의 기준선 아래로 같은 양만큼 빠르게 떨어져야 하고, 그 결과 당신은 스크롤을 시작하기 전보다 기분이 훨씬 더 나빠진다."
+  }
+ ]
+}

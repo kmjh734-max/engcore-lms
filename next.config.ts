@@ -57,6 +57,7 @@ const nextConfig: NextConfig = {
     "/api/eogudok/test-data": ["./content/eogudok/**/*"],
     // 교재 자료 PDF 이름 찍기 글꼴(파일로 읽는다)
     "/api/textbook-materials/pdf": ["./public/fonts/NameStamp-Bold.ttf"],
+    "/api/eogudok/hw": ["./content/eogudok/**/*"],
     "/admin/main-books/eogudok": ["./content/eogudok/**/*"],
     "/teacher/main-books/eogudok": ["./content/eogudok/**/*"],
   },

@@ -1,0 +1,1546 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "vivid",
+   "ans": "생생한"
+  },
+  {
+   "k": "meaning",
+   "q": "approximate",
+   "ans": "대략의, 어림의"
+  },
+  {
+   "k": "meaning",
+   "q": "outdated",
+   "ans": "구식의"
+  },
+  {
+   "k": "meaning",
+   "q": "physiologist",
+   "ans": "생리학자"
+  },
+  {
+   "k": "meaning",
+   "q": "anxiety",
+   "ans": "불안"
+  },
+  {
+   "k": "meaning",
+   "q": "fusion",
+   "ans": "융합"
+  },
+  {
+   "k": "meaning",
+   "q": "identical",
+   "ans": "동일한"
+  },
+  {
+   "k": "meaning",
+   "q": "privilege",
+   "ans": "특권"
+  },
+  {
+   "k": "meaning",
+   "q": "harmonious",
+   "ans": "조화로운"
+  },
+  {
+   "k": "meaning",
+   "q": "periodic",
+   "ans": "주기적인"
+  },
+  {
+   "k": "meaning",
+   "q": "persuade",
+   "ans": "설득하다"
+  },
+  {
+   "k": "meaning",
+   "q": "cognition",
+   "ans": "인지"
+  },
+  {
+   "k": "meaning",
+   "q": "permanent",
+   "ans": "영구적인"
+  },
+  {
+   "k": "meaning",
+   "q": "markedly",
+   "ans": "현저하게"
+  },
+  {
+   "k": "meaning",
+   "q": "flourish",
+   "ans": "번성하다"
+  },
+  {
+   "k": "meaning",
+   "q": "diverse",
+   "ans": "다양한"
+  },
+  {
+   "k": "meaning",
+   "q": "inspection",
+   "ans": "조사, 검사"
+  },
+  {
+   "k": "meaning",
+   "q": "perceive",
+   "ans": "인식하다"
+  },
+  {
+   "k": "meaning",
+   "q": "illusory",
+   "ans": "착각의, 환상의"
+  },
+  {
+   "k": "meaning",
+   "q": "swiftly",
+   "ans": "신속하게"
+  },
+  {
+   "k": "meaning",
+   "q": "facilitate",
+   "ans": "촉진하다"
+  },
+  {
+   "k": "meaning",
+   "q": "anticipation",
+   "ans": "기대"
+  },
+  {
+   "k": "meaning",
+   "q": "observation",
+   "ans": "관찰"
+  },
+  {
+   "k": "meaning",
+   "q": "indefinitely",
+   "ans": "무기한으로"
+  },
+  {
+   "k": "meaning",
+   "q": "irrelevant",
+   "ans": "무관한"
+  },
+  {
+   "k": "meaning",
+   "q": "miscalculation",
+   "ans": "계산 착오"
+  },
+  {
+   "k": "meaning",
+   "q": "autobiographical",
+   "ans": "자전적인"
+  },
+  {
+   "k": "meaning",
+   "q": "rational",
+   "ans": "합리적인"
+  },
+  {
+   "k": "meaning",
+   "q": "discrimination",
+   "ans": "식별, 판별"
+  },
+  {
+   "k": "meaning",
+   "q": "persist",
+   "ans": "지속되다"
+  },
+  {
+   "k": "spell",
+   "q": "생생한",
+   "ans": "vivid"
+  },
+  {
+   "k": "spell",
+   "q": "대략의, 어림의",
+   "ans": "approximate"
+  },
+  {
+   "k": "spell",
+   "q": "구식의",
+   "ans": "outdated"
+  },
+  {
+   "k": "spell",
+   "q": "생리학자",
+   "ans": "physiologist"
+  },
+  {
+   "k": "spell",
+   "q": "불안",
+   "ans": "anxiety"
+  },
+  {
+   "k": "spell",
+   "q": "융합",
+   "ans": "fusion"
+  },
+  {
+   "k": "spell",
+   "q": "동일한",
+   "ans": "identical"
+  },
+  {
+   "k": "spell",
+   "q": "특권",
+   "ans": "privilege"
+  },
+  {
+   "k": "spell",
+   "q": "조화로운",
+   "ans": "harmonious"
+  },
+  {
+   "k": "spell",
+   "q": "주기적인",
+   "ans": "periodic"
+  },
+  {
+   "k": "spell",
+   "q": "설득하다",
+   "ans": "persuade"
+  },
+  {
+   "k": "spell",
+   "q": "인지",
+   "ans": "cognition"
+  },
+  {
+   "k": "spell",
+   "q": "영구적인",
+   "ans": "permanent"
+  },
+  {
+   "k": "spell",
+   "q": "현저하게",
+   "ans": "markedly"
+  },
+  {
+   "k": "spell",
+   "q": "번성하다",
+   "ans": "flourish"
+  },
+  {
+   "k": "spell",
+   "q": "다양한",
+   "ans": "diverse"
+  },
+  {
+   "k": "spell",
+   "q": "조사, 검사",
+   "ans": "inspection"
+  },
+  {
+   "k": "spell",
+   "q": "인식하다",
+   "ans": "perceive"
+  },
+  {
+   "k": "spell",
+   "q": "착각의, 환상의",
+   "ans": "illusory"
+  },
+  {
+   "k": "spell",
+   "q": "신속하게",
+   "ans": "swiftly"
+  },
+  {
+   "k": "spell",
+   "q": "촉진하다",
+   "ans": "facilitate"
+  },
+  {
+   "k": "spell",
+   "q": "기대",
+   "ans": "anticipation"
+  },
+  {
+   "k": "spell",
+   "q": "관찰",
+   "ans": "observation"
+  },
+  {
+   "k": "spell",
+   "q": "무기한으로",
+   "ans": "indefinitely"
+  },
+  {
+   "k": "spell",
+   "q": "무관한",
+   "ans": "irrelevant"
+  },
+  {
+   "k": "spell",
+   "q": "계산 착오",
+   "ans": "miscalculation"
+  },
+  {
+   "k": "spell",
+   "q": "자전적인",
+   "ans": "autobiographical"
+  },
+  {
+   "k": "spell",
+   "q": "합리적인",
+   "ans": "rational"
+  },
+  {
+   "k": "spell",
+   "q": "식별, 판별",
+   "ans": "discrimination"
+  },
+  {
+   "k": "spell",
+   "q": "지속되다",
+   "ans": "persist"
+  },
+  {
+   "k": "context",
+   "q": "The witness gave such a ____ description of the thief that the police could draw his face easily.",
+   "hint": "v",
+   "ans": "vivid",
+   "ko": "그 목격자가 도둑을 아주 생생하게 묘사해서 경찰은 그의 얼굴을 쉽게 그릴 수 있었다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ number of visitors to the festival was 50,000, but nobody counted them exactly.",
+   "hint": "a",
+   "ans": "approximate",
+   "ko": "그 축제의 대략적인 방문객 수는 5만 명이었지만, 아무도 정확히 세지는 않았다."
+  },
+  {
+   "k": "context",
+   "q": "Many people throw away phones that still work because they think the models are ____.",
+   "hint": "o",
+   "ans": "outdated",
+   "ko": "많은 사람들이 아직 작동하는 휴대폰을 그 모델이 구식이라고 생각해서 버린다."
+  },
+  {
+   "k": "context",
+   "q": "Speaking in front of the whole school always causes me great ____, so I practice my speech many times.",
+   "hint": "a",
+   "ans": "anxiety",
+   "ko": "전교생 앞에서 말하는 것은 늘 나에게 큰 불안을 주어서, 나는 연설을 여러 번 연습한다."
+  },
+  {
+   "k": "context",
+   "q": "The two paintings look ____, but an expert can easily tell which one is the original.",
+   "hint": "i",
+   "ans": "identical",
+   "ko": "그 두 그림은 똑같아 보이지만, 전문가는 어느 것이 원본인지 쉽게 알아볼 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "My mother finally managed to ____ my younger brother to wear a helmet by showing him a video about bike accidents.",
+   "hint": "p",
+   "ans": "persuade",
+   "ko": "어머니는 자전거 사고 영상을 보여 주어 마침내 남동생이 헬멧을 쓰도록 설득해 내셨다."
+  },
+  {
+   "k": "context",
+   "q": "Small shops and restaurants in the area began to ____ after the new subway station opened nearby.",
+   "hint": "f",
+   "ans": "flourish",
+   "ko": "근처에 새 지하철역이 생긴 뒤 그 지역의 작은 가게와 식당들이 번성하기 시작했다."
+  },
+  {
+   "k": "context",
+   "q": "Our school holds ____ fire drills, once every three months, so that students know exactly what to do in an emergency.",
+   "hint": "p",
+   "ans": "periodic",
+   "ko": "우리 학교는 학생들이 비상시에 무엇을 해야 할지 정확히 알도록 석 달에 한 번씩 주기적인 소방 훈련을 한다."
+  },
+  {
+   "k": "context",
+   "q": "The school has introduced a new app to ____ communication between teachers and busy parents.",
+   "hint": "f",
+   "ans": "facilitate",
+   "ko": "학교는 교사와 바쁜 학부모 사이의 소통을 촉진하기 위해 새 앱을 도입했다."
+  },
+  {
+   "k": "context",
+   "q": "Whether the restaurant is expensive or cheap is ____ to me; I only care about the taste of the food.",
+   "hint": "i",
+   "ans": "irrelevant",
+   "ko": "그 식당이 비싼지 싼지는 나와 무관하다. 나는 음식 맛에만 신경 쓴다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The new hybrid car uses only half as [ much / more ] fuel as the outdated model that my father drove for ten years.",
+   "ans": "much"
+  },
+  {
+   "k": "pick",
+   "q": "Our school library is not as [ large / larger ] as the municipal library downtown, but it offers a more diverse collection of science books.",
+   "ans": "large"
+  },
+  {
+   "k": "pick",
+   "q": "Please describe the car accident as [ vivid / vividly ] as possible for the police officer.",
+   "ans": "vividly"
+  },
+  {
+   "k": "pick",
+   "q": "Because so many young people have moved to big cities, the population of this small island is now much smaller than [ that / those ] of the nearby coastal city.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "Ticket prices for the final match were substantially higher than [ that / those ] of the regular games.",
+   "ans": "those"
+  },
+  {
+   "k": "pick",
+   "q": "Many researchers believe that the memory of a young child is far more flexible than [ those / that ] of an adult.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "Thanks to the new high-speed train, the trip to the coast is now [ very / much ] shorter than before.",
+   "ans": "much"
+  },
+  {
+   "k": "pick",
+   "q": "After a thorough inspection, the engineers found that the old bridge was in [ far / very ] worse condition than they had expected, so they closed it immediately.",
+   "ans": "far"
+  },
+  {
+   "k": "pick",
+   "q": "The second experiment produced [ very / even ] more accurate results than the first one in our lab.",
+   "ans": "even"
+  },
+  {
+   "k": "pick",
+   "q": "The more anxiety students feel before a test, the [ worse / worst ] they perform on the exam, regardless of how much they have studied.",
+   "ans": "worse"
+  },
+  {
+   "k": "pick",
+   "q": "The longer the drought persisted, the [ most / more ] difficult it became for farmers in the region to grow enough rice without proper irrigation.",
+   "ans": "more"
+  },
+  {
+   "k": "pick",
+   "q": "As the city grew, the downtown air became [ dirtier and dirtier / dirty and dirty ] every year because of heavy traffic congestion.",
+   "ans": "dirtier and dirtier"
+  },
+  {
+   "k": "pick",
+   "q": "Jeju Island is one of the most popular [ destination / destinations ] for school trips in Korea.",
+   "ans": "destinations"
+  },
+  {
+   "k": "pick",
+   "q": "Mount Halla on Jeju Island is higher than any other [ mountains / mountain ] in South Korea.",
+   "ans": "mountain"
+  },
+  {
+   "k": "pick",
+   "q": "No other event in the history of our school has attracted [ more / most ] visitors than last year’s science festival, which featured many hands-on experiments.",
+   "ans": "more"
+  },
+  {
+   "k": "pick",
+   "q": "The physiologist [ published / has published ] her first paper on human cognition in 2015, when she was still a graduate student at a small university in southern Germany.",
+   "ans": "published"
+  },
+  {
+   "k": "pick",
+   "q": "Since the city opened the new park by the river two years ago, many residents [ spent / have spent ] their weekends there, walking their dogs or having picnics with their families.",
+   "ans": "have spent"
+  },
+  {
+   "k": "pick",
+   "q": "When the old factory [ closed / has closed ] last year, hundreds of workers in the small town lost their jobs overnight, and many of them still have not found new ones.",
+   "ans": "closed"
+  },
+  {
+   "k": "pick",
+   "q": "The two neighboring countries have kept a harmonious relationship [ for / since ] the end of the war in the 1950s.",
+   "ans": "since"
+  },
+  {
+   "k": "pick",
+   "q": "The museum [ was / has been ] closed for renovation since last March, so tourists cannot visit it this year.",
+   "ans": "has been"
+  },
+  {
+   "k": "pick",
+   "q": "Have you ever [ seen / saw ] a sunrise so vivid that it took your breath away?",
+   "ans": "seen"
+  },
+  {
+   "k": "pick",
+   "q": "When the firefighters finally reached the village, the fire [ had already destroyed / has already destroyed ] most of the old wooden houses.",
+   "ans": "had already destroyed"
+  },
+  {
+   "k": "pick",
+   "q": "The scientist realized that she [ has made / had made ] a simple miscalculation only after other researchers failed to replicate her results.",
+   "ans": "had made"
+  },
+  {
+   "k": "pick",
+   "q": "I finally returned the novel that I [ had borrowed / have borrowed ] from the library two months before.",
+   "ans": "had borrowed"
+  },
+  {
+   "k": "pick",
+   "q": "The concert will begin as soon as the famous singer [ will arrive / arrives ] at the hall from the airport, so the audience may have to wait a little longer.",
+   "ans": "arrives"
+  },
+  {
+   "k": "pick",
+   "q": "Nobody on the team knows when the coach [ will announce / announces ] the final list of players for the upcoming tournament.",
+   "ans": "will announce"
+  },
+  {
+   "k": "pick",
+   "q": "If you [ keep / will keep ] a diary every night, you will perceive small changes in your mood much more clearly than you could by relying on memory alone.",
+   "ans": "keep"
+  },
+  {
+   "k": "pick",
+   "q": "Our science teacher explained that the moon [ reflected / reflects ] the light of the sun.",
+   "ans": "reflects"
+  },
+  {
+   "k": "pick",
+   "q": "In history class, we learned that the First World War [ ended / had ended ] in 1918 after four years of terrible fighting that caused unprecedented destruction across Europe.",
+   "ans": "ended"
+  },
+  {
+   "k": "pick",
+   "q": "My grandmother always told me that honesty [ was / is ] the best policy, and I still remember her words today.",
+   "ans": "is"
+  },
+  {
+   "k": "ox",
+   "q": "Today’s smartphones are thousands of times as powerful <u>as</u> the computers that helped send astronauts to the moon.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "After the expansion, the new stadium can hold twice as <u>more</u> people as the old one.",
+   "ans": "X → many"
+  },
+  {
+   "k": "ox",
+   "q": "According to a recent survey, the rate of anxiety among teenagers today is much higher than <u>those</u> of teenagers twenty years ago.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "The rules of chess are far more complex than <u>those</u> of most card games.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "This year’s festival was <u>very</u> more successful than last year’s, thanks to its diverse programs for families.",
+   "ans": "X → much"
+  },
+  {
+   "k": "ox",
+   "q": "The new medicine works <u>still</u> faster than the old one and has minimal side effects.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>The more</u> you practice speaking in public, the more confident you will feel in front of a large audience.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "As the storm came closer to the island, the waves on the beach grew <u>high and high</u>, and the residents were told to evacuate immediately.",
+   "ans": "X → higher and higher"
+  },
+  {
+   "k": "ox",
+   "q": "Seoul is one of the largest <u>city</u> in Asia, with almost ten million people living within its borders.",
+   "ans": "X → cities"
+  },
+  {
+   "k": "ox",
+   "q": "The cheetah runs faster than any other <u>animal</u> on land, reaching speeds of over 100 kilometers per hour.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The famous physiologist <u>has visited</u> our school two years ago to give a lecture on sleep and memory.",
+   "ans": "X → visited"
+  },
+  {
+   "k": "ox",
+   "q": "The number of electric cars on the road <u>has increased</u> markedly since the government began to offer financial support to buyers.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "My parents have run this small bakery <u>since</u> twenty years, and many neighbors still visit it every morning.",
+   "ans": "X → for"
+  },
+  {
+   "k": "ox",
+   "q": "We <u>have known</u> each other since we were in the same class in elementary school.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "By the time the police arrived at the store, the thieves <u>had escaped</u> through the back door.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "When I opened my laptop in class, I realized that I <u>have forgotten</u> to save my report.",
+   "ans": "X → had forgotten"
+  },
+  {
+   "k": "ox",
+   "q": "Please let me know as soon as the results of the safety inspection <u>will come</u> out next week.",
+   "ans": "X → come"
+  },
+  {
+   "k": "ox",
+   "q": "I am not sure if the store <u>will be</u> open on the national holiday next Monday, so I will call the manager first to avoid a wasted trip across town.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The teacher told the students that water <u>consisted</u> of hydrogen and oxygen atoms.",
+   "ans": "X → consists"
+  },
+  {
+   "k": "ox",
+   "q": "Our guide explained that the old palace <u>was</u> built in the 14th century.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "Many people believe that the more money they earn, the <u>①happier</u> they will be. However, research <u>②has shown</u> that the happiness of wealthy people is not substantially greater than <u>③those</u> of average earners. In fact, after people reach a certain income, their happiness grows <u>④much</u> more slowly. As one psychologist <u>⑤pointed</u> out in 2019, money alone cannot buy lasting joy or meaningful relationships.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Last year, our town <u>①has built</u> a new library near the subway station in the center of town. Since then, the number of visitors to the library <u>②has grown</u> steadily every month. The new building is three times as <u>③large</u> as the old one, and it is one of the most beautiful <u>④buildings</u> in the area. If you <u>⑤visit</u> it next weekend, you will readily see why so many people love it.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "When I arrived at the stadium, the game <u>①had already started</u>, and the crowd was <u>②far</u> louder than I had expected. That season, our team played better than any other <u>③team</u> in the league and won ten consecutive games. I still remember the day clearly because I <u>④have watched</u> the match with my father ten years ago. On the way home, he <u>⑤told</u> me that he had never seen such a great game.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Sleep scientists say that teenagers need almost <u>①as much</u> sleep as young children do. Yet most students sleep <u>②very</u> less than they should because of their heavy workload. The later they go to bed, the <u>③more tired</u> they feel in class the next day. If a student <u>④gets</u> less than seven hours of sleep, his or her memory <u>⑤becomes</u> weaker over time.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The Earth <u>①moves</u> around the Sun once a year, but people <u>②did not</u> always believe this. For many centuries, most people thought that the Sun traveled around the Earth every day. When Copernicus <u>③suggested</u> the opposite idea in the 1500s, most scholars <u>④had already accepted</u> the old view for centuries. His idea became <u>⑤more and most</u> popular as later scientists collected more evidence through careful observation.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandparents <u>①have lived</u> in the same small village for more than fifty years. They say that life there is much <u>②slow</u> than life in big cities. In fact, there <u>③is</u> no traffic congestion at all, and the air is <u>④cleaner</u> than that of Seoul. When I <u>⑤visited</u> them last summer, I felt completely relaxed for the first time in months.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The more you <u>①practice</u> a new skill, the <u>②easier</u> it becomes to perform it without thinking. My younger brother started learning the guitar last spring, and since then he <u>③has practiced</u> every evening. Now he plays <u>④very</u> better than I do, even though I started two years before him. He says he will join a band as soon as he <u>⑤finishes</u> middle school.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The trip on the new subway line takes only half as <u>①longer</u> as the same trip by bus. Since the line <u>②opened</u> in March, the number of passengers <u>③has risen</u> every week. It is now one of the busiest <u>④lines</u> in the city, and officials say they will add more trains if the demand <u>⑤continues</u> to grow.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Before the invention of the telephone, people <u>①had to</u> wait days or even weeks for a letter to arrive. Today, thanks to the Internet, messages travel <u>②much</u> faster than at any other time in human history. In fact, a text message <u>③reaches</u> the other side of the world in less than a second. However, some experts say that our conversations <u>④have become</u> shorter and less thoughtful than <u>⑤that</u> of the past.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Last month, our class <u>①visited</u> a science museum that had just reopened after a long renovation. The guide explained that light <u>②travels</u> about 300,000 kilometers per second through empty space. She said that when we look at a distant star, we see light that <u>③has left</u> the star thousands of years ago. It was the <u>④most</u> interesting tour I had ever taken, and I will visit the museum again when it <u>⑤opens</u> its new space exhibit next year.",
+   "ans": "③"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "Although the error was swiftly corrected, the correction was just as swiftly forgotten.",
+   "ans": "Although the error was swiftly corrected, / [the correction] was just as swiftly forgotten. / 그 오류는 신속하게 바로잡혔지만, 그 정정 역시 그만큼 신속하게 잊혔다."
+  },
+  {
+   "k": "chunk",
+   "q": "It shows — and this is the same in every species tested — a characteristic pattern of errors, with discrimination becoming less accurate as the quantities get bigger.",
+   "ans": "[It] shows / — and this is the same in every species tested — / a characteristic pattern of errors, / with discrimination becoming less accurate / as the quantities get bigger. / 그것은 — 그리고 이는 실험된 모든 종에서 똑같은데 — 수량이 커질수록 식별이 덜 정확해지는 특유의 오류 양상을 보인다."
+  },
+  {
+   "k": "chunk",
+   "q": "It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "ans": "[It] is a common observation / that when testing the accuracy / of animals’ number sense, / the size of the numbers matters. / 동물의 수 감각의 정확성을 시험할 때 수의 크기가 중요하다는 것은 흔히 관찰되는 사실이다."
+  },
+  {
+   "k": "chunk",
+   "q": "This bi-directionality of cognition and emotion allows us to adjust difficult emotions by changing the way we think.",
+   "ans": "[This bi-directionality of cognition and emotion] allows us / to adjust difficult emotions / by changing the way we think. / 인지와 감정의 이러한 양방향성 덕분에 우리는 생각하는 방식을 바꿈으로써 어려운 감정을 조절할 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "And it argues that the human form of life is simply irrelevant when we think about what each type of animal needs and deserves.",
+   "ans": "And [it] argues / that the human form of life is simply irrelevant / when we think about / what each type of animal needs and deserves. / 그리고 그것은 각 종류의 동물이 무엇을 필요로 하고 무엇을 누릴 자격이 있는지 생각할 때 인간의 삶의 형태는 전혀 무관하다고 주장한다."
+  },
+  {
+   "k": "chunk",
+   "q": "According to the CA, each sentient creature should have the opportunity to flourish in the form of life characteristic for that creature.",
+   "ans": "According to the CA, / [each sentient creature] should have the opportunity / to flourish / in the form of life / characteristic for that creature. / CA에 따르면, 지각 능력이 있는 각 생명체는 그 생명체에 특유한 삶의 형태 속에서 번성할 기회를 가져야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "This may be because sharing memories online allows individuals to rehearse and make sense of what happened, thus facilitating long-term memory retention.",
+   "ans": "[This] may be / because sharing memories online / allows individuals / to rehearse and make sense of what happened, / thus facilitating long-term memory retention. / 이것은 기억을 온라인에 공유하는 것이 개인으로 하여금 일어난 일을 되새기고 이해하게 하여 장기 기억의 유지를 촉진하기 때문일 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "However, closer inspection to any, even the most ordinary experiences, reveals the remarkable multisensory world in which we live.",
+   "ans": "However, / [closer inspection to any, even the most ordinary experiences,] reveals / the remarkable multisensory world / in which we live. / 그러나 어떤 경험이든, 심지어 가장 평범한 경험이라도 더 자세히 살펴보면 우리가 살고 있는 놀라운 다감각의 세계가 드러난다."
+  },
+  {
+   "k": "chunk",
+   "q": "If parents tell their child “Don’t go to the left,” they will often find that the child will continue riding straight ahead and not automatically turn to the right.",
+   "ans": "If parents tell their child “Don’t go to the left,” / [they] will often find / that the child will continue riding straight ahead / and not automatically turn to the right. / 부모가 아이에게 “왼쪽으로 가지 마.”라고 말하면, 그들은 아이가 자동으로 오른쪽으로 돌지 않고 계속 직진하는 것을 흔히 보게 될 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "These patterns recur predictably because they are tightly programmed genetically and propelled pheromonally.",
+   "ans": "[These patterns] recur predictably / because they are tightly programmed genetically / and propelled pheromonally. / 이러한 패턴들은 유전적으로 엄격하게 프로그램되어 있고 페로몬에 의해 움직이기 때문에 예측 가능하게 되풀이된다."
+  },
+  {
+   "k": "chunk",
+   "q": "But with more permanent things, companies must invent reasons for their customers to continue to consume them.",
+   "ans": "But with more permanent things, / [companies] must invent reasons / for their customers / to continue to consume them. / 그러나 더 오래가는 물건의 경우, 기업은 고객이 그것을 계속 소비할 이유를 만들어 내야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Believing they were closer to the reward, they were more motivated to reach the finish line.",
+   "ans": "Believing they were closer to the reward, / [they] were more motivated / to reach the finish line. / 자신이 보상에 더 가까이 있다고 믿었기 때문에, 그들은 결승선에 도달하려는 동기가 더 강했다."
+  },
+  {
+   "k": "arrange",
+   "ko": "새 태양광 패널은 우리 학교 지붕에 있는 구식 패널보다 세 배 더 많은 전기를 생산한다.",
+   "bogi": "than the outdated ones on the roof of our school / three times / the new solar panels produce / more electricity",
+   "ans": "The new solar panels produce three times more electricity than the outdated ones on the roof of our school.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "오늘날 한국 사람들은 1970년대에 그들의 조부모가 먹었던 것보다 약 다섯 배 더 많은 고기를 먹는다.",
+   "bogi": "than their grandparents did in the 1970s / today, people in Korea eat / more meat / about five times",
+   "ans": "Today, people in Korea eat about five times more meat than their grandparents did in the 1970s.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "마감일이 다가오면서, 팀원들은 최종 발표에 대해 점점 더 불안해졌다.",
+   "bogi": "about the final presentation / as the deadline approached, / became more and more anxious / the members of the team",
+   "ans": "As the deadline approached, the members of the team became more and more anxious about the final presentation.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "소셜 미디어 덕분에 자연재해에 관한 소식은 이제 전 세계로 점점 더 빠르게 퍼진다.",
+   "bogi": "faster and faster across the world / thanks to social media, / news about natural disasters now spreads",
+   "ans": "Thanks to social media, news about natural disasters now spreads faster and faster across the world.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "진정한 우정은 값비싼 선물이 아니라 여러 해 동안 되풀이된 작은 친절한 행동 위에 쌓인다.",
+   "bogi": "but on small acts of kindness / real friendship is built / repeated over many years / not on expensive gifts",
+   "ans": "Real friendship is built not on expensive gifts but on small acts of kindness repeated over many years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "설문 조사에 참여한 학생 대부분은 부모님이 아니라 자기 자신의 미래를 위해 공부한다고 말했다.",
+   "bogi": "not for their parents / most students in the survey / but for their own future / said they study",
+   "ans": "Most students in the survey said they study not for their parents but for their own future.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내 남동생이 마침내 그 시리즈 일곱 권을 모두 읽은 것은 바로 긴 겨울 방학 동안이었다.",
+   "bogi": "that my brother finally read / during the long winter vacation / it was / all seven books of the series",
+   "ans": "It was during the long winter vacation that my brother finally read all seven books of the series.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "손님들을 이 식당으로 다시 오게 하는 것은 바로 가격이 아니라 음식의 질이다.",
+   "bogi": "that brings customers back / it is / to this restaurant / not the price but the quality of the food",
+   "ans": "It is not the price but the quality of the food that brings customers back to this restaurant.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "창문 밖에서 이상한 소리를 듣고, 그 어린아이는 담요 밑에 숨어서 엄마를 불렀다.",
+   "bogi": "hid under the blanket / hearing a strange noise outside the window, / and called for Mom / the little child",
+   "ans": "Hearing a strange noise outside the window, the little child hid under the blanket and called for Mom.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선생님께 무슨 말을 해야 할지 몰라서, 지호는 그저 웃으며 바닥을 내려다보았다.",
+   "bogi": "just smiled and looked down at the floor / not knowing what to say to the teacher, / Jiho",
+   "ans": "Not knowing what to say to the teacher, Jiho just smiled and looked down at the floor.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "외국어를 실제 상황에서 더 자주 쓸수록, 긴장되는 순간에도 그 말이 더 자연스럽게 입에서 나올 것이다.",
+   "bogi": "the more naturally / in real situations, / even under pressure / the more often you use a foreign language / it will come to you,",
+   "ans": "The more often you use a foreign language in real situations, the more naturally it will come to you, even under pressure.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "아마존 열대 우림에는 지구상의 다른 어떤 숲보다 더 많은 종의 식물이 살고 있어서, 과학자들에게 매우 귀중하다.",
+   "bogi": "than any other forest on Earth, / is home to / which makes it invaluable to scientists / the Amazon rainforest / more species of plants",
+   "ans": "The Amazon rainforest is home to more species of plants than any other forest on Earth, which makes it invaluable to scientists.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Myths aren’t only stories. For example, a well-known myth that persists today is the supposed high iron content in spinach. This is a legend that dates back to 1890 and originates from a simple miscalculation by physiologist Gustav von Bunge. He accurately determined that 100 grams of spinach contained 35 milligrams of iron but he was analyzing dried spinach, which held ten times more iron than the same amount of fresh leafy greens. Although the error was swiftly corrected, the correction was just as swiftly forgotten. The myth had taken hold. Popeye, who gained superhuman strength from the leafy greens and defended himself with iron fists, contributed to its endurance and even today, some nearly 150 years later, parents the world over use this tale to try to persuade their children into eating the healthy vegetable.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the real health benefits of leafy vegetables",
+    "how a simple error grew into a lasting myth",
+    "why scientists rarely correct their own mistakes",
+    "the role of cartoons in teaching children science",
+    "different ways of measuring iron in food"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Myths aren’t only stories. For example, a well-known myth that persists today is the supposed high iron content in spinach. This is a legend that dates back to 1890 and originates from a simple miscalculation by physiologist Gustav von Bunge. He accurately determined that 100 grams of spinach contained 35 milligrams of iron but he was analyzing dried spinach, which held ten times more iron than the same amount of fresh leafy greens. Although the error was swiftly corrected, the correction was just as swiftly forgotten. The myth had taken hold. Popeye, who gained superhuman strength from the leafy greens and defended himself with iron fists, contributed to its endurance and even today, some nearly 150 years later, parents the world over use this tale to try to persuade their children into eating the healthy vegetable.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "시금치의 철분에 관한 이야기는 1890년으로 거슬러 올라간다.",
+    "Bunge는 말린 시금치를 분석했다.",
+    "말린 시금치에는 같은 양의 신선한 잎채소보다 철분이 열 배 많았다.",
+    "Bunge의 계산 착오는 오랫동안 바로잡히지 않았다.",
+    "오늘날에도 부모들은 이 이야기로 자녀에게 시금치를 먹이려 한다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Myths aren’t only stories. For example, a well-known myth that persists today is the supposed high iron content in spinach. This is a legend that dates back to 1890 and originates from a simple miscalculation by physiologist Gustav von Bunge. He accurately determined that 100 grams of spinach contained 35 milligrams of iron but he was analyzing dried spinach, which held ten times more iron than the same amount of fresh leafy greens. Although the error was swiftly corrected, the correction was just as swiftly forgotten. The myth had taken hold. Popeye, who gained superhuman strength from the leafy greens and defended himself with iron fists, contributed to its endurance and even today, some nearly 150 years later, parents the world over use this tale to try to persuade their children into eating the healthy vegetable.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nA myth can (A) ______ long after the error behind it has been (B) ______.",
+   "choices": [
+    "persist … corrected",
+    "disappear … repeated",
+    "spread … hidden",
+    "change … discovered",
+    "fade … ignored"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The technical term often used to describe animals’ judgement of numbers is the approximate number system. What it does not provide is precision. It shows — and this is the same in every species tested — a characteristic pattern of errors, with discrimination becoming less accurate as the quantities get bigger. Rhesus monkeys can tell one from two, two from three, three from four, four from five... but start to fail from five upwards. Rats that learned to press a lever a given number of times, from four up to twenty-four, became markedly less and less precise in their responses as the number increased: by the top end of the range they would merely produce a spread of numbers around the target. It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how animals learn to count by watching and copying humans",
+    "reasons why rats are smarter than monkeys",
+    "the speed at which animals make decisions",
+    "the use of numbers in animal communication",
+    "the limited accuracy of animals’ sense of numbers"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The technical term often used to describe animals’ judgement of numbers is the approximate number system. What it does not provide is precision. It shows — and this is the same in every species tested — a characteristic pattern of errors, with discrimination becoming less accurate as the quantities get bigger. Rhesus monkeys can tell one from two, two from three, three from four, four from five... but start to fail from five upwards. Rats that learned to press a lever a given number of times, from four up to twenty-four, became markedly less and less precise in their responses as the number increased: by the top end of the range they would merely produce a spread of numbers around the target. It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "근사 수 체계는 실험된 동물의 종마다 서로 다른 오류 양상을 보인다.",
+    "붉은털원숭이는 다섯 이상의 수도 정확하게 구별한다.",
+    "쥐는 목표 횟수가 커질수록 레버를 누르는 횟수가 덜 정확해졌다.",
+    "쥐는 최대 열 번까지만 레버를 누르도록 훈련받았다.",
+    "동물의 수 감각을 시험할 때 수의 크기는 중요하지 않다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The technical term often used to describe animals’ judgement of numbers is the approximate number system. What it does not provide is precision. It shows — and this is the same in every species tested — a characteristic pattern of errors, with discrimination becoming less accurate as the quantities get bigger. Rhesus monkeys can tell one from two, two from three, three from four, four from five... but start to fail from five upwards. Rats that learned to press a lever a given number of times, from four up to twenty-four, became markedly less and less precise in their responses as the number increased: by the top end of the range they would merely produce a spread of numbers around the target. It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Bigger Numbers, Bigger Mistakes in Animal Minds",
+    "Monkeys Can Count Better Than Humans",
+    "How Rats Learn to Press Levers Quickly",
+    "Why Wild Animals Have No Real Use for Numbers at All",
+    "Training Wild Animals with Food Rewards"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Despite the cultural trope depicting emotions as the opposite of rational thought, cognition — what we commonly refer to as thinking — is actually a key building block of emotion. How we think about our circumstances shapes the emotions we experience; then those emotions echo back to influence how we think. For instance, if you walk into a test thinking you are bad at taking tests, your anxiety will be increased. Then you don’t feel good about your performance on the test, and that becomes evidence for continuing to think that you’re bad at test taking. In this way there’s simply no pulling emotion and cognition apart. This bi-directionality of cognition and emotion allows us to adjust difficult emotions by changing the way we think. By thinking differently — I get nervous sometimes, but I’m still a good test taker, or that nervous feeling is just excitement and anticipation, it means I’m ready — you can work those pathways to your advantage.\n* trope: 비유적 표현",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "감정은 이성적 사고를 방해하므로 중요한 시험을 볼 때는 되도록 감정을 억눌러야 한다.",
+    "시험 불안은 시험공부를 충분히 해야만 줄일 수 있다.",
+    "생각과 감정은 서로 영향을 주고받으므로, 생각을 바꾸면 감정도 조절할 수 있다.",
+    "감정은 생각과 관계없이 상황에 따라 저절로 생겨난다.",
+    "시험 전에 긴장하는 사람은 시험을 잘 볼 수 없다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Despite the cultural trope depicting emotions as the opposite of rational thought, cognition — what we commonly refer to as thinking — is actually a key building block of emotion. How we think about our circumstances shapes the emotions we experience; then those emotions echo back to influence how we think. For instance, if you walk into a test thinking you are bad at taking tests, your anxiety will be increased. Then you don’t feel good about your performance on the test, and that becomes evidence for continuing to think that you’re bad at test taking. In this way there’s simply no pulling emotion and cognition apart. This bi-directionality of cognition and emotion allows us to adjust difficult emotions by changing the way we think. By thinking differently — I get nervous sometimes, but I’m still a good test taker, or that nervous feeling is just excitement and anticipation, it means I’m ready — you can work those pathways to your advantage.\n* trope: 비유적 표현",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Emotions: The Enemy of Clear Thinking",
+    "Why Tests Make Us Nervous",
+    "Study Harder to Overcome Test Anxiety",
+    "The Hidden Danger of Feeling Excited",
+    "Think Differently, Feel Differently"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Despite the cultural trope depicting emotions as the opposite of rational thought, cognition — what we commonly refer to as thinking — is actually a key building block of emotion. How we think about our circumstances shapes the emotions we experience; then those emotions echo back to influence how we think. For instance, if you walk into a test thinking you are bad at taking tests, your anxiety will be increased. Then you don’t feel good about your performance on the test, and that becomes evidence for continuing to think that you’re bad at test taking. In this way there’s simply no pulling emotion and cognition apart. This bi-directionality of cognition and emotion allows us to adjust difficult emotions by changing the way we think. By thinking differently — I get nervous sometimes, but I’m still a good test taker, or that nervous feeling is just excitement and anticipation, it means I’m ready — you can work those pathways to your advantage.\n* trope: 비유적 표현",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "흔히 감정은 이성적 사고와 정반대되는 것으로 묘사되곤 한다.",
+    "필자는 감정과 인지를 따로 떼어서 다루어야 한다고 본다.",
+    "시험을 못 본다고 생각하면 불안이 커질 수 있다.",
+    "인지와 감정은 양방향으로 영향을 주고받는다.",
+    "긴장감을 기대감으로 여기는 것이 도움이 될 수 있다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "What is the Capabilities Approach (CA), and why would lawyers passionate about animal justice care about it? It is easy to say what it is not. The CA does not rank animals by likeness to humans or seek special privileges for those considered most “like us,” as do some other popular theoretical approaches. The CA has concern for the finch and the pig as much as the whale and the elephant. And it argues that the human form of life is simply irrelevant when we think about what each type of animal needs and deserves. What is relevant is their own forms of life. Just as humans seek to be able to enjoy the characteristic goods of a human life, so a finch seeks a finch’s life and the whale a whale’s life. We should extend ourselves and learn, not lazily picture animals as lesser humans, seeking a life sort of like our own. According to the CA, each sentient creature should have the opportunity to flourish in the form of life characteristic for that creature.\n* finch: 핀치(부리가 짧은 작은 새) ** sentient: 지각 능력이 있는",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "ranking animals by their similarity to humans",
+    "legal rights that only human beings should be allowed to enjoy",
+    "why lawyers have ignored animal justice",
+    "an approach that respects each animal’s own form of life",
+    "the intelligence of whales and elephants"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "What is the Capabilities Approach (CA), and why would lawyers passionate about animal justice care about it? It is easy to say what it is not. The CA does not rank animals by likeness to humans or seek special privileges for those considered most “like us,” as do some other popular theoretical approaches. The CA has concern for the finch and the pig as much as the whale and the elephant. And it argues that the human form of life is simply irrelevant when we think about what each type of animal needs and deserves. What is relevant is their own forms of life. Just as humans seek to be able to enjoy the characteristic goods of a human life, so a finch seeks a finch’s life and the whale a whale’s life. We should extend ourselves and learn, not lazily picture animals as lesser humans, seeking a life sort of like our own. According to the CA, each sentient creature should have the opportunity to flourish in the form of life characteristic for that creature.\n* finch: 핀치(부리가 짧은 작은 새) ** sentient: 지각 능력이 있는",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nThe CA holds that each animal should be judged by its own (A) ______ rather than by its (B) ______ to humans.",
+   "choices": [
+    "intelligence … usefulness",
+    "appearance … closeness",
+    "behavior … value",
+    "size … relation",
+    "form of life … similarity"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "What is the Capabilities Approach (CA), and why would lawyers passionate about animal justice care about it? It is easy to say what it is not. The CA does not rank animals by likeness to humans or seek special privileges for those considered most “like us,” as do some other popular theoretical approaches. The CA has concern for the finch and the pig as much as the whale and the elephant. And it argues that the human form of life is simply irrelevant when we think about what each type of animal needs and deserves. What is relevant is their own forms of life. Just as humans seek to be able to enjoy the characteristic goods of a human life, so a finch seeks a finch’s life and the whale a whale’s life. We should extend ourselves and learn, not lazily picture animals as lesser humans, seeking a life sort of like our own. According to the CA, each sentient creature should have the opportunity to flourish in the form of life characteristic for that creature.\n* finch: 핀치(부리가 짧은 작은 새) ** sentient: 지각 능력이 있는",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "CA는 핀치와 돼지에게도 고래, 코끼리만큼 관심을 둔다.",
+    "CA는 인간과 닮은 동물에게 특권을 주려 한다.",
+    "CA는 인간의 삶의 형태를 기준으로 동물의 필요를 판단한다.",
+    "필자는 동물을 열등한 인간으로 그려 보아야 한다고 본다.",
+    "CA는 지각 능력이 있는 생명체 중 일부에게만 기회를 준다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Social media serves as an important context to facilitate autobiographical remembering. Personal events posted on social media platforms are better remembered and less forgotten than those not posted, independent of the characteristics of the events. This may be because sharing memories online allows individuals to rehearse and make sense of what happened, thus facilitating long-term memory retention. Online feedback such as comments and likes as well as technological features such as algorithms and periodic reminders can further serve as memory cues for the posted event details. As a result, event details shared on social media are likely stabilized and remembered over time, whereas those not shared may become inaccessible or forgotten.\n* retention: 유지",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the dangers of sharing private memories with strangers online",
+    "why algorithms decide what we remember",
+    "the effects of social media on teenagers’ sleep",
+    "how social media helps people remember personal events",
+    "ways to delete unwanted memories from the Internet"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Social media serves as an important context to facilitate autobiographical remembering. Personal events posted on social media platforms are better remembered and less forgotten than those not posted, independent of the characteristics of the events. This may be because sharing memories online allows individuals to rehearse and make sense of what happened, thus facilitating long-term memory retention. Online feedback such as comments and likes as well as technological features such as algorithms and periodic reminders can further serve as memory cues for the posted event details. As a result, event details shared on social media are likely stabilized and remembered over time, whereas those not shared may become inaccessible or forgotten.\n* retention: 유지",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "소셜 미디어는 자전적 기억을 돕는 맥락이 된다.",
+    "소셜 미디어에 올리지 않은 사건이 더 오래 기억된다.",
+    "기억을 온라인에 공유하면 일어난 일을 되새길 수 있다.",
+    "댓글과 ‘좋아요’는 기억의 단서가 될 수 있다.",
+    "주기적인 알림도 게시된 사건을 떠올리게 할 수 있다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Social media serves as an important context to facilitate autobiographical remembering. Personal events posted on social media platforms are better remembered and less forgotten than those not posted, independent of the characteristics of the events. This may be because sharing memories online allows individuals to rehearse and make sense of what happened, thus facilitating long-term memory retention. Online feedback such as comments and likes as well as technological features such as algorithms and periodic reminders can further serve as memory cues for the posted event details. As a result, event details shared on social media are likely stabilized and remembered over time, whereas those not shared may become inaccessible or forgotten.\n* retention: 유지",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nSharing events on social media makes them (A) ______ remembered, while unshared events are more likely to be (B) ______.",
+   "choices": [
+    "less … recorded",
+    "carelessly … shared",
+    "better … forgotten",
+    "rarely … repeated",
+    "quickly … posted"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Multisensory experiences are a central part of our everyday lives, yet we often take them for granted, especially when our senses function normally or are corrected to normal with aids like glasses. However, closer inspection to any, even the most ordinary experiences, reveals the remarkable multisensory world in which we live. Consider the experience of eating a regular meal. At first, it may seem like an ordinary experience, but it is actually a fusion of the senses. We first eat with our eyes, but we are also exposed to countless sensory signals that influence our eating experience such as food textures, tastes, and smells. And it does not stop there. Even the sounds that come both from the atmospheres in which we eat and our interactions with the food (such as chewing) and the tools we use to eat influence our eating experience.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the importance of eyesight in choosing food",
+    "how glasses help correct our senses",
+    "the role of sounds in cooking a meal",
+    "the multisensory nature of ordinary experiences like eating",
+    "why people take healthy and delicious food for granted every day"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Multisensory experiences are a central part of our everyday lives, yet we often take them for granted, especially when our senses function normally or are corrected to normal with aids like glasses. However, closer inspection to any, even the most ordinary experiences, reveals the remarkable multisensory world in which we live. Consider the experience of eating a regular meal. At first, it may seem like an ordinary experience, but it is actually a fusion of the senses. We first eat with our eyes, but we are also exposed to countless sensory signals that influence our eating experience such as food textures, tastes, and smells. And it does not stop there. Even the sounds that come both from the atmospheres in which we eat and our interactions with the food (such as chewing) and the tools we use to eat influence our eating experience.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "다감각 경험은 우리의 일상생활에서는 아주 드물게만 일어난다.",
+    "우리는 음식을 먹을 때 수많은 감각 신호에 노출된다.",
+    "감각이 정상적으로 기능할 때 우리는 다감각 경험을 더 잘 의식하게 된다.",
+    "식사는 시각 하나만으로 이루어지는 평범한 경험이다.",
+    "음식을 씹는 소리는 먹는 경험에 영향을 주지 않는다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Multisensory experiences are a central part of our everyday lives, yet we often take them for granted, especially when our senses function normally or are corrected to normal with aids like glasses. However, closer inspection to any, even the most ordinary experiences, reveals the remarkable multisensory world in which we live. Consider the experience of eating a regular meal. At first, it may seem like an ordinary experience, but it is actually a fusion of the senses. We first eat with our eyes, but we are also exposed to countless sensory signals that influence our eating experience such as food textures, tastes, and smells. And it does not stop there. Even the sounds that come both from the atmospheres in which we eat and our interactions with the food (such as chewing) and the tools we use to eat influence our eating experience.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why We Eat with Our Eyes Only",
+    "Glasses That Can Improve the Taste of Your Food",
+    "The Quietest Way to Enjoy Your Food",
+    "Easy Cooking Tips for Busy People",
+    "A Simple Meal: A Feast for All the Senses"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "As children, the principle of opposites is foreign. Children perceive words and their meanings separately from each other. It is only in later development that we understood that individual words directly connect to one another. For many children, for instance, it is not clear that ‘Right’ is the opposite of ‘Left’. A vivid example of this can be seen when children learn to ride a bicycle. If parents tell their child “Don’t go to the left,” they will often find that the child will continue riding straight ahead and not automatically turn to the right. The same applies to the logical connection between ‘Yes’ and ‘No’ as perceived by parents. When we were children and were told, for example, “No, don’t eat with your hands,” we were confused and didn’t know what our parents expected from us. Our confusion was about whether we should continue eating or not and if so, how? Only later did we recognize the connection and understand that we should continue eating, but not with our hands but with a fork or a spoon.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "아이들은 나중에야 단어 사이의 반대 관계를 깨닫는다.",
+    "아이들은 자전거를 탈 때 어른보다 왼쪽과 오른쪽을 훨씬 더 잘 구별한다.",
+    "아이들은 부모가 한 번만 말해 주어도 손으로 먹는 습관을 아주 쉽게 고친다.",
+    "반대말은 아이들이 가장 먼저 배우는 단어이다.",
+    "아이들은 부모의 말을 일부러 따르지 않으려 한다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "As children, the principle of opposites is foreign. Children perceive words and their meanings separately from each other. It is only in later development that we understood that individual words directly connect to one another. For many children, for instance, it is not clear that ‘Right’ is the opposite of ‘Left’. A vivid example of this can be seen when children learn to ride a bicycle. If parents tell their child “Don’t go to the left,” they will often find that the child will continue riding straight ahead and not automatically turn to the right. The same applies to the logical connection between ‘Yes’ and ‘No’ as perceived by parents. When we were children and were told, for example, “No, don’t eat with your hands,” we were confused and didn’t know what our parents expected from us. Our confusion was about whether we should continue eating or not and if so, how? Only later did we recognize the connection and understand that we should continue eating, but not with our hands but with a fork or a spoon.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "아이들은 단어와 그 의미를 서로 따로 인식한다.",
+    "“왼쪽으로 가지 마.”라는 말을 들은 아이는 계속 직진하기도 한다.",
+    "아이들은 ‘오른쪽’이 ‘왼쪽’의 반대라는 것을 처음부터 안다.",
+    "어릴 때 “손으로 먹지 마.”라는 말을 듣고 혼란스러워했다.",
+    "나중에야 우리는 포크나 숟가락으로 먹어야 한다는 것을 이해했다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "As children, the principle of opposites is foreign. Children perceive words and their meanings separately from each other. It is only in later development that we understood that individual words directly connect to one another. For many children, for instance, it is not clear that ‘Right’ is the opposite of ‘Left’. A vivid example of this can be seen when children learn to ride a bicycle. If parents tell their child “Don’t go to the left,” they will often find that the child will continue riding straight ahead and not automatically turn to the right. The same applies to the logical connection between ‘Yes’ and ‘No’ as perceived by parents. When we were children and were told, for example, “No, don’t eat with your hands,” we were confused and didn’t know what our parents expected from us. Our confusion was about whether we should continue eating or not and if so, how? Only later did we recognize the connection and understand that we should continue eating, but not with our hands but with a fork or a spoon.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Opposites Are Not Obvious to Young Children",
+    "Teaching Kids to Ride a Bicycle Safely",
+    "Good Table Manners Start at Home",
+    "Children Learn Opposites Before Anything Else",
+    "Parents Who Never Say “No” to Their Kids"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "Humans are not the most social animal. Ants, bees, and termites put humanity to shame on many metrics of sociality. A wide variety of relatives live together with perfectly harmonious behavior and collectively care for their young. But while insect colonies are impressively social places, it’s not our kind of social life. Bees always build hexagonal hives, ants march in lines, and termites move in zigzag formations. These patterns recur predictably because they are tightly programmed genetically and propelled pheromonally. We humans are more free, less tightly programmed genetically, so our social patterns can be more diverse and dynamic. Every group dances a slightly different dance, and these choreographies change across generations. We still think and act in ways that are in harmony with others around us, but it is through patterns that are more shaped by nurture, not just nature.\n* termite: 흰개미 ** metric: 측정 기준 *** choreography: 안무",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "why insects are more intelligent and social than humans",
+    "the structure of bee hives and ant nests",
+    "the dangers of genetic programming",
+    "the history of traditional human dances",
+    "how human social life differs from that of insects"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "Humans are not the most social animal. Ants, bees, and termites put humanity to shame on many metrics of sociality. A wide variety of relatives live together with perfectly harmonious behavior and collectively care for their young. But while insect colonies are impressively social places, it’s not our kind of social life. Bees always build hexagonal hives, ants march in lines, and termites move in zigzag formations. These patterns recur predictably because they are tightly programmed genetically and propelled pheromonally. We humans are more free, less tightly programmed genetically, so our social patterns can be more diverse and dynamic. Every group dances a slightly different dance, and these choreographies change across generations. We still think and act in ways that are in harmony with others around us, but it is through patterns that are more shaped by nurture, not just nature.\n* termite: 흰개미 ** metric: 측정 기준 *** choreography: 안무",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "인간은 가장 사회적인 동물이다.",
+    "곤충 군집에서는 동족들이 서로 떨어져 산다.",
+    "인간의 사회적 패턴은 세대에 걸쳐 변할 수 있다.",
+    "벌은 해마다 다른 모양의 벌집을 짓는다.",
+    "인간의 사회적 패턴은 오직 타고난 본성에 의해서만 형성된다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "Humans are not the most social animal. Ants, bees, and termites put humanity to shame on many metrics of sociality. A wide variety of relatives live together with perfectly harmonious behavior and collectively care for their young. But while insect colonies are impressively social places, it’s not our kind of social life. Bees always build hexagonal hives, ants march in lines, and termites move in zigzag formations. These patterns recur predictably because they are tightly programmed genetically and propelled pheromonally. We humans are more free, less tightly programmed genetically, so our social patterns can be more diverse and dynamic. Every group dances a slightly different dance, and these choreographies change across generations. We still think and act in ways that are in harmony with others around us, but it is through patterns that are more shaped by nurture, not just nature.\n* termite: 흰개미 ** metric: 측정 기준 *** choreography: 안무",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nUnlike insects, whose social patterns are (A) ______ by their genes, humans have social patterns that are more (B) ______.",
+   "choices": [
+    "changed … predictable",
+    "lost … rigid",
+    "created … uniform",
+    "fixed … flexible",
+    "ignored … harmonious"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "Those who purchase the goods of a company are called customers. Individuals who purchase goods for personal use are called consumers: beings who consume. Therefore, companies have invented multiple ways to ensure that their customers consume the produced items in larger and larger quantities and more and more frequently. Those who sell food have an easy time, for food is literally consumed, so there is always a need to purchase new food. But with more permanent things, companies must invent reasons for their customers to continue to consume them. One approach is to make the stuff that people already have outdated by convincing them that it is no longer fashionable. The entire fashion industry is built to convince people that fashion matters, so they must purchase new clothing, even though the old is still perfectly functionable. Fashion today extends to far more things than clothes: automobiles, mobile phones, computers — the list is extended indefinitely, limited only by the limits of the creative minds of the marketing divisions of companies.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the history of the modern food industry",
+    "ways companies keep people buying long-lasting goods",
+    "the reasons why fashion is no longer important to consumers",
+    "the difference between customers and workers",
+    "how to make old clothes last longer"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "Those who purchase the goods of a company are called customers. Individuals who purchase goods for personal use are called consumers: beings who consume. Therefore, companies have invented multiple ways to ensure that their customers consume the produced items in larger and larger quantities and more and more frequently. Those who sell food have an easy time, for food is literally consumed, so there is always a need to purchase new food. But with more permanent things, companies must invent reasons for their customers to continue to consume them. One approach is to make the stuff that people already have outdated by convincing them that it is no longer fashionable. The entire fashion industry is built to convince people that fashion matters, so they must purchase new clothing, even though the old is still perfectly functionable. Fashion today extends to far more things than clothes: automobiles, mobile phones, computers — the list is extended indefinitely, limited only by the limits of the creative minds of the marketing divisions of companies.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "음식을 파는 기업은 판매에 큰 어려움을 겪는다.",
+    "소비자는 기능이 떨어진 물건만 새로 산다.",
+    "기업은 오래 쓰는 물건도 계속 사게 하려고 유행을 만들어 낸다.",
+    "패션 산업은 옷 이외의 다른 상품에는 거의 영향을 주지 않는다.",
+    "기업의 마케팅은 소비자의 창의성을 길러 준다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "Those who purchase the goods of a company are called customers. Individuals who purchase goods for personal use are called consumers: beings who consume. Therefore, companies have invented multiple ways to ensure that their customers consume the produced items in larger and larger quantities and more and more frequently. Those who sell food have an easy time, for food is literally consumed, so there is always a need to purchase new food. But with more permanent things, companies must invent reasons for their customers to continue to consume them. One approach is to make the stuff that people already have outdated by convincing them that it is no longer fashionable. The entire fashion industry is built to convince people that fashion matters, so they must purchase new clothing, even though the old is still perfectly functionable. Fashion today extends to far more things than clothes: automobiles, mobile phones, computers — the list is extended indefinitely, limited only by the limits of the creative minds of the marketing divisions of companies.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "개인적 용도로 물건을 사는 사람을 소비자라고 부른다.",
+    "음식은 말 그대로 소비되므로 새로 살 필요가 늘 있다.",
+    "유행이 지났다고 설득하는 것은 기업의 한 가지 방법이다.",
+    "오늘날 패션은 자동차, 휴대 전화 같은 물건으로까지 확대된다.",
+    "필자는 오래된 옷은 기능이 떨어져 새로 사야 한다고 본다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Kivetz, Urminsky, and Zheng partnered with a café to test the motivating effect of illusory progress in an experiment. Customers received a reward card that offered one free coffee after they’d bought ten. While half of the customers received a card with ten open slots, the other half got a card with twelve open slots. Yet the twelve-slot card had two preexisting “bonus” stamps, so, strictly speaking, these were identical reward programs. Every customer who got a card needed to make ten coffee purchases (and collect ten stamps) to get their free coffee. But the appeal of the free stamps was high. People who thought they’d gotten a head start came back to the café more often, filling in their reward card more quickly than the others. When the card came with two out of twelve slots already filled, it felt to customers like they were already 16 percent finished with the goal before they’d even started. Believing they were closer to the reward, they were more motivated to reach the finish line.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "A Head Start Makes the Goal Feel Closer",
+    "Why Free Coffee Is Never Really Free",
+    "Loyal Customers Dislike Reward Programs",
+    "How Cafés Lose Money on Reward Cards",
+    "Customers Care More About Price Than Taste"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Kivetz, Urminsky, and Zheng partnered with a café to test the motivating effect of illusory progress in an experiment. Customers received a reward card that offered one free coffee after they’d bought ten. While half of the customers received a card with ten open slots, the other half got a card with twelve open slots. Yet the twelve-slot card had two preexisting “bonus” stamps, so, strictly speaking, these were identical reward programs. Every customer who got a card needed to make ten coffee purchases (and collect ten stamps) to get their free coffee. But the appeal of the free stamps was high. People who thought they’d gotten a head start came back to the café more often, filling in their reward card more quickly than the others. When the card came with two out of twelve slots already filled, it felt to customers like they were already 16 percent finished with the goal before they’d even started. Believing they were closer to the reward, they were more motivated to reach the finish line.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "연구자들은 한 카페와 협력하여 실험을 했다.",
+    "열두 칸 카드를 받은 고객은 열두 잔을 사야 무료 커피를 받았다.",
+    "고객의 절반은 열 칸짜리 카드를 받았다.",
+    "열두 칸 카드에는 보너스 도장 두 개가 미리 찍혀 있었다.",
+    "앞서 출발했다고 생각한 고객들은 카페를 더 자주 찾아와 카드를 빨리 채웠다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Kivetz, Urminsky, and Zheng partnered with a café to test the motivating effect of illusory progress in an experiment. Customers received a reward card that offered one free coffee after they’d bought ten. While half of the customers received a card with ten open slots, the other half got a card with twelve open slots. Yet the twelve-slot card had two preexisting “bonus” stamps, so, strictly speaking, these were identical reward programs. Every customer who got a card needed to make ten coffee purchases (and collect ten stamps) to get their free coffee. But the appeal of the free stamps was high. People who thought they’d gotten a head start came back to the café more often, filling in their reward card more quickly than the others. When the card came with two out of twelve slots already filled, it felt to customers like they were already 16 percent finished with the goal before they’d even started. Believing they were closer to the reward, they were more motivated to reach the finish line.",
+   "q": "윗글의 실험에서 열두 칸 카드에 미리 찍힌 도장 두 개가 한 역할로 가장 적절한 것은?",
+   "choices": [
+    "무료 커피를 받기 위해 사야 할 잔 수를 줄여 주었다.",
+    "고객이 카드를 잃어버리지 않도록 도와주었다.",
+    "커피 한 잔의 가격을 낮추는 효과를 냈다.",
+    "고객에게 목표에 이미 가까워졌다는 느낌을 주었다.",
+    "열 칸 카드보다 커피를 더 많이 사게 만들었다."
+   ],
+   "ans": "④"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "그 오류는 신속하게 바로잡혔지만, 그 정정 역시 그만큼 신속하게 잊혔다.",
+   "bogi": "was just as swiftly forgotten / the correction / although the error / was swiftly corrected,",
+   "ans": "Although the error was swiftly corrected, the correction was just as swiftly forgotten.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "동물의 수 감각의 정확성을 시험할 때, 수의 크기가 중요하다.",
+   "bogi": "the size of the numbers / when testing the accuracy of animals’ number sense, / matter",
+   "ans": "When testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "쥐들은 수가 커질수록 반응이 현저하게 점점 덜 정확해졌다.",
+   "bogi": "as the number increased / rats became / in their responses / markedly less and less precise",
+   "ans": "Rats became markedly less and less precise in their responses as the number increased.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 상황에 대해 생각하는 방식은 우리가 경험하는 감정을 형성한다.",
+   "bogi": "the emotions we experience / how we think / shape / about our circumstances",
+   "ans": "How we think about our circumstances shapes the emotions we experience.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "CA는 고래와 코끼리만큼 핀치와 돼지에게도 관심을 둔다.",
+   "bogi": "as much as / the whale and the elephant / the CA has concern / for the finch and the pig",
+   "ans": "The CA has concern for the finch and the pig as much as the whale and the elephant.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "소셜 미디어 플랫폼에 올린 개인적 사건은 올리지 않은 것보다 더 잘 기억된다.",
+   "bogi": "than those not posted / personal events / are better remembered / posted on social media platforms",
+   "ans": "Personal events posted on social media platforms are better remembered than those not posted.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "식사는 처음에는 평범한 경험처럼 보일지도 모르지만, 실제로는 감각들의 융합이다.",
+   "bogi": "a fusion of the senses / at first, a meal / but it is actually / may seem like an ordinary experience,",
+   "ans": "At first, a meal may seem like an ordinary experience, but it is actually a fusion of the senses.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 아이들에게 ‘오른쪽’이 ‘왼쪽’의 반대라는 것은 분명하지 않다.",
+   "bogi": "it is not clear / of ‘Left’ / for many children, / that ‘Right’ is the opposite",
+   "ans": "For many children, it is not clear that ‘Right’ is the opposite of ‘Left’.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이러한 패턴들은 유전적으로 엄격하게 프로그램되어 있기 때문에 예측 가능하게 되풀이된다.",
+   "bogi": "because they / these patterns / recur predictably / be tightly programmed genetically",
+   "ans": "These patterns recur predictably because they are tightly programmed genetically.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "음식을 파는 사람들은 쉽게 장사를 하는데, 음식은 말 그대로 소비되므로 새 음식을 살 필요가 늘 있기 때문이다.",
+   "bogi": "so there is always a need / those who sell food / for food is literally consumed, / to purchase new food / have an easy time,",
+   "ans": "Those who sell food have an easy time, for food is literally consumed, so there is always a need to purchase new food.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "카드에 열두 칸 중 두 칸이 이미 채워져 있을 때, 고객들은 시작하기도 전에 목표를 16퍼센트 이미 끝낸 것처럼 느꼈다.",
+   "bogi": "before they / with the goal / when the card came with two out of twelve slots already filled, / customers felt like they were already 16 percent finished / even start",
+   "ans": "When the card came with two out of twelve slots already filled, customers felt like they were already 16 percent finished with the goal before they had even started. (… before they even started.)",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 박물관이 문을 연 이후로, 그곳을 찾는 관광객의 수는 해마다 늘어 왔다.",
+   "bogi": "the number of tourists / since the museum opened, / increase every year / who visit it",
+   "ans": "Since the museum opened, the number of tourists who visit it has increased every year.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "올해 겨울의 평균 기온은 작년 겨울의 평균 기온보다 훨씬 더 낮았다.",
+   "bogi": "was much lower / that of last winter / the average temperature this winter / than",
+   "ans": "The average temperature this winter was much lower than that of last winter.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 실험의 결과가 나오자마자, 연구팀은 그것을 학생들과 공유할 것이다.",
+   "bogi": "will share them with the students / the research team / as soon as the results of the experiment / come out,",
+   "ans": "As soon as the results of the experiment come out, the research team will share them with the students.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "Because of the long drought, the prices of fresh fruit are much higher than that of last year.",
+   "ans": "that → those"
+  },
+  {
+   "k": "fix",
+   "q": "Thanks to the new medicine, the patient recovered very faster than the doctors had expected, and she was discharged after only three days.",
+   "ans": "very → much"
+  },
+  {
+   "k": "fix",
+   "q": "The harder the students worked on the project, the best results they achieved at the science fair.",
+   "ans": "the best → the better"
+  },
+  {
+   "k": "fix",
+   "q": "The Nile is longer than any other rivers in the world, flowing through eleven countries in Africa before it finally reaches the Mediterranean Sea.",
+   "ans": "rivers → river"
+  },
+  {
+   "k": "fix",
+   "q": "The famous physiologist has given a lecture on sleep and memory at our school last Friday.",
+   "ans": "has given → gave"
+  },
+  {
+   "k": "fix",
+   "q": "My aunt has worked as a nurse at the city hospital since fifteen years.",
+   "ans": "since → for"
+  },
+  {
+   "k": "fix",
+   "q": "When we finally reached the top of the mountain, the sun has already set, so we could not see the magnificent view of the valley.",
+   "ans": "has already set → had already set"
+  },
+  {
+   "k": "fix",
+   "q": "The students will start the inspection of the lab as soon as the teacher will arrive.",
+   "ans": "will arrive → arrives"
+  },
+  {
+   "k": "fix",
+   "q": "Our science teacher explained that the Earth turned on its axis once every twenty-four hours.",
+   "ans": "turned → turns"
+  },
+  {
+   "k": "fix",
+   "q": "The new bridge is three times as longer as the old one that connected the two villages.",
+   "ans": "longer → long"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "This is a legend that dates back to 1890 and originates from a simple miscalculation by physiologist Gustav von Bunge.",
+   "ans": "이것은 1890년으로 거슬러 올라가며 생리학자 Gustav von Bunge의 단순한 계산 착오에서 비롯된 전설이다."
+  },
+  {
+   "k": "tr",
+   "q": "Although the error was swiftly corrected, the correction was just as swiftly forgotten.",
+   "ans": "그 오류는 신속하게 바로잡혔지만, 그 정정 역시 그만큼 신속하게 잊혔다."
+  },
+  {
+   "k": "tr",
+   "q": "Popeye, who gained superhuman strength from the leafy greens and defended himself with iron fists, contributed to its endurance and even today, some nearly 150 years later, parents the world over use this tale to try to persuade their children into eating the healthy vegetable.",
+   "ans": "그 푸른잎채소에서 초인적인 힘을 얻고 강철 주먹으로 자신을 지킨 뽀빠이는 그 이야기가 오래 지속되는 데 한몫했고, 거의 150년이 지난 오늘날에도 전 세계의 부모들은 자녀가 그 건강한 채소를 먹도록 설득하려고 이 이야기를 이용한다."
+  },
+  {
+   "k": "tr",
+   "q": "The technical term often used to describe animals’ judgement of numbers is the approximate number system.",
+   "ans": "동물의 수 판단을 설명하는 데 흔히 쓰이는 전문 용어는 근사 수 체계이다."
+  },
+  {
+   "k": "tr",
+   "q": "It shows — and this is the same in every species tested — a characteristic pattern of errors, with discrimination becoming less accurate as the quantities get bigger.",
+   "ans": "그것은 — 그리고 이는 실험된 모든 종에서 똑같은데 — 수량이 커질수록 식별이 덜 정확해지는 특유의 오류 양상을 보인다."
+  },
+  {
+   "k": "tr",
+   "q": "It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "ans": "동물의 수 감각의 정확성을 시험할 때 수의 크기가 중요하다는 것은 흔히 관찰되는 사실이다."
+  },
+  {
+   "k": "tr",
+   "q": "Despite the cultural trope depicting emotions as the opposite of rational thought, cognition — what we commonly refer to as thinking — is actually a key building block of emotion.",
+   "ans": "감정을 이성적 사고의 반대로 묘사하는 문화적 비유에도 불구하고, 인지, 즉 우리가 흔히 생각이라고 부르는 것은 실제로 감정의 핵심 구성 요소이다."
+  },
+  {
+   "k": "tr",
+   "q": "For instance, if you walk into a test thinking you are bad at taking tests, your anxiety will be increased.",
+   "ans": "예를 들어, 여러분이 자신은 시험을 잘 못 본다고 생각하며 시험장에 들어가면, 불안이 커질 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "This bi-directionality of cognition and emotion allows us to adjust difficult emotions by changing the way we think.",
+   "ans": "인지와 감정의 이러한 양방향성 덕분에 우리는 생각하는 방식을 바꿈으로써 어려운 감정을 조절할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "The CA does not rank animals by likeness to humans or seek special privileges for those considered most “like us,” as do some other popular theoretical approaches.",
+   "ans": "CA는 다른 몇몇 인기 있는 이론적 접근법들이 그러하듯 동물을 인간과 닮은 정도에 따라 순위를 매기거나, 가장 ‘우리와 닮았다’고 여겨지는 동물들에게 특권을 주려 하지 않는다."
+  },
+  {
+   "k": "tr",
+   "q": "And it argues that the human form of life is simply irrelevant when we think about what each type of animal needs and deserves.",
+   "ans": "그리고 그것은 각 종류의 동물이 무엇을 필요로 하고 무엇을 누릴 자격이 있는지 생각할 때 인간의 삶의 형태는 전혀 무관하다고 주장한다."
+  },
+  {
+   "k": "tr",
+   "q": "According to the CA, each sentient creature should have the opportunity to flourish in the form of life characteristic for that creature.",
+   "ans": "CA에 따르면, 지각 능력이 있는 각 생명체는 그 생명체에 특유한 삶의 형태 속에서 번성할 기회를 가져야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "Social media serves as an important context to facilitate autobiographical remembering.",
+   "ans": "소셜 미디어는 자전적 기억을 촉진하는 중요한 맥락의 역할을 한다."
+  },
+  {
+   "k": "tr",
+   "q": "This may be because sharing memories online allows individuals to rehearse and make sense of what happened, thus facilitating long-term memory retention.",
+   "ans": "이것은 기억을 온라인에 공유하는 것이 개인으로 하여금 일어난 일을 되새기고 이해하게 하여 장기 기억의 유지를 촉진하기 때문일 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "As a result, event details shared on social media are likely stabilized and remembered over time, whereas those not shared may become inaccessible or forgotten.",
+   "ans": "그 결과, 소셜 미디어에 공유된 사건의 세부 내용은 시간이 지나면서 안정되어 기억될 가능성이 높은 반면, 공유되지 않은 것들은 떠올릴 수 없게 되거나 잊힐 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Multisensory experiences are a central part of our everyday lives, yet we often take them for granted, especially when our senses function normally or are corrected to normal with aids like glasses.",
+   "ans": "다감각 경험은 우리 일상생활의 중심적인 부분이지만, 우리는 특히 감각이 정상적으로 기능하거나 안경 같은 보조 기구로 정상으로 교정되어 있을 때 그것을 흔히 당연하게 여긴다."
+  },
+  {
+   "k": "tr",
+   "q": "However, closer inspection to any, even the most ordinary experiences, reveals the remarkable multisensory world in which we live.",
+   "ans": "그러나 어떤 경험이든, 심지어 가장 평범한 경험이라도 더 자세히 살펴보면 우리가 살고 있는 놀라운 다감각의 세계가 드러난다."
+  },
+  {
+   "k": "tr",
+   "q": "At first, it may seem like an ordinary experience, but it is actually a fusion of the senses.",
+   "ans": "처음에는 그것이 평범한 경험처럼 보일지도 모르지만, 실제로는 감각들의 융합이다."
+  },
+  {
+   "k": "tr",
+   "q": "Children perceive words and their meanings separately from each other.",
+   "ans": "아이들은 단어와 그 의미를 서로 따로 인식한다."
+  },
+  {
+   "k": "tr",
+   "q": "It is only in later development that we understood that individual words directly connect to one another.",
+   "ans": "우리가 개별 단어들이 서로 직접 연결된다는 것을 이해하게 된 것은 바로 나중의 발달 단계에 이르러서였다."
+  },
+  {
+   "k": "tr",
+   "q": "If parents tell their child “Don’t go to the left,” they will often find that the child will continue riding straight ahead and not automatically turn to the right.",
+   "ans": "부모가 아이에게 “왼쪽으로 가지 마.”라고 말하면, 그들은 아이가 자동으로 오른쪽으로 돌지 않고 계속 직진하는 것을 흔히 보게 될 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "But while insect colonies are impressively social places, it’s not our kind of social life.",
+   "ans": "그러나 곤충 군집이 놀라울 만큼 사회적인 곳이기는 하지만, 그것은 우리 식의 사회생활은 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "These patterns recur predictably because they are tightly programmed genetically and propelled pheromonally.",
+   "ans": "이러한 패턴들은 유전적으로 엄격하게 프로그램되어 있고 페로몬에 의해 움직이기 때문에 예측 가능하게 되풀이된다."
+  },
+  {
+   "k": "tr",
+   "q": "We still think and act in ways that are in harmony with others around us, but it is through patterns that are more shaped by nurture, not just nature.",
+   "ans": "우리는 여전히 주변의 다른 사람들과 조화를 이루는 방식으로 생각하고 행동하지만, 그것은 단지 본성만이 아니라 양육에 의해 더 많이 형성되는 패턴들을 통해서이다."
+  },
+  {
+   "k": "tr",
+   "q": "Therefore, companies have invented multiple ways to ensure that their customers consume the produced items in larger and larger quantities and more and more frequently.",
+   "ans": "그러므로 기업들은 고객이 생산된 물품을 점점 더 많이, 점점 더 자주 소비하게 하기 위한 다양한 방법들을 고안해 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "But with more permanent things, companies must invent reasons for their customers to continue to consume them.",
+   "ans": "그러나 더 오래가는 물건의 경우, 기업은 고객이 그것을 계속 소비할 이유를 만들어 내야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "The entire fashion industry is built to convince people that fashion matters, so they must purchase new clothing, even though the old is still perfectly functionable.",
+   "ans": "패션 산업 전체는 사람들에게 유행이 중요하다고 확신시키도록 만들어져 있어서, 사람들은 예전 옷이 여전히 완벽하게 제 기능을 하는데도 새 옷을 사야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "Kivetz, Urminsky, and Zheng partnered with a café to test the motivating effect of illusory progress in an experiment.",
+   "ans": "Kivetz, Urminsky, Zheng은 착각에 의한 진전이 갖는 동기 부여 효과를 실험으로 검증하기 위해 한 카페와 협력했다."
+  },
+  {
+   "k": "tr",
+   "q": "Yet the twelve-slot card had two preexisting “bonus” stamps, so, strictly speaking, these were identical reward programs.",
+   "ans": "그러나 열두 칸 카드에는 미리 찍힌 ‘보너스’ 도장 두 개가 있었으므로, 엄밀히 말하면 이것들은 동일한 보상 프로그램이었다."
+  },
+  {
+   "k": "tr",
+   "q": "Believing they were closer to the reward, they were more motivated to reach the finish line.",
+   "ans": "자신이 보상에 더 가까이 있다고 믿었기 때문에, 그들은 결승선에 도달하려는 동기가 더 강했다."
+  }
+ ]
+}

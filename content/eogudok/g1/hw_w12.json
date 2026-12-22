@@ -1,0 +1,1546 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "content",
+   "ans": "만족한"
+  },
+  {
+   "k": "meaning",
+   "q": "successive",
+   "ans": "연속적인"
+  },
+  {
+   "k": "meaning",
+   "q": "adjust",
+   "ans": "적응하다, 조정하다"
+  },
+  {
+   "k": "meaning",
+   "q": "baseline",
+   "ans": "기준선"
+  },
+  {
+   "k": "meaning",
+   "q": "despair",
+   "ans": "절망"
+  },
+  {
+   "k": "meaning",
+   "q": "long for",
+   "ans": "~을 갈망하다"
+  },
+  {
+   "k": "meaning",
+   "q": "overwhelming",
+   "ans": "압도적인"
+  },
+  {
+   "k": "meaning",
+   "q": "molecule",
+   "ans": "분자"
+  },
+  {
+   "k": "meaning",
+   "q": "trigger",
+   "ans": "유발하다"
+  },
+  {
+   "k": "meaning",
+   "q": "optimal",
+   "ans": "최적의"
+  },
+  {
+   "k": "meaning",
+   "q": "debt",
+   "ans": "빚"
+  },
+  {
+   "k": "meaning",
+   "q": "accustomed to",
+   "ans": "~에 익숙한"
+  },
+  {
+   "k": "meaning",
+   "q": "uncertainty",
+   "ans": "불확실성"
+  },
+  {
+   "k": "meaning",
+   "q": "significance",
+   "ans": "중요성, 의미"
+  },
+  {
+   "k": "meaning",
+   "q": "precise",
+   "ans": "정확한"
+  },
+  {
+   "k": "meaning",
+   "q": "appreciate",
+   "ans": "제대로 이해하다"
+  },
+  {
+   "k": "meaning",
+   "q": "infrastructure",
+   "ans": "기반 시설"
+  },
+  {
+   "k": "meaning",
+   "q": "scarce",
+   "ans": "부족한, 희귀한"
+  },
+  {
+   "k": "meaning",
+   "q": "undermine",
+   "ans": "약화시키다"
+  },
+  {
+   "k": "meaning",
+   "q": "emission",
+   "ans": "배출(물)"
+  },
+  {
+   "k": "meaning",
+   "q": "autonomously",
+   "ans": "자율적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "coin",
+   "ans": "(신조어를) 만들다"
+  },
+  {
+   "k": "meaning",
+   "q": "sophisticated",
+   "ans": "정교한"
+  },
+  {
+   "k": "meaning",
+   "q": "reabsorb",
+   "ans": "재흡수하다"
+  },
+  {
+   "k": "meaning",
+   "q": "immobile",
+   "ans": "움직이지 않는"
+  },
+  {
+   "k": "meaning",
+   "q": "friction",
+   "ans": "마찰"
+  },
+  {
+   "k": "meaning",
+   "q": "resistance",
+   "ans": "저항"
+  },
+  {
+   "k": "meaning",
+   "q": "exert",
+   "ans": "(힘을) 가하다"
+  },
+  {
+   "k": "meaning",
+   "q": "impartially",
+   "ans": "공정하게, 치우침 없이"
+  },
+  {
+   "k": "meaning",
+   "q": "preconception",
+   "ans": "선입견"
+  },
+  {
+   "k": "spell",
+   "q": "만족한",
+   "ans": "content"
+  },
+  {
+   "k": "spell",
+   "q": "연속적인",
+   "ans": "successive"
+  },
+  {
+   "k": "spell",
+   "q": "적응하다, 조정하다",
+   "ans": "adjust"
+  },
+  {
+   "k": "spell",
+   "q": "기준선",
+   "ans": "baseline"
+  },
+  {
+   "k": "spell",
+   "q": "절망",
+   "ans": "despair"
+  },
+  {
+   "k": "spell",
+   "q": "~을 갈망하다",
+   "ans": "long for"
+  },
+  {
+   "k": "spell",
+   "q": "압도적인",
+   "ans": "overwhelming"
+  },
+  {
+   "k": "spell",
+   "q": "분자",
+   "ans": "molecule"
+  },
+  {
+   "k": "spell",
+   "q": "유발하다",
+   "ans": "trigger"
+  },
+  {
+   "k": "spell",
+   "q": "최적의",
+   "ans": "optimal"
+  },
+  {
+   "k": "spell",
+   "q": "빚",
+   "ans": "debt"
+  },
+  {
+   "k": "spell",
+   "q": "~에 익숙한",
+   "ans": "accustomed to"
+  },
+  {
+   "k": "spell",
+   "q": "불확실성",
+   "ans": "uncertainty"
+  },
+  {
+   "k": "spell",
+   "q": "중요성, 의미",
+   "ans": "significance"
+  },
+  {
+   "k": "spell",
+   "q": "정확한",
+   "ans": "precise"
+  },
+  {
+   "k": "spell",
+   "q": "제대로 이해하다",
+   "ans": "appreciate"
+  },
+  {
+   "k": "spell",
+   "q": "기반 시설",
+   "ans": "infrastructure"
+  },
+  {
+   "k": "spell",
+   "q": "부족한, 희귀한",
+   "ans": "scarce"
+  },
+  {
+   "k": "spell",
+   "q": "약화시키다",
+   "ans": "undermine"
+  },
+  {
+   "k": "spell",
+   "q": "배출(물)",
+   "ans": "emission"
+  },
+  {
+   "k": "spell",
+   "q": "자율적으로",
+   "ans": "autonomously"
+  },
+  {
+   "k": "spell",
+   "q": "(신조어를) 만들다",
+   "ans": "coin"
+  },
+  {
+   "k": "spell",
+   "q": "정교한",
+   "ans": "sophisticated"
+  },
+  {
+   "k": "spell",
+   "q": "재흡수하다",
+   "ans": "reabsorb"
+  },
+  {
+   "k": "spell",
+   "q": "움직이지 않는",
+   "ans": "immobile"
+  },
+  {
+   "k": "spell",
+   "q": "마찰",
+   "ans": "friction"
+  },
+  {
+   "k": "spell",
+   "q": "저항",
+   "ans": "resistance"
+  },
+  {
+   "k": "spell",
+   "q": "(힘을) 가하다",
+   "ans": "exert"
+  },
+  {
+   "k": "spell",
+   "q": "공정하게, 치우침 없이",
+   "ans": "impartially"
+  },
+  {
+   "k": "spell",
+   "q": "선입견",
+   "ans": "preconception"
+  },
+  {
+   "k": "context",
+   "q": "You should ____ the height of your chair so that your feet rest flat on the floor while you study.",
+   "hint": "a",
+   "ans": "adjust",
+   "ko": "공부하는 동안 발이 바닥에 평평하게 닿도록 의자 높이를 조정해야 한다."
+  },
+  {
+   "k": "context",
+   "q": "After searching for their lost dog for three days without any success, the family almost gave up in ____.",
+   "hint": "d",
+   "ans": "despair",
+   "ko": "잃어버린 개를 사흘 동안 찾고도 아무 성과가 없자, 그 가족은 절망하여 거의 포기할 뻔했다."
+  },
+  {
+   "k": "context",
+   "q": "Loud noises and bright lights can ____ headaches in some people, so they avoid crowded places.",
+   "hint": "t",
+   "ans": "trigger",
+   "ko": "큰 소음과 밝은 불빛은 어떤 사람들에게 두통을 유발할 수 있어서, 그들은 붐비는 곳을 피한다."
+  },
+  {
+   "k": "context",
+   "q": "Scientists say that the ____ room temperature for a good night’s sleep is about 18 degrees Celsius.",
+   "hint": "o",
+   "ans": "optimal",
+   "ko": "과학자들은 숙면을 위한 최적의 실내 온도가 섭씨 약 18도라고 말한다."
+  },
+  {
+   "k": "context",
+   "q": "My uncle worked two jobs to pay off the ____ from buying his first house.",
+   "hint": "d",
+   "ans": "debt",
+   "ko": "삼촌은 첫 집을 사면서 진 빚을 갚으려고 두 가지 일을 하셨다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ about the weather made it difficult for the school to decide whether to hold the upcoming sports day outside.",
+   "hint": "u",
+   "ans": "uncertainty",
+   "ko": "날씨에 대한 불확실성 때문에 학교는 다가오는 체육 대회를 야외에서 열지 결정하기 어려웠다."
+  },
+  {
+   "k": "context",
+   "q": "The engineer took ____ measurements of the bridge during its annual maintenance to make sure that every part was safe.",
+   "hint": "p",
+   "ans": "precise",
+   "ko": "그 기술자는 모든 부분이 안전한지 확인하려고 연례 정비 중에 다리를 정확하게 측정했다."
+  },
+  {
+   "k": "context",
+   "q": "Clean drinking water is becoming ____ in many parts of the world because of long droughts and contaminated rivers.",
+   "hint": "s",
+   "ans": "scarce",
+   "ko": "긴 가뭄과 오염된 강 때문에 세계 여러 지역에서 깨끗한 식수가 부족해지고 있다."
+  },
+  {
+   "k": "context",
+   "q": "Early mobile phones were simple, but today’s models are highly ____ machines that can do almost anything a computer can.",
+   "hint": "s",
+   "ans": "sophisticated",
+   "ko": "초기 휴대 전화는 단순했지만, 오늘날의 모델은 컴퓨터가 할 수 있는 거의 모든 일을 해내는 매우 정교한 기계이다."
+  },
+  {
+   "k": "context",
+   "q": "Every ____ of water is made up of two hydrogen atoms and one oxygen atom that are tightly joined together.",
+   "hint": "m",
+   "ans": "molecule",
+   "ko": "모든 물 분자는 단단히 결합된 수소 원자 두 개와 산소 원자 한 개로 이루어져 있다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "You have been studying for ten hours without a break, so you [ must / can't ] be exhausted by now.",
+   "ans": "must"
+  },
+  {
+   "k": "pick",
+   "q": "That [ must / can't ] be the new principal, because the principal is attending a conference in Busan this week.",
+   "ans": "can't"
+  },
+  {
+   "k": "pick",
+   "q": "The woman in the photo [ mustn't / can't ] be my aunt; she has never traveled outside Korea, and this photo was clearly taken in front of the Eiffel Tower in Paris.",
+   "ans": "can't"
+  },
+  {
+   "k": "pick",
+   "q": "The streets are covered with snow this morning, so it [ must have snowed / should have snowed ] heavily during the night, and the morning buses are running late.",
+   "ans": "must have snowed"
+  },
+  {
+   "k": "pick",
+   "q": "I failed the test because of careless mistakes; I [ should have checked / must have checked ] my answers thoroughly before handing in the paper.",
+   "ans": "should have checked"
+  },
+  {
+   "k": "pick",
+   "q": "The cat [ must have broken / can't have broken ] the vase yesterday, because it was locked in the bathroom all day.",
+   "ans": "can't have broken"
+  },
+  {
+   "k": "pick",
+   "q": "The doctor insisted that the patient [ stay / stays ] in the hospital for a few more days after the surgery as a precaution against infection.",
+   "ans": "stay"
+  },
+  {
+   "k": "pick",
+   "q": "The supervisor suggested that each worker [ wore / wear ] a helmet at all times on the construction site.",
+   "ans": "wear"
+  },
+  {
+   "k": "pick",
+   "q": "The police officer insisted that the driver [ had run / run ] the red light at the busy intersection, but the driver firmly denied it and asked to see the video.",
+   "ans": "had run"
+  },
+  {
+   "k": "pick",
+   "q": "There [ used to / would ] be a tall tree in front of our school, but it was cut down after a severe storm damaged its trunk and branches.",
+   "ans": "used to"
+  },
+  {
+   "k": "pick",
+   "q": "After living in Seoul for ten years, my uncle is now used to [ take / taking ] the crowded subway every morning.",
+   "ans": "taking"
+  },
+  {
+   "k": "pick",
+   "q": "When we were young, my sister and I [ would / were used to ] spend every summer vacation at our grandparents’ farm.",
+   "ans": "would"
+  },
+  {
+   "k": "pick",
+   "q": "You [ had not better / had better not ] eat too much fast food if you want to stay healthy and maintain a strong immunity.",
+   "ans": "had better not"
+  },
+  {
+   "k": "pick",
+   "q": "I would rather [ staying / stay ] at home with a good book than go to the chaotic shopping mall on a holiday.",
+   "ans": "stay"
+  },
+  {
+   "k": "pick",
+   "q": "The roads are icy and hazardous this morning, so you had better [ leave / to leave ] home earlier than usual.",
+   "ans": "leave"
+  },
+  {
+   "k": "pick",
+   "q": "If I [ have / had ] more free time these days, I would learn to play the guitar.",
+   "ans": "had"
+  },
+  {
+   "k": "pick",
+   "q": "If my grandfather [ were / is ] still alive, he would be proud of my brother’s three consecutive wins in the national contest.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "If our town had a larger library with comfortable seats, students [ can / could ] study there quietly after school instead of going to expensive study cafés.",
+   "ans": "could"
+  },
+  {
+   "k": "pick",
+   "q": "If we [ left / had left ] home ten minutes earlier, we would not have missed the opening scene of the movie.",
+   "ans": "had left"
+  },
+  {
+   "k": "pick",
+   "q": "If the pilot had noticed the warning light earlier, the plane [ would land / would have landed ] safely at the airport instead of making an emergency landing in a field last night.",
+   "ans": "would have landed"
+  },
+  {
+   "k": "pick",
+   "q": "If you [ had told / would have told ] me about the problem, I could have helped you solve it before the deadline.",
+   "ans": "had told"
+  },
+  {
+   "k": "pick",
+   "q": "If the city had built more bike lanes ten years ago, the air downtown [ would be / would have been ] much cleaner and traffic congestion much less severe now.",
+   "ans": "would be"
+  },
+  {
+   "k": "pick",
+   "q": "If I [ learned / had learned ] to swim as a child, I would not be afraid of the water today.",
+   "ans": "had learned"
+  },
+  {
+   "k": "pick",
+   "q": "If she had not missed the train this morning, she [ would be / would have been ] here with us now.",
+   "ans": "would be"
+  },
+  {
+   "k": "pick",
+   "q": "I wish I [ can / could ] speak French as fluently as my cousin who grew up in Paris.",
+   "ans": "could"
+  },
+  {
+   "k": "pick",
+   "q": "Some people talk about the island as if they [ have lived / had lived ] there for years, but they only visited it once.",
+   "ans": "had lived"
+  },
+  {
+   "k": "pick",
+   "q": "I wish I [ had studied / studied ] harder for the final exam last week, because my score was terrible.",
+   "ans": "had studied"
+  },
+  {
+   "k": "pick",
+   "q": "[ Had / Have ] the scientists checked the data more carefully, they would have found the miscalculation before publishing it in a prominent journal.",
+   "ans": "Had"
+  },
+  {
+   "k": "pick",
+   "q": "[ Was / Were ] I in your position, I would talk to the teacher about the problem right away instead of waiting until the end of the semester.",
+   "ans": "Were"
+  },
+  {
+   "k": "pick",
+   "q": "[ Should / Would ] you have any questions about the mandatory safety training, please contact the school office.",
+   "ans": "Should"
+  },
+  {
+   "k": "ox",
+   "q": "The baby has been crying for an hour, so she <u>must be</u> hungry or sleepy.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "That strange rumor <u>mustn't</u> be true, because nobody in the village has ever seen such a creature in the forest.",
+   "ans": "X → can't"
+  },
+  {
+   "k": "ox",
+   "q": "The road is completely wet, so it <u>must rain</u> heavily while we were sleeping last night, and several streets near the river were flooded this morning.",
+   "ans": "X → must have rained"
+  },
+  {
+   "k": "ox",
+   "q": "You <u>should have worn</u> a warmer coat this morning; the temperature dropped below zero, and you are shivering now.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The museum requires that every visitor <u>leaves</u> large bags at the front desk before entering the gallery, for the safety of the invaluable paintings on display.",
+   "ans": "X → leave"
+  },
+  {
+   "k": "ox",
+   "q": "The investigation report suggests that the fire <u>started</u> in the kitchen late at night, when the whole family was asleep.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "When I was little, my father <u>would</u> read me a story every night.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "My grandparents <u>would</u> live in a small house by the river before they moved to the city to be closer to the hospital for regular medical treatment.",
+   "ans": "X → used to"
+  },
+  {
+   "k": "ox",
+   "q": "You had better <u>to take</u> an umbrella with you, because the forecast says it will rain this afternoon.",
+   "ans": "X → take"
+  },
+  {
+   "k": "ox",
+   "q": "I would rather <u>walk</u> to school in the rain than wait for the crowded bus.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "If I <u>were</u> the mayor of this city, I would build more parks and implement stricter regulations on air pollution from factories and old diesel trucks.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "If my brother <u>has</u> a driver’s license, he would drive me to the airport tomorrow morning.",
+   "ans": "X → had"
+  },
+  {
+   "k": "ox",
+   "q": "If the team had trained harder, it <u>would win</u> the final match last season instead of losing by one goal.",
+   "ans": "X → would have won"
+  },
+  {
+   "k": "ox",
+   "q": "If the rescue team had not arrived in time, the climbers <u>would have frozen</u> to death on the mountain during the severe snowstorm.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "If I had saved my allowance last year, I <u>would have</u> enough money to buy a new bike now.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "If he had not stayed up late last night, he <u>would not have been</u> so tired now.",
+   "ans": "X → would not be"
+  },
+  {
+   "k": "ox",
+   "q": "I wish I <u>have</u> a bigger room where I could keep all my books and plants.",
+   "ans": "X → had"
+  },
+  {
+   "k": "ox",
+   "q": "He looked as if he <u>had not slept</u> for days because of his heavy workload at the office.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Had</u> the bus arrived on time, we would not have been late for the opening ceremony of the festival.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Was</u> I a little taller, I could reach the books on the top shelf without a chair or a ladder.",
+   "ans": "X → Were"
+  },
+  {
+   "k": "mcq",
+   "q": "Yesterday, my best friend did not come to school for the first time this year. She <u>①must have been</u> seriously sick, because she never misses class, even when the weather is terrible. If I <u>②had known</u> her phone number, I would have called her right away. Our teacher suggested that we <u>③visit</u> her after school with the class notes. When we arrived, she said that she would rather <u>④to rest</u> at home for one more day. I wish I <u>⑤could</u> do more to help her recover quickly and feel better before the upcoming exams.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "When I was a child, there <u>①used to</u> be a big old tree in our backyard. My brother and I <u>②were used to</u> climb it every afternoon after school. One day, my brother fell from a branch and hurt his arm badly. After that accident, my parents insisted that we <u>③not climb</u> the tree again without an adult nearby. Now I am <u>④used to</u> living in a city apartment, but I sometimes wish we <u>⑤still had</u> that tree.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Many people deeply regret some of the choices that they made in the past. Some say that they <u>①should have studied</u> harder when they were in high school. Others believe that if they <u>②had saved</u> more money, they would be rich now. However, experts recommend that we <u>③focus</u> on the present instead of worrying about the past, because regret alone cannot change anything that has already happened. They also say that we <u>④had better not</u> spend too much time thinking about old mistakes. <u>⑤Have</u> we truly learned from those mistakes, we would be making much better choices today.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The kitchen floor is wet, and there are muddy paw prints everywhere in the house. Our dog <u>①must knock</u> over the water bowl while we were out shopping. My father said that we <u>②should have closed</u> the kitchen door before leaving. If we <u>③had closed</u> it, the dog could not have gotten into the kitchen. From now on, he insists that the door <u>④be</u> kept closed whenever we <u>⑤leave</u> the house.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Imagine that you <u>①could</u> travel back in time to any period in history. If I <u>②had</u> a time machine, I would visit ancient Egypt before any other place. I would rather <u>③seeing</u> the magnificent pyramids being built than <u>④read</u> about them in old books. My history teacher says that I <u>⑤should</u> write a story about this idea for the school magazine.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Last summer, our family planned a camping trip, but it rained heavily all weekend. If we <u>①had checked</u> the weather forecast, we <u>②would have chosen</u> a different weekend for the trip. My mother said that we <u>③should have listened</u> to the news on the radio. Now we always check the forecast thoroughly before a trip, and my father insists that everyone <u>④pack</u> a raincoat. I wish we <u>⑤can</u> go camping again in the mountains this summer, but my parents have a heavy workload.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "If our school <u>①has</u> a swimming pool, students could learn to swim during PE class. Many parents have demanded that the school <u>②build</u> one, but the proposal was rejected because the budget is very limited. The principal said that she <u>③would rather</u> spend the money on new computers for the library. Some students say that they <u>④would</u> gladly help raise money if the school <u>⑤asked</u> them.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Long ago, many people <u>①used to</u> believe that the Earth was flat like a plate. They <u>②must have been</u> surprised when sailors returned safely after sailing around the world. <u>③Had</u> the sailors <u>④stay</u> at home, our knowledge of the world <u>⑤would be</u> much more limited today, and maps of many distant lands would not exist.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Some students are used to <u>①studying</u> late at night with the help of energy drinks. However, doctors recommend that teenagers <u>②sleeps</u> at least eight hours a day, because sufficient sleep is essential for healthy growth and strong immunity during the teenage years. If students <u>③slept</u> more, they would feel less tired and more focused in class. Those who stay up all night before a test <u>④may</u> remember less than they expect. So you <u>⑤had better</u> go to bed early tonight if you have an exam tomorrow.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "When I visited the old village last spring, I felt as if I <u>①had gone</u> back in time. The houses looked as if they <u>②had been</u> built hundreds of years ago. An old man told me that there <u>③would be</u> a busy market in the square before the war destroyed most of the buildings. He said that the villagers <u>④would</u> gather there every Sunday to sell fresh vegetables and livestock. I wish I <u>⑤had brought</u> my camera with me that day to capture the magnificent old buildings.",
+   "ans": "③"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "As humans, we adjust — to new information and events both good and bad — and return to our personal default level of well-being.",
+   "ans": "As humans, / [we] adjust / — to new information and events both good and bad — / and return to our personal default level of well-being. / 인간으로서 우리는 좋든 나쁘든 새로운 정보와 사건에 적응하고, 자신의 기본적인 행복 수준으로 돌아간다."
+  },
+  {
+   "k": "chunk",
+   "q": "There will be highs and lows, but over time, like water seeking its own level, we are pulled toward our baseline — back up after bad news and back down after good.",
+   "ans": "There will be highs and lows, / but over time, / like water seeking its own level, / [we] are pulled toward our baseline / — back up after bad news / and back down after good. / 기복은 있겠지만, 시간이 지나면서 제 수위를 찾는 물처럼 우리는 기준선으로 끌려간다 — 나쁜 소식 뒤에는 다시 올라오고 좋은 소식 뒤에는 다시 내려온다."
+  },
+  {
+   "k": "chunk",
+   "q": "Thus, this molecule may be what your body uses to keep track of lost sleep and to trigger sleep when needed.",
+   "ans": "Thus, / [this molecule] may be / what your body uses / to keep track of lost sleep / and to trigger sleep when needed. / 따라서 이 분자는 여러분의 몸이 부족한 잠을 추적하고 필요할 때 잠을 유발하는 데 사용하는 것일지도 모른다."
+  },
+  {
+   "k": "chunk",
+   "q": "Because of such built-in molecular feedback, you can't become accustomed to getting less sleep than your body needs.",
+   "ans": "Because of such built-in molecular feedback, / [you] can't become accustomed to / getting less sleep / than your body needs. / 이러한 내장된 분자 피드백 때문에, 여러분은 몸이 필요로 하는 것보다 잠을 덜 자는 것에 익숙해질 수 없다."
+  },
+  {
+   "k": "chunk",
+   "q": "One of the things that makes uncertainty difficult for members of the public to appreciate is that the significance of uncertainty is relative.",
+   "ans": "[One of the things / that makes uncertainty difficult / for members of the public to appreciate] / is / that the significance of uncertainty is relative. / 일반 대중이 불확실성을 제대로 이해하기 어렵게 만드는 것 중 하나는 불확실성의 중요성이 상대적이라는 점이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Thus, the harder we push towards a renewable energy system, the faster we have to use fossil energy for the construction process.",
+   "ans": "Thus, / the harder [we] push / towards a renewable energy system, / the faster [we] have to use fossil energy / for the construction process. / 따라서 우리가 재생 에너지 체계를 향해 더 강하게 밀어붙일수록, 건설 과정에 화석 에너지를 더 빨리 써야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Heinberg remarks that the cost of building this new energy infrastructure is seldom counted in transition proposals, which tend to focus just on energy supply requirements.",
+   "ans": "[Heinberg] remarks / that the cost of building this new energy infrastructure / is seldom counted in transition proposals, / which tend to focus / just on energy supply requirements. / Heinberg는 이 새로운 에너지 기반 시설을 구축하는 비용이 전환 제안서에서 좀처럼 계산되지 않는데, 그 제안서들은 에너지 공급 요건에만 초점을 맞추는 경향이 있다고 말한다."
+  },
+  {
+   "k": "chunk",
+   "q": "In 1950, British mathematician Alan Turing asked whether machines could think and reason like humans and then developed the Turing test to measure a machine’s intelligence and whether the machines can think autonomously.",
+   "ans": "In 1950, / [British mathematician Alan Turing] asked / whether machines could think and reason like humans / and then developed the Turing test / to measure a machine’s intelligence / and whether the machines can think autonomously. / 1950년에 영국의 수학자 Alan Turing은 기계가 인간처럼 생각하고 추론할 수 있는지 물었고, 그 후 기계의 지능과 기계가 자율적으로 생각할 수 있는지를 측정하기 위해 튜링 테스트를 개발했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The slow-moving creature hibernates during the winter and stays in its tunnel for much of the summer, meaning that it spends more than 90 percent of its life immobile.",
+   "ans": "[The slow-moving creature] hibernates during the winter / and stays in its tunnel / for much of the summer, / meaning that it spends more than 90 percent of its life / immobile. / 그 느리게 움직이는 동물은 겨울 동안 동면하고 여름의 상당 기간을 굴속에서 지내는데, 이는 그것이 일생의 90퍼센트 넘게 움직이지 않고 지낸다는 뜻이다."
+  },
+  {
+   "k": "chunk",
+   "q": "This is the force called friction, which tends to slow down moving things by acting in the direction opposite to movement, that is backwards.",
+   "ans": "[This] is the force called friction, / which tends to slow down moving things / by acting in the direction / opposite to movement, / that is backwards. / 이것이 마찰이라고 불리는 힘인데, 그것은 운동과 반대 방향, 즉 뒤쪽으로 작용하여 움직이는 물체의 속도를 늦추는 경향이 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "A person who unintentionally prevents harm to others and does not harm them simply because things do not turn out as she intends is not morally good.",
+   "ans": "[A person / who unintentionally prevents harm to others / and does not harm them / simply because things do not turn out / as she intends] / is not morally good. / 단지 일이 자신이 의도한 대로 되지 않았다는 이유로 의도치 않게 다른 사람들에게 해가 가는 것을 막고 그들에게 해를 끼치지 않는 사람은 도덕적으로 선하지 않다."
+  },
+  {
+   "k": "chunk",
+   "q": "The functional relationship we have with objects creates visual expectations that interfere with our ability to see “like a camera.”",
+   "ans": "[The functional relationship we have with objects] creates visual expectations / that interfere with our ability / to see “like a camera.” / 우리가 사물과 맺는 기능적 관계는 ‘카메라처럼’ 보는 우리의 능력을 방해하는 시각적 기대를 만들어 낸다."
+  },
+  {
+   "k": "arrange",
+   "ko": "네가 전공으로 과학을 고르느냐 미술을 고르느냐는 네가 얼마나 열심히 공부하느냐보다 덜 중요하다.",
+   "bogi": "is less important / whether you choose science or art as your major / how hard you study / than",
+   "ans": "Whether you choose science or art as your major is less important than how hard you study.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생이 장기적으로 성공하느냐 실패하느냐는 단 한 번의 시험으로 결정되지 않는다.",
+   "bogi": "by a single exam / is not decided / whether a student succeeds or fails in the long run",
+   "ans": "Whether a student succeeds or fails in the long run is not decided by a single exam.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "대도시의 밝은 불빛은 사람들이 밤에 별을 보는 것을 어렵게 만들어서, 많은 천문학자들이 외딴 산간 지역에서 일한다.",
+   "bogi": "for people / the bright lights of the big city / so many astronomers work in remote mountain areas / to see the stars at night, / make it difficult",
+   "ans": "The bright lights of the big city make it difficult for people to see the stars at night, so many astronomers work in remote mountain areas.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 건물의 새 엘리베이터는 노인들이 더 자주 외출하는 것을 가능하게 했다.",
+   "bogi": "to go out more often / has made it possible / the new elevator in our building / for the elderly",
+   "ans": "The new elevator in our building has made it possible for the elderly to go out more often.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "올겨울 채소 가격이 급격히 올랐고, 과일 가격도 그러했다.",
+   "bogi": "and so did / the price of vegetables rose sharply this winter, / the price of fruit",
+   "ans": "The price of vegetables rose sharply this winter, and so did the price of fruit.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내 가장 친한 친구는 입학시험 전에 무척 긴장했고, 나도 그랬다.",
+   "bogi": "and so was I / before the entrance exam, / my best friend was very nervous",
+   "ans": "My best friend was very nervous before the entrance exam, and so was I.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "시는 강을 따라 새 자전거 도로를 열어, 학생들이 많은 차량을 걱정하지 않고 안전하게 자전거를 타고 등교할 수 있게 했다.",
+   "bogi": "allowing students / along the river, / without worrying about heavy traffic / the city opened a new bike lane / to ride safely to school",
+   "ans": "The city opened a new bike lane along the river, allowing students to ride safely to school without worrying about heavy traffic.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선생님은 우리에게 한 주를 더 주셔서, 우리가 서두르지 않고 프로젝트를 끝낼 수 있게 해 주셨다.",
+   "bogi": "to finish the project / the teacher gave us an extra week, / without rushing / allowing us",
+   "ans": "The teacher gave us an extra week, allowing us to finish the project without rushing.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "현명하고 신중한 사람이라면 아마 소셜 미디어에 화난 댓글을 올리기 전에 두 번 생각할 것이다.",
+   "bogi": "before posting angry comments on social media / would probably think twice / a wise and attentive person",
+   "ans": "A wise and attentive person would probably think twice before posting angry comments on social media.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 과학자들이 그 작은 오류를 알아채지 못했다면, 로켓은 발사 중에 폭발하여 여러 해의 노력을 망쳤을 것이다.",
+   "bogi": "would have exploded / the rocket / destroying years of hard work / if the scientists had not noticed the tiny error, / during the launch,",
+   "ans": "If the scientists had not noticed the tiny error, the rocket would have exploded during the launch, destroying years of hard work.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "올해 수업을 고르기 전에 선생님의 조언을 들었더라면 좋을 텐데.",
+   "bogi": "before I chose my classes this year / to my teacher’s advice / I wish / I had listened",
+   "ans": "I wish I had listened to my teacher’s advice before I chose my classes this year.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "방이 엉망진창이니, 우리가 외출한 동안 내 남동생이 친구들을 데려왔음에 틀림없다.",
+   "bogi": "while we were out / must have had his friends over / the room is a complete mess, / so my little brother",
+   "ans": "The room is a complete mess, so my little brother must have had his friends over while we were out.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Whether we feel happy or sad, content or discontent, is not determined merely by each individual successive moment of life experience — a good thing happens and I'm happy, a bad thing happens and I'm sad. While our experiences affect our mood, we are not blown in a completely new direction by each gust of wind. As humans, we adjust — to new information and events both good and bad — and return to our personal default level of well-being. There will be highs and lows, but over time, like water seeking its own level, we are pulled toward our baseline — back up after bad news and back down after good. The euphoria of first love fades, and so does the despair of a break-up. This tendency is best seen with little kids and their toy joy: When they get what they've longed for, they believe they will be happy for the rest of their lives. And for the first few minutes of the rest of their lives, they are. But then the kids — like adults — adapt.\n* euphoria: (극도의) 행복감",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how children choose their favorite toys",
+    "the lasting joy of first love",
+    "our tendency to return to a baseline level of happiness",
+    "why bad news affects us more than good news",
+    "simple ways to stay happy and positive for the rest of our lives"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Whether we feel happy or sad, content or discontent, is not determined merely by each individual successive moment of life experience — a good thing happens and I'm happy, a bad thing happens and I'm sad. While our experiences affect our mood, we are not blown in a completely new direction by each gust of wind. As humans, we adjust — to new information and events both good and bad — and return to our personal default level of well-being. There will be highs and lows, but over time, like water seeking its own level, we are pulled toward our baseline — back up after bad news and back down after good. The euphoria of first love fades, and so does the despair of a break-up. This tendency is best seen with little kids and their toy joy: When they get what they've longed for, they believe they will be happy for the rest of their lives. And for the first few minutes of the rest of their lives, they are. But then the kids — like adults — adapt.\n* euphoria: (극도의) 행복감",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Toys Make Children Happy for Life",
+    "Never Let Bad News Ruin Your Day",
+    "First Love Lasts Forever",
+    "Adults Adapt Quickly, but Children Never Really Do",
+    "Like Water, Happiness Finds Its Own Level"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Whether we feel happy or sad, content or discontent, is not determined merely by each individual successive moment of life experience — a good thing happens and I'm happy, a bad thing happens and I'm sad. While our experiences affect our mood, we are not blown in a completely new direction by each gust of wind. As humans, we adjust — to new information and events both good and bad — and return to our personal default level of well-being. There will be highs and lows, but over time, like water seeking its own level, we are pulled toward our baseline — back up after bad news and back down after good. The euphoria of first love fades, and so does the despair of a break-up. This tendency is best seen with little kids and their toy joy: When they get what they've longed for, they believe they will be happy for the rest of their lives. And for the first few minutes of the rest of their lives, they are. But then the kids — like adults — adapt.\n* euphoria: (극도의) 행복감",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "우리의 기분은 경험의 영향을 받는다.",
+    "어른과 달리 아이들은 새로운 상황에 적응하지 않는다.",
+    "시간이 지나면 우리는 기준선 쪽으로 끌려간다.",
+    "이별의 절망도 시간이 지나면 사라진다.",
+    "아이들은 원하던 것을 얻으면 평생 행복할 거라고 믿는다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Although you may put off going to sleep in order to squeeze more activities into your day, eventually your need for sleep becomes overwhelming and you are forced to get some sleep. This daily drive for sleep appears to be due, in part, to a compound known as adenosine. This natural chemical builds up in your blood as time awake increases. While you sleep, your body breaks down the adenosine. Thus, this molecule may be what your body uses to keep track of lost sleep and to trigger sleep when needed. An accumulation of adenosine and other factors might explain why, after several nights of less than optimal amounts of sleep, you build up a sleep debt that you must make up by sleeping longer than normal. Because of such built-in molecular feedback, you can't become accustomed to getting less sleep than your body needs. Eventually, a lack of sleep catches up with you.\n* compound: 화합물 ** accumulation: 축적",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "아데노신은 잠을 방해하는 해로운 물질이다.",
+    "활동을 많이 할수록 잠이 덜 필요하다.",
+    "주말에 몰아서 자는 습관은 건강에 해롭다.",
+    "몸은 잠이 부족한 상태에 익숙해지지 않으므로 수면 빚은 결국 갚아야 한다.",
+    "잠자리에 드는 것을 미루는 습관은 굳은 의지만 있으면 누구나 쉽게 고칠 수 있다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Although you may put off going to sleep in order to squeeze more activities into your day, eventually your need for sleep becomes overwhelming and you are forced to get some sleep. This daily drive for sleep appears to be due, in part, to a compound known as adenosine. This natural chemical builds up in your blood as time awake increases. While you sleep, your body breaks down the adenosine. Thus, this molecule may be what your body uses to keep track of lost sleep and to trigger sleep when needed. An accumulation of adenosine and other factors might explain why, after several nights of less than optimal amounts of sleep, you build up a sleep debt that you must make up by sleeping longer than normal. Because of such built-in molecular feedback, you can't become accustomed to getting less sleep than your body needs. Eventually, a lack of sleep catches up with you.\n* compound: 화합물 ** accumulation: 축적",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "아데노신은 깨어 있는 시간이 늘수록 혈액 속에 쌓인다.",
+    "잠을 자는 동안 아데노신은 더 많이 만들어진다.",
+    "수면 욕구는 아데노신과 아무 관계가 없다.",
+    "며칠 동안 잠이 부족하더라도 수면 빚은 전혀 생기지 않는다.",
+    "우리 몸은 적은 잠에 금세 익숙해진다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Although you may put off going to sleep in order to squeeze more activities into your day, eventually your need for sleep becomes overwhelming and you are forced to get some sleep. This daily drive for sleep appears to be due, in part, to a compound known as adenosine. This natural chemical builds up in your blood as time awake increases. While you sleep, your body breaks down the adenosine. Thus, this molecule may be what your body uses to keep track of lost sleep and to trigger sleep when needed. An accumulation of adenosine and other factors might explain why, after several nights of less than optimal amounts of sleep, you build up a sleep debt that you must make up by sleeping longer than normal. Because of such built-in molecular feedback, you can't become accustomed to getting less sleep than your body needs. Eventually, a lack of sleep catches up with you.\n* compound: 화합물 ** accumulation: 축적",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nBecause adenosine (A) ______ while we are awake, a lack of sleep cannot be (B) ______ for long.",
+   "choices": [
+    "breaks down … repaid",
+    "disappears … measured",
+    "builds up … ignored",
+    "decreases … noticed",
+    "stays … shared"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "One of the things that makes uncertainty difficult for members of the public to appreciate is that the significance of uncertainty is relative. Take, for example, the distance between Earth and the sun: 1.49597 x 10⁸ km, as measured at one point during the year. This seems relatively precise; after all, using six significant digits means I know the distance to an accuracy of one part in a million or so. However, if the next digit is uncertain, that means the uncertainty in knowing the precise Earth-sun distance is larger than the distance between New York and Chicago! Whether or not the quoted number is “precise” therefore depends on what I'm intending to do with it. If I care only about what minute the sun will rise tomorrow, then the number quoted here is fine. If I want to send a satellite to orbit just above the sun, however, then I would need to know distances more accurately.\n* significant digit: 유효 숫자",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "why the importance of uncertainty depends on the purpose",
+    "the exact distance between Earth and the sun",
+    "how scientists send satellites into orbit just above the sun",
+    "the history of measuring large distances",
+    "why the public distrusts scientific numbers"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "One of the things that makes uncertainty difficult for members of the public to appreciate is that the significance of uncertainty is relative. Take, for example, the distance between Earth and the sun: 1.49597 x 10⁸ km, as measured at one point during the year. This seems relatively precise; after all, using six significant digits means I know the distance to an accuracy of one part in a million or so. However, if the next digit is uncertain, that means the uncertainty in knowing the precise Earth-sun distance is larger than the distance between New York and Chicago! Whether or not the quoted number is “precise” therefore depends on what I'm intending to do with it. If I care only about what minute the sun will rise tomorrow, then the number quoted here is fine. If I want to send a satellite to orbit just above the sun, however, then I would need to know distances more accurately.\n* significant digit: 유효 숫자",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "유효 숫자 여섯 개는 백만분의 일 정도의 정확도를 뜻한다.",
+    "다음 자릿수가 불확실하면 그 불확실성은 뉴욕과 시카고 사이 거리보다 크다.",
+    "해 뜨는 시각만 알고 싶다면 인용된 숫자로 충분하다.",
+    "지구와 태양의 거리는 일곱 자리 유효 숫자로 제시되었다.",
+    "태양 바로 위 궤도에 위성을 보내려면 더 정확한 거리가 필요하다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "One of the things that makes uncertainty difficult for members of the public to appreciate is that the significance of uncertainty is relative. Take, for example, the distance between Earth and the sun: 1.49597 x 10⁸ km, as measured at one point during the year. This seems relatively precise; after all, using six significant digits means I know the distance to an accuracy of one part in a million or so. However, if the next digit is uncertain, that means the uncertainty in knowing the precise Earth-sun distance is larger than the distance between New York and Chicago! Whether or not the quoted number is “precise” therefore depends on what I'm intending to do with it. If I care only about what minute the sun will rise tomorrow, then the number quoted here is fine. If I want to send a satellite to orbit just above the sun, however, then I would need to know distances more accurately.\n* significant digit: 유효 숫자",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Scientists Never Make Mistakes",
+    "New York and Chicago: A Long Journey",
+    "The Sun Rises at the Same Minute Every Day",
+    "Six Digits Are Always Enough",
+    "Precise Enough? It Depends on Your Purpose"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Richard Heinberg, an American journalist, argues that in building the renewable energy infrastructure to stop global warming, we are actually involved in one of the greatest change projects in human history. In addition to solar panels and wind turbines, we have to build an alternative transport infrastructure, farming procedures and industrial processes. This transformation cannot happen without fossil fuels. For instance, production of concrete structures and steel elements require amounts of energy that is only possible to produce with fossil energy. Production of solar panels requires scarce and expensive minerals which must be excavated, again requiring the use of fossil fuels. Thus, the harder we push towards a renewable energy system, the faster we have to use fossil energy for the construction process. This is not only expensive, but also an undermining factor for our efforts to cut global emissions. Heinberg remarks that the cost of building this new energy infrastructure is seldom counted in transition proposals, which tend to focus just on energy supply requirements.\n* excavate: 발굴하다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "재생 에너지로의 전환에는 비용이 거의 들지 않는다.",
+    "재생 에너지 기반 시설을 짓는 데에도 많은 화석 에너지가 든다는 점을 고려해야 한다.",
+    "태양광 패널과 풍력 발전기는 화석 연료 없이도 얼마든지 쉽게 대량으로 생산할 수 있다.",
+    "지구 온난화를 막으려면 원자력 발전을 늘려야 한다.",
+    "전환 제안서는 건설 비용을 꼼꼼히 계산하고 있다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Richard Heinberg, an American journalist, argues that in building the renewable energy infrastructure to stop global warming, we are actually involved in one of the greatest change projects in human history. In addition to solar panels and wind turbines, we have to build an alternative transport infrastructure, farming procedures and industrial processes. This transformation cannot happen without fossil fuels. For instance, production of concrete structures and steel elements require amounts of energy that is only possible to produce with fossil energy. Production of solar panels requires scarce and expensive minerals which must be excavated, again requiring the use of fossil fuels. Thus, the harder we push towards a renewable energy system, the faster we have to use fossil energy for the construction process. This is not only expensive, but also an undermining factor for our efforts to cut global emissions. Heinberg remarks that the cost of building this new energy infrastructure is seldom counted in transition proposals, which tend to focus just on energy supply requirements.\n* excavate: 발굴하다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the economic benefits of wind turbines over solar panels in cities",
+    "how journalists report on global warming",
+    "the long history of fossil fuel use",
+    "the hidden fossil energy cost of building green energy systems",
+    "why scarce minerals are becoming cheaper"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Richard Heinberg, an American journalist, argues that in building the renewable energy infrastructure to stop global warming, we are actually involved in one of the greatest change projects in human history. In addition to solar panels and wind turbines, we have to build an alternative transport infrastructure, farming procedures and industrial processes. This transformation cannot happen without fossil fuels. For instance, production of concrete structures and steel elements require amounts of energy that is only possible to produce with fossil energy. Production of solar panels requires scarce and expensive minerals which must be excavated, again requiring the use of fossil fuels. Thus, the harder we push towards a renewable energy system, the faster we have to use fossil energy for the construction process. This is not only expensive, but also an undermining factor for our efforts to cut global emissions. Heinberg remarks that the cost of building this new energy infrastructure is seldom counted in transition proposals, which tend to focus just on energy supply requirements.\n* excavate: 발굴하다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "태양광 패널 생산에는 부족하고 값비싼 광물이 필요하다.",
+    "Heinberg는 재생 에너지로의 전환을 비교적 작은 변화로 본다.",
+    "콘크리트 구조물과 철강 요소를 생산하는 데에는 많은 양의 에너지가 필요하다.",
+    "재생 에너지 체계를 서두를수록 화석 에너지를 더 빨리 써야 한다.",
+    "전환 제안서는 주로 에너지 공급 요건에 초점을 맞춘다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Humans for centuries have dreamed of machines that could become intelligent and make human-like decisions. There have been myths about robots, automatons, and artificial beings since ancient Greece (e.g., the myth of Pandora, who released ills upon the world). Likewise, literature throughout history has dreamed of creating human-like creatures and thinking machines (e.g., Mary Shelley’s Frankenstein). In 1950, British mathematician Alan Turing asked whether machines could think and reason like humans and then developed the Turing test to measure a machine’s intelligence and whether the machines can think autonomously. A few years later, MIT professor John McCarthy coined “artificial intelligence,” replacing the previously used expression “automata studies.” Since then, artificial intelligence has become the study and practice of “making intelligent machines” that are programmed to think like humans — endowed by their creators with reasoning and learning.\n* automaton: 자동 장치 ** endow: 부여하다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Robots Will Soon Replace Human Workers",
+    "Frankenstein: A True Story of Science",
+    "How to Pass the Turing Test",
+    "The Danger of Opening Pandora’s Box",
+    "From Ancient Myths to Thinking Machines"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Humans for centuries have dreamed of machines that could become intelligent and make human-like decisions. There have been myths about robots, automatons, and artificial beings since ancient Greece (e.g., the myth of Pandora, who released ills upon the world). Likewise, literature throughout history has dreamed of creating human-like creatures and thinking machines (e.g., Mary Shelley’s Frankenstein). In 1950, British mathematician Alan Turing asked whether machines could think and reason like humans and then developed the Turing test to measure a machine’s intelligence and whether the machines can think autonomously. A few years later, MIT professor John McCarthy coined “artificial intelligence,” replacing the previously used expression “automata studies.” Since then, artificial intelligence has become the study and practice of “making intelligent machines” that are programmed to think like humans — endowed by their creators with reasoning and learning.\n* automaton: 자동 장치 ** endow: 부여하다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "‘인공 지능’이라는 말은 Alan Turing이 처음 만들었다.",
+    "고대 그리스 때부터 인공적인 존재에 관한 신화가 있었다.",
+    "『Frankenstein』은 인간 같은 존재를 만드는 꿈을 담고 있다.",
+    "Turing은 기계의 지능을 측정하는 테스트를 개발했다.",
+    "‘인공 지능’이라는 표현은 ‘자동 장치 연구’를 대신했다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Humans for centuries have dreamed of machines that could become intelligent and make human-like decisions. There have been myths about robots, automatons, and artificial beings since ancient Greece (e.g., the myth of Pandora, who released ills upon the world). Likewise, literature throughout history has dreamed of creating human-like creatures and thinking machines (e.g., Mary Shelley’s Frankenstein). In 1950, British mathematician Alan Turing asked whether machines could think and reason like humans and then developed the Turing test to measure a machine’s intelligence and whether the machines can think autonomously. A few years later, MIT professor John McCarthy coined “artificial intelligence,” replacing the previously used expression “automata studies.” Since then, artificial intelligence has become the study and practice of “making intelligent machines” that are programmed to think like humans — endowed by their creators with reasoning and learning.\n* automaton: 자동 장치 ** endow: 부여하다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "인공 지능은 고대 그리스에서 이미 실현되었다.",
+    "문학은 오랫동안 과학의 발전을 방해해 왔다.",
+    "지능을 갖춘 기계에 대한 꿈은 오랜 역사를 지니며 인공 지능 연구로 이어졌다.",
+    "기계는 결코 인간처럼 생각할 수 없다.",
+    "튜링 테스트는 기계의 지능을 재는 방법으로서 오늘날에는 더 이상 쓰이지 않는다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "The desert tortoise has a simple solution for coping with Death Valley's extreme heat: It avoids it. The slow-moving creature hibernates during the winter and stays in its tunnel for much of the summer, meaning that it spends more than 90 percent of its life immobile. In fact, the tortoise usually only surfaces after a good rain. Then, it gets to work. The tortoise stocks up on water by eating plants and digging holes to collect rain. But to stay supplied with water through its extended hibernation, the reptile relies on something else — its highly sophisticated bladder. Unlike most animals, the tortoise's bladder acts as a holding tank, allowing it to reabsorb water back into its body. Incredibly, a desert tortoise can go a full year without taking in any freshwater at all. And because its bladder is so important to a tortoise's survival, park rangers often remind visitors not to stop and help the slow-movers across the road. Tortoises become so terrified when people pick them up that they empty their bladders, losing their precious water reserves.\n* hibernation: 동면 ** bladder: 방광",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "why tourists should feed wild tortoises",
+    "how the desert tortoise survives extreme heat and lack of water",
+    "the dangers of heavy rain in Death Valley",
+    "how tortoises dig tunnels to find food",
+    "the scientific reasons why tortoises live much longer than other reptiles"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "The desert tortoise has a simple solution for coping with Death Valley's extreme heat: It avoids it. The slow-moving creature hibernates during the winter and stays in its tunnel for much of the summer, meaning that it spends more than 90 percent of its life immobile. In fact, the tortoise usually only surfaces after a good rain. Then, it gets to work. The tortoise stocks up on water by eating plants and digging holes to collect rain. But to stay supplied with water through its extended hibernation, the reptile relies on something else — its highly sophisticated bladder. Unlike most animals, the tortoise's bladder acts as a holding tank, allowing it to reabsorb water back into its body. Incredibly, a desert tortoise can go a full year without taking in any freshwater at all. And because its bladder is so important to a tortoise's survival, park rangers often remind visitors not to stop and help the slow-movers across the road. Tortoises become so terrified when people pick them up that they empty their bladders, losing their precious water reserves.\n* hibernation: 동면 ** bladder: 방광",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "사막거북은 겨울 동안 동면한다.",
+    "사막거북은 비가 온 뒤에 주로 밖으로 나온다.",
+    "사막거북은 식물을 먹고 땅에 구멍을 파서 빗물을 모은다.",
+    "사막거북은 일생의 대부분을 활발히 돌아다니며 보낸다.",
+    "사막거북은 겁에 질리면 방광을 비운다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "The desert tortoise has a simple solution for coping with Death Valley's extreme heat: It avoids it. The slow-moving creature hibernates during the winter and stays in its tunnel for much of the summer, meaning that it spends more than 90 percent of its life immobile. In fact, the tortoise usually only surfaces after a good rain. Then, it gets to work. The tortoise stocks up on water by eating plants and digging holes to collect rain. But to stay supplied with water through its extended hibernation, the reptile relies on something else — its highly sophisticated bladder. Unlike most animals, the tortoise's bladder acts as a holding tank, allowing it to reabsorb water back into its body. Incredibly, a desert tortoise can go a full year without taking in any freshwater at all. And because its bladder is so important to a tortoise's survival, park rangers often remind visitors not to stop and help the slow-movers across the road. Tortoises become so terrified when people pick them up that they empty their bladders, losing their precious water reserves.\n* hibernation: 동면 ** bladder: 방광",
+   "q": "윗글에서 공원 관리인들이 방문객에게 거북을 도와주지 말라고 하는 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "거북이 놀라서 방광의 물을 비워 버릴 수 있어서",
+    "거북이 사람을 물어 다치게 할 수 있어서",
+    "거북이 스스로 길을 건너는 것을 좋아해서",
+    "거북을 만지는 것이 국립공원 규칙으로 금지되어 있어서",
+    "거북이 사람의 냄새를 아주 싫어해서"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "Imagine you are pedalling your bicycle on a level road. You stop pedalling: no force is now acting to move you forward. What happens? You gradually slow down. How could you slow down more suddenly, in a shorter distance? By putting the brakes on. Because the brakes change your movement, making you slow down more suddenly, they must be exerting a force on the bicycle and you, as they grip and rub on the wheel-rims. This is the force called friction, which tends to slow down moving things by acting in the direction opposite to movement, that is backwards. Even without the brakes on, there are other friction forces acting on you and your bicycle, which also slow you down. One of these is friction in the wheels rubbing on the axles. Another is air resistance, which you can feel, pushing you backwards as you and the bicycle move forwards. When you apply these ideas to something around you, like a cart, you can see what could be generating friction: mainly the axles rubbing on the body as they rotate.\n* axle: (바퀴의) 축 ** rim: 테두리",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how to ride a bicycle faster and more safely on a level road",
+    "the history of bicycle brakes",
+    "friction as a force that slows down moving objects",
+    "why carts need more than two wheels",
+    "the benefits of cycling for your health"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "Imagine you are pedalling your bicycle on a level road. You stop pedalling: no force is now acting to move you forward. What happens? You gradually slow down. How could you slow down more suddenly, in a shorter distance? By putting the brakes on. Because the brakes change your movement, making you slow down more suddenly, they must be exerting a force on the bicycle and you, as they grip and rub on the wheel-rims. This is the force called friction, which tends to slow down moving things by acting in the direction opposite to movement, that is backwards. Even without the brakes on, there are other friction forces acting on you and your bicycle, which also slow you down. One of these is friction in the wheels rubbing on the axles. Another is air resistance, which you can feel, pushing you backwards as you and the bicycle move forwards. When you apply these ideas to something around you, like a cart, you can see what could be generating friction: mainly the axles rubbing on the body as they rotate.\n* axle: (바퀴의) 축 ** rim: 테두리",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "페달 밟기를 멈추면 평평한 길에서도 자전거는 점점 속도가 느려진다.",
+    "브레이크는 바퀴 테두리를 잡고 문질러 힘을 가한다.",
+    "마찰은 운동과 반대 방향으로 작용한다.",
+    "공기 저항은 자전거를 탄 사람을 뒤로 미는 힘이다.",
+    "브레이크를 걸지 않으면 자전거에는 어떤 마찰력도 작용하지 않는다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "Imagine you are pedalling your bicycle on a level road. You stop pedalling: no force is now acting to move you forward. What happens? You gradually slow down. How could you slow down more suddenly, in a shorter distance? By putting the brakes on. Because the brakes change your movement, making you slow down more suddenly, they must be exerting a force on the bicycle and you, as they grip and rub on the wheel-rims. This is the force called friction, which tends to slow down moving things by acting in the direction opposite to movement, that is backwards. Even without the brakes on, there are other friction forces acting on you and your bicycle, which also slow you down. One of these is friction in the wheels rubbing on the axles. Another is air resistance, which you can feel, pushing you backwards as you and the bicycle move forwards. When you apply these ideas to something around you, like a cart, you can see what could be generating friction: mainly the axles rubbing on the body as they rotate.\n* axle: (바퀴의) 축 ** rim: 테두리",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nFriction, which acts (A) ______ to the direction of movement, (B) ______ moving objects even when no brakes are used.",
+   "choices": [
+    "parallel … speeds up",
+    "similar … pushes forward",
+    "equal … lifts up",
+    "related … turns around",
+    "opposite … slows down"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "All editing systems are now nonlinear computer-based systems that allow random access to any video shot or scene without having to fast forward or fast reverse to find it. Nonlinear systems can create a range of special effects, such as slow motion, wipes and dissolves. Another highlight of a digital nonlinear system is its random access process that makes it easy for an editor to find desired shots or scenes without having to spend time fast forwarding or rewinding videotape. With nonlinear editing, shots or scenes can be easily added or removed anywhere in the program, and the computer adjusts the program length automatically. Linear editing was like composing a paper on a typewriter. If a mistake was made or new information needed to be added the whole piece had to be retyped. Nonlinear editing, on the other hand, is like using a word processing program. If a mistake is made, it is easily deleted and fixed with a few keystrokes, and new information can be added easily.\n* linear: 선형의",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "why typewriters are still popular among writers",
+    "how to film special effects",
+    "the advantages of nonlinear editing systems",
+    "the difficulties of learning video editing",
+    "the history of videotape"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "All editing systems are now nonlinear computer-based systems that allow random access to any video shot or scene without having to fast forward or fast reverse to find it. Nonlinear systems can create a range of special effects, such as slow motion, wipes and dissolves. Another highlight of a digital nonlinear system is its random access process that makes it easy for an editor to find desired shots or scenes without having to spend time fast forwarding or rewinding videotape. With nonlinear editing, shots or scenes can be easily added or removed anywhere in the program, and the computer adjusts the program length automatically. Linear editing was like composing a paper on a typewriter. If a mistake was made or new information needed to be added the whole piece had to be retyped. Nonlinear editing, on the other hand, is like using a word processing program. If a mistake is made, it is easily deleted and fixed with a few keystrokes, and new information can be added easily.\n* linear: 선형의",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "선형 편집에서는 실수를 키 몇 번으로 쉽게 고칠 수 있었다.",
+    "비선형 시스템은 빨리 감기 없이도 어떤 장면이든 임의로 접근할 수 있게 해 준다.",
+    "비선형 시스템으로 슬로모션 같은 특수 효과를 만들 수 있다.",
+    "비선형 편집에서는 컴퓨터가 프로그램 길이를 자동으로 조정한다.",
+    "선형 편집은 타자기로 글을 쓰는 것과 같았다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "All editing systems are now nonlinear computer-based systems that allow random access to any video shot or scene without having to fast forward or fast reverse to find it. Nonlinear systems can create a range of special effects, such as slow motion, wipes and dissolves. Another highlight of a digital nonlinear system is its random access process that makes it easy for an editor to find desired shots or scenes without having to spend time fast forwarding or rewinding videotape. With nonlinear editing, shots or scenes can be easily added or removed anywhere in the program, and the computer adjusts the program length automatically. Linear editing was like composing a paper on a typewriter. If a mistake was made or new information needed to be added the whole piece had to be retyped. Nonlinear editing, on the other hand, is like using a word processing program. If a mistake is made, it is easily deleted and fixed with a few keystrokes, and new information can be added easily.\n* linear: 선형의",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Typewriters: The Best Tools for Writers",
+    "Why Videotape Will Never Disappear Completely",
+    "Special Effects Ruin Good Films",
+    "Editing Made Easy: The Nonlinear Revolution",
+    "Linear Editing Saves Time and Money"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "A morally good person is one who does morally bad actions significantly less often than most and does morally good ones significantly more often than most. In judging a person not only her actions but also her intentions and motives are relevant. A morally good person must intend to do morally good actions and intend to avoid morally bad ones. A person who unintentionally prevents harm to others and does not harm them simply because things do not turn out as she intends is not morally good. Although this kind of situation generally occurs only in slapstick movies, it is worth mentioning to avoid the false impression that it is the actual consequences of a person's actions that count toward her being judged morally good or bad. But actual consequences are important. A person who always tries to prevent harm but never does, is not generally thought of as morally good. Of such a person, it may be said that she means well; but, contrary to Kant, some results are necessary before she is regarded as morally good.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "도덕적 판단에서는 행동의 의도만이 중요하다.",
+    "도덕적으로 선한 사람으로 판단되려면 의도뿐 아니라 실제 결과도 필요하다.",
+    "실수로 좋은 결과를 낸 사람도 도덕적으로 선한 사람으로 평가받아야 한다.",
+    "도덕적 판단의 기준은 사람마다 완전히 다르다.",
+    "좋은 의도는 언제나 좋은 결과로 이어진다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "A morally good person is one who does morally bad actions significantly less often than most and does morally good ones significantly more often than most. In judging a person not only her actions but also her intentions and motives are relevant. A morally good person must intend to do morally good actions and intend to avoid morally bad ones. A person who unintentionally prevents harm to others and does not harm them simply because things do not turn out as she intends is not morally good. Although this kind of situation generally occurs only in slapstick movies, it is worth mentioning to avoid the false impression that it is the actual consequences of a person's actions that count toward her being judged morally good or bad. But actual consequences are important. A person who always tries to prevent harm but never does, is not generally thought of as morally good. Of such a person, it may be said that she means well; but, contrary to Kant, some results are necessary before she is regarded as morally good.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "필자는 칸트와 같이 의도만으로 충분하다고 본다.",
+    "도덕적으로 선한 사람은 나쁜 행동을 대부분의 사람보다 덜 자주 한다.",
+    "사람을 판단할 때 의도와 동기도 관련이 있다.",
+    "의도치 않게 해를 막은 사람은 도덕적으로 선하지 않다.",
+    "늘 해를 막으려 하지만 끝내 막지 못하는 사람은 대체로 선하다고 여겨지지 않는다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "A morally good person is one who does morally bad actions significantly less often than most and does morally good ones significantly more often than most. In judging a person not only her actions but also her intentions and motives are relevant. A morally good person must intend to do morally good actions and intend to avoid morally bad ones. A person who unintentionally prevents harm to others and does not harm them simply because things do not turn out as she intends is not morally good. Although this kind of situation generally occurs only in slapstick movies, it is worth mentioning to avoid the false impression that it is the actual consequences of a person's actions that count toward her being judged morally good or bad. But actual consequences are important. A person who always tries to prevent harm but never does, is not generally thought of as morally good. Of such a person, it may be said that she means well; but, contrary to Kant, some results are necessary before she is regarded as morally good.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nTo be judged morally good, a person needs not only good (A) ______ but also some actual (B) ______.",
+   "choices": [
+    "friends … plans",
+    "luck … mistakes",
+    "habits … excuses",
+    "appearances … rewards",
+    "intentions … results"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Vision is influenced by our preconceptions about reality. In viewing a scene, we establish unconscious hierarchies that reflect our functional relationship to objects and our momentary priorities. For example, when visualizing a hammer in our mind's eye, we tend to “see” it in profile or at some other “ready for use” angle. One would probably not visualize a hammer as seen from the top so that the handle is hidden by the hammer's head. The functional relationship we have with objects creates visual expectations that interfere with our ability to see “like a camera.” The camera, like the human eye, sees only shapes and colors. It documents the world impartially through a lens that is similar to the eye. When we look at them carefully, photographs are often surprising because they don't interpret confusing details but simply serve them up to us with a mechanical indifference. And because of their flatness, photographs often contain areas that appear as unrecognizable colors and shapes.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the history of the camera lens",
+    "tips for taking better photographs",
+    "how our preconceptions shape what we see",
+    "why hammers are hard to draw",
+    "the similarities between eyes and computers"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Vision is influenced by our preconceptions about reality. In viewing a scene, we establish unconscious hierarchies that reflect our functional relationship to objects and our momentary priorities. For example, when visualizing a hammer in our mind's eye, we tend to “see” it in profile or at some other “ready for use” angle. One would probably not visualize a hammer as seen from the top so that the handle is hidden by the hammer's head. The functional relationship we have with objects creates visual expectations that interfere with our ability to see “like a camera.” The camera, like the human eye, sees only shapes and colors. It documents the world impartially through a lens that is similar to the eye. When we look at them carefully, photographs are often surprising because they don't interpret confusing details but simply serve them up to us with a mechanical indifference. And because of their flatness, photographs often contain areas that appear as unrecognizable colors and shapes.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "우리는 망치를 대개 옆모습이나 쓰기 좋은 각도로 떠올린다.",
+    "카메라는 기능적 관계에 따라 대상을 해석하여 보여 준다.",
+    "사물과의 기능적 관계는 시각적 기대를 만든다.",
+    "카메라는 사람의 눈처럼 모양과 색깔만을 본다.",
+    "사진은 평면성 때문에 알아보기 힘든 부분을 담기도 한다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Vision is influenced by our preconceptions about reality. In viewing a scene, we establish unconscious hierarchies that reflect our functional relationship to objects and our momentary priorities. For example, when visualizing a hammer in our mind's eye, we tend to “see” it in profile or at some other “ready for use” angle. One would probably not visualize a hammer as seen from the top so that the handle is hidden by the hammer's head. The functional relationship we have with objects creates visual expectations that interfere with our ability to see “like a camera.” The camera, like the human eye, sees only shapes and colors. It documents the world impartially through a lens that is similar to the eye. When we look at them carefully, photographs are often surprising because they don't interpret confusing details but simply serve them up to us with a mechanical indifference. And because of their flatness, photographs often contain areas that appear as unrecognizable colors and shapes.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Cameras Lie About the World",
+    "Hammers: The Most Useful Tool",
+    "Photographs Always Show Exactly What We Expect to See",
+    "Seeing Like a Camera Is Harder Than It Sounds",
+    "Our Eyes Never Make Mistakes"
+   ],
+   "ans": "④"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "우리의 경험은 기분에 영향을 미치지만, 우리는 돌풍이 불 때마다 완전히 새로운 방향으로 날아가지는 않는다.",
+   "bogi": "by each gust of wind / we are not blown / while our experiences affect our mood, / in a completely new direction",
+   "ans": "While our experiences affect our mood, we are not blown in a completely new direction by each gust of wind.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "아이들은 간절히 원하던 것을 얻으면 남은 평생 행복할 거라고 믿는다.",
+   "bogi": "they believe / for the rest of their lives / when they get what they’ve longed for, / they will be happy",
+   "ans": "When they get what they’ve longed for, they believe they will be happy for the rest of their lives.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "결국 여러분의 수면 욕구는 압도적이 되고, 여러분은 어쩔 수 없이 잠을 조금이라도 자게 된다.",
+   "bogi": "and you / become overwhelming / eventually your need for sleep / be forced to get some sleep",
+   "ans": "Eventually your need for sleep becomes overwhelming and you are forced to get some sleep.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이 천연 화학 물질은 깨어 있는 시간이 늘어날수록 혈액 속에 쌓인다.",
+   "bogi": "as time awake increases / builds up / this natural chemical / in your blood",
+   "ans": "This natural chemical builds up in your blood as time awake increases.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "인용된 숫자가 ‘정확한’지 아닌지는 내가 그것으로 무엇을 하려고 하는지에 달려 있다.",
+   "bogi": "depend on / whether or not / what I’m intending to do with it / the quoted number is “precise”",
+   "ans": "Whether or not the quoted number is “precise” depends on what I’m intending to do with it.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 재생 에너지 체계를 향해 더 강하게 밀어붙일수록, 건설 과정에 화석 에너지를 더 빨리 써야 한다.",
+   "bogi": "the faster we have to use fossil energy / the harder we push / for the construction process / towards a renewable energy system,",
+   "ans": "The harder we push towards a renewable energy system, the faster we have to use fossil energy for the construction process.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "인간은 수 세기 동안 지능을 갖추고 인간과 같은 결정을 내릴 수 있는 기계를 꿈꿔 왔다.",
+   "bogi": "of machines / humans for centuries / that could become intelligent and make human-like decisions / dream",
+   "ans": "Humans for centuries have dreamed of machines that could become intelligent and make human-like decisions.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "1950년에 영국의 수학자 Alan Turing은 기계가 인간처럼 생각하고 추론할 수 있는지 물었다.",
+   "bogi": "whether machines could / in 1950, British mathematician Alan Turing / think and reason like humans / asked",
+   "ans": "In 1950, British mathematician Alan Turing asked whether machines could think and reason like humans.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 느리게 움직이는 동물은 겨울 동안 동면하고 여름의 상당 기간을 굴속에서 지낸다.",
+   "bogi": "for much of the summer / hibernate during the winter / the slow-moving creature / and stay in its tunnel",
+   "ans": "The slow-moving creature hibernates during the winter and stays in its tunnel for much of the summer.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "마찰은 운동과 반대 방향으로 작용하여 움직이는 물체의 속도를 늦추는 경향이 있다.",
+   "bogi": "by acting / friction tends to slow down / in the direction opposite to movement / moving things",
+   "ans": "Friction tends to slow down moving things by acting in the direction opposite to movement.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "실수가 생기면, 그것은 키 몇 번만 눌러 쉽게 지우고 고칠 수 있다.",
+   "bogi": "with a few keystrokes / if a mistake / it is easily deleted and fixed / be made,",
+   "ans": "If a mistake is made, it is easily deleted and fixed with a few keystrokes.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "망치를 마음속으로 떠올릴 때, 우리는 그것을 옆모습이나 다른 ‘바로 쓸 수 있는’ 각도로 ‘보는’ 경향이 있다.",
+   "bogi": "in profile or at some other “ready for use” angle / we tend to “see” it / when visualizing a hammer in our mind’s eye,",
+   "ans": "When visualizing a hammer in our mind’s eye, we tend to “see” it in profile or at some other “ready for use” angle.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 선수가 부상을 당하지 않았다면, 우리 팀은 지난 시즌 선수권 대회에서 우승했을 것이다.",
+   "bogi": "our team / would have won the championship / if the player / last season / not be injured,",
+   "ans": "If the player had not been injured, our team would have won the championship last season.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "의사는 내 아버지에게 출근하기 전 매일 아침 30분씩 걸어야 한다고 권했다.",
+   "bogi": "for thirty minutes every morning / that my father / the doctor recommended / walk / before going to work",
+   "ans": "The doctor recommended that my father walk for thirty minutes every morning before going to work.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "My sister’s eyes are red and swollen; she must cry for hours after watching the sad movie last night.",
+   "ans": "must cry → must have cried"
+  },
+  {
+   "k": "fix",
+   "q": "The doctor insisted that my grandfather stops smoking for the sake of his health.",
+   "ans": "stops → stop"
+  },
+  {
+   "k": "fix",
+   "q": "You had not better swim in the river after heavy rain, because the water is too fast and dangerous.",
+   "ans": "had not better → had better not"
+  },
+  {
+   "k": "fix",
+   "q": "If I were you, I would not to spend all my allowance on snacks and mobile games; saving money is ultimately more meaningful.",
+   "ans": "would not to spend → would not spend"
+  },
+  {
+   "k": "fix",
+   "q": "If she had taken the subway instead of a taxi, she would arrive at the important meeting with the foreign investors on time yesterday morning.",
+   "ans": "would arrive → would have arrived"
+  },
+  {
+   "k": "fix",
+   "q": "If I had studied harder in middle school, I would have been more confident in my high school classes now.",
+   "ans": "would have been → would be"
+  },
+  {
+   "k": "fix",
+   "q": "I wish I can visit my grandparents more often, but they live too far away from Seoul.",
+   "ans": "can → could"
+  },
+  {
+   "k": "fix",
+   "q": "The two brothers talk as if they are best friends, but they actually argue about trivial things every day at home.",
+   "ans": "are → were"
+  },
+  {
+   "k": "fix",
+   "q": "Had the coach chooses a different strategy in the second half, our team could have won the final game.",
+   "ans": "chooses → chosen"
+  },
+  {
+   "k": "fix",
+   "q": "My family is used to eat dinner together at seven every evening, even on busy weekdays.",
+   "ans": "eat → eating"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "Whether we feel happy or sad, content or discontent, is not determined merely by each individual successive moment of life experience — a good thing happens and I'm happy, a bad thing happens and I'm sad.",
+   "ans": "우리가 행복하다고 느끼는지 슬프다고 느끼는지, 만족하는지 불만족하는지는 단지 삶의 경험의 각각의 연속적인 순간에 의해서만 결정되는 것은 아니다 — 좋은 일이 일어나면 나는 행복하고, 나쁜 일이 일어나면 나는 슬프다는 식으로."
+  },
+  {
+   "k": "tr",
+   "q": "As humans, we adjust — to new information and events both good and bad — and return to our personal default level of well-being.",
+   "ans": "인간으로서 우리는 좋든 나쁘든 새로운 정보와 사건에 적응하고, 자신의 기본적인 행복 수준으로 돌아간다."
+  },
+  {
+   "k": "tr",
+   "q": "There will be highs and lows, but over time, like water seeking its own level, we are pulled toward our baseline — back up after bad news and back down after good.",
+   "ans": "기복은 있겠지만, 시간이 지나면서 제 수위를 찾는 물처럼 우리는 기준선으로 끌려간다 — 나쁜 소식 뒤에는 다시 올라오고 좋은 소식 뒤에는 다시 내려온다."
+  },
+  {
+   "k": "tr",
+   "q": "Although you may put off going to sleep in order to squeeze more activities into your day, eventually your need for sleep becomes overwhelming and you are forced to get some sleep.",
+   "ans": "여러분은 하루에 더 많은 활동을 밀어 넣으려고 잠자리에 드는 것을 미룰지도 모르지만, 결국 수면 욕구가 압도적이 되어 어쩔 수 없이 잠을 조금이라도 자게 된다."
+  },
+  {
+   "k": "tr",
+   "q": "Thus, this molecule may be what your body uses to keep track of lost sleep and to trigger sleep when needed.",
+   "ans": "따라서 이 분자는 여러분의 몸이 부족한 잠을 추적하고 필요할 때 잠을 유발하는 데 사용하는 것일지도 모른다."
+  },
+  {
+   "k": "tr",
+   "q": "Because of such built-in molecular feedback, you can't become accustomed to getting less sleep than your body needs.",
+   "ans": "이러한 내장된 분자 피드백 때문에, 여러분은 몸이 필요로 하는 것보다 잠을 덜 자는 것에 익숙해질 수 없다."
+  },
+  {
+   "k": "tr",
+   "q": "One of the things that makes uncertainty difficult for members of the public to appreciate is that the significance of uncertainty is relative.",
+   "ans": "일반 대중이 불확실성을 제대로 이해하기 어렵게 만드는 것 중 하나는 불확실성의 중요성이 상대적이라는 점이다."
+  },
+  {
+   "k": "tr",
+   "q": "However, if the next digit is uncertain, that means the uncertainty in knowing the precise Earth-sun distance is larger than the distance between New York and Chicago!",
+   "ans": "그러나 그다음 자릿수가 불확실하다면, 그것은 지구와 태양 사이의 정확한 거리를 아는 데 있어서의 불확실성이 뉴욕과 시카고 사이의 거리보다 더 크다는 뜻이다!"
+  },
+  {
+   "k": "tr",
+   "q": "Whether or not the quoted number is “precise” therefore depends on what I'm intending to do with it.",
+   "ans": "따라서 인용된 숫자가 ‘정확한’지 아닌지는 내가 그것으로 무엇을 하려고 하는지에 달려 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Richard Heinberg, an American journalist, argues that in building the renewable energy infrastructure to stop global warming, we are actually involved in one of the greatest change projects in human history.",
+   "ans": "미국의 언론인 Richard Heinberg는 지구 온난화를 막기 위해 재생 에너지 기반 시설을 구축하면서 우리가 실제로는 인류 역사상 가장 큰 변화 프로젝트 중 하나에 관여하고 있다고 주장한다."
+  },
+  {
+   "k": "tr",
+   "q": "Thus, the harder we push towards a renewable energy system, the faster we have to use fossil energy for the construction process.",
+   "ans": "따라서 우리가 재생 에너지 체계를 향해 더 강하게 밀어붙일수록, 건설 과정에 화석 에너지를 더 빨리 써야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "Heinberg remarks that the cost of building this new energy infrastructure is seldom counted in transition proposals, which tend to focus just on energy supply requirements.",
+   "ans": "Heinberg는 이 새로운 에너지 기반 시설을 구축하는 비용이 전환 제안서에서 좀처럼 계산되지 않는데, 그 제안서들은 에너지 공급 요건에만 초점을 맞추는 경향이 있다고 말한다."
+  },
+  {
+   "k": "tr",
+   "q": "Humans for centuries have dreamed of machines that could become intelligent and make human-like decisions.",
+   "ans": "인간은 수 세기 동안 지능을 갖추고 인간과 같은 결정을 내릴 수 있는 기계를 꿈꿔 왔다."
+  },
+  {
+   "k": "tr",
+   "q": "In 1950, British mathematician Alan Turing asked whether machines could think and reason like humans and then developed the Turing test to measure a machine’s intelligence and whether the machines can think autonomously.",
+   "ans": "1950년에 영국의 수학자 Alan Turing은 기계가 인간처럼 생각하고 추론할 수 있는지 물었고, 그 후 기계의 지능과 기계가 자율적으로 생각할 수 있는지를 측정하기 위해 튜링 테스트를 개발했다."
+  },
+  {
+   "k": "tr",
+   "q": "A few years later, MIT professor John McCarthy coined “artificial intelligence,” replacing the previously used expression “automata studies.”",
+   "ans": "몇 년 후, MIT 교수 John McCarthy는 이전에 쓰이던 ‘자동 장치 연구’라는 표현을 대신하여 ‘인공 지능’이라는 말을 만들었다."
+  },
+  {
+   "k": "tr",
+   "q": "The desert tortoise has a simple solution for coping with Death Valley's extreme heat: It avoids it.",
+   "ans": "사막거북은 데스밸리의 극심한 더위에 대처하는 간단한 해결책을 가지고 있는데, 그것은 바로 더위를 피하는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "The slow-moving creature hibernates during the winter and stays in its tunnel for much of the summer, meaning that it spends more than 90 percent of its life immobile.",
+   "ans": "그 느리게 움직이는 동물은 겨울 동안 동면하고 여름의 상당 기간을 굴속에서 지내는데, 이는 그것이 일생의 90퍼센트 넘게 움직이지 않고 지낸다는 뜻이다."
+  },
+  {
+   "k": "tr",
+   "q": "Tortoises become so terrified when people pick them up that they empty their bladders, losing their precious water reserves.",
+   "ans": "거북은 사람들이 자신을 들어 올리면 너무 겁에 질려 방광을 비우게 되고, 그로 인해 소중한 저장 수분을 잃는다."
+  },
+  {
+   "k": "tr",
+   "q": "You stop pedalling: no force is now acting to move you forward.",
+   "ans": "여러분이 페달 밟기를 멈추면, 이제 여러분을 앞으로 움직이게 하는 힘은 전혀 작용하지 않는다."
+  },
+  {
+   "k": "tr",
+   "q": "This is the force called friction, which tends to slow down moving things by acting in the direction opposite to movement, that is backwards.",
+   "ans": "이것이 마찰이라고 불리는 힘인데, 그것은 운동과 반대 방향, 즉 뒤쪽으로 작용하여 움직이는 물체의 속도를 늦추는 경향이 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Another is air resistance, which you can feel, pushing you backwards as you and the bicycle move forwards.",
+   "ans": "또 다른 하나는 공기 저항인데, 여러분과 자전거가 앞으로 나아갈 때 그것이 여러분을 뒤로 미는 것을 느낄 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "All editing systems are now nonlinear computer-based systems that allow random access to any video shot or scene without having to fast forward or fast reverse to find it.",
+   "ans": "이제 모든 편집 시스템은 영상의 어떤 컷이나 장면이든 찾기 위해 빨리 감거나 되감을 필요 없이 그것에 임의로 접근할 수 있게 해 주는 비선형 컴퓨터 기반 시스템이다."
+  },
+  {
+   "k": "tr",
+   "q": "If a mistake was made or new information needed to be added the whole piece had to be retyped.",
+   "ans": "실수가 생기거나 새로운 정보를 추가해야 하면 글 전체를 다시 타자로 쳐야 했다."
+  },
+  {
+   "k": "tr",
+   "q": "Nonlinear editing, on the other hand, is like using a word processing program.",
+   "ans": "반면에 비선형 편집은 워드 프로세서 프로그램을 사용하는 것과 같다."
+  },
+  {
+   "k": "tr",
+   "q": "A morally good person is one who does morally bad actions significantly less often than most and does morally good ones significantly more often than most.",
+   "ans": "도덕적으로 선한 사람은 대부분의 사람보다 도덕적으로 나쁜 행동을 상당히 덜 자주 하고 도덕적으로 좋은 행동을 상당히 더 자주 하는 사람이다."
+  },
+  {
+   "k": "tr",
+   "q": "A person who unintentionally prevents harm to others and does not harm them simply because things do not turn out as she intends is not morally good.",
+   "ans": "단지 일이 자신이 의도한 대로 되지 않았다는 이유로 의도치 않게 다른 사람들에게 해가 가는 것을 막고 그들에게 해를 끼치지 않는 사람은 도덕적으로 선하지 않다."
+  },
+  {
+   "k": "tr",
+   "q": "Of such a person, it may be said that she means well; but, contrary to Kant, some results are necessary before she is regarded as morally good.",
+   "ans": "그런 사람에 대해서는 선의를 가지고 있다고 말할 수는 있겠지만, 칸트의 생각과는 달리 그 사람이 도덕적으로 선하다고 여겨지려면 어느 정도의 결과가 필요하다."
+  },
+  {
+   "k": "tr",
+   "q": "Vision is influenced by our preconceptions about reality.",
+   "ans": "시각은 현실에 대한 우리의 선입견에 영향을 받는다."
+  },
+  {
+   "k": "tr",
+   "q": "The functional relationship we have with objects creates visual expectations that interfere with our ability to see “like a camera.”",
+   "ans": "우리가 사물과 맺는 기능적 관계는 ‘카메라처럼’ 보는 우리의 능력을 방해하는 시각적 기대를 만들어 낸다."
+  },
+  {
+   "k": "tr",
+   "q": "It documents the world impartially through a lens that is similar to the eye.",
+   "ans": "그것은 눈과 비슷한 렌즈를 통해 세상을 치우침 없이 기록한다."
+  }
+ ]
+}

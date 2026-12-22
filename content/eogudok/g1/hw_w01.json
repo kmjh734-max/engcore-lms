@@ -1,0 +1,1336 @@
+{
+ "voca": [
+  {
+   "k": "meaning",
+   "q": "skeptical",
+   "ans": "회의적인"
+  },
+  {
+   "k": "meaning",
+   "q": "citizenship",
+   "ans": "시민 의식, 시민권"
+  },
+  {
+   "k": "meaning",
+   "q": "identity",
+   "ans": "정체성"
+  },
+  {
+   "k": "meaning",
+   "q": "layer",
+   "ans": "층층이 쌓다"
+  },
+  {
+   "k": "meaning",
+   "q": "precisely",
+   "ans": "정확히, 바로"
+  },
+  {
+   "k": "meaning",
+   "q": "obligation",
+   "ans": "의무"
+  },
+  {
+   "k": "meaning",
+   "q": "unsatisfied",
+   "ans": "불만족한"
+  },
+  {
+   "k": "meaning",
+   "q": "miraculously",
+   "ans": "기적적으로"
+  },
+  {
+   "k": "meaning",
+   "q": "meaningfully",
+   "ans": "의미 있게"
+  },
+  {
+   "k": "meaning",
+   "q": "alter",
+   "ans": "바꾸다"
+  },
+  {
+   "k": "meaning",
+   "q": "sprinkle",
+   "ans": "뿌리다"
+  },
+  {
+   "k": "meaning",
+   "q": "approach",
+   "ans": "접근 방식"
+  },
+  {
+   "k": "meaning",
+   "q": "perception",
+   "ans": "인식"
+  },
+  {
+   "k": "meaning",
+   "q": "property",
+   "ans": "속성, 특성"
+  },
+  {
+   "k": "meaning",
+   "q": "phenomenon",
+   "ans": "현상 (복수 phenomena)"
+  },
+  {
+   "k": "meaning",
+   "q": "demonstrate",
+   "ans": "보여 주다, 입증하다"
+  },
+  {
+   "k": "meaning",
+   "q": "fundamental",
+   "ans": "기본적인, 근본적인"
+  },
+  {
+   "k": "meaning",
+   "q": "internalize",
+   "ans": "내면화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "misconduct",
+   "ans": "위법 행위, 비행"
+  },
+  {
+   "k": "meaning",
+   "q": "expose",
+   "ans": "드러내다, 폭로하다"
+  },
+  {
+   "k": "meaning",
+   "q": "informant",
+   "ans": "제보자"
+  },
+  {
+   "k": "meaning",
+   "q": "violation",
+   "ans": "위반"
+  },
+  {
+   "k": "meaning",
+   "q": "undetected",
+   "ans": "발각되지 않은"
+  },
+  {
+   "k": "meaning",
+   "q": "consequence",
+   "ans": "(좋지 않은) 결과"
+  },
+  {
+   "k": "meaning",
+   "q": "disconnected",
+   "ans": "동떨어진, 단절된"
+  },
+  {
+   "k": "meaning",
+   "q": "premature",
+   "ans": "때 이른, 시기상조의"
+  },
+  {
+   "k": "meaning",
+   "q": "accomplishment",
+   "ans": "성취"
+  },
+  {
+   "k": "meaning",
+   "q": "romanticize",
+   "ans": "낭만화하다, 미화하다"
+  },
+  {
+   "k": "meaning",
+   "q": "integrate",
+   "ans": "통합하다, 받아들이다"
+  },
+  {
+   "k": "meaning",
+   "q": "induce",
+   "ans": "유발하다, 일으키다"
+  },
+  {
+   "k": "spell",
+   "q": "회의적인",
+   "ans": "skeptical"
+  },
+  {
+   "k": "spell",
+   "q": "시민 의식, 시민권",
+   "ans": "citizenship"
+  },
+  {
+   "k": "spell",
+   "q": "정체성",
+   "ans": "identity"
+  },
+  {
+   "k": "spell",
+   "q": "층층이 쌓다",
+   "ans": "layer"
+  },
+  {
+   "k": "spell",
+   "q": "정확히, 바로",
+   "ans": "precisely"
+  },
+  {
+   "k": "spell",
+   "q": "의무",
+   "ans": "obligation"
+  },
+  {
+   "k": "spell",
+   "q": "불만족한",
+   "ans": "unsatisfied"
+  },
+  {
+   "k": "spell",
+   "q": "기적적으로",
+   "ans": "miraculously"
+  },
+  {
+   "k": "spell",
+   "q": "의미 있게",
+   "ans": "meaningfully"
+  },
+  {
+   "k": "spell",
+   "q": "바꾸다",
+   "ans": "alter"
+  },
+  {
+   "k": "spell",
+   "q": "뿌리다",
+   "ans": "sprinkle"
+  },
+  {
+   "k": "spell",
+   "q": "접근 방식",
+   "ans": "approach"
+  },
+  {
+   "k": "spell",
+   "q": "인식",
+   "ans": "perception"
+  },
+  {
+   "k": "spell",
+   "q": "속성, 특성",
+   "ans": "property"
+  },
+  {
+   "k": "spell",
+   "q": "현상",
+   "ans": "phenomenon"
+  },
+  {
+   "k": "spell",
+   "q": "보여 주다, 입증하다",
+   "ans": "demonstrate"
+  },
+  {
+   "k": "spell",
+   "q": "기본적인, 근본적인",
+   "ans": "fundamental"
+  },
+  {
+   "k": "spell",
+   "q": "내면화하다",
+   "ans": "internalize"
+  },
+  {
+   "k": "spell",
+   "q": "위법 행위, 비행",
+   "ans": "misconduct"
+  },
+  {
+   "k": "spell",
+   "q": "드러내다, 폭로하다",
+   "ans": "expose"
+  },
+  {
+   "k": "spell",
+   "q": "제보자",
+   "ans": "informant"
+  },
+  {
+   "k": "spell",
+   "q": "위반",
+   "ans": "violation"
+  },
+  {
+   "k": "spell",
+   "q": "발각되지 않은",
+   "ans": "undetected"
+  },
+  {
+   "k": "spell",
+   "q": "(좋지 않은) 결과",
+   "ans": "consequence"
+  },
+  {
+   "k": "spell",
+   "q": "동떨어진, 단절된",
+   "ans": "disconnected"
+  },
+  {
+   "k": "spell",
+   "q": "때 이른, 시기상조의",
+   "ans": "premature"
+  },
+  {
+   "k": "spell",
+   "q": "성취",
+   "ans": "accomplishment"
+  },
+  {
+   "k": "spell",
+   "q": "낭만화하다, 미화하다",
+   "ans": "romanticize"
+  },
+  {
+   "k": "spell",
+   "q": "통합하다, 받아들이다",
+   "ans": "integrate"
+  },
+  {
+   "k": "spell",
+   "q": "유발하다, 일으키다",
+   "ans": "induce"
+  },
+  {
+   "k": "context",
+   "q": "Many scientists remain ____ about the claim that the new diet can cure serious diseases.",
+   "hint": "s",
+   "ans": "skeptical",
+   "ko": "많은 과학자들은 그 새로운 식단이 심각한 질병을 치료할 수 있다는 주장에 대해 여전히 회의적이다."
+  },
+  {
+   "k": "context",
+   "q": "The reporter ____ the company’s illegal activities after receiving secret documents from a former employee.",
+   "hint": "e",
+   "ans": "exposed",
+   "ko": "그 기자는 한 전직 직원에게서 비밀 문서를 받은 뒤 그 회사의 불법 행위를 폭로했다."
+  },
+  {
+   "k": "context",
+   "q": "Drinking too much coffee late at night can ____ headaches and make it hard to fall asleep.",
+   "hint": "i",
+   "ans": "induce",
+   "ko": "늦은 밤에 커피를 너무 많이 마시면 두통이 생기고 잠들기 어려워질 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "It is ____ to celebrate the success of the project before the final results come out.",
+   "hint": "p",
+   "ans": "premature",
+   "ko": "최종 결과가 나오기 전에 그 프로젝트의 성공을 축하하는 것은 시기상조이다."
+  },
+  {
+   "k": "context",
+   "q": "Moving to a new country forced the family to ____ their daily routine completely.",
+   "hint": "a",
+   "ans": "alter",
+   "ko": "새 나라로 이사하면서 그 가족은 일상생활을 완전히 바꿀 수밖에 없었다."
+  },
+  {
+   "k": "context",
+   "q": "Children slowly ____ the values of their parents and later act on them without thinking.",
+   "hint": "i",
+   "ans": "internalize",
+   "ko": "아이들은 부모의 가치관을 서서히 내면화하고, 나중에는 생각하지 않고도 그것에 따라 행동한다."
+  },
+  {
+   "k": "context",
+   "q": "The experiment clearly ____ that plants grow faster when they get more sunlight and water.",
+   "hint": "d",
+   "ans": "demonstrated",
+   "ko": "그 실험은 식물이 햇빛과 물을 더 많이 받으면 더 빨리 자란다는 것을 분명히 보여 주었다."
+  },
+  {
+   "k": "context",
+   "q": "A rainbow is a natural ____ caused by sunlight passing through drops of water in the air.",
+   "hint": "p",
+   "ans": "phenomenon",
+   "ko": "무지개는 햇빛이 공기 중의 물방울을 통과하면서 생기는 자연 현상이다."
+  },
+  {
+   "k": "context",
+   "q": "Winning first prize at the national science contest was the greatest ____ of my school life.",
+   "hint": "a",
+   "ans": "accomplishment",
+   "ko": "전국 과학 대회에서 1등을 한 것은 내 학창 시절의 가장 큰 성취였다."
+  },
+  {
+   "k": "context",
+   "q": "Under the law, parents have an ____ to send their children to school until a certain age.",
+   "hint": "o",
+   "ans": "obligation",
+   "ko": "법에 따라 부모는 일정한 나이까지 자녀를 학교에 보낼 의무가 있다."
+  }
+ ],
+ "grammar": [
+  {
+   "k": "pick",
+   "q": "The violations of safety rules at the construction site near our school [ was / were ] reported after a careful inspection by officials from the city two weeks ago.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "The perception of time among people in different cultures [ varies / vary ] much more than we usually expect, as sociologists have found in many recent studies across the world.",
+   "ans": "varies"
+  },
+  {
+   "k": "pick",
+   "q": "The decision of the students to start recycling programs in their classrooms [ have / has ] impressed many teachers and parents.",
+   "ans": "has"
+  },
+  {
+   "k": "pick",
+   "q": "Sprinkling a little salt on fresh fruit [ brings / bring ] out its natural sweetness and flavor.",
+   "ans": "brings"
+  },
+  {
+   "k": "pick",
+   "q": "Whether the new rules will actually reduce violations of school policies [ remain / remains ] unclear to many teachers who have to implement them in their classrooms every day.",
+   "ans": "remains"
+  },
+  {
+   "k": "pick",
+   "q": "That so many young people feel disconnected from their local communities [ worries / worry ] sociologists around the world.",
+   "ans": "worries"
+  },
+  {
+   "k": "pick",
+   "q": "Professionals who [ hopes / hope ] that their careers will miraculously change someday often do little to improve their situation.",
+   "ans": "hope"
+  },
+  {
+   "k": "pick",
+   "q": "Dr. Lee is one of the few scientists in the country who [ study / studies ] how people in different cultures perceive and allocate their time at work.",
+   "ans": "study"
+  },
+  {
+   "k": "pick",
+   "q": "The company that hired the two engineers from the research labs [ is / are ] planning to open a new office in Busan to facilitate its overseas business.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "About half of the plastic bottles collected at the beach last weekend [ was / were ] too damaged to recycle.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "The rest of the snacks prepared for the school festival [ were / was ] given to children at a nearby shelter.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "Most of the damage caused by the heavy rain last night [ was / were ] found in the older parts of the city, where the roads had already deteriorated.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "The number of informants who report illegal activities at large companies to the police [ have / has ] risen sharply in recent years, according to a new government report.",
+   "ans": "has"
+  },
+  {
+   "k": "pick",
+   "q": "A number of professionals unsatisfied with their jobs [ is / are ] looking for roles in different fields rather than retaining their current positions.",
+   "ans": "are"
+  },
+  {
+   "k": "pick",
+   "q": "Recently a number of citizens in our neighborhood [ have / has ] complained about the noise from the new factory.",
+   "ans": "have"
+  },
+  {
+   "k": "pick",
+   "q": "Every violation of the safety rules in the factory [ are / is ] recorded, as the new regulations require.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "Each of the students who joined the volunteer program at the local hospital last summer [ was / were ] given a certificate at the end of the year.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Every boy and girl in the village [ learn / learns ] to swim before the age of ten.",
+   "ans": "learns"
+  },
+  {
+   "k": "pick",
+   "q": "Either the coach or the players [ has / have ] to explain why the team lost so many games this season.",
+   "ans": "have"
+  },
+  {
+   "k": "pick",
+   "q": "The students as well as their teacher [ were / was ] surprised by how quickly the plants grew.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "Neither the scientists in the lab nor their director [ were / was ] able to explain the strange results.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Fifty kilometers [ is / are ] a reasonable distance to cover by bike in a single day.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "Thirty thousand won [ were / was ] the price of the concert ticket my sister bought online last month.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Three months [ is / are ] not enough time to integrate a complex new habit into your daily life.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "The young in many cities [ spends / spend ] more time on their phones than on face-to-face conversations.",
+   "ans": "spend"
+  },
+  {
+   "k": "pick",
+   "q": "The injured from the accident on the highway [ were / was ] taken to the nearest hospital by helicopter.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "In many countries, the elderly who live alone [ need / needs ] regular visits from social workers and volunteers to prevent loneliness and depression.",
+   "ans": "need"
+  },
+  {
+   "k": "pick",
+   "q": "There [ is / are ] a number of reasons why many professionals stay in jobs that they do not really like, such as a strong fear of change.",
+   "ans": "are"
+  },
+  {
+   "k": "pick",
+   "q": "Next to the two tall towers in the center of the city [ stands / stand ] a small church built in the 1800s.",
+   "ans": "stands"
+  },
+  {
+   "k": "pick",
+   "q": "There [ were / was ] little evidence that the new medicine had induced any serious side effects in patients during the prolonged test period.",
+   "ans": "was"
+  },
+  {
+   "k": "ox",
+   "q": "The sense of accomplishment that comes from small daily successes <u>keeps</u> students motivated throughout the semester.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The keys to building a healthy friendship between two different people <u>is</u> honesty, patience, and trust.",
+   "ans": "X → are"
+  },
+  {
+   "k": "ox",
+   "q": "Exposing young children to many different languages at an early age <u>help</u> them develop listening skills.",
+   "ans": "X → helps"
+  },
+  {
+   "k": "ox",
+   "q": "How the brain stores memories during sleep <u>remains</u> one of the greatest mysteries of modern science.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Employees who <u>fear</u> reprisals from their managers rarely report the violations they have witnessed at work, even when the law protects them.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "My aunt is one of the doctors who <u>works</u> at the new hospital downtown.",
+   "ans": "X → work"
+  },
+  {
+   "k": "ox",
+   "q": "Half of the students in my class <u>has</u> already finished the science project due next Friday.",
+   "ans": "X → have"
+  },
+  {
+   "k": "ox",
+   "q": "About 70 percent of the Earth’s surface <u>is</u> covered with water, most of which is too salty to drink.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The number of cases of corporate misconduct that came to light <u>have</u> increased dramatically over the last ten years, according to the latest government report.",
+   "ans": "X → has"
+  },
+  {
+   "k": "ox",
+   "q": "A number of companies in the region <u>have</u> introduced strong programs to protect informants who expose illegal practices.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Each of the informants <u>was</u> given a new identity to stay safe from possible reprisals.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Every member of the drama club <u>have</u> to attend the meeting on Friday.",
+   "ans": "X → has"
+  },
+  {
+   "k": "ox",
+   "q": "Both the teacher and the students <u>was</u> skeptical about the results of the online survey.",
+   "ans": "X → were"
+  },
+  {
+   "k": "ox",
+   "q": "The coach as well as the players <u>were</u> disappointed with the result of the match.",
+   "ans": "X → was"
+  },
+  {
+   "k": "ox",
+   "q": "Two hundred dollars <u>are</u> too much to pay for a pair of running shoes.",
+   "ans": "X → is"
+  },
+  {
+   "k": "ox",
+   "q": "Twenty minutes <u>is</u> all the time you need to finish this short reading test.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The rich <u>has</u> a responsibility to help those who cannot afford basic medical care.",
+   "ans": "X → have"
+  },
+  {
+   "k": "ox",
+   "q": "The unemployed in the region <u>are</u> able to take free job training courses at the community center, which is fully funded by the municipal government.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "There <u>is</u> several ways to protect informants who expose misconduct in large companies.",
+   "ans": "X → are"
+  },
+  {
+   "k": "ox",
+   "q": "Behind the old library <u>stand</u> three tall trees that were planted by the school’s first students.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "The rise of online learning platforms over the past few years <u>①has</u> changed how students study. Watching short videos before class <u>②helps</u> many learners understand difficult ideas, and the number of schools using such videos <u>③are</u> growing. However, some of the teachers who <u>④use</u> these platforms say that what students really need <u>⑤is</u> more face-to-face discussion.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Among unsatisfied workers <u>①are</u> a common belief that a perfect job will appear someday. Many of them <u>②search</u> for roles with similar titles, but changing companies without a new approach rarely <u>③solves</u> the problem. What they need <u>④is</u> a new way of thinking, and each of their efforts <u>⑤has</u> to start with a clear goal.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Every culture <u>①has</u> its own way of dividing time into units such as days, weeks, and months. In most countries, a week <u>②consists</u> of seven days, but the calendars of some ancient societies <u>③were</u> based on cycles of five or ten days. These differences <u>④show</u> that the seven-day week is not natural, and how we organize our days <u>⑤depend</u> largely on tradition.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The number of informants who <u>①report</u> illegal activities <u>②have</u> increased, and protecting these people <u>③is</u> now a major issue. A number of countries <u>④have</u> passed new laws, and either the government or the company <u>⑤is</u> responsible for keeping them safe.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The young <u>①tend</u> to accept new technology faster than older people, but there <u>②are</u> many seniors who <u>③enjoy</u> learning new skills. In fact, about 40 percent of the people taking our computer classes <u>④is</u> over sixty, and each of them <u>⑤brings</u> great energy to class.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Five dollars <u>①is</u> not a lot of money, but small amounts <u>②add</u> up quickly. Buying a coffee on the way to school every day <u>③mean</u> spending more than a hundred dollars a month. Most of that money <u>④is</u> spent without much thought, and saving even half of these small amounts <u>⑤makes</u> a big difference.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Sociologists who <u>①study</u> time argue that many of our daily routines <u>②are</u> social creations rather than natural facts. The idea that we should work from nine to five <u>③comes</u> from tradition, not nature. Similarly, the reasons why most people <u>④retire</u> at sixty-five <u>⑤has</u> more to do with history than with biology.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Fantasies about a perfect future <u>①gives</u> us a false sense of accomplishment and can undermine our motivation to work. When the idea of a goal <u>②is</u> disconnected from daily reality, neither our plans nor our motivation <u>③lasts</u> long. Research on such fantasies <u>④suggests</u> that people who <u>⑤picture</u> only success put in less effort.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "The citizens of our town <u>①are</u> proud of the old bridge that <u>②crosses</u> the river. On the other side of the bridge <u>③stands</u> a small museum, and every visitor <u>④receive</u> a free map of the area. Two kilometers <u>⑤is</u> not a long distance, so most visitors walk there from the station.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "Learning about other cultures and languages <u>①helps</u> us become global citizens who understand people from different backgrounds. The connections between people around the world <u>②grows</u> stronger every year, and the challenges we face <u>③are</u> shared by everyone. This does not mean that our other identities <u>④disappear</u>; instead, global citizenship <u>⑤is</u> added on top of them.",
+   "ans": "②"
+  }
+ ],
+ "pattern": [
+  {
+   "k": "chunk",
+   "q": "The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion.",
+   "ans": "[The rise of nation-states] / over the last few centuries / has led people / to add state citizenship / to other identities, / such as family, people group, or religion. / 지난 몇 세기에 걸친 국민 국가의 등장으로 사람들은 가족, 민족, 종교 같은 다른 정체성에 국가 시민권을 더하게 되었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities.",
+   "ans": "Given the connections / between people around the world / and the common challenges we face, / [we] need to layer global citizenship / on to these other identities. / 전 세계 사람들 사이의 연결과 우리가 직면한 공통의 과제를 고려하면, 우리는 이러한 다른 정체성들 위에 세계 시민 의식을 덧쌓을 필요가 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world.",
+   "ans": "Instead, / [it]’s precisely because / we have obligations / to our families, / those in our community, / and those around the world. / 오히려 그것은 바로 우리가 가족, 지역 사회의 사람들, 그리고 전 세계 사람들에 대해 의무를 지니고 있기 때문이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Among unsatisfied professionals, there’s a repeating theme—the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career.",
+   "ans": "Among unsatisfied professionals, / there’s [a repeating theme]— / the belief that someday / (a mysterious day in the future) / things will miraculously change / and they’ll stumble into / the perfect job or career. / 불만족한 직업인들 사이에는 되풀이되는 주제가 있는데, 그것은 언젠가(미래의 어느 알 수 없는 날) 상황이 기적적으로 바뀌어 완벽한 직업이나 경력을 우연히 만나게 될 것이라는 믿음이다."
+  },
+  {
+   "k": "chunk",
+   "q": "At the same time, they (typically) do little to meaningfully alter their current situation.",
+   "ans": "At the same time, / [they] (typically) do little / to meaningfully alter / their current situation. / 동시에 그들은 (대개) 자신의 현재 상황을 의미 있게 바꾸기 위해 거의 아무것도 하지 않는다."
+  },
+  {
+   "k": "chunk",
+   "q": "Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before.",
+   "ans": "[Efforts like this] make professionals / feel like they are doing something, / when really / they’re just setting themselves up / to take a new role / and quickly become just as disenchanted / as they were before. / 이와 같은 노력은 직업인들로 하여금 자신이 무언가를 하고 있다고 느끼게 하지만, 실제로 그들은 새 일을 맡았다가 곧 이전과 똑같이 환상이 깨질 상황을 스스로 만들고 있을 뿐이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience.",
+   "ans": "[Sociologists] argue / that our perception and usage of time / are not just basic properties of nature, / like a clock ticking away / in the background, / nor are they simply psychological phenomena / of individual experience. / 사회학자들은 시간에 대한 우리의 인식과 사용이 배경에서 째깍거리는 시계처럼 단순히 자연의 기본 속성도 아니고, 개인 경험의 심리적 현상도 아니라고 주장한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life.",
+   "ans": "[Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week], / demonstrates / how the week, / a fundamental unit of time, / is a social invention / that varies across cultures, / influencing how people structure / their activities and rhythms of life. / Eviatar Zerubavel의 저서 『The Seven Day Circle: The History and Meaning of the Week』는 시간의 기본 단위인 일주일이 어떻게 문화마다 다른 사회적 발명품으로서 사람들이 활동과 삶의 리듬을 짜는 방식에 영향을 미치는지를 보여 준다."
+  },
+  {
+   "k": "chunk",
+   "q": "Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it.",
+   "ans": "[Such misconduct] has often only been exposed / because brave informants have risked a great deal / in order to put an end to it. / 그러한 위법 행위는 흔히 용기 있는 제보자들이 그것을 끝내려고 큰 위험을 무릅써 왔기 때문에 비로소 드러났다."
+  },
+  {
+   "k": "chunk",
+   "q": "Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good.",
+   "ans": "[Protecting those / who would assist / in reducing unlawful or even criminal behaviour] / has two main functions: / Protecting the individual’s actions / as well as protecting the public good. / 불법적이거나 심지어 범죄적인 행동을 줄이는 데 도움을 줄 사람들을 보호하는 것에는 두 가지 주요 기능이 있는데, 개인의 행동을 보호하는 것과 공공의 이익을 보호하는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it.",
+   "ans": "Unfortunately, / sometimes [the idea of a goal] is disconnected / from the daily reality / of what it will take / to achieve it. / 안타깝게도, 때때로 목표에 대한 생각은 그것을 이루는 데 필요한 일상의 현실과 동떨어져 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen.",
+   "ans": "[We] fall in love / with the idea of a goal, / pushing out of mind / how different our day-to-day will need to be / for us to make it happen. / 우리는 목표에 대한 생각과 사랑에 빠져, 그것을 실현하기 위해 우리의 하루하루가 얼마나 달라져야 할지를 생각에서 밀어낸다."
+  },
+  {
+   "k": "arrange",
+   "ko": "방과 후에 우리가 자유 시간을 어떻게 쓰는지는 우리가 결국 무엇을 이루는지에 큰 영향을 미친다.",
+   "bogi": "has a great influence / our free time after school / on what we accomplish in the end / how we use",
+   "ans": "How we use our free time after school has a great influence on what we accomplish in the end.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "박물관 방문객들을 가장 놀라게 한 것은 본관에 걸린 그림들이 얼마나 오래되었는가였다.",
+   "bogi": "was / how old the paintings in the main hall were / the visitors to the museum most / what surprised",
+   "ans": "What surprised the visitors to the museum most was how old the paintings in the main hall were.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 새 프로젝트에서 성공하는지는 운보다는 우리가 그것을 얼마나 신중하게 준비하는지에 더 달려 있다.",
+   "bogi": "than on how carefully / whether we succeed in a new project / we prepare for it / depends less on luck",
+   "ans": "Whether we succeed in a new project depends less on luck than on how carefully we prepare for it.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "매일 너의 발전을 반 친구들의 발전과 비교하는 것은 너를 불안하고 지치게 만들 수 있다.",
+   "bogi": "feel anxious and tired / with that of your classmates every day / can make you / comparing your progress",
+   "ans": "Comparing your progress with that of your classmates every day can make you feel anxious and tired.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "실험을 시작하기 전에 설명서를 주의 깊게 읽는 것은 학생들이 실험실에서 흔히 저지르는 많은 위험한 실수를 막아 준다.",
+   "bogi": "that students often make in the lab / reading the instructions carefully before starting an experiment / prevents many dangerous mistakes",
+   "ans": "Reading the instructions carefully before starting an experiment prevents many dangerous mistakes that students often make in the lab.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "어젯밤의 폭설 때문에 학교는 체육 대회를 포함해 그 주의 모든 야외 활동을 취소하게 되었다.",
+   "bogi": "to cancel / led the school / all of its outdoor activities for the week, / including the sports festival / the heavy snow last night",
+   "ans": "The heavy snow last night led the school to cancel all of its outdoor activities for the week, including the sports festival.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "휴대폰 사용에 관한 분명한 규칙이 없어서 많은 학생들이 수업 중에 메시지를 확인하게 되었는데, 이것은 그들의 집중력을 떨어뜨린다.",
+   "bogi": "about phone use / which reduces their concentration / to check their messages during class, / a lack of clear rules / has led many students",
+   "ans": "A lack of clear rules about phone use has led many students to check their messages during class, which reduces their concentration.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선생님의 다정한 말은 긴장한 학생이 자신이 그 반의 진정한 일원이라고 느끼게 할 수 있다.",
+   "bogi": "feel like they truly belong / a nervous student / kind words from a teacher / in the class / can make",
+   "ans": "Kind words from a teacher can make a nervous student feel like they truly belong in the class.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "큰 도시에서 사는 것은 우리 조부모님이 하루하루가 너무 빨리 지나간다고 느끼게 했다.",
+   "bogi": "the days passed too quickly / living in a big city / feel like / made my grandparents",
+   "ans": "Living in a big city made my grandparents feel like the days passed too quickly.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우정의 가치는 그것이 얼마나 오래 지속되는가가 아니라 너희가 서로를 얼마나 깊이 신뢰하는가에 있다.",
+   "bogi": "you trust each other / lies not in / how long it lasts / the value of a friendship / but in how deeply",
+   "ans": "The value of a friendship lies not in how long it lasts but in how deeply you trust each other.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "기후 변화 같은 대부분의 세계적인 문제는 한 나라의 책임이 아니라 오히려 우리 모두가 함께 안고 있는 과제이다.",
+   "bogi": "but rather challenges / the responsibility of one country / most global problems, such as climate change, / that all of us share / are not",
+   "ans": "Most global problems, such as climate change, are not the responsibility of one country but rather challenges that all of us share.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "팀을 강하게 만드는 것은 몇몇 선수의 재능이 아니라 모든 구성원 사이의 신뢰이다.",
+   "bogi": "the talent of a few players / is not / but the trust among all its members / what makes a team strong",
+   "ans": "What makes a team strong is not the talent of a few players but the trust among all its members.",
+   "change": false
+  }
+ ],
+ "reading": [
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "We might not think of ourselves as global citizens yet, but it’s both necessary and possible to do so. Some people are skeptical about the idea of global citizenship, but for most of human history, people didn’t think of themselves as citizens of nation-states. After all, for most of human history, nation-states didn’t exist. The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion. Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities. This doesn’t mean that global citizenship replaces these other identities. There’s not a single story about our identities. Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the historical origins of modern nation-states",
+    "the need to add global citizenship to existing identities",
+    "the conflict between family duties and national duties",
+    "reasons why people distrust the idea of global citizenship",
+    "the decline of religion in an age of global connections"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "We might not think of ourselves as global citizens yet, but it’s both necessary and possible to do so. Some people are skeptical about the idea of global citizenship, but for most of human history, people didn’t think of themselves as citizens of nation-states. After all, for most of human history, nation-states didn’t exist. The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion. Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities. This doesn’t mean that global citizenship replaces these other identities. There’s not a single story about our identities. Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "세계 시민 의식이라는 생각에 회의적인 사람들도 있다.",
+    "인류 역사의 대부분 동안 국민 국가는 존재하지 않았다.",
+    "사람들은 가족, 민족, 종교 같은 정체성을 지녀 왔다.",
+    "세계 곳곳 사람들 사이의 연결은 세계 시민 의식이 필요한 까닭이다.",
+    "세계 시민 의식은 가족, 종교 같은 기존 정체성을 대신해야 한다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "We might not think of ourselves as global citizens yet, but it’s both necessary and possible to do so. Some people are skeptical about the idea of global citizenship, but for most of human history, people didn’t think of themselves as citizens of nation-states. After all, for most of human history, nation-states didn’t exist. The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion. Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities. This doesn’t mean that global citizenship replaces these other identities. There’s not a single story about our identities. Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nGlobal citizenship should be (A) ______ to our existing identities rather than (B) ______ them, just as state citizenship once was.",
+   "choices": [
+    "limited … weakening",
+    "compared … protecting",
+    "added … replacing",
+    "opposed … hiding",
+    "returned … ignoring"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Among unsatisfied professionals, there’s a repeating theme—the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career. At the same time, they (typically) do little to meaningfully alter their current situation. They don’t like their job, so what do they do? They head to job boards and search for roles with a similar job title, hoping that the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company. Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before. It’s like rearranging deck chairs on the Titanic. You’ve got to completely switch up your approach. If you keep playing the same game, you’ll win the same prizes.\n* stumble into: ~을 우연히 마주치다 ** disenchanted: 환상이 깨진",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "직장을 자주 옮기면 경력을 쌓기 어렵다.",
+    "일에 대한 불만은 동료와 나눌 때 줄어든다.",
+    "좋은 직장은 꾸준히 찾다 보면 결국 만나게 된다.",
+    "일에 만족하려면 접근 방식을 완전히 바꿔야 한다.",
+    "새로운 일을 맡기 전에 충분히 쉬어야 한다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Among unsatisfied professionals, there’s a repeating theme—the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career. At the same time, they (typically) do little to meaningfully alter their current situation. They don’t like their job, so what do they do? They head to job boards and search for roles with a similar job title, hoping that the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company. Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before. It’s like rearranging deck chairs on the Titanic. You’ve got to completely switch up your approach. If you keep playing the same game, you’ll win the same prizes.\n* stumble into: ~을 우연히 마주치다 ** disenchanted: 환상이 깨진",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Same Game, Same Prizes: Change Your Approach",
+    "How to Find the Perfect Job Board Fast",
+    "Why Loyal Workers Earn the Best Rewards",
+    "Lucky Breaks: The Secret of Great Careers",
+    "Strong Teamwork Makes Every Department Better"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Among unsatisfied professionals, there’s a repeating theme—the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career. At the same time, they (typically) do little to meaningfully alter their current situation. They don’t like their job, so what do they do? They head to job boards and search for roles with a similar job title, hoping that the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company. Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before. It’s like rearranging deck chairs on the Titanic. You’ve got to completely switch up your approach. If you keep playing the same game, you’ll win the same prizes.\n* stumble into: ~을 우연히 마주치다 ** disenchanted: 환상이 깨진",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "불만족한 직업인들은 대개 현재 상황을 바꾸려고 많은 노력을 한다.",
+    "그들은 다른 부서나 회사에서 비슷한 직책의 일자리를 찾아본다.",
+    "그들은 새 직장에서 이전보다 훨씬 큰 만족을 느끼게 된다.",
+    "필자는 구인 게시판을 자주 확인해 볼 것을 권한다.",
+    "필자는 같은 방식을 이어 가면 결국 더 큰 보상을 얻는다고 본다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the psychological effects of a busy weekly schedule",
+    "how clocks changed the way people measure time",
+    "the natural reasons for a seven-day week",
+    "why the retirement age differs among countries",
+    "the cultural roots of how we perceive time"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "사회학자들은 시간을 단순한 자연의 속성으로 보지 않는다.",
+    "시간에 대한 인식은 전통과 문화적 규범의 영향을 크게 받는다.",
+    "Zerubavel은 일주일이 어느 문화에서나 똑같다고 보았다.",
+    "은퇴 연령 같은 숫자는 인간의 본성이 정한 것이 아니다.",
+    "우리는 사회가 만든 시간의 양식을 ‘정상’으로 받아들이게 된다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nOur sense of time is not (A) ______ but is largely (B) ______ by society and culture.",
+   "choices": [
+    "given by nature … shaped",
+    "shared by all … ignored",
+    "based on habit … weakened",
+    "fixed by law … measured",
+    "created by culture … denied"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "In recent years, the number of illegal actions in particular at the corporate level has grown, or at least the number of cases that came to light, increased. Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it. Hence, it is no surprise that whistleblower protection has come into focus. If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects. It can harm the company itself, but also third-parties, the economy in general, the general public, and even the rule of law could be affected. Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good. A well-balanced whistleblower protection may have positive effects on both of these.\n* whistleblower: 내부 고발자 ** reprisal: 보복",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "내부 고발자 보호는 개인과 공공의 이익 모두에 도움이 된다.",
+    "기업의 불법 행위는 언론 보도를 통해서만 드러날 수 있다.",
+    "법 위반을 막으려면 기업에 대한 처벌을 더 강화해야 한다.",
+    "직원들은 회사를 위해 내부 문제를 비밀로 지켜야 한다.",
+    "불법 행위가 늘어난 것은 기업 간 경쟁이 심해졌기 때문이다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "In recent years, the number of illegal actions in particular at the corporate level has grown, or at least the number of cases that came to light, increased. Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it. Hence, it is no surprise that whistleblower protection has come into focus. If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects. It can harm the company itself, but also third-parties, the economy in general, the general public, and even the rule of law could be affected. Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good. A well-balanced whistleblower protection may have positive effects on both of these.\n* whistleblower: 내부 고발자 ** reprisal: 보복",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Corporate Crime: Is It Really on the Rise?",
+    "How Companies Can Punish Dishonest Workers",
+    "The Hidden Costs of Strict Business Laws",
+    "Protecting Those Who Speak Up Protects Us All",
+    "Why Employees Should Always Trust Their Managers"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "In recent years, the number of illegal actions in particular at the corporate level has grown, or at least the number of cases that came to light, increased. Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it. Hence, it is no surprise that whistleblower protection has come into focus. If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects. It can harm the company itself, but also third-parties, the economy in general, the general public, and even the rule of law could be affected. Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good. A well-balanced whistleblower protection may have positive effects on both of these.\n* whistleblower: 내부 고발자 ** reprisal: 보복",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "최근 기업 차원의 불법 행위 사례가 늘어났다.",
+    "용기 있는 제보자 덕분에 드러난 위법 행위가 많다.",
+    "직원들은 보복이 두려워 불법 행위 신고를 꺼릴 수 있다.",
+    "법 위반이 적발되지 않으면 일반 대중도 피해를 볼 수 있다.",
+    "내부 고발자 보호는 개인의 행동만을 보호하려는 것이다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it. We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen. In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment. We romanticize a goal—falling in love with the idea of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now”—and because we don’t reflect on why our fantasy is not yet our future, “a necessity to act is not induced.”\n* gloss over: 얼버무리고 넘어가다 ** intricacy: 복잡함 *** seduce: 현혹시키다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "긍정적인 상상은 목표를 이루는 데 가장 큰 원동력이 된다.",
+    "큰 목표는 작게 나누어 하나씩 이루는 것이 좋다.",
+    "목표에 대한 낭만적 상상은 오히려 실천을 막을 수 있다.",
+    "실패를 미리 상상하면 목표에 대한 의욕이 떨어진다.",
+    "다른 사람과 목표를 나누면 성공 가능성이 높아진다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it. We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen. In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment. We romanticize a goal—falling in love with the idea of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now”—and because we don’t reflect on why our fantasy is not yet our future, “a necessity to act is not induced.”\n* gloss over: 얼버무리고 넘어가다 ** intricacy: 복잡함 *** seduce: 현혹시키다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the benefits of sharing goals with close friends",
+    "how fantasizing about goals reduces real effort",
+    "ways to turn negative thoughts into positive ones",
+    "the importance of setting goals at an early age",
+    "why daily routines make people less creative"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it. We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen. In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment. We romanticize a goal—falling in love with the idea of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now”—and because we don’t reflect on why our fantasy is not yet our future, “a necessity to act is not induced.”\n* gloss over: 얼버무리고 넘어가다 ** intricacy: 복잡함 *** seduce: 현혹시키다",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "목표에 대한 생각은 언제나 일상의 현실과 잘 이어져 있다.",
+    "연구에 따르면 긍정적 환상은 목표를 향한 노력을 늘린다.",
+    "우리는 새 행동을 삶에 받아들이는 어려움을 꼼꼼히 따진다.",
+    "긍정적 환상은 우리에게 잘못된 성취감을 안겨 줄 수 있다.",
+    "필자는 미래를 마음속으로 즐기는 것이 행동을 이끈다고 본다."
+   ],
+   "ans": "④"
+  }
+ ],
+ "writing": [
+  {
+   "k": "arrange",
+   "ko": "지난 몇 세기에 걸친 국민 국가의 등장으로 사람들은 가족, 민족, 종교 같은 다른 정체성에 국가 시민권을 더하게 되었다.",
+   "bogi": "to add state citizenship / has led people / to other identities, such as family, people group, or religion / the rise of nation-states over the last few centuries",
+   "ans": "The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이것은 세계 시민 의식이 이러한 다른 정체성들을 대신한다는 뜻이 아니다.",
+   "bogi": "these other identities / that global citizenship / this doesn’t mean / replace",
+   "ans": "This doesn’t mean that global citizenship replaces these other identities.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "동시에 그들은 자신의 현재 상황을 의미 있게 바꾸기 위해 거의 아무것도 하지 않는다.",
+   "bogi": "to meaningfully alter / they / their current situation / at the same time, / do little",
+   "ans": "At the same time, they do little to meaningfully alter their current situation.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 시간을 인식하고 이해하는 방식은 상당 부분 전통과 문화적 규범에 의해 형성된다.",
+   "bogi": "by tradition and cultural norms / how we perceive and understand time / be largely shaped",
+   "ans": "How we perceive and understand time is largely shaped by tradition and cultural norms.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "시간의 기본 단위인 일주일은 문화마다 다른 사회적 발명품이다.",
+   "bogi": "is a social invention / the week, / that vary across cultures / a fundamental unit of time,",
+   "ans": "The week, a fundamental unit of time, is a social invention that varies across cultures.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이러한 숫자와 양식은 우리가 내면화하여 ‘정상적인 것’으로 받아들이게 되는 사회적 창조물이다.",
+   "bogi": "that we internalize / are social creations / and come to accept as “normal.” / these numbers and patterns",
+   "ans": "These numbers and patterns are social creations that we internalize and come to accept as “normal.”",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "최근 몇 년 동안 기업 차원의 불법 행위의 수가 늘어났고, 더 엄격한 규제가 도입되었다.",
+   "bogi": "illegal actions at the corporate level / and stricter regulations / have grown, / in recent years, / have been introduced / the number of",
+   "ans": "In recent years, the number of illegal actions at the corporate level has grown, and stricter regulations have been introduced.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "불법적이거나 심지어 범죄적인 행동을 줄이는 데 도움을 줄 사람들을 보호하는 것에는 두 가지 주요 기능이 있다.",
+   "bogi": "in reducing unlawful or even criminal behaviour / have two main functions / who would assist / protecting those",
+   "ans": "Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "안타깝게도, 때때로 목표에 대한 생각은 그것을 이루는 데 필요한 일상의 현실과 동떨어져 있다.",
+   "bogi": "from the daily reality / the idea of a goal / of what it will take to achieve it / unfortunately, sometimes / is disconnected",
+   "ans": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리의 미래에 대한 긍정적 환상은 우리에게 잘못되고 때 이른 성취감을 준다.",
+   "bogi": "with a false and premature sense of accomplishment / about our future / positive fantasies / provide us",
+   "ans": "Positive fantasies about our future provide us with a false and premature sense of accomplishment.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 프로젝트에 참여한 학생들 중 절반은 실험 결과에 만족했다.",
+   "bogi": "who took part in the project / be satisfied / with the results of the experiment / half of the students",
+   "ans": "Half of the students who took part in the project were satisfied with the results of the experiment.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "도서관에 기증된 책들은 각각 학생들이 이용하기 전에 꼼꼼히 점검된다.",
+   "bogi": "before it is used by students / donated to the library / each of the books / be carefully checked",
+   "ans": "Each of the books donated to the library is carefully checked before it is used by students.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 학생들뿐 아니라 그들의 담임 선생님도 그 대회에 참가하고 싶어 한다.",
+   "bogi": "in the contest / but also their homeroom teacher / want to take part / not only the students",
+   "ans": "Not only the students but also their homeroom teacher wants to take part in the contest.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "3주는 그렇게 중요한 전국 대회를 준비하기에는 너무 짧은 기간이다.",
+   "bogi": "to prepare / three weeks / for such an important national contest / be too short a period",
+   "ans": "Three weeks is too short a period to prepare for such an important national contest.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The belief that things will miraculously change someday keep many workers in the same position for years.",
+   "ans": "keep → keeps"
+  },
+  {
+   "k": "fix",
+   "q": "Some of the advice that my teachers gave me were more useful than I expected.",
+   "ans": "were → was"
+  },
+  {
+   "k": "fix",
+   "q": "The informants who exposed the company’s misconduct was protected by a new law that the national assembly passed unanimously last year.",
+   "ans": "was → were"
+  },
+  {
+   "k": "fix",
+   "q": "Integrating new habits into our daily routine take much more effort than simply dreaming about change.",
+   "ans": "take → takes"
+  },
+  {
+   "k": "fix",
+   "q": "A number of studies on teenagers’ sleep suggests that late-night phone use affects their memory and concentration.",
+   "ans": "suggests → suggest"
+  },
+  {
+   "k": "fix",
+   "q": "Neither the coach nor the players was aware of the change in the rules before the match.",
+   "ans": "was → were"
+  },
+  {
+   "k": "fix",
+   "q": "There is many reasons why people remain skeptical about the idea of global citizenship, even in today’s world so closely connected by the Internet.",
+   "ans": "is → are"
+  },
+  {
+   "k": "fix",
+   "q": "The elderly in this small village depends on a single bus that comes twice a day.",
+   "ans": "depends → depend"
+  },
+  {
+   "k": "fix",
+   "q": "What these numbers and patterns show are that our sense of time is shaped by culture.",
+   "ans": "are → is"
+  },
+  {
+   "k": "fix",
+   "q": "Every employee who reports violations of the law deserve protection from reprisals and other serious consequences.",
+   "ans": "deserve → deserves"
+  }
+ ],
+ "translation": [
+  {
+   "k": "tr",
+   "q": "We might not think of ourselves as global citizens yet, but it’s both necessary and possible to do so.",
+   "ans": "우리는 아직 스스로를 세계 시민이라고 생각하지 않을지도 모르지만, 그렇게 하는 것은 필요하기도 하고 가능하기도 하다."
+  },
+  {
+   "k": "tr",
+   "q": "Some people are skeptical about the idea of global citizenship, but for most of human history, people didn’t think of themselves as citizens of nation-states.",
+   "ans": "어떤 사람들은 세계 시민 의식이라는 생각에 회의적이지만, 인류 역사의 대부분 동안 사람들은 스스로를 국민 국가의 시민으로 생각하지 않았다."
+  },
+  {
+   "k": "tr",
+   "q": "The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion.",
+   "ans": "지난 몇 세기에 걸친 국민 국가의 등장으로 사람들은 가족, 민족, 종교 같은 다른 정체성에 국가 시민권을 더하게 되었다."
+  },
+  {
+   "k": "tr",
+   "q": "Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities.",
+   "ans": "전 세계 사람들 사이의 연결과 우리가 직면한 공통의 과제를 고려하면, 우리는 이러한 다른 정체성들 위에 세계 시민 의식을 덧쌓을 필요가 있다."
+  },
+  {
+   "k": "tr",
+   "q": "This doesn’t mean that global citizenship replaces these other identities.",
+   "ans": "이것은 세계 시민 의식이 이러한 다른 정체성들을 대신한다는 뜻이 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "There’s not a single story about our identities.",
+   "ans": "우리의 정체성에 관한 이야기는 단 하나만 있는 것이 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world.",
+   "ans": "오히려 그것은 바로 우리가 가족, 지역 사회의 사람들, 그리고 전 세계 사람들에 대해 의무를 지니고 있기 때문이다."
+  },
+  {
+   "k": "tr",
+   "q": "Among unsatisfied professionals, there’s a repeating theme—the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career.",
+   "ans": "불만족한 직업인들 사이에는 되풀이되는 주제가 있는데, 그것은 언젠가(미래의 어느 알 수 없는 날) 상황이 기적적으로 바뀌어 완벽한 직업이나 경력을 우연히 만나게 될 것이라는 믿음이다."
+  },
+  {
+   "k": "tr",
+   "q": "At the same time, they (typically) do little to meaningfully alter their current situation.",
+   "ans": "동시에 그들은 (대개) 자신의 현재 상황을 의미 있게 바꾸기 위해 거의 아무것도 하지 않는다."
+  },
+  {
+   "k": "tr",
+   "q": "They head to job boards and search for roles with a similar job title, hoping that the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company.",
+   "ans": "그들은 구인 게시판으로 가서 비슷한 직책의 일자리를 찾으며, 다른 부서나 회사에서 새로고침 버튼만 누르면 우주가 자신의 경력에 약간의 마법을 뿌려 주기를 바란다."
+  },
+  {
+   "k": "tr",
+   "q": "Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before.",
+   "ans": "이와 같은 노력은 직업인들로 하여금 자신이 무언가를 하고 있다고 느끼게 하지만, 실제로 그들은 새 일을 맡았다가 곧 이전과 똑같이 환상이 깨질 상황을 스스로 만들고 있을 뿐이다."
+  },
+  {
+   "k": "tr",
+   "q": "You’ve got to completely switch up your approach.",
+   "ans": "여러분은 접근 방식을 완전히 바꿔야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "If you keep playing the same game, you’ll win the same prizes.",
+   "ans": "여러분이 계속해서 같은 게임을 한다면, 똑같은 보상을 얻게 될 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience.",
+   "ans": "사회학자들은 시간에 대한 우리의 인식과 사용이 배경에서 째깍거리는 시계처럼 단순히 자연의 기본 속성도 아니고, 개인 경험의 심리적 현상도 아니라고 주장한다."
+  },
+  {
+   "k": "tr",
+   "q": "Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms.",
+   "ans": "오히려 우리가 시간을 인식하고 이해하는 방식은 상당 부분 전통과 문화적 규범에 의해 형성된다."
+  },
+  {
+   "k": "tr",
+   "q": "Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life.",
+   "ans": "Eviatar Zerubavel의 저서 『The Seven Day Circle: The History and Meaning of the Week』는 시간의 기본 단위인 일주일이 어떻게 문화마다 다른 사회적 발명품으로서 사람들이 활동과 삶의 리듬을 짜는 방식에 영향을 미치는지를 보여 준다."
+  },
+  {
+   "k": "tr",
+   "q": "These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
+   "ans": "이러한 숫자와 양식은 실제로 자연이나 인간의 어떤 본질적인 특성에 의해 정해진 것이 아니라, 오히려 우리가 내면화하여 ‘정상적인 것’으로 받아들이게 된 사회적 창조물이다."
+  },
+  {
+   "k": "tr",
+   "q": "In recent years, the number of illegal actions in particular at the corporate level has grown, or at least the number of cases that came to light, increased.",
+   "ans": "최근 몇 년 동안 특히 기업 차원에서 불법 행위의 수가 늘어났거나, 적어도 세상에 드러난 사례의 수가 증가했다."
+  },
+  {
+   "k": "tr",
+   "q": "Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it.",
+   "ans": "그러한 위법 행위는 흔히 용기 있는 제보자들이 그것을 끝내려고 큰 위험을 무릅써 왔기 때문에 비로소 드러났다."
+  },
+  {
+   "k": "tr",
+   "q": "Hence, it is no surprise that whistleblower protection has come into focus.",
+   "ans": "그러므로 내부 고발자 보호가 주목받게 된 것은 놀라운 일이 아니다."
+  },
+  {
+   "k": "tr",
+   "q": "If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects.",
+   "ans": "회사 직원들이 보복이나 좋지 않은 결과가 두려워 불법 행위를 신고하기를 꺼리는 탓에 법과 질서의 위반이 수년 동안 발각되지 않고 처벌받지 않는다면, 그것은 여러 부정적인 영향을 미칠 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "It can harm the company itself, but also third-parties, the economy in general, the general public, and even the rule of law could be affected.",
+   "ans": "그것은 회사 자체뿐 아니라 제3자, 경제 전반, 일반 대중에게도 해를 끼칠 수 있고, 심지어 법치까지 영향을 받을 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good.",
+   "ans": "불법적이거나 심지어 범죄적인 행동을 줄이는 데 도움을 줄 사람들을 보호하는 것에는 두 가지 주요 기능이 있는데, 개인의 행동을 보호하는 것과 공공의 이익을 보호하는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "A well-balanced whistleblower protection may have positive effects on both of these.",
+   "ans": "균형 잡힌 내부 고발자 보호는 이 두 가지 모두에 긍정적인 효과를 가져올 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it.",
+   "ans": "안타깝게도, 때때로 목표에 대한 생각은 그것을 이루는 데 필요한 일상의 현실과 동떨어져 있다."
+  },
+  {
+   "k": "tr",
+   "q": "We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen.",
+   "ans": "우리는 목표에 대한 생각과 사랑에 빠져, 그것을 실현하기 위해 우리의 하루하루가 얼마나 달라져야 할지를 생각에서 밀어낸다."
+  },
+  {
+   "k": "tr",
+   "q": "In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment.",
+   "ans": "실제로, 연구는 심지어 우리의 미래에 대한 긍정적 환상이 우리에게 잘못되고 때 이른 성취감을 주기 때문에 우리가 목표에 노력을 덜 기울이게 할 수 있다는 것을 시사한다."
+  },
+  {
+   "k": "tr",
+   "q": "We romanticize a goal—falling in love with the idea of a change.",
+   "ans": "우리는 목표를 미화한다. 즉, 변화라는 생각과 사랑에 빠지는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life.",
+   "ans": "그 과정에서 우리는 복잡한 새 행동을 삶에 받아들이는 일의 복잡함과 어려움을 얼버무리고 넘어간다."
+  },
+  {
+   "k": "tr",
+   "q": "As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now”—and because we don’t reflect on why our fantasy is not yet our future, “a necessity to act is not induced.”",
+   "ans": "한 연구가 잘 요약했듯이, 긍정적인 미래에 대해 환상을 품는 것은 ‘사람으로 하여금 바라는 미래를 지금 여기에서 마음속으로 즐기도록 현혹하며’, 우리는 왜 우리의 환상이 아직 우리의 미래가 아닌지를 깊이 생각하지 않기 때문에 ‘행동할 필요성이 생기지 않는다.’"
+  }
+ ]
+}
