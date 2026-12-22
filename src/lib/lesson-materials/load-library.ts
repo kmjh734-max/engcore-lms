@@ -110,7 +110,7 @@ export async function loadLessonMaterialsLibraryData(
   const projectsBase = () => supabase
     .from("lesson_material_projects")
     .select(
-      "id,title,title_en,source,folder_id,created_at,updated_at,deleted_at,order_index,analysis_first:analysis_json->0->>title,pack_vocab_first:lesson_pack_json->vocab->0,pack_header:lesson_pack_json->>headerLabel,report_first:analysis_report_json->sentences->0->>itemId"
+      "id,title,title_en,source,folder_id,created_at,updated_at,deleted_at,order_index,has_analysis_flag,has_lesson_pack_flag,has_analysis_report_flag"
     )
     .order("order_index", { ascending: true })
     .order("created_at", { ascending: true });
@@ -118,6 +118,8 @@ export async function loadLessonMaterialsLibraryData(
    * 2026-10-29 속도: 있음/없음 판정은 작은 값 하나로(분석 첫 항목 title·분석서 첫 문장 itemId·단어 첫 칸) —
    * 예전엔 단어 목록 전체와 첫 항목 통째를 읽어 456지문에 820KB·0.7~1.4초였다(전 학원 820지문 판정 같음 확인).
    * 지문마다 문장 수를 세던 조회(문장 행 전부)는 화면이 쓰지 않아 뺐다.
+   * 2026-12-22 DB 메모리: 경로 하나만 읽어도 Postgres 는 큰 jsonb 를 통째로 풀었다(평균 0.5초·길면 3.2초).
+   * 같은 판정을 저장 때 DB가 채우는 칸(migration 219 *_flag)으로 읽는다.
    */
   const documentsBase = () => supabase
     .from("lesson_material_documents")
@@ -152,22 +154,21 @@ export async function loadLessonMaterialsLibraryData(
       LessonMaterialProjectRow,
       "has_analysis" | "has_lesson_pack" | "has_analysis_report" | "analysis_json"
     > & {
-      analysis_first?: unknown;
-      pack_vocab_first?: unknown;
-      pack_header?: string | null;
-      report_first?: unknown;
+      has_analysis_flag?: boolean | null;
+      has_lesson_pack_flag?: boolean | null;
+      has_analysis_report_flag?: boolean | null;
       order_index?: number | null;
     }
   >;
 
   const projects: LessonMaterialProjectRow[] = rawProjects.map((p) => {
-    const { analysis_first, pack_vocab_first, pack_header, report_first, ...rest } = p;
+    const { has_analysis_flag, has_lesson_pack_flag, has_analysis_report_flag, ...rest } = p;
     return {
       ...rest,
       order_index: typeof p.order_index === "number" ? p.order_index : 0,
-      has_analysis: analysis_first != null,
-      has_lesson_pack: pack_vocab_first != null || (typeof pack_header === "string" && pack_header.trim().length > 0),
-      has_analysis_report: report_first != null,
+      has_analysis: has_analysis_flag === true,
+      has_lesson_pack: has_lesson_pack_flag === true,
+      has_analysis_report: has_analysis_report_flag === true,
     };
   });
   // 파일 테이블이 없는 환경(마이그레이션 128 전)에서도 자료함은 열린다.

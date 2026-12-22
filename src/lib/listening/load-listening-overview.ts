@@ -26,6 +26,30 @@ export async function loadListeningSetQuestionStats(
   if (setIds.length === 0) return out;
 
   /*
+   * 2026-12-22 DB 메모리: 세트 600개면 문항 번호 1만여 줄을 쪽 나눠 1,000번 넘게 받아 셌다.
+   * DB 안에서 세트별로 한 번에 센다(migration 219). 함수가 아직 없으면 아래 옛 방식으로.
+   */
+  try {
+    const rows: Array<{ set_id: string; question_count: number; missing_audio_count: number }> = [];
+    await Promise.all(
+      chunk(setIds, 300).map(async (ids) => {
+        const { data, error } = await supabase.rpc("listening_set_question_stats", { set_ids: ids });
+        if (error) throw error;
+        rows.push(...((data ?? []) as typeof rows));
+      })
+    );
+    for (const r of rows) {
+      const stats = out[r.set_id];
+      if (!stats) continue;
+      stats.questionCount = Number(r.question_count) || 0;
+      stats.audioReadyCount = Math.max(0, stats.questionCount - (Number(r.missing_audio_count) || 0));
+    }
+    return out;
+  } catch {
+    for (const id of setIds) out[id] = { questionCount: 0, audioReadyCount: 0 };
+  }
+
+  /*
    * 문항 수는 세트 번호만 받아 센다 — 음성 주소(긴 글)까지 1만여 줄을 받던 것이 듣기 화면의 대부분 시간이었다.
    * 음성이 없는 문항은 드물어서 따로 조금만 받아 빼 준다(2026-12-16 속도).
    */

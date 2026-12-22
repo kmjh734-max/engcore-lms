@@ -246,6 +246,17 @@ async function copyQuestionsAndSegments(
   sourceSetId: string,
   targetSetId: string
 ): Promise<number> {
+  /*
+   * 2026-12-22 DB 메모리: 문항 80여 칸과 음성 조각 전부를 JSON 으로 받았다 다시 보내던 것이
+   * 가입 한 곳(600세트)마다 DB 메모리를 크게 흔들었다(12-21 가입 두 곳 날 522 멈춤).
+   * DB 안에서 바로 복사한다(migration 219). 함수가 아직 없으면 아래 옛 방식으로.
+   */
+  const { data: copiedInDb, error: rpcErr } = await admin.rpc("clone_listening_set_contents", {
+    src_set_id: sourceSetId,
+    dst_set_id: targetSetId,
+  });
+  if (!rpcErr && typeof copiedInDb === "number") return copiedInDb;
+
   const { data: questions, error: qErr } = await admin
     .from("listening_questions")
     .select("*")
