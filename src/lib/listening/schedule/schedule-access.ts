@@ -2,6 +2,7 @@ import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { listeningSetIsLocked } from "@/lib/listening/listening-api-auth";
 import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
+import { getListeningTemplateAcademyId, isSharedListeningSetRow } from "@/lib/listening/shared-curriculum";
 
 export async function assertScheduleManager() {
   const profile = await getCurrentProfile();
@@ -31,7 +32,7 @@ export async function assertStudentProfile() {
   return { ok: true as const, profile, admin: createAdminClient() };
 }
 
-/** Own set, or locked curriculum in the same academy. Always academy-scoped. */
+/** Own set, or locked curriculum in the same academy, or the shared 정수학원 curriculum. */
 export async function teacherCanAccessSet(
   profileId: string,
   role: string,
@@ -45,6 +46,10 @@ export async function teacherCanAccessSet(
     .eq("id", setId)
     .maybeSingle();
   if (!data) return false;
+  // 정수학원 교재(잠긴 세트)는 모든 학원이 함께 보고 배정한다(2026-12-22)
+  if (data.academy_id !== academyId && isSharedListeningSetRow(data, await getListeningTemplateAcademyId())) {
+    return true;
+  }
   if (!data.academy_id || data.academy_id !== academyId) return false;
 
   if (role === "admin") return true;

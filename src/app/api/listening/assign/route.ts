@@ -39,7 +39,7 @@ export async function POST(request: Request) {
       return jsonError("반 배정과 학생 배정은 한 번에 하나만 가능합니다.");
     }
 
-    const setAccess = await assertListeningSetAccess(setId);
+    const setAccess = await assertListeningSetAccess(setId, { allowShared: true });
     if (!setAccess.ok) {
       return jsonError(setAccess.message, setAccess.status);
     }

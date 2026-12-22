@@ -1,5 +1,6 @@
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { getListeningTemplateAcademyId, isSharedListeningSetRow } from "@/lib/listening/shared-curriculum";
 
 export const CURRICULUM_LOCK_MARKER = "curriculum_locked";
 
@@ -21,6 +22,8 @@ type AccessOk = {
     created_by: string | null;
     academy_id: string | null;
     is_locked: boolean;
+    /** 다른 학원이 함께 보는 정수학원 교재로 들어온 것(읽기·배정만) */
+    shared: boolean;
   };
 };
 
@@ -52,7 +55,12 @@ async function loadSetRow(
 }
 
 export async function assertListeningSetAccess(
-  setId: string
+  setId: string,
+  /**
+   * 읽기·배정만 하는 곳이면 true: 다른 학원도 함께 보는 정수학원 교재(잠긴 세트)를 연다.
+   * 고치기·음성 만들기·받아쓰기 준비처럼 세트를 바꾸는 곳은 넘기지 않는다(자기 학원 세트만).
+   */
+  opts?: { allowShared?: boolean }
 ): Promise<AccessOk | AccessErr> {
   const profile = await getCurrentProfile();
   if (!profile || (profile.role !== "admin" && profile.role !== "teacher")) {
@@ -64,6 +72,27 @@ export async function assertListeningSetAccess(
 
   if (setErr || !setRow) {
     return { ok: false, message: "듣기 세트를 찾을 수 없습니다.", status: 200 };
+  }
+
+  if (
+    opts?.allowShared &&
+    profile.academy_id &&
+    setRow.academy_id !== profile.academy_id &&
+    isSharedListeningSetRow(setRow, await getListeningTemplateAcademyId())
+  ) {
+    return {
+      ok: true,
+      profile,
+      admin,
+      setRow: {
+        id: setRow.id,
+        teacher_id: setRow.teacher_id,
+        created_by: setRow.created_by,
+        academy_id: setRow.academy_id,
+        is_locked: true,
+        shared: true,
+      },
+    };
   }
 
   if (
@@ -114,6 +143,7 @@ export async function assertListeningSetAccess(
       created_by: setRow.created_by,
       academy_id: setRow.academy_id,
       is_locked: isLocked,
+      shared: false,
     },
   };
 }

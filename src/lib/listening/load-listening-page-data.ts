@@ -4,6 +4,7 @@ import {
   type ListeningSetFolderRow,
 } from "@/lib/listening/folder-access";
 import type { UserRole } from "@/types/database";
+import { sharedCurriculumAcademyFor } from "@/lib/listening/shared-curriculum";
 
 export interface ListeningSetListItem {
   id: string;
@@ -70,12 +71,45 @@ export async function loadListeningPageData(
     return (fallback.data ?? []) as unknown as ListeningSetListItem[];
   };
 
-  const [folders, sets] = await Promise.all([
+  /*
+   * 정수학원이 아닌 학원은 정수학원 교재(잠긴 세트)를 함께 본다 — 예전엔 가입 때 600세트를 복사했다(2026-12-22).
+   * RLS(migration 220)가 선생님·관리자에게 그 세트와 폴더를 읽게 해 준다.
+   */
+  const loadShared = async (): Promise<{ sets: ListeningSetListItem[]; folders: ListeningSetFolderRow[] }> => {
+    const templateId = await sharedCurriculumAcademyFor(academyId);
+    if (!templateId) return { sets: [], folders: [] };
+    const { data: sharedSets } = await supabase
+      .from("listening_sets")
+      .select(`${BASE_COLUMNS}, is_locked`)
+      .eq("academy_id", templateId)
+      .eq("is_locked", true)
+      .order("order_index", { ascending: true })
+      .order("created_at", { ascending: false })
+      .limit(1000);
+    const setsList = (sharedSets ?? []) as unknown as ListeningSetListItem[];
+    const folderIds = [...new Set(setsList.map((s) => s.folder_id).filter(Boolean))] as string[];
+    if (folderIds.length === 0) return { sets: setsList, folders: [] };
+    const { data: sharedFolders } = await supabase
+      .from("listening_set_folders")
+      .select("id, name, description, parent_id, teacher_id, created_by, order_index, created_at, updated_at")
+      .in("id", folderIds)
+      .order("order_index", { ascending: true })
+      .order("name", { ascending: true });
+    return { sets: setsList, folders: (sharedFolders ?? []) as ListeningSetFolderRow[] };
+  };
+
+  const [ownFolders, ownSets, shared] = await Promise.all([
     listListeningSetFolders(supabase, role, viewerId, academyId).catch(
       () => [] as ListeningSetFolderRow[]
     ),
     loadSets(),
+    loadShared().catch(() => ({ sets: [] as ListeningSetListItem[], folders: [] as ListeningSetFolderRow[] })),
   ]);
+  // 함께 보는 교재를 앞에(예전 사본도 「학원 교재」 칸 맨 위였다). 같은 id 는 한 번만.
+  const seenSet = new Set(shared.sets.map((s) => s.id));
+  const sets = [...shared.sets, ...ownSets.filter((s) => !seenSet.has(s.id))];
+  const seenFolder = new Set(shared.folders.map((f) => f.id));
+  const folders = [...shared.folders, ...ownFolders.filter((f) => !seenFolder.has(f.id))];
 
   const setList = sets.map((s) => ({
     ...s,

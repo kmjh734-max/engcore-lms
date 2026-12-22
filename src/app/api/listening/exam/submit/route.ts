@@ -1,3 +1,4 @@
+import { academyCanReadListeningSet, getListeningTemplateAcademyId } from "@/lib/listening/shared-curriculum";
 import { NextResponse } from "next/server";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { scheduleStudentMonthlySeat } from "@/lib/credits/monthly-seat";
@@ -38,7 +39,7 @@ export async function POST(request: Request) {
 
     const { data: setRow } = await admin
       .from("listening_sets")
-      .select("id, title, academy_id, is_published")
+      .select("id, title, academy_id, is_published, is_locked")
       .eq("id", setId)
       .maybeSingle();
 
@@ -47,10 +48,10 @@ export async function POST(request: Request) {
     }
 
     // 배정된 세트이거나, 같은 학원에 공개된 세트(종이 시험 QR)만 제출할 수 있다
+    // 정수학원 교재는 모든 학원이 함께 쓴다(2026-12-22)
     const sameAcademyPublished =
       setRow.is_published === true &&
-      !!profile.academy_id &&
-      setRow.academy_id === profile.academy_id;
+      academyCanReadListeningSet(setRow, profile.academy_id, await getListeningTemplateAcademyId());
     if (
       !sameAcademyPublished &&
       !(await isStudentAssignedListeningSet(admin, profile.id, setId))

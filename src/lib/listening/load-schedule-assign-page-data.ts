@@ -13,6 +13,7 @@ import {
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { createAdminClient } from "@/lib/supabase/admin";
 import type { UserRole } from "@/types/database";
+import { sharedCurriculumAcademyFor } from "@/lib/listening/shared-curriculum";
 
 export interface ScheduleStudentOption {
   id: string;
@@ -182,7 +183,31 @@ export async function loadScheduleAssignPageData(
   // 뒤따르는 조회(문항 수·학생 수·진행)는 필요한 앞 조회가 끝나는 대로 바로 잇는다.
   const assignmentsPromise = listScheduleAssignments(admin, role, viewerId, academyId);
   const classesPromise = Promise.resolve(classesQuery).then(({ data }) => data ?? []);
-  const setsPromise = Promise.resolve(setsQuery).then(({ data }) => data ?? []);
+  // 정수학원이 아닌 학원은 정수학원 교재(잠긴 세트)도 배정한다 — 사본 대신 원본을 함께 본다(2026-12-22)
+  const sharedPromise = sharedCurriculumAcademyFor(academyId).then(async (templateId) => {
+    if (!templateId) return { sets: [] as Record<string, unknown>[], folders: [] as { id: string; name: string }[] };
+    const { data: sets } = await admin
+      .from("listening_sets")
+      .select("id, title, folder_id, order_index, dictation_pass_score")
+      .eq("academy_id", templateId)
+      .eq("is_locked", true)
+      .order("order_index", { ascending: true })
+      .order("created_at", { ascending: false })
+      .limit(1000);
+    const folderIds = [...new Set((sets ?? []).map((r) => r.folder_id as string | null).filter(Boolean))] as string[];
+    const { data: folders } = folderIds.length
+      ? await admin.from("listening_set_folders").select("id, name").in("id", folderIds).order("name")
+      : { data: [] };
+    return {
+      sets: (sets ?? []) as Record<string, unknown>[],
+      folders: (folders ?? []).map((f) => ({ id: f.id as string, name: f.name as string })),
+    };
+  });
+  const setsPromise = Promise.all([Promise.resolve(setsQuery), sharedPromise]).then(([{ data }, shared]) => {
+    const own = (data ?? []) as Record<string, unknown>[];
+    const seen = new Set(shared.sets.map((r) => r.id as string));
+    return [...shared.sets, ...own.filter((r) => !seen.has(r.id as string))] as typeof own;
+  });
 
   const [
     folders,
@@ -195,7 +220,10 @@ export async function loadScheduleAssignPageData(
     studentClassNames,
     progressByAssignment,
   ] = await Promise.all([
-    loadFolders(),
+    Promise.all([loadFolders(), sharedPromise]).then(([own, shared]) => {
+      const seen = new Set(shared.folders.map((f) => f.id));
+      return [...shared.folders, ...own.filter((f) => !seen.has(f.id))];
+    }),
     assignmentsPromise,
     classesPromise,
     setsPromise,

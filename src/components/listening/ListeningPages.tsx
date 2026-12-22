@@ -22,6 +22,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 import { createClient } from "@/lib/supabase/server";
 import { getAcademyBrandingForCurrentUser } from "@/lib/tenant/academy-branding";
+import { getListeningTemplateAcademyId, isSharedListeningSetRow } from "@/lib/listening/shared-curriculum";
 
 type Role = "admin" | "teacher";
 
@@ -158,6 +159,14 @@ export async function ListeningSetDetailPage({
   if (!loaded) notFound();
 
   const isLocked = listeningSetIsLocked(loaded.set);
+  // 다른 학원이 함께 보는 정수학원 교재: 읽기·인쇄·배정만(2026-12-22)
+  const setAcademyId = (loaded.set as { academy_id?: string | null }).academy_id ?? null;
+  const sharedCurriculum =
+    setAcademyId !== profile!.academy_id &&
+    isSharedListeningSetRow(
+      { academy_id: setAcademyId, is_locked: isLocked },
+      await getListeningTemplateAcademyId()
+    );
   if (role === "teacher") {
     const owns =
       loaded.set.teacher_id === profile!.id || loaded.set.created_by === profile!.id;
@@ -197,6 +206,7 @@ export async function ListeningSetDetailPage({
       questions={loaded.questions}
       role={role}
       isLocked={isLocked}
+      sharedCurriculum={sharedCurriculum}
       folderName={folderName}
       assignedTargets={assignedTargets}
       initialStep={step}

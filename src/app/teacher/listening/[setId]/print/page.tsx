@@ -20,7 +20,7 @@ export default async function TeacherListeningPrintPage({
 
   // 권한 확인과 자료 읽기를 함께 (결과는 권한이 있을 때만 쓴다)
   const [access, loaded] = await Promise.all([
-    assertListeningSetAccess(setId),
+    assertListeningSetAccess(setId, { allowShared: true }),
     createClient().then((supabase) => loadListeningSetForEditor(supabase, setId)),
   ]);
   if (!access.ok || !loaded) notFound();

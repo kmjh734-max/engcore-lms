@@ -2,6 +2,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { chunkList as chunk, fetchPagesParallel } from "@/lib/fetch-pages";
 import type { ScheduleAssignmentListItem } from "@/lib/listening/schedule/list-assignments";
 import type { UserRole } from "@/types/database";
+import { sharedCurriculumAcademyFor } from "@/lib/listening/shared-curriculum";
 
 /** 목록·배정 화면에서 쓰는 읽기 전용 요약 (문항 수, 음성 준비, 배정 대상, 진행) */
 
@@ -163,12 +164,25 @@ export async function loadListeningModuleCounts(
     return count ?? 0;
   };
 
-  const [{ count: setCount }, activeAssignmentCount] = await Promise.all([
+  // 정수학원 교재를 함께 보는 학원은 그 세트도 센다(2026-12-22)
+  const sharedCount = async (): Promise<number> => {
+    const templateId = await sharedCurriculumAcademyFor(academyId);
+    if (!templateId) return 0;
+    const { count } = await admin
+      .from("listening_sets")
+      .select("id", { count: "exact", head: true })
+      .eq("academy_id", templateId)
+      .eq("is_locked", true);
+    return count ?? 0;
+  };
+
+  const [{ count: setCount }, activeAssignmentCount, shared] = await Promise.all([
     setsQuery,
     assignmentCount(),
+    sharedCount().catch(() => 0),
   ]);
 
-  return { setCount: setCount ?? 0, activeAssignmentCount };
+  return { setCount: (setCount ?? 0) + shared, activeAssignmentCount };
 }
 
 export interface ScheduleAssignmentProgress {

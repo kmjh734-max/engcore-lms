@@ -1,3 +1,4 @@
+import { academyCanReadListeningSet, getListeningTemplateAcademyId } from "@/lib/listening/shared-curriculum";
 import { notFound, redirect } from "next/navigation";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { StudentListeningAudioOnly } from "@/components/listening/StudentListeningAudioOnly";
@@ -28,7 +29,7 @@ export default async function ListenAudioPage({
 
   const { data: set } = await admin
     .from("listening_sets")
-    .select("id, title, academy_id")
+    .select("id, title, academy_id, is_locked")
     .eq("id", setId)
     .maybeSingle();
 
@@ -45,7 +46,7 @@ export default async function ListenAudioPage({
     (profile.role === "admin" || profile.role === "teacher") &&
     profile.academy_id &&
     set.academy_id &&
-    set.academy_id !== profile.academy_id
+    !academyCanReadListeningSet(set, profile.academy_id, await getListeningTemplateAcademyId())
   ) {
     notFound();
   }

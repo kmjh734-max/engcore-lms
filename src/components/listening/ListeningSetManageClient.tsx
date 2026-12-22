@@ -57,6 +57,8 @@ interface ListeningSetManageClientProps {
   role: "admin" | "teacher";
   /** 커리큘럼 잠금 — 교사는 수정 불가 */
   isLocked?: boolean;
+  /** 다른 학원이 함께 보는 정수학원 교재 — 관리자도 고칠 수 없다(인쇄·배정만) */
+  sharedCurriculum?: boolean;
   /** 뒤로 가기 줄에 보일 폴더 이름 */
   folderName?: string | null;
   /** 진행 중인 배정 대상 이름 */
@@ -134,11 +136,12 @@ export function ListeningSetManageClient({
   questions: initialQuestions,
   role,
   isLocked = false,
+  sharedCurriculum = false,
   folderName,
   assignedTargets = [],
   initialStep,
 }: ListeningSetManageClientProps) {
-  const readOnly = role === "teacher" && isLocked;
+  const readOnly = (role === "teacher" && isLocked) || sharedCurriculum;
   const basePath = role === "admin" ? "/admin/listening" : "/teacher/listening";
   const router = useRouter();
 
@@ -173,13 +176,13 @@ export function ListeningSetManageClient({
   }, [initialSpeechSpeed]);
 
   useEffect(() => {
-    if (!dictation.dictation_enabled || initialQuestions.length === 0) return;
+    if (sharedCurriculum || !dictation.dictation_enabled || initialQuestions.length === 0) return;
     void fetch("/api/listening/dictation/ensure-set", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ setId }),
     });
-  }, [setId, dictation.dictation_enabled, initialQuestions.length]);
+  }, [setId, sharedCurriculum, dictation.dictation_enabled, initialQuestions.length]);
 
   // 목록이 새로 오면 고른 문항이 사라졌는지 확인
   useEffect(() => {
