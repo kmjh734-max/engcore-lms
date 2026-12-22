@@ -137,11 +137,21 @@ export async function listTextbooks(admin: SupabaseClient, academyId: string): P
   const list = books ?? [];
   if (list.length === 0) return [];
 
-  const { data: units } = await admin
-    .from("textbook_units")
-    .select("id, textbook_id, parent_id, title, pages, depth, order_index, code, unit_no, app_link, detail")
-    .in("textbook_id", list.map((b) => b.id as string))
-    .order("order_index");
+  // 한 번에 1000줄까지만 오므로 1000줄씩 나눠 읽는다(서일 초등 769단원이 더해져 뒤 교재가 잘렸다, 2026-12-22)
+  const units: Record<string, unknown>[] = [];
+  const bookIds = list.map((b) => b.id as string);
+  for (let from = 0; ; from += 1000) {
+    const { data } = await admin
+      .from("textbook_units")
+      .select("id, textbook_id, parent_id, title, pages, depth, order_index, code, unit_no, app_link, detail")
+      .in("textbook_id", bookIds)
+      .order("textbook_id")
+      .order("order_index")
+      .order("id")
+      .range(from, from + 999);
+    units.push(...(data ?? []));
+    if ((data?.length ?? 0) < 1000) break;
+  }
 
   return list.map((b) => ({
     id: b.id as string,

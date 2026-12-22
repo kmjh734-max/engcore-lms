@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import type { Textbook } from "@/lib/textbooks";
 
-const CATEGORIES = ["문법", "구문", "독해", "주간지"] as const;
+const CATEGORIES = ["문법", "구문", "독해", "주간지", "초등"] as const;
 
 /**
  * 일정표 교재 칸에서 교재 고르기 — 2027 본수업 교재는 분류 → 시리즈 → 권으로, 직접 올린 교재는 목록으로.
@@ -147,6 +147,7 @@ function volumeLabel(book: Textbook, series: string): string {
 }
 
 function guessCategory(area: string): (typeof CATEGORIES)[number] {
+  if (/초등|코어|core|journey|jig|news/i.test(area)) return "초등"; // 서일영어 초등 교재(2026-12-22)
   if (/구문|해석/.test(area)) return "구문";
   if (/독해|리딩|reading/i.test(area)) return "독해";
   if (/주간|어구독/.test(area)) return "주간지";

@@ -8,7 +8,6 @@ import type {
 } from "@/lib/vocab/vocab-print-exam-config";
 import {
   clampExamConfigToPool,
-  clampEachKind,
   examConfigTotal,
 } from "@/lib/vocab/vocab-print-exam-config";
 import { pickPrimaryExampleSentence } from "@/lib/vocab/multi-example";
@@ -273,17 +272,29 @@ export function generatePrintExamQuestions(
   options?: {
     shuffle?: boolean;
     shuffleSeed?: number;
-    /** 단어가 모자라면 같은 단어를 다른 기본 유형으로 한 번 더(한 유형 안에서는 한 번씩) — 2026-12-16 */
+    /**
+     * 학습일정표 시험지(한글 25·영어 25) — 한 단어는 시험지에 한 번만.
+     * 영어 쓰기에 나온 단어가 한글 쓰기에 또 나오면 답이 보인다(선생님 2026-12-18 「양쪽 다 출력되는 게 있다」).
+     * 여러 Day 에 같은 철자가 겹쳐 있어도 한 단어로 센다. 단어가 50개보다 적으면 문항 수를 단어 수만큼 반반으로 줄인다.
+     */
     allowReuse?: boolean;
   }
 ): PrintExamGenerateResult {
+  if (options?.allowReuse) {
+    const seen = new Set<string>();
+    items = items.filter((item) => {
+      const k = item.word.trim().toLowerCase().replace(/\s+/g, " ");
+      if (!k || seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+    config = splitBasicByPool(config, items.length);
+  }
   if (items.length < 2) {
     return { questions: [], skipped: 0, skippedNoExample: 0, skippedNoRelation: 0, capped: false };
   }
 
-  const cappedConfig = options?.allowReuse
-    ? clampEachKind(config, items.length)
-    : clampExamConfigToPool(config, items.length);
+  const cappedConfig = clampExamConfigToPool(config, items.length);
   const capped = examConfigTotal(config) > examConfigTotal(cappedConfig);
 
   const basicQuestions: PrintExamQuestion[] = [];
@@ -346,17 +357,11 @@ export function generatePrintExamQuestions(
     skippedNoRelation += count - made;
   }
 
-  // 3) 기본 문항은 남은 단어로 — 겹치기를 허락했으면 모자란 만큼 다른 유형에 쓴 단어도 다시 쓴다
+  // 3) 기본 문항은 남은 단어로 — 한 단어는 기본 유형 가운데 한 번만
   for (const kind of BASIC_KINDS) {
     const count = cappedConfig[kind];
     if (count <= 0) continue;
-    const before = new Set(usedIds);
-    let made = fill(kind, count, items, basicQuestions);
-    /** 이 유형에서 이미 쓴 단어 — 겹치기를 해도 한 유형 안에서는 한 번씩 */
-    const mine = new Set([...usedIds].filter((id) => !before.has(id)));
-    if (options?.allowReuse && made < count) {
-      made += fill(kind, count - made, items, basicQuestions, mine);
-    }
+    const made = fill(kind, count, items, basicQuestions);
     skipped += count - made;
   }
 
@@ -412,4 +417,21 @@ export function generatePrintExamQuestions(
     skippedNoRelation,
     capped,
   };
+}
+
+/**
+ * 기본 유형(뜻 쓰기·단어 쓰기 …) 합이 단어 수보다 많으면 비율대로 나눠 줄인다 — 25·25 에 단어 40개면 20·20.
+ */
+function splitBasicByPool(config: ExamPrintConfig, pool: number): ExamPrintConfig {
+  const keys = BASIC_KINDS.filter((k) => config[k] > 0);
+  const total = keys.reduce((n, k) => n + config[k], 0);
+  if (total <= pool) return config;
+  const next = { ...config };
+  let left = pool;
+  keys.forEach((k, i) => {
+    const share = i === keys.length - 1 ? left : Math.min(left, Math.round((config[k] * pool) / total));
+    next[k] = share;
+    left -= share;
+  });
+  return next;
 }

@@ -13,15 +13,17 @@ import { PDFDocument } from "pdf-lib";
 
 const APPLY = process.argv.includes("--apply");
 const ONLY = process.argv.find((a) => a.startsWith("--only="))?.slice(7) ?? null;
+/** 다른 목차 파일(서일영어 초등 = seoil-manifest.json, build-seoil-manifest.py 결과) */
+const MANIFEST = process.argv.find((a) => a.startsWith("--manifest="))?.slice(11) ?? "manifest.json";
 const BUCKET = "textbook-materials";
 const ACADEMY_SLUG = "jeongsu";
 
 type MFile = { src: string; kind: string; label: string; answer: boolean; bytes: number };
-type MUnit = { code: string; no: number; title: string; files: MFile[]; app?: Record<string, unknown> };
+type MUnit = { code: string; no: number; title: string; detail?: string; files: MFile[]; app?: Record<string, unknown> };
 type MBook = { key: string; series: string; title: string; category: string; unitLabel: string; units: MUnit[]; cumulative: { from: number; to: number; files: MFile[] }[] };
 
 const here = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1"));
-const manifest = JSON.parse(fs.readFileSync(path.join(here, "manifest.json"), "utf8")) as { root: string; books: MBook[] };
+const manifest = JSON.parse(fs.readFileSync(path.join(here, MANIFEST), "utf8")) as { root: string; sortBase?: number; books: MBook[] };
 /** 정답이 한 파일에 붙은 자료 — scan-answers.py 결과 {src: {start: 정답 첫 쪽(1부터), pages}} */
 const splitPath = path.join(here, "answer-split.json");
 const answerSplit = (fs.existsSync(splitPath) ? JSON.parse(fs.readFileSync(splitPath, "utf8")) : {}) as Record<string, { start: number; pages: number }>;
@@ -49,7 +51,7 @@ const academyId = academy.id as string;
 const cleanLabel = (label: string) => label.replace(/\+?정답$/, "").trim();
 const slug = (s: string) => s.replace(/\s+/g, "").replace(/[^A-Za-z0-9~-]/g, "") || "x";
 const unitTitle = (u: MUnit) => (u.title ? `${u.code} ${u.title}` : u.code);
-const SUBJECT: Record<string, string> = { 문법: "문법", 구문: "구문", 독해: "독해", 주간지: "주간지" };
+const SUBJECT: Record<string, string> = { 문법: "문법", 구문: "구문", 독해: "독해", 주간지: "주간지", 초등: "초등" };
 
 async function pageCount(abs: string): Promise<number | null> {
   try {
@@ -67,7 +69,7 @@ for (const [bi, book] of books.entries()) {
   // ── 교재
   const { data: existing } = await db.from("textbooks").select("id").eq("academy_id", academyId).eq("catalog_key", book.key).maybeSingle();
   let bookId = (existing?.id as string | undefined) ?? null;
-  const bookRow = { title: book.title, subject: SUBJECT[book.category] ?? null, series: book.series, category: book.category, unit_label: book.unitLabel, sort_index: manifest.books.indexOf(book) };
+  const bookRow = { title: book.title, subject: SUBJECT[book.category] ?? null, series: book.series, category: book.category, unit_label: book.unitLabel, sort_index: (manifest.sortBase ?? 0) + manifest.books.indexOf(book) };
   if (APPLY) {
     if (bookId) await db.from("textbooks").update(bookRow).eq("id", bookId);
     else {
@@ -85,7 +87,7 @@ for (const [bi, book] of books.entries()) {
   }
   for (const [ui, u] of book.units.entries()) {
     const d = unitDetails[book.key]?.[String(u.no)];
-    const row = { title: d?.title && !u.title ? `${u.code} ${d.title}` : unitTitle(u), detail: d?.detail || null, code: u.code, unit_no: u.no, depth: 0, order_index: ui, parent_id: null, app_link: u.app ?? null };
+    const row = { title: d?.title && !u.title ? `${u.code} ${d.title}` : unitTitle(u), detail: u.detail || d?.detail || null, code: u.code, unit_no: u.no, depth: 0, order_index: ui, parent_id: null, app_link: u.app ?? null };
     const id = unitIdByNo.get(u.no);
     if (!APPLY) { if (!id) unitsNew++; continue; }
     if (id) await db.from("textbook_units").update(row).eq("id", id);
