@@ -11,7 +11,7 @@ import { pathToFileURL } from "url";
 import { resolve } from "path";
 import type { SetSpec, QuestionSpec } from "./spec.ts";
 import { scriptTextOf } from "./spec.ts";
-import { templateAt, templateFor } from "./templates.ts";
+import { templateAt, templateFor, isElemGrade } from "./templates.ts";
 
 export interface Problem {
   order: number;
@@ -23,8 +23,16 @@ const KO = /[가-힣]/;
 const MONEY = /^\$?\d[\d,]*(\.\d+)?$/;
 const TIME = /^\d{1,2}:\d{2}\s?(a\.m\.|p\.m\.)$/i;
 
-function wordsOf(q: QuestionSpec): number {
-  return q.lines.reduce((n, [, t]) => n + (t.match(/[A-Za-z']+/g)?.length ?? 0), 0);
+function wordsOf(q: QuestionSpec, onlyBeforeChoices = false): number {
+  // 대화 뒤에 응답 후보를 들려주는 초등 문항은 대화 부분만 센다
+  if (onlyBeforeChoices) {
+    const cut = q.lines.findIndex(([sp, t]) => sp === "ANN" && /^Number one\.?$/i.test(t.trim()));
+    if (cut > 0) q = { ...q, lines: q.lines.slice(0, cut) };
+  }
+  // 「Number one.」 같은 번호 안내 줄은 세지 않는다(초등 들려주는 선지)
+  return q.lines
+    .filter(([sp, t]) => !(sp === "ANN" && /^Number (one|two|three|four|five)\.?$/i.test(t.trim())))
+    .reduce((n, [, t]) => n + (t.match(/[A-Za-z']+/g)?.length ?? 0), 0);
 }
 
 function choiceLanguage(choices: string[]): "ko" | "en" | "mark" {
@@ -36,6 +44,7 @@ function choiceLanguage(choices: string[]): "ko" | "en" | "mark" {
 export function checkSet(spec: SetSpec): Problem[] {
   const out: Problem[] = [];
   const tmpl = templateFor(spec.gradeLevel);
+  const nChoices = isElemGrade(spec.gradeLevel) ? 4 : 5;
   const push = (order: number, level: Problem["level"], message: string) =>
     out.push({ order, level, message });
 
@@ -58,9 +67,9 @@ export function checkSet(spec: SetSpec): Problem[] {
 
     if (q.type !== t.type) push(q.order, "살핌", `유형 이름이 다릅니다: "${q.type}" ≠ "${t.type}"`);
 
-    // 보기 5개
-    if (q.choices.length !== 5) push(q.order, "막음", `보기가 ${q.choices.length}개입니다(5개여야 함).`);
-    if (q.answer < 1 || q.answer > 5) push(q.order, "막음", `정답 번호가 ${q.answer}입니다.`);
+    // 보기 5개 (초등은 4개)
+    if (q.choices.length !== nChoices) push(q.order, "막음", `보기가 ${q.choices.length}개입니다(${nChoices}개여야 함).`);
+    if (q.answer < 1 || q.answer > nChoices) push(q.order, "막음", `정답 번호가 ${q.answer}입니다.`);
 
     // 보기 언어
     const lang = choiceLanguage(q.choices);
@@ -72,10 +81,16 @@ export function checkSet(spec: SetSpec): Problem[] {
       push(q.order, "살핌", "시각 보기 형식이 아닙니다(예: 12:30 p.m.).");
     if ((t.choiceLang === "picture" || t.choiceLang === "table") && lang !== "mark" && t.visual !== "grid5")
       push(q.order, "살핌", "그림·표 문항의 보기는 ①~⑤ 표시여야 합니다.");
+    // 들려주는 선지: 지면엔 번호만, 대본에 Number one~four 가 차례로 있어야 한다
+    if (t.choiceLang === "spoken") {
+      if (lang !== "mark") push(q.order, "막음", "들려주는 선지는 지면에 ①~④ 번호만 둡니다.");
+      const said = q.lines.filter(([sp, tx]) => sp === "ANN" && /^Number (one|two|three|four|five)\b/i.test(tx)).length;
+      if (said !== nChoices) push(q.order, "막음", `대본의 Number one~ 안내가 ${said}개입니다(${nChoices}개여야 함).`);
+    }
 
     // 대본 길이 — 기준의 60~150% 안
     if (t.words > 0) {
-      const w = wordsOf(q);
+      const w = wordsOf(q, t.form === "대화" && t.choiceLang === "spoken");
       if (w < t.words * 0.6) push(q.order, "살핌", `대본이 짧습니다: ${w}낱말 (기준 ${t.words})`);
       if (w > t.words * 1.5) push(q.order, "살핌", `대본이 깁니다: ${w}낱말 (기준 ${t.words})`);
     }
@@ -111,7 +126,7 @@ export function checkSet(spec: SetSpec): Problem[] {
 
     // 그림·표
     if (t.visual === "table" && !q.table) push(q.order, "막음", "표가 없습니다.");
-    if ((t.visual === "figure5" || t.visual === "grid5" || t.visual === "scene") && !q.figure)
+    if ((t.visual === "figure5" || t.visual === "grid5" || t.visual === "scene" || t.visual === "grid4" || t.visual === "figure4") && !q.figure)
       push(q.order, "막음", "그림 계획이 없습니다.");
 
     // 보기끼리 겹치지 않는지
@@ -120,11 +135,11 @@ export function checkSet(spec: SetSpec): Problem[] {
   }
 
   // 정답 쏠림
-  const tally = [0, 0, 0, 0, 0];
-  for (const q of spec.questions) if (q.answer >= 1 && q.answer <= 5) tally[q.answer - 1]!++;
+  const tally = new Array(nChoices).fill(0) as number[];
+  for (const q of spec.questions) if (q.answer >= 1 && q.answer <= nChoices) tally[q.answer - 1]!++;
   const most = Math.max(...tally);
-  if (most > Math.ceil(spec.questions.length / 5) + 2)
-    push(0, "살핌", `정답이 한쪽으로 쏠립니다: ①~⑤ = ${tally.join(", ")}`);
+  if (most > Math.ceil(spec.questions.length / nChoices) + 2)
+    push(0, "살핌", `정답이 한쪽으로 쏠립니다: ①~ = ${tally.join(", ")}`);
   const none = tally.findIndex((n) => n === 0);
   if (none >= 0) push(0, "살핌", `${none + 1}번을 정답으로 쓴 문항이 없습니다.`);
 

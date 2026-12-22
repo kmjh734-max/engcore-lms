@@ -62,6 +62,14 @@ const GRID5_SPOTS: Array<[number, number]> = [
   [0.89, 0.71],
 ];
 
+/** 네 칸 그림(초등 4지선다)의 번호 자리 */
+const GRID4_SPOTS: Array<[number, number]> = [
+  [0.14, 0.71],
+  [0.38, 0.71],
+  [0.62, 0.71],
+  [0.86, 0.71],
+];
+
 for (const q of spec.questions) {
   const fig = q.figure;
   if (!fig) continue;
@@ -86,9 +94,10 @@ for (const q of spec.questions) {
   }
 
   let toUpload = raw;
-  const needsLabels = fig.kind === "grid5" || fig.kind === "figure5";
+  const four = fig.kind === "grid4" || fig.kind === "figure4";
+  const needsLabels = four || fig.kind === "grid5" || fig.kind === "figure5";
   if (needsLabels) {
-    const spots = (fig.spots as Array<[number, number]> | undefined) ?? GRID5_SPOTS;
+    const spots = (fig.spots as Array<[number, number]> | undefined) ?? (four ? GRID4_SPOTS : GRID5_SPOTS);
     const stamped = join(outDir, `${tag}-q${q.order}-라벨.png`);
     execFileSync("python", [
       join("scripts", "listening-build", "stamp-labels.py"),
@@ -97,7 +106,7 @@ for (const q of spec.questions) {
       ...spots.map(([x, y]) => `${x},${y}`),
     ]);
     toUpload = stamped;
-    console.log(`${q.order}번: 번호 ①~⑤ 찍음`);
+    console.log(`${q.order}번: 번호 ${four ? "①~④" : "①~⑤"} 찍음`);
   }
 
   const path = choiceImageStoragePath(set.id as string, row.id as string, 0, String(Date.now()));

@@ -26,7 +26,7 @@ function questionBlock(q: QuestionSpec): string {
   const choices = q.choices
     .map(
       (c, i) =>
-        `<li class="${i + 1 === q.answer ? "pick" : ""}"><span class="no">${NUM[i]}</span>${esc(c)}</li>`
+        `<li class="${i + 1 === q.answer ? "pick" : ""}"><span class="no">${NUM[i]}</span>${/^[①②③④⑤]$/.test(c.trim()) ? "" : esc(c)}</li>`
     )
     .join("");
   const table = q.table

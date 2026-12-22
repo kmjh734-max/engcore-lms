@@ -1,5 +1,6 @@
 import { notFound, redirect } from "next/navigation";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
+import { choiceCountForGrade, parseListeningGradeLevel } from "@/lib/listening/grade-level";
 import { StudentListeningExamHub } from "@/components/listening/StudentListeningExamHub";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { isStudentAssignedListeningSet } from "@/lib/listening/student-set-access";
@@ -25,7 +26,7 @@ export default async function ListenHubPage({
 
   const { data: set } = await admin
     .from("listening_sets")
-    .select("id, title, academy_id, is_published")
+    .select("id, title, academy_id, is_published, grade_level")
     .eq("id", setId)
     .maybeSingle();
 
@@ -107,6 +108,7 @@ export default async function ListenHubPage({
       }))}
       canSubmitOmr={canSubmitOmr}
       initialAttempt={initialAttempt}
+      choiceCount={choiceCountForGrade(parseListeningGradeLevel(set.grade_level))}
     />
   );
 }

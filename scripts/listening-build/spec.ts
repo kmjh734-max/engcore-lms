@@ -17,9 +17,9 @@ export interface QuestionSpec {
   instruction: string;
   /** 대본 — [화자, 대사] 차례대로 */
   lines: Array<[Speaker, string]>;
-  /** 선택지 5개 */
+  /** 선택지 5개 (초등은 4개) */
   choices: string[];
-  /** 정답 번호 1~5 */
+  /** 정답 번호 1~5 (초등 1~4) */
   answer: number;
   /** 정답 근거가 되는 대본 문장(그대로 옮겨 적는다) */
   clue: string;
@@ -38,13 +38,14 @@ export interface QuestionSpec {
     /** 라벨 ①~⑤를 찍을 자리 (가로·세로를 1로 본 비율). 그림을 보고 정한다. */
     spots?: Array<[number, number]>;
     /** 한 장짜리 상황 그림이면 라벨 없이 쓴다 */
-    kind?: "labeled" | "plain";
+    kind?: "labeled" | "plain" | "grid5" | "figure5" | "grid4" | "figure4";
   };
 }
 
 export interface SetSpec {
   title: string;
-  gradeLevel: ListeningGradeLevel;
+  /** 초등은 elem4·elem5·elem6 (2026-12-14 시안 단계, 사이트 학년 목록에는 아직 없음) */
+  gradeLevel: ListeningGradeLevel | "elem4" | "elem5" | "elem6";
   /** 0.8 = 조금 느리게 (선생님이 정한 값, 2026-09-21) */
   speechSpeed: number;
   /** 넣을 폴더 이름 (없으면 만든다) */

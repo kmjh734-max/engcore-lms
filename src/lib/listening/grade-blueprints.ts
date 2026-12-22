@@ -147,6 +147,10 @@ const MIDDLE_COMMON_1: BlueprintSlot[] = MIDDLE_COMMON.map((slot) =>
 );
 
 const BLUEPRINTS: Record<ListeningGradeLevel, BlueprintSlot[]> = {
+  // 초등 세트는 사람이 직접 쓴 것만 올린다(자동 만들기 학년 목록에 없음). 유형 판단용으로 중1 배치를 빌린다.
+  elem4: MIDDLE_COMMON_1,
+  elem5: MIDDLE_COMMON_1,
+  elem6: MIDDLE_COMMON_1,
   middle1: MIDDLE_COMMON_1,
   middle2: MIDDLE_COMMON,
   middle3: MIDDLE3,

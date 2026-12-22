@@ -10,6 +10,7 @@ import {
 import { ListeningTableDisplay } from "@/components/listening/ListeningTableDisplay";
 import { Button } from "@/components/ui/Button";
 import type { ListeningGradeLevel } from "@/lib/listening/grade-level";
+import { choiceCountForGrade } from "@/lib/listening/grade-level";
 import { resolveQuestionTypeKey } from "@/lib/listening/legacy-type-map";
 import { displayQuestionText, responseBlankLine } from "@/lib/listening/question-display";
 import { normalizeTableData } from "@/lib/listening/table-data";
@@ -98,10 +99,11 @@ export interface ListeningQuestionData {
   }>;
 }
 
-function padChoices(choices: string[]): string[] {
+/** 보기 칸 — 중고등 5칸, 초등 4칸 */
+function padChoices(choices: string[], count = 5): string[] {
   const next = [...choices];
-  while (next.length < 5) next.push("");
-  return next.slice(0, 5);
+  while (next.length < count) next.push("");
+  return next.slice(0, count);
 }
 
 function padImagePrompts(prompts?: string[]): string[] {
@@ -206,7 +208,7 @@ export function ListeningQuestionEditor({
     setSegments(segmentsToDrafts(q.segments));
     setInstruction(q.instruction ?? "");
     setQuestionText(displayQuestionText(typeProbe(q), { grade: gradeLevel }) ?? q.question_text);
-    setChoices(padChoices(q.choices));
+    setChoices(padChoices(q.choices, choiceCountForGrade(gradeLevel)));
     setImagePrompts(padImagePrompts(q.choice_image_prompts));
     setCorrectAnswer(q.correct_answer);
     setExplanation(q.explanation);
@@ -227,7 +229,7 @@ export function ListeningQuestionEditor({
   const fixedBlankLine = responseBlankLine(typeProbe(question), gradeLevel);
   const isFixedContinuationPassage = fixedBlankLine != null;
   const typeKey = resolveQuestionTypeKey(typeProbe(question), gradeLevel);
-  const [choices, setChoices] = useState(padChoices(question.choices));
+  const [choices, setChoices] = useState(padChoices(question.choices, choiceCountForGrade(gradeLevel)));
   const [imagePrompts, setImagePrompts] = useState(() =>
     padImagePrompts(question.choice_image_prompts)
   );

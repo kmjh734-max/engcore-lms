@@ -19,6 +19,8 @@ import { templateAt } from "./templates.ts";
 const specPath = process.argv[2];
 if (!specPath) throw new Error("쓰는 법: node ... build-set.mts <세트 파일> [--음성]");
 const withAudio = process.argv.includes("--음성");
+/** --비공개: 사이트 코드가 배포되기 전(초등 학년 등)에는 공개로 바꾸지 않는다 */
+const keepHidden = process.argv.includes("--비공개");
 
 const mod = (await import(pathToFileURL(resolve(specPath)).href)) as { spec: SetSpec };
 const spec = mod.spec;
@@ -167,6 +169,7 @@ try {
 }
 
 // 다 갖춰졌으면 공개로 바꾼다
-await admin.from("listening_sets").update({ is_published: true }).eq("id", setId);
+if (!keepHidden) await admin.from("listening_sets").update({ is_published: true }).eq("id", setId);
+else console.log("비공개로 둠 (--비공개)");
 
 console.log(`끝. 세트 id = ${setId}`);

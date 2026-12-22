@@ -23,6 +23,8 @@ interface StudentListeningExamHubProps {
   questions: ListeningExamQuestionItem[];
   canSubmitOmr: boolean;
   initialAttempt?: OmrAttemptResult | null;
+  /** 선택지 개수 — 초등 4, 중고등 5 */
+  choiceCount?: number;
 }
 
 function draftStorageKey(setId: string) {
@@ -78,6 +80,7 @@ export function StudentListeningExamHub({
   questions,
   canSubmitOmr,
   initialAttempt,
+  choiceCount = 5,
 }: StudentListeningExamHubProps) {
   const [answers, setAnswers] = useState<Record<string, number>>(() =>
     initialAttempt ? answersFromAttempt(initialAttempt) : {}
@@ -158,6 +161,7 @@ export function StudentListeningExamHub({
           onAnswersChange={handleAnswersChange}
           result={result}
           onResultChange={handleResultChange}
+          choiceCount={choiceCount}
         />
       </div>
     </div>

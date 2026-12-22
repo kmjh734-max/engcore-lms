@@ -36,6 +36,8 @@ interface ListeningOmrSheetProps {
   onAnswersChange: (answers: Record<string, number>) => void;
   result: OmrAttemptResult | null;
   onResultChange: (result: OmrAttemptResult | null) => void;
+  /** 선택지 개수 — 초등 4, 중고등 5 */
+  choiceCount?: number;
 }
 
 export function ListeningOmrSheet({
@@ -47,7 +49,9 @@ export function ListeningOmrSheet({
   onAnswersChange,
   result,
   onResultChange,
+  choiceCount = 5,
 }: ListeningOmrSheetProps) {
+  const marks = CIRCLED.slice(0, choiceCount);
   const sorted = useMemo(
     () => [...questions].sort((a, b) => a.orderIndex - b.orderIndex),
     [questions]
@@ -178,7 +182,7 @@ export function ListeningOmrSheet({
           <thead>
             <tr className="border-b border-slate-200 text-xs text-slate-500">
               <th className="w-12 py-2 text-left font-semibold">번호</th>
-              {CIRCLED.map((label) => (
+              {marks.map((label) => (
                 <th key={label} className="py-2 text-center font-semibold">
                   {label}
                 </th>
@@ -202,7 +206,7 @@ export function ListeningOmrSheet({
                   <td className="py-1.5 pl-1 font-semibold tabular-nums text-slate-800">
                     {q.orderIndex}
                   </td>
-                  {CIRCLED.map((_, i) => {
+                  {marks.map((_, i) => {
                     const choice = i + 1;
                     const isSelected = selected === choice;
                     const isCorrectMark =
