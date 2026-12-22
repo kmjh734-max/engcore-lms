@@ -15,6 +15,16 @@ import type { ClassNudgeStudent } from "@/lib/study-plan/today-plan";
 
 type Loaded = { todayIso: string; students: ClassNudgeStudent[] };
 
+/** 같은 강의·단어장이 여러 칸에 있으면 한 줄로(선생님 2026-12-23) */
+function sameOnce(undone: ClassNudgeStudent["undone"]): ClassNudgeStudent["undone"][] {
+  const m = new Map<string, ClassNudgeStudent["undone"]>();
+  for (const u of undone) {
+    const k = `${u.kind}|${u.title}`;
+    m.set(k, [...(m.get(k) ?? []), u]);
+  }
+  return [...m.values()];
+}
+
 function kindsOf(s: ClassNudgeStudent): string {
   return [...new Set(s.undone.map((i) => TODAY_STUDY_KIND_LABELS[i.kind]))].join("·");
 }
@@ -53,6 +63,40 @@ export function ClassNudgeButton({
       setError("학생 현황을 읽지 못했어요.");
     }
     setLoading(false);
+  }
+
+  const [marking, setMarking] = useState<string | null>(null);
+  /** 「완료」 — 그 진도표 칸에 완료를 찍고 알림에서 뺀다(선생님 2026-12-23) */
+  async function markDone(studentId: string, us: ClassNudgeStudent["undone"]) {
+    const plans = us.flatMap((u) => (u.plan ? [u.plan] : []));
+    if (plans.length === 0) return;
+    setMarking(`${studentId}|${us[0]!.kind}|${us[0]!.title}`);
+    try {
+      for (const plan of plans) {
+        const res = await fetch("/api/study-plans/nudge", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(plan),
+        });
+        const r = (await res.json()) as { ok: boolean; message?: string };
+        if (!r.ok) throw new Error(r.message ?? "저장하지 못했어요.");
+      }
+      setData((d) =>
+        d
+          ? {
+              ...d,
+              students: d.students.map((s) =>
+                s.id !== studentId
+                  ? s
+                  : { ...s, undone: s.undone.filter((x) => !us.includes(x)) },
+              ),
+            }
+          : d,
+      );
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "저장하지 못했어요.");
+    }
+    setMarking(null);
   }
 
   function close() {
@@ -116,7 +160,7 @@ export function ClassNudgeButton({
       ) : open ? (
         <KakaoNudgeDialogFrame
           title={`${className} · 오늘 학습 알림`}
-          description="진도표 칸(듣기·단어·강의)과 실제 기록을 맞춰 안 한 학생만 골랐어요."
+          description="진도표 칸(듣기·단어·강의)과 실제 기록을 맞춰 안 한 학생만 골랐어요. 했는데 기록이 없으면 「완료」를 눌러 빼 주세요. 보내기 전에 문구도 고칠 수 있어요."
           onClose={close}
           footer={
             behind.length > 0 ? (
@@ -155,14 +199,30 @@ export function ClassNudgeButton({
                           <b className="text-slate-900">{s.name}</b>
                           <span className="text-xs text-rose-600">{kindsOf(s)}</span>
                         </div>
-                        <ul className="mt-0.5 space-y-0.5 text-xs text-slate-500">
-                          {s.undone.slice(0, 4).map((u, i) => (
-                            <li key={i} className="truncate">
-                              · {TODAY_STUDY_KIND_LABELS[u.kind]} — {u.title}
-                              {u.state === "partial" ? " (덜 함)" : " (안 함)"}
-                            </li>
-                          ))}
-                          {s.undone.length > 4 ? <li>· 그 밖에 {s.undone.length - 4}개</li> : null}
+                        <ul className="mt-1 space-y-1 text-xs text-slate-500">
+                          {sameOnce(s.undone).map((us, i) => {
+                            const u = us[0]!;
+                            const k = `${s.id}|${u.kind}|${u.title}`;
+                            return (
+                              <li key={i} className="flex items-center gap-2">
+                                <span className="min-w-0 flex-1 truncate">
+                                  · {TODAY_STUDY_KIND_LABELS[u.kind]} — {u.title}
+                                  {u.state === "partial" ? " (덜 함)" : " (안 함)"}
+                                </span>
+                                {us.some((x) => x.plan) ? (
+                                  <button
+                                    type="button"
+                                    disabled={marking !== null}
+                                    onClick={() => void markDone(s.id, us)}
+                                    title="한 것으로 체크하고 알림에서 빼요"
+                                    className="shrink-0 rounded border border-slate-200 px-2 py-0.5 text-[11px] font-semibold text-slate-600 hover:bg-slate-50 disabled:opacity-40"
+                                  >
+                                    {marking === k ? "…" : "완료"}
+                                  </button>
+                                ) : null}
+                              </li>
+                            );
+                          })}
                         </ul>
                       </li>
                     ))}

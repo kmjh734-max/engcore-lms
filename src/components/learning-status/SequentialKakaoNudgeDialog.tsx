@@ -164,7 +164,9 @@ function SingleNudgeContent({
   nudge: KakaoNudge;
   onClose: () => void;
 }) {
-  const state = useKakaoNudge(nudge);
+  // 보내기 전에 문구를 고칠 수 있다(선생님 2026-12-23)
+  const [text, setText] = useState(nudge.message);
+  const state = useKakaoNudge({ ...nudge, message: text });
   return (
     <KakaoNudgeDialogFrame
       title={title}
@@ -184,11 +186,11 @@ function SingleNudgeContent({
       }
     >
       <textarea
-        readOnly
-        value={nudge.message}
+        value={text}
+        onChange={(e) => setText(e.target.value)}
         rows={12}
-        aria-label="보낼 문구"
-        className="w-full rounded-md border border-slate-200 bg-slate-50 px-3 py-2 text-[13px] leading-relaxed text-slate-800"
+        aria-label="보낼 문구 (고칠 수 있어요)"
+        className="w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-[13px] leading-relaxed text-slate-800"
       />
       {state.status ? <p className="mt-2 text-xs text-brand-700">{state.status}</p> : null}
       {!state.kakaoConfigured ? (
@@ -240,7 +242,10 @@ function QueueRow({
   onSent: () => void;
   onToggleSent: () => void;
 }) {
-  const nudge = useKakaoNudge(item);
+  // 보내기 전에 문구를 고칠 수 있다(선생님 2026-12-23)
+  const [text, setText] = useState(item.message);
+  const [editing, setEditing] = useState(false);
+  const nudge = useKakaoNudge({ ...item, message: text });
 
   return (
     <li
@@ -290,6 +295,24 @@ function QueueRow({
         >
           <Icon name="copy" size={15} />
         </button>
+      </div>
+      <div className="mt-1 pl-8">
+        <button
+          type="button"
+          onClick={() => setEditing((v) => !v)}
+          className="text-xs font-medium text-slate-500 underline-offset-2 hover:text-slate-800 hover:underline"
+        >
+          {editing ? "문구 접기" : "문구 보기·고치기"}
+        </button>
+        {editing ? (
+          <textarea
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+            rows={9}
+            aria-label={`${item.name} 보낼 문구`}
+            className="mt-1 w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-[13px] leading-relaxed text-slate-800"
+          />
+        ) : null}
       </div>
       {nudge.status ? <p className="mt-1.5 pl-8 text-xs text-brand-700">{nudge.status}</p> : null}
     </li>

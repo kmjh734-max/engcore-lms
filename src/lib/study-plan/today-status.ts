@@ -38,6 +38,10 @@ export interface TodayStudyItem {
    * 선생님 요청(2026-10-23): 요약 위에 마우스를 올리면 구체적으로 뭘 하고 어디까지 했는지 보이게.
    */
   details: string[];
+  /** 진도표 영역 이름 — 알림 문구에서 같은 영역을 한 줄로 묶는다 */
+  area?: string;
+  /** 진도표 칸에서 온 것이면 그 칸 — 알림 창 「완료」 */
+  plan?: { rowId: string; index: number };
 }
 
 export interface TodayStudyStatus {

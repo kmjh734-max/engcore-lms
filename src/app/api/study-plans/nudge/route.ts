@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { teacherOwnStudentIds } from "@/lib/auth/teacher-scope";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -104,4 +105,43 @@ export async function GET(req: Request) {
   );
 
   return NextResponse.json({ ok: true, todayIso, students: out }, { headers: { "cache-control": "private, no-store" } });
+}
+
+/**
+ * 반 전체 알림 창에서 「완료」 — 그 진도표 칸에 선생님 완료를 찍는다(선생님 2026-12-23).
+ * 몸: { rowId, index }. 학생이 기록 없이 했다고 확인된 것을 알림에서 빼려는 것이다.
+ */
+export async function POST(req: Request) {
+  const profile = await getCurrentProfile();
+  if (!profile?.academy_id || !["admin", "teacher"].includes(profile.role)) {
+    return NextResponse.json({ ok: false, message: "권한이 없어요." }, { status: 403 });
+  }
+  const body = (await req.json().catch(() => null)) as { rowId?: unknown; index?: unknown } | null;
+  const rowId = String(body?.rowId ?? "");
+  const index = Number(body?.index);
+  if (!/^[0-9a-f-]{36}$/i.test(rowId) || !Number.isInteger(index) || index < 0 || index > 13) {
+    return NextResponse.json({ ok: false, message: "칸을 찾지 못했어요." }, { status: 400 });
+  }
+  const admin = createAdminClient();
+  const { data: row } = await admin.from("study_plan_rows").select("id, plan_id, entries").eq("id", rowId).maybeSingle();
+  if (!row) return NextResponse.json({ ok: false, message: "칸을 찾지 못했어요." }, { status: 404 });
+  const { data: plan } = await admin.from("study_plans").select("academy_id, student_id").eq("id", row.plan_id).maybeSingle();
+  if (!plan || plan.academy_id !== profile.academy_id) {
+    return NextResponse.json({ ok: false, message: "우리 학원 일정표가 아니에요." }, { status: 403 });
+  }
+  if (profile.role === "teacher") {
+    const own = await teacherOwnStudentIds(profile.id, profile.academy_id);
+    if (!own.has(String(plan.student_id))) return NextResponse.json({ ok: false, message: "권한이 없어요." }, { status: 403 });
+  }
+  const entries = Array.isArray(row.entries) ? [...(row.entries as Record<string, unknown>[])] : [];
+  while (entries.length <= index) entries.push({ progress: "", homework: "", note: "", check: "" });
+  const { auto: _auto, ...rest } = (entries[index] ?? {}) as Record<string, unknown>;
+  void _auto;
+  entries[index] = { ...rest, check: "done" }; // 손으로 찍은 완료 — auto 없음, 저절로 지워지지 않는다
+  const { error } = await admin.from("study_plan_rows").update({ entries }).eq("id", rowId);
+  if (error) return NextResponse.json({ ok: false, message: "저장하지 못했어요." }, { status: 500 });
+  revalidatePath("/admin/study-plans");
+  revalidatePath("/teacher/study-plans");
+  revalidatePath("/student/plan");
+  return NextResponse.json({ ok: true });
 }

@@ -18,6 +18,9 @@ export interface PlanTodayItem {
   kind: TodayStudyKind;
   progress: string;
   match: PlanMatch;
+  /** 이 칸이 있는 일정표 줄 id·회차 — 알림 창에서 「완료」를 누르면 이 칸에 완료를 찍는다 */
+  rowId?: string;
+  index: number;
 }
 
 /** 일정표에 적어 둔 이번 회차 숙제 한 줄 */
@@ -27,7 +30,7 @@ export interface SessionHomeworkLine {
   check: HomeworkCheck;
 }
 
-type PlanRowLike = { week: number; area: string; textbook: string; orderIndex: number; entries: PlanEntry[] };
+type PlanRowLike = { id?: string; week: number; area: string; textbook: string; orderIndex: number; entries: PlanEntry[] };
 
 /** "2026-09-21" → "월" */
 export function weekdayOf(iso: string): string {
@@ -94,10 +97,12 @@ export function computeTodayPlan(input: {
       row.entries.forEach((e, i) => {
         const slot = slots.get(`${week}-${i}`);
         if (!slot || slot.date > todaySession.date) return;
-        const m = matchPlanEntry(row, row.entries[i] ?? { progress: "", homework: "" }, slot, facts);
+        const m0 = matchPlanEntry(row, row.entries[i] ?? { progress: "", homework: "" }, slot, facts);
+        // 선생님이 「완료」를 찍은 칸은 기록과 상관없이 한 것으로 본다(선생님 2026-12-23)
+        const m = m0 && e.check === "done" && m0.state !== "none" ? { ...m0, state: "done" as const } : m0;
         const kind = rowKindOf(area, row.textbook, courseTitles);
         if (!m || !kind || m.state === "none") return;
-        const item = { key: `${week}-${i}-${area}`, area, kind, progress: e.progress, match: m };
+        const item = { key: `${week}-${i}-${area}`, area, kind, progress: e.progress, match: m, ...(row.id ? { rowId: row.id } : {}), index: i };
         if (week === todaySession.week && i === todaySession.index) current.push({ ...item, when: "이번 회차" });
         else if (m.state === "partial" || m.state === "missing") past.push({ ...item, when: sessionLabelOf(dates, week, i) });
       });
@@ -130,6 +135,8 @@ export function planToStudyItem(p: PlanTodayItem): TodayStudyItem {
     title: `${p.when === "이번 회차" ? "" : `${p.when} `}${p.area} ${p.progress}`.trim(),
     detail: p.match.text,
     details: p.match.details,
+    area: p.area,
+    ...(p.rowId ? { plan: { rowId: p.rowId, index: p.index } } : {}),
   };
 }
 
