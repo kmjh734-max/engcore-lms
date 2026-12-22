@@ -12,8 +12,8 @@ function imageModelCandidates(): string[] {
   // gpt-image-2 renders Hangul speech bubbles reliably
   push(dedicated);
   push("gpt-image-2");
-  push("gpt-image-1.5");
-  push("gpt-image-1");
+  // gpt-image-1.5·gpt-image-1 은 2026-12-01 종료 — 대신 새 모델로 넘어간다
+  push("gpt-image-2.6-flare");
   return out;
 }
 

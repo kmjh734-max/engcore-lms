@@ -83,9 +83,9 @@ function imageModelCandidates(): string[] {
     if (m && !out.includes(m)) out.push(m);
   };
   push(dedicated);
-  push("gpt-image-1.5");
-  push("gpt-image-1");
-  push("dall-e-3");
+  // gpt-image-1.5·gpt-image-1·dall-e-3 는 2026-12-01 종료 — 듣기 그림이 모두 실패했다(12-22 발견)
+  push("gpt-image-2");
+  push("gpt-image-2.6-flare");
   return out;
 }
 

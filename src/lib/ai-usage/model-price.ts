@@ -69,6 +69,8 @@ export const MODEL_PRICES: Record<string, ModelPrice> = {
    * 삽화(2×2 만화) 한 장이 30.0원이다.
    */
   "gpt-image-2": { in: 5, cachedIn: 2, out: 30 },
+  // gpt-image-2.6-flare: 청구 내역으로 아직 못 맞춰 봤다 — gpt-image-2 와 같게 잡아 둔다(2026-12-22)
+  "gpt-image-2.6-flare": { in: 5, cachedIn: 2, out: 30 },
   /*
    * gpt-image-1.5는 그림 출력 $32·글 출력 $10인데 사용량이 나뉘어 오지 않아 전부 $32로
    * 잡는다. 30일분으로 맞춰 보니 실제 $35.6를 $41.7로 세어 17% 더 본다(넉넉하게 잡는 쪽).
