@@ -24,6 +24,8 @@ export interface StudentDetailAssignment {
   title: string;
   /** 반에 배정돼서 따라온 것 */
   fromClass: boolean;
+  /** 덧붙이는 짧은 설명(듣기: 세트 수 · 시작일 · 쉬는 중) */
+  note?: string | null;
 }
 
 export interface StudentDetail {
@@ -39,6 +41,16 @@ export interface StudentDetail {
     /** 이번 주 다 본 영상 수 */
     videoLessons: number;
   };
+}
+
+interface ScheduleRow {
+  id: string;
+  title: string | null;
+  start_date: string;
+  end_date: string | null;
+  is_active: boolean;
+  target_class_id: string | null;
+  target_student_id: string | null;
 }
 
 function one<T>(v: T | T[] | null | undefined): T | null {
@@ -245,14 +257,21 @@ async function loadAssignments(
   listening: StudentDetailAssignment[];
 }> {
   const [vocabMine, vocabClass, listenMine, listenClass] = await Promise.all([
-    supabase.from("vocab_assignments").select("id, set_id").eq("student_id", studentId).is("class_id", null),
+    // 학생 줄은 반에서 넣었어도 student_id 가 있다 — 반을 옮겨도 학생 화면엔 남는데 여기선 안 보였다(2026-12-22)
+    supabase.from("vocab_assignments").select("id, set_id, class_id").eq("student_id", studentId),
     classIds.length
       ? supabase.from("vocab_assignments").select("set_id").in("class_id", classIds)
       : Promise.resolve({ data: [] as { set_id: string }[] }),
-    supabase.from("listening_assignments").select("id, set_id").eq("student_id", studentId),
+    supabase
+      .from("listening_schedule_assignments")
+      .select("id, title, start_date, end_date, is_active, target_class_id, target_student_id")
+      .eq("target_student_id", studentId),
     classIds.length
-      ? supabase.from("listening_assignments").select("set_id").in("class_id", classIds)
-      : Promise.resolve({ data: [] as { set_id: string }[] }),
+      ? supabase
+          .from("listening_schedule_assignments")
+          .select("id, title, start_date, end_date, is_active, target_class_id, target_student_id")
+          .in("target_class_id", classIds)
+      : Promise.resolve({ data: [] as ScheduleRow[] }),
   ]);
 
   const vocabIds = [
@@ -260,18 +279,37 @@ async function loadAssignments(
       [...(vocabMine.data ?? []), ...(vocabClass.data ?? [])].map((r) => String(r.set_id))
     ),
   ];
-  const listenIds = [
-    ...new Set(
-      [...(listenMine.data ?? []), ...(listenClass.data ?? [])].map((r) => String(r.set_id))
-    ),
-  ];
-  const [vocabTitle, listenTitle] = await Promise.all([
+  const schedules = [...((listenClass.data ?? []) as ScheduleRow[]), ...((listenMine.data ?? []) as ScheduleRow[])];
+  const scheduleIds = schedules.map((r) => r.id);
+  const [vocabTitle, setCounts] = await Promise.all([
     titlesByIds(supabase, "vocab_sets", vocabIds),
-    titlesByIds(supabase, "listening_sets", listenIds),
+    // 세트 줄은 원장님 권한으로도 RLS에 막혀 0개로 보였다 — 위에서 읽어 온 과제 id 로만 서버 권한으로 센다
+    scheduleIds.length
+      ? createAdminClient()
+          .from("listening_schedule_assignment_sets")
+          .select("assignment_id")
+          .in("assignment_id", scheduleIds)
+          .then(({ data }) => {
+            const m = new Map<string, number>();
+            for (const r of data ?? []) m.set(String(r.assignment_id), (m.get(String(r.assignment_id)) ?? 0) + 1);
+            return m;
+          })
+      : Promise.resolve(new Map<string, number>()),
   ]);
+  const todayIso = getTodayIsoKorea();
+  const listening: StudentDetailAssignment[] = schedules
+    .filter((r, i) => scheduleIds.indexOf(r.id) === i)
+    .map((r) => {
+      const ended = r.end_date != null && r.end_date < todayIso;
+      const bits = [`세트 ${setCounts.get(r.id) ?? 0}개`, `${r.start_date.slice(5).replace("-", "/")} 시작`];
+      if (!r.is_active) bits.push("쉬는 중");
+      else if (ended) bits.push("끝남");
+      return { id: r.id, setId: r.id, title: r.title || "듣기 과제", fromClass: Boolean(r.target_class_id), note: bits.join(" · ") };
+    });
 
+  const classSet = new Set(classIds);
   const build = (
-    mine: { id?: string; set_id: string }[],
+    mine: { id?: string; set_id: string; class_id?: string | null }[],
     fromClass: { set_id: string }[],
     titles: Map<string, string>,
     fallback: string,
@@ -286,6 +324,7 @@ async function loadAssignments(
     }
     for (const r of mine) {
       const sid = String(r.set_id);
+      if (r.class_id && classSet.has(r.class_id)) continue; // 지금 반에서 온 것은 위에서 셌다
       if (seen.has(sid)) continue;
       seen.add(sid);
       out.push({ id: r.id ? String(r.id) : null, setId: sid, title: titles.get(sid) ?? fallback, fromClass: false });
@@ -295,16 +334,11 @@ async function loadAssignments(
 
   return {
     vocab: build(
-      (vocabMine.data ?? []) as { id: string; set_id: string }[],
+      (vocabMine.data ?? []) as { id: string; set_id: string; class_id: string | null }[],
       (vocabClass.data ?? []) as { set_id: string }[],
       vocabTitle,
       "이름 없는 단어장"
     ),
-    listening: build(
-      (listenMine.data ?? []) as { id: string; set_id: string }[],
-      (listenClass.data ?? []) as { set_id: string }[],
-      listenTitle,
-      "이름 없는 듣기 세트"
-    ),
+    listening,
   };
 }

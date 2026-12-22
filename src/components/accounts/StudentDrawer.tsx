@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/layout/NavIcon";
 import { Avatar, StatusPill, type Flash } from "@/components/accounts/account-kit";
 import { AssignedList } from "@/components/accounts/AssignedList";
+import { removeStudentListening, removeStudentVocabSets } from "@/lib/accounts/student-assignment-actions";
 
 function KeyIcon() {
   return (
@@ -363,7 +364,8 @@ export function StudentDrawer({
           </section>
 
           {/*
-            선생님 요청(2026-09-28): 이 화면에서는 단어·듣기를 배정하지 않는다.
+            선생님 요청(2026-09-28): 이 화면에서는 단어·듣기를 새로 배정하지 않는다.
+            선생님 요청(2026-12-22): 배정된 것은 여기서 골라 빼고, 고치는 화면으로 바로 간다.
             배정은 단어학습·듣기학습 세트 목록과 반 상세 한 곳에서만 한다.
             여기서는 지금 무엇을 받고 있는지만 보여 준다.
           */}
@@ -371,11 +373,29 @@ export function StudentDrawer({
             title="단어"
             items={detail ? detail.vocab : null}
             emptyText="배정된 단어장이 없어요."
+            editHref={variant === "admin" ? "/admin/vocab" : "/teacher/vocab"}
+            editLabel="단어학습에서 배정"
+            removeWarning="단어 학습 기록은 그대로 남아요."
+            onRemove={async (keys) => {
+              const r = await removeStudentVocabSets(student.id, keys);
+              setFlash({ type: r.ok ? "success" : "error", text: r.ok ? `단어장 ${keys.length}개를 뺐어요.` : r.message });
+              if (r.ok) { await reload(); router.refresh(); }
+              return r.ok;
+            }}
           />
           <AssignedList
             title="듣기"
             items={detail ? detail.listening : null}
-            emptyText="배정된 듣기 세트가 없어요."
+            emptyText="배정된 듣기 과제가 없어요."
+            editHref={variant === "admin" ? "/admin/listening/assign" : "/teacher/listening/assign"}
+            editLabel="듣기 과제 수정"
+            removeWarning="이 과제의 날마다 숙제와 푼 기록도 함께 지워져요. 잠시 멈추려면 「듣기 과제 수정」에서 쉬게 하세요."
+            onRemove={async (keys) => {
+              const r = await removeStudentListening(student.id, keys);
+              setFlash({ type: r.ok ? "success" : "error", text: r.ok ? `듣기 과제 ${r.removed}개를 뺐어요.` : r.message });
+              if (r.ok) { await reload(); router.refresh(); }
+              return r.ok;
+            }}
           />
 
           <section className="flex flex-col gap-2">
