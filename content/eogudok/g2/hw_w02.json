@@ -369,6 +369,196 @@
    "hint": "p",
    "ans": "proceed",
    "ko": "위원회는 주민들이 의견을 말하기 전까지는 새 경기장 건설을 진행하지 않을 것이다."
+  },
+  {
+   "k": "context",
+   "q": "Free T-shirts and pens with the company’s logo were handed out as ____ gifts at the music festival.",
+   "hint": "p",
+   "ans": "promotional",
+   "ko": "음악 축제에서 회사 로고가 찍힌 무료 티셔츠와 펜이 홍보용 선물로 나누어졌다."
+  },
+  {
+   "k": "context",
+   "q": "Although a few scenes were far too slow, the ____ quality of the film was excellent, and critics praised it highly.",
+   "hint": "o",
+   "ans": "overall",
+   "ko": "몇몇 장면이 지나치게 느리기는 했지만, 그 영화의 전반적인 질은 훌륭했고 비평가들은 그것을 높이 칭찬했다."
+  },
+  {
+   "k": "context",
+   "q": "That dark blue jacket really ____ you, so you should wear it to the job interview tomorrow morning.",
+   "hint": "s",
+   "ans": "suits",
+   "ko": "그 짙은 파란색 재킷이 너에게 정말 잘 어울리니, 내일 아침 면접에 그것을 입고 가렴."
+  },
+  {
+   "k": "context",
+   "q": "The city ____ to turn the abandoned railway into a walking trail lined with tall trees and flowers.",
+   "hint": "i",
+   "ans": "intends",
+   "ko": "시는 버려진 철로를 키 큰 나무와 꽃이 늘어선 산책로로 바꿀 작정이다."
+  },
+  {
+   "k": "context",
+   "q": "Elderly residents who need ____ with shopping or cleaning can call the community center for free help from volunteers.",
+   "hint": "a",
+   "ans": "assistance",
+   "ko": "장보기나 청소에 도움이 필요한 노인 주민들은 지역 문화 센터에 전화해 자원봉사자들의 무료 도움을 받을 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The young singer could barely ____ back her tears when the audience rose to give her a standing ovation.",
+   "hint": "h",
+   "ans": "hold",
+   "ko": "그 젊은 가수는 관객이 일어나 기립 박수를 보내자 눈물을 거의 참을 수 없었다."
+  },
+  {
+   "k": "context",
+   "q": "After hearing that the field trip had been canceled because of the storm, the students sat in the classroom with ____ faces.",
+   "hint": "l",
+   "ans": "long",
+   "ko": "폭풍 때문에 현장 학습이 취소되었다는 말을 듣고, 학생들은 시무룩한 얼굴로 교실에 앉아 있었다."
+  },
+  {
+   "k": "context",
+   "q": "The old fishing boat began to ____ slowly after it hit the rocks near the coast during the storm.",
+   "hint": "s",
+   "ans": "sink",
+   "ko": "그 낡은 고깃배는 폭풍 중에 해안 근처 바위에 부딪힌 뒤 천천히 가라앉기 시작했다."
+  },
+  {
+   "k": "context",
+   "q": "Parents stood along the track and ____ their children on as they ran the final lap of the relay race.",
+   "hint": "c",
+   "ans": "cheered",
+   "ko": "부모들은 트랙을 따라 서서 이어달리기의 마지막 바퀴를 달리는 아이들을 응원했다."
+  },
+  {
+   "k": "context",
+   "q": "Crude oil must be ____ at a special plant before it can be used as fuel for cars and airplanes.",
+   "hint": "r",
+   "ans": "refined",
+   "ko": "원유는 자동차와 비행기의 연료로 쓰이기 전에 특수 공장에서 정제되어야 한다."
+  },
+  {
+   "k": "context",
+   "q": "The painter is famous for her peaceful ____ of rolling hills and quiet villages in the English countryside.",
+   "hint": "l",
+   "ans": "landscapes",
+   "ko": "그 화가는 잉글랜드 시골의 완만한 언덕과 조용한 마을을 그린 평화로운 풍경화로 유명하다."
+  },
+  {
+   "k": "context",
+   "q": "The train ride through the mountains takes six hours, but the ____ along the way is so beautiful that nobody minds.",
+   "hint": "s",
+   "ans": "scenery",
+   "ko": "산을 지나는 기차 여행은 여섯 시간이 걸리지만, 가는 길의 경치가 너무 아름다워서 아무도 개의치 않는다."
+  },
+  {
+   "k": "context",
+   "q": "Instead of going to college, he worked as a ____ in a small law office, copying documents and filing records for the lawyers.",
+   "hint": "c",
+   "ans": "clerk",
+   "ko": "그는 대학에 가는 대신 작은 법률 사무소에서 변호사들을 위해 서류를 베끼고 기록을 정리하는 사무원으로 일했다."
+  },
+  {
+   "k": "context",
+   "q": "She majored in ____ at university, reading the works of Plato, Kant, and other great thinkers of the past.",
+   "hint": "p",
+   "ans": "philosophy",
+   "ko": "그녀는 대학에서 철학을 전공하며 플라톤, 칸트 등 과거의 위대한 사상가들의 저작을 읽었다."
+  },
+  {
+   "k": "context",
+   "q": "The scientist’s greatest ____ is not a single discovery but the generation of young researchers she trained.",
+   "hint": "l",
+   "ans": "legacy",
+   "ko": "그 과학자의 가장 큰 유산은 하나의 발견이 아니라 그녀가 길러 낸 젊은 연구자 세대이다."
+  },
+  {
+   "k": "context",
+   "q": "Each spring, the garden center sells tiny tomato and pepper ____ grown from seed, ready to be planted in backyard gardens.",
+   "hint": "s",
+   "ans": "seedlings",
+   "ko": "봄마다 그 원예용품점은 씨앗에서 키운 작은 토마토와 고추 모종을 파는데, 뒷마당 텃밭에 바로 심을 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Unlike a city park, a true ____ is a large area of land that has been left in its natural state, with no roads, buildings, or farms.",
+   "hint": "w",
+   "ans": "wilderness",
+   "ko": "도시 공원과 달리, 진정한 야생 지대는 도로나 건물, 농장 없이 자연 그대로의 상태로 남겨진 넓은 땅이다."
+  },
+  {
+   "k": "context",
+   "q": "The hotel’s ____, a thin booklet full of glossy photos, promised sunny beaches, but the real resort looked nothing like the pictures.",
+   "hint": "b",
+   "ans": "brochure",
+   "ko": "화려한 사진이 가득한 얇은 책자인 그 호텔의 홍보 소책자는 화창한 해변을 약속했지만, 실제 리조트는 사진과 전혀 딴판이었다."
+  },
+  {
+   "k": "context",
+   "q": "As its name suggests, ____ is the opposite of deforestation: it means planting trees again on land where a forest was cut down or burned.",
+   "hint": "r",
+   "ans": "reforestation",
+   "ko": "이름에서 알 수 있듯이 재조림은 삼림 벌채의 반대로, 숲이 베어지거나 불탄 땅에 다시 나무를 심는 것을 뜻한다."
+  },
+  {
+   "k": "context",
+   "q": "The winter was not just cold but ____: although little snow fell, temperatures stayed below minus thirty degrees for weeks, and many animals froze to death.",
+   "hint": "s",
+   "ans": "severe",
+   "ko": "그 겨울은 그냥 추운 정도가 아니라 혹독했다. 눈은 거의 내리지 않았지만 기온이 몇 주 동안 영하 30도 아래에 머물러 많은 동물이 얼어 죽었다."
+  },
+  {
+   "k": "spell",
+   "q": "홍보하다; 승진시키다 (동사)",
+   "ans": "promote"
+  },
+  {
+   "k": "spell",
+   "q": "의도, 목적 (명사)",
+   "ans": "intention"
+  },
+  {
+   "k": "spell",
+   "q": "절차 (명사)",
+   "ans": "procedure"
+  },
+  {
+   "k": "spell",
+   "q": "복원, 회복 (명사)",
+   "ans": "restoration"
+  },
+  {
+   "k": "spell",
+   "q": "지정; 명칭 (명사)",
+   "ans": "designation"
+  },
+  {
+   "k": "spell",
+   "q": "철학자 (명사)",
+   "ans": "philosopher"
+  },
+  {
+   "k": "spell",
+   "q": "심각성; 엄격함 (명사)",
+   "ans": "severity"
+  },
+  {
+   "k": "spell",
+   "q": "적합한, 알맞은 (형용사)",
+   "ans": "suitable"
+  },
+  {
+   "k": "spell",
+   "q": "기념하다 (동사)",
+   "ans": "commemorate"
+  },
+  {
+   "k": "spell",
+   "q": "경치가 좋은 (형용사)",
+   "ans": "scenic"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "Many traditional villages in the mountains <u>①have disappeared</u> as young people moved to big cities in search of better jobs. The houses that <u>②were left</u> empty slowly deteriorated, and the fields <u>③surrounding</u> them turned into wilderness. Recently, however, some of these villages <u>④have restored</u> by volunteers, and many visitors <u>⑤are attracted</u> by their peaceful scenery and quiet streets.",
    "ans": "④"
+  },
+  {
+   "k": "pick",
+   "q": "The renovation of the old concert hall, which the city council approved after years of heated debate, [ supervised / was supervised ] by an architect who specializes in acoustics.",
+   "ans": "was supervised"
+  },
+  {
+   "k": "pick",
+   "q": "The applicants who passed the first round of the prestigious scholarship program [ submitted / were submitted ] several essays about their goals before the final interview.",
+   "ans": "submitted"
+  },
+  {
+   "k": "pick",
+   "q": "The rare photographs kept in the storage room of the city library for decades [ will be shown / will show ] to the public for the first time next month.",
+   "ans": "will be shown"
+  },
+  {
+   "k": "pick",
+   "q": "Every year, hundreds of hectares of forest [ are cut down / cut down ] illegally in the region, which has led to severe soil erosion and the loss of biodiversity.",
+   "ans": "are cut down"
+  },
+  {
+   "k": "pick",
+   "q": "The final version of the brochure [ checked / was checked ] carefully by three teachers before it was sent to the printing company for production.",
+   "ans": "was checked"
+  },
+  {
+   "k": "pick",
+   "q": "A prize for the most innovative design was awarded [ to / for ] a team of high school students who had built a robot that sorts recycling.",
+   "ans": "to"
+  },
+  {
+   "k": "pick",
+   "q": "A new costume for the final performance was bought [ for / to ] the young dancer by the members of the club, who had collected donations for months.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "Several difficult questions about the budget were asked [ to / of ] the mayor by reporters at the press conference held after the cancellation of the festival.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "All visitors to the wildlife area are asked [ keeping / to keep ] their dogs on a leash so that the nesting birds are not disturbed during the breeding season.",
+   "ans": "to keep"
+  },
+  {
+   "k": "pick",
+   "q": "The abandoned chemical factory near the river was considered [ hazardous / hazardously ] by local residents, who had complained about strange smells for years.",
+   "ans": "hazardous"
+  },
+  {
+   "k": "pick",
+   "q": "Students taking the final exam [ were allowed / were let ] to use a dictionary, but only one that had been approved by the teacher in advance.",
+   "ans": "were allowed"
+  },
+  {
+   "k": "pick",
+   "q": "Two volunteers were seen [ plant / planting ] young seedlings along the edge of the dunes long after the event had officially ended, which impressed the organizers enormously.",
+   "ans": "planting"
+  },
+  {
+   "k": "pick",
+   "q": "The students were heard [ cheering / cheer ] loudly in the music room when the principal announced the results of the national competition.",
+   "ans": "cheering"
+  },
+  {
+   "k": "pick",
+   "q": "A new wing of the children’s hospital [ is building / is being built ] at the moment, so patients must use the temporary entrance on the north side.",
+   "ans": "is being built"
+  },
+  {
+   "k": "pick",
+   "q": "Since the dune restoration project began, more than ten thousand native seedlings [ have been planted / have planted ] by volunteers from neighboring towns.",
+   "ans": "have been planted"
+  },
+  {
+   "k": "pick",
+   "q": "Applications that arrive after the deadline [ will not be accepted / will not accept ] under any circumstances, according to the strict criteria set by the scholarship committee.",
+   "ans": "will not be accepted"
+  },
+  {
+   "k": "pick",
+   "q": "The outdoor concert [ was called / was called off ] at the last minute because heavy rain was expected, which disappointed thousands of spectators who had already arrived at the venue.",
+   "ans": "was called off"
+  },
+  {
+   "k": "pick",
+   "q": "Stray cats in the neighborhood [ are looked / are looked after ] by an elderly couple who feed them every morning and take sick ones to the vet.",
+   "ans": "are looked after"
+  },
+  {
+   "k": "pick",
+   "q": "Several unexpected problems [ occurred / were occurred ] during the renovation of the theater, so the opening night had to be postponed by two weeks.",
+   "ans": "occurred"
+  },
+  {
+   "k": "pick",
+   "q": "The new building downtown closely [ is resembled / resembles ] the old railway station demolished in the 1970s, so many tourists mistake it for a historic landmark.",
+   "ans": "resembles"
+  },
+  {
+   "k": "pick",
+   "q": "Hundreds of rare plant species [ disappeared / were disappeared ] from the island after goats were introduced by sailors in the nineteenth century, a loss that has severely reduced the island’s biodiversity.",
+   "ans": "disappeared"
+  },
+  {
+   "k": "pick",
+   "q": "The judges found the band’s final performance so [ amazed / amazing ] that they gave it the highest score in the history of the contest.",
+   "ans": "amazing"
+  },
+  {
+   "k": "pick",
+   "q": "Many volunteers were [ astonishing / astonished ] to see how quickly the seedlings they had planted the year before had grown into young trees.",
+   "ans": "astonished"
+  },
+  {
+   "k": "pick",
+   "q": "The news that the dance program would be canceled was deeply [ disappointed / disappointing ] to the teenagers who had practiced for months and invited their families to the final performance.",
+   "ans": "disappointing"
+  },
+  {
+   "k": "pick",
+   "q": "It [ is said / says ] that the first public park in the city was designed by a young architect who had never studied landscape design.",
+   "ans": "is said"
+  },
+  {
+   "k": "pick",
+   "q": "The famous landscape architect is believed [ to have drawn / to draw ] the plans for the park while recovering from a serious illness in the 1850s.",
+   "ans": "to have drawn"
+  },
+  {
+   "k": "pick",
+   "q": "Most young dancers hate [ criticizing / being criticized ] in front of their peers, especially during their first few weeks in a new and demanding program.",
+   "ans": "being criticized"
+  },
+  {
+   "k": "pick",
+   "q": "[ Having weakened / Having been weakened ] by a severe illness at a young age, the architect could not attend college and worked as a clerk instead.",
+   "ans": "Having been weakened"
+  },
+  {
+   "k": "pick",
+   "q": "The brochures [ produced / producing ] by the new printing company were of much higher quality than the ones the school had received in previous years.",
+   "ans": "produced"
+  },
+  {
+   "k": "pick",
+   "q": "Teenagers [ participated / participating ] in the summer dance program must submit a short video of themselves performing before the end of May, according to the criteria posted on the website.",
+   "ans": "participating"
+  },
+  {
+   "k": "ox",
+   "q": "The paintings that the museum borrowed from private collectors <u>were displayed</u> in a special exhibition that attracted a record number of visitors.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The old bridge, which thousands of commuters crossed every day, <u>closed</u> by the city after engineers found serious cracks in its foundations.",
+   "ans": "X → was closed"
+  },
+  {
+   "k": "ox",
+   "q": "Detailed instructions on how to plant the seedlings safely <u>will give</u> to every volunteer at the registration desk before the mandatory safety briefing begins.",
+   "ans": "X → will be given"
+  },
+  {
+   "k": "ox",
+   "q": "A scholarship worth five thousand dollars <u>was offered</u> to the student whose essay impressed the members of the committee the most.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "A traditional meal was cooked <u>to</u> the exchange students by their host families on their last night in the village.",
+   "ans": "X → for"
+  },
+  {
+   "k": "ox",
+   "q": "Participants in the workshop are expected <u>to bring</u> comfortable clothes and a bottle of water to every session, since rehearsals are physically intensive and can last three hours.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The children were made <u>to clean</u> up the classroom before they were allowed to go outside for lunch, a rule that the new principal had implemented to teach responsibility.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The lead singer was made <u>rehearse</u> the difficult song again and again by the demanding director before the final round.",
+   "ans": "X → to rehearse"
+  },
+  {
+   "k": "ox",
+   "q": "The local history museum <u>is being renovated</u> this year, so its collection of rare manuscripts has been moved to a temporary building downtown.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Many of the native trees in the region <u>have destroyed</u> by wildfires over the past decade, leaving the hills bare and vulnerable to erosion.",
+   "ans": "X → have been destroyed"
+  },
+  {
+   "k": "ox",
+   "q": "The shy new student <u>was laughed</u> by some classmates when she mispronounced a word, but the teacher quickly stopped them.",
+   "ans": "X → was laughed at"
+  },
+  {
+   "k": "ox",
+   "q": "The festival <u>was put off</u> until next month because the venue was needed as an emergency shelter after the flood.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "A strange silence <u>fell</u> over the audience when the curtain rose and the stage turned out to be completely empty.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The meaning of the ancient symbols carved on the stone walls of the cave <u>is remained</u> a mystery to archaeologists, despite decades of sophisticated research.",
+   "ans": "X → remains"
+  },
+  {
+   "k": "ox",
+   "q": "The audience was so <u>moved</u> by the final song that many people stood up and applauded for several minutes, and critics later called it the highlight of the festival.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The long wait for the results of the audition was extremely <u>frustrated</u> for the band members, who could not sit still.",
+   "ans": "X → frustrating"
+  },
+  {
+   "k": "ox",
+   "q": "The ancient castle on the hill is said <u>to have survived</u> three major wars since it was built centuries ago by a powerful local family.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "It <u>thinks</u> that the ancient city was abandoned after a series of severe droughts destroyed most of its farmland.",
+   "ans": "X → is thought"
+  },
+  {
+   "k": "ox",
+   "q": "Having <u>been designated</u> a protected area, the wetland can no longer be used for farming or for the construction of new roads.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The seedlings <u>planting</u> along the coast last spring have already begun to protect the dunes from strong winds and high waves.",
+   "ans": "X → planted"
+  },
+  {
+   "k": "mcq",
+   "q": "The new promotional brochure for our school <u>①was designed</u> by a team of students and teachers over several months. Five hundred copies <u>②will be printed</u> in full color by a company that specializes in educational materials. The cost of the project, which the school <u>③was included</u> in this year’s budget, was lower than expected, and the brochures <u>④are expected</u> to arrive before the open house. Parents who <u>⑤are interested</u> in our programs will receive a copy at the entrance.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "When the results of the audition <u>①were announced</u>, the members of the band were sitting in silence. They <u>②had been told</u> that another band had won, and their faces <u>③were filled</u> with disappointment. A moment later, however, the joke that their leader <u>④had planned</u> was revealed, and the whole room <u>⑤was erupted</u> in cheers.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The famous garden behind the palace <u>①was designed</u> by a landscape architect from France in the eighteenth century. Over the years, many of its original trees <u>②destroyed</u> by storms and disease. In 2010, a restoration project <u>③was launched</u>, and native plants that had disappeared from the area <u>④were brought</u> back. Today, the garden <u>⑤is visited</u> by more than a million tourists every year.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Large areas of the rainforest <u>①have been cleared</u> for farming over the past fifty years. As a result, many species that once lived there <u>②have disappeared</u>, and the fertile soil <u>③has been washed</u> away by heavy rains. To reverse this trend, a reforestation program <u>④has launched</u> by the government, and thousands of native trees <u>⑤are being planted</u> every month to restore the region’s biodiversity.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "A serious accident <u>①was happened</u> at the construction site of the new stadium last week. Two workers <u>②were injured</u> when a crane collapsed, and they <u>③were taken</u> to the nearest hospital by helicopter. The construction <u>④has been suspended</u> until the cause of the accident is identified, and the opening of the stadium <u>⑤is expected</u> to be delayed by several months.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "The ancient manuscripts <u>①found</u> in the cave were sent to the national museum for a thorough examination. Experts <u>②were surprised</u> to discover that some of the pages had been written in a language that <u>③had never seen</u> before. The manuscripts <u>④are now being studied</u> by a team of linguists, and they <u>⑤are expected</u> to be displayed to the public next year.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The concert at the outdoor stadium <u>①was postponed</u> at the last minute because of a powerful typhoon. Many fans who <u>②had traveled</u> from other cities to see the show were deeply disappointed. It <u>③is said</u> that the typhoon was the strongest to hit the region in decades. The organizers <u>④were laughed</u> by some critics for not checking the weather forecast earlier, but the concert <u>⑤will be held</u> at the same venue next month.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The results of the national dance competition held in the capital last weekend were <u>①surprising</u> to almost everyone. The team that won <u>②had been formed</u> only six months earlier, and its members were <u>③amazed</u> when their name was called. The judges said they <u>④were moved</u> by the team’s energy, and the audience found the final performance truly <u>⑤thrilled</u>.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The old stone wall around the village <u>①is believed</u> to date back to the fifteenth century. <u>②Having repaired</u> many times over the centuries, it still protects the village from floods today. Villagers are proud of the wall and hate <u>③seeing</u> it damaged by careless tourists. Recently, a proposal to tear down part of the wall <u>④was rejected</u> by the residents, who want it <u>⑤to be preserved</u> for future generations.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The volunteers <u>①training</u> by local experts spent the morning planting seedlings in the dunes. The seedlings, which <u>②had been grown</u> in a nearby greenhouse, were carefully placed in holes <u>③dug</u> by the children. Visitors <u>④walking</u> along the beach stopped to watch, and some of them even <u>⑤joined</u> the volunteers.",
+   "ans": "①"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "프로그램의 마지막 날, 참가자들은 자신이 만든 것을 가족에게 보여 주도록 초대받는다.",
    "bogi": "what they have created / to show their families / on the last day of the program, participants are invited",
    "ans": "On the last day of the program, participants are invited to show their families what they have created.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "We intend to make a four-paged brochure and print 500 copies in full color.",
+   "ans": "[We] intend to make / a four-paged brochure / and print 500 copies / in full color. / 저희는 4쪽짜리 소책자를 만들어 컬러로 500부를 인쇄할 작정입니다."
+  },
+  {
+   "k": "chunk",
+   "q": "Bring a hat and gloves; shovels and water will be prepared.",
+   "ans": "Bring a hat and gloves; / [shovels and water] will be prepared. / 모자와 장갑을 가져오세요. 삽과 물은 저희가 준비해 두겠습니다."
+  },
+  {
+   "k": "chunk",
+   "q": "I ran into the music room, breathing heavily.",
+   "ans": "[I] ran into the music room, / breathing heavily. / 나는 숨을 가쁘게 쉬며 음악실로 뛰어 들어갔다."
+  },
+  {
+   "k": "chunk",
+   "q": "My chest felt heavy as I asked, “So, who won?”",
+   "ans": "[My chest] felt heavy / as I asked, / “So, who won?” / “그래서, 누가 이겼어?”라고 물을 때 내 가슴은 무거웠다."
+  },
+  {
+   "k": "chunk",
+   "q": "Immy laughed and said, “Since you were late, we decided to play a joke on you! We made it!”",
+   "ans": "[Immy] laughed and said, / “Since you were late, / we decided to play a joke on you! / We made it!” / Immy는 웃으며 “네가 늦어서 우리가 너한테 장난을 치기로 했어! 우리가 해냈어!”라고 말했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The rest of the band were sitting with long faces.",
+   "ans": "[The rest of the band] were sitting / with long faces. / 밴드의 나머지 부원들은 시무룩한 얼굴로 앉아 있었다."
+  },
+  {
+   "k": "chunk",
+   "q": "In 1858, he worked with Calvert Vaux and won the design competition for New York City’s Central Park with the “Greensward Plan.”",
+   "ans": "In 1858, / [he] worked with Calvert Vaux / and won the design competition / for New York City’s Central Park / with the “Greensward Plan.” / 1858년에 그는 Calvert Vaux와 함께 일해 ‘Greensward Plan’으로 뉴욕시 Central Park 설계 공모전에서 당선되었다."
+  },
+  {
+   "k": "chunk",
+   "q": "During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission.",
+   "ans": "During the Civil War, / [Olmsted] served as General Secretary / of the United States Sanitary Commission. / 남북 전쟁 동안 Olmsted는 미국 위생 위원회의 사무총장으로 일했다."
+  },
+  {
+   "k": "chunk",
+   "q": "Online registration is encouraged, but on-site sign-ups will be available on the day of the event.",
+   "ans": "[Online registration] is encouraged, / but on-site sign-ups will be available / on the day of the event. / 온라인 등록이 권장되지만, 행사 당일에 현장 등록도 가능할 것입니다."
+  },
+  {
+   "k": "chunk",
+   "q": "The 2026 Footnote Dance Program is a modern dance program created for youth aged 13-18.",
+   "ans": "[The 2026 Footnote Dance Program] is / a modern dance program / created for youth / aged 13-18. / 2026 Footnote Dance Program은 13~18세 청소년을 위해 만들어진 현대 무용 프로그램이다."
+  },
+  {
+   "k": "chunk",
+   "q": "A free shuttle bus service will be provided for all participants and visitors.",
+   "ans": "[A free shuttle bus service] will be provided / for all participants and visitors. / 모든 참가자와 방문객에게 무료 셔틀버스 서비스가 제공될 것입니다."
+  },
+  {
+   "k": "chunk",
+   "q": "Friends and family are invited to see what participants have created!",
+   "ans": "[Friends and family] are invited / to see / what participants have created! / 친구와 가족 여러분이 참가자들이 만든 작품을 보러 오시도록 초대합니다!"
+  },
+  {
+   "k": "arrange",
+   "ko": "그 박물관이 3월까지 보수 공사로 문을 닫으므로, 학교는 학생들을 대신 과학관에 데려가기로 결정했다.",
+   "bogi": "to the science center instead / for renovation until March, the school / has decided to take students / as the museum is closed",
+   "ans": "As the museum is closed for renovation until March, the school has decided to take students to the science center instead.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "자원봉사자 대부분이 전에 나무를 심어 본 적이 없었으므로, 직원들은 각 단계를 천천히 참을성 있게 시범 보였다.",
+   "bogi": "demonstrated each step slowly and patiently / had never planted trees before, the staff / as most of the volunteers",
+   "ans": "As most of the volunteers had never planted trees before, the staff demonstrated each step slowly and patiently.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "자원봉사자들은 주최자에게 그들 각자가 정오 전까지 묘목을 몇 그루 심어야 하는지 물었다.",
+   "bogi": "how many seedlings / was expected to plant before noon / the volunteers asked the organizer / each of them",
+   "ans": "The volunteers asked the organizer how many seedlings each of them was expected to plant before noon.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "기자들은 시장에게 새 다리가 장마철 전에 완공될 것인지 물었다.",
+   "bogi": "whether the new bridge / would be completed before the rainy season / the reporters asked the mayor",
+   "ans": "The reporters asked the mayor whether the new bridge would be completed before the rainy season.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "손님들이 연회장에 도착했을 무렵, 모든 테이블은 이미 생화로 장식되어 있었다.",
+   "bogi": "with fresh flowers / by the time the guests arrived at the hall, all the tables / had already been decorated",
+   "ans": "By the time the guests arrived at the hall, all the tables had already been decorated with fresh flowers.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 교사는 그 수줍은 학생이 그렇게 힘 있는 연설문을 혼자서 썼다는 것을 믿을 수 없었다.",
+   "bogi": "such a powerful speech by herself / the teacher could not believe / had written / that the shy student",
+   "ans": "The teacher could not believe that the shy student had written such a powerful speech by herself.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "30년 넘게 버려져 있던 그 오래된 기차역은 인기 있는 미술관으로 바뀌었다.",
+   "bogi": "has been turned into / abandoned for more than thirty years, / a popular art museum / the old railway station,",
+   "ans": "The old railway station, abandoned for more than thirty years, has been turned into a popular art museum.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "매년 10월 구시가지에서 열리는 그 축제는 전 세계에서 온 수천 명의 방문객을 끌어들인다.",
+   "bogi": "from around the world / held every October in the old town, / attracts thousands of visitors / the festival,",
+   "ans": "The festival, held every October in the old town, attracts thousands of visitors from around the world.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "12세기에 지진으로 손상된 그 사원은 그 지역 승려들이 다시 지은 것으로 여겨진다.",
+   "bogi": "to have been rebuilt by local monks / be believed / damaged by an earthquake in the twelfth century, / the temple,",
+   "ans": "The temple, damaged by an earthquake in the twelfth century, is believed to have been rebuilt by local monks.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "국립공원 방문객들은 희귀 식물을 보호하기 위해 표시된 산책로로만 다니도록 요청받는다.",
+   "bogi": "are asked / to stay on the marked trails to protect rare plants / visitors to the national park",
+   "ans": "Visitors to the national park are asked to stay on the marked trails to protect rare plants.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "모든 지원자는 지원서와 함께 추천서 두 통을 제출해야 한다.",
+   "bogi": "all applicants / be required to submit / two letters of recommendation along with their application forms",
+   "ans": "All applicants are required to submit two letters of recommendation along with their application forms.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "오케스트라 단원들은 연주회 전 마지막 리허설에 가족을 초대하도록 권장받았다.",
+   "bogi": "to the final rehearsal before the concert / were encouraged / the members of the orchestra / to invite their families",
+   "ans": "The members of the orchestra were encouraged to invite their families to the final rehearsal before the concert.",
    "change": false
   }
  ],
@@ -1029,6 +1663,216 @@
     "셔틀버스를 타고 다른 스튜디오로 이동한다."
    ],
    "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "To whom it may concern, I am a teacher at Pendington High School, and we are currently preparing a new school promotional brochure. As we wish to update the overall design of our brochure, we are considering working with a new printing company. While reviewing several options, we felt that your design style and printing formats seemed to suit our needs well. We intend to make a four-paged brochure and print 500 copies in full color. Before proceeding, we would like to ask you how much it would cost. This will greatly help us in setting our budget and schedule more effectively. Thank you very much for your time and assistance. I look forward to your response. Sincerely, Sarah Clayton",
+   "q": "글쓴이가 인쇄 비용을 알고 싶어 하는 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "다른 업체의 가격과 비교해 항의하려고",
+    "작년에 낸 비용을 돌려받으려고",
+    "디자인 공모전의 상금을 정하려고",
+    "소책자의 쪽수를 줄일지 정하려고",
+    "예산과 일정을 더 효과적으로 정하려고"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "To whom it may concern, I am a teacher at Pendington High School, and we are currently preparing a new school promotional brochure. As we wish to update the overall design of our brochure, we are considering working with a new printing company. While reviewing several options, we felt that your design style and printing formats seemed to suit our needs well. We intend to make a four-paged brochure and print 500 copies in full color. Before proceeding, we would like to ask you how much it would cost. This will greatly help us in setting our budget and schedule more effectively. Thank you very much for your time and assistance. I look forward to your response. Sincerely, Sarah Clayton",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "글쓴이는 인쇄 업체에서 일하는 직원이다.",
+    "글쓴이의 학교는 새 인쇄 업체를 찾고 있다.",
+    "소책자는 8쪽 분량으로 만들 예정이다.",
+    "글쓴이는 소책자를 직접 디자인할 계획이다.",
+    "소책자는 1,000부를 흑백으로 인쇄할 예정이다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "To whom it may concern, I am a teacher at Pendington High School, and we are currently preparing a new school promotional brochure. As we wish to update the overall design of our brochure, we are considering working with a new printing company. While reviewing several options, we felt that your design style and printing formats seemed to suit our needs well. We intend to make a four-paged brochure and print 500 copies in full color. Before proceeding, we would like to ask you how much it would cost. This will greatly help us in setting our budget and schedule more effectively. Thank you very much for your time and assistance. I look forward to your response. Sincerely, Sarah Clayton",
+   "q": "이 편지를 받은 인쇄 업체가 보낼 답장에 담길 내용으로 가장 적절한 것은?",
+   "choices": [
+    "학교 축제 일정 변경에 대한 사과",
+    "새 교사 채용 공고에 대한 안내",
+    "4쪽짜리 컬러 소책자 500부의 예상 비용",
+    "흑백 인쇄물의 배송이 늦어진 것에 대한 해명",
+    "디자인 공모전 참가 신청서 양식"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "I ran into the music room, breathing heavily. The rest of the band were sitting with long faces. Immy looked up at me and shook her head. I sank into a chair. I had truly believed we would make it; our audition had been flawless. My chest felt heavy as I asked, “So, who won?” I was holding back my tears. “A band called A Happy Accident. They were quite good,” she said calmly. A moment later, a big smile spread across Immy’s face, and the others began to cheer. “Wait, what? That’s us!” I said. Immy laughed and said, “Since you were late, we decided to play a joke on you! We made it!” I was filled with joy. We jumped up and hugged each other. My heart was racing with excitement.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "‘I’는 오디션에서 이길 거라고 굳게 믿었었다.",
+    "‘I’는 음악실에 가장 먼저 도착했다.",
+    "‘I’는 결과를 듣기 전에 이미 장난이라는 것을 알았다.",
+    "다른 부원들은 ‘I’에게 장난치는 것을 반대했다.",
+    "‘I’는 결과를 듣고 곧바로 음악실을 떠났다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "I ran into the music room, breathing heavily. The rest of the band were sitting with long faces. Immy looked up at me and shook her head. I sank into a chair. I had truly believed we would make it; our audition had been flawless. My chest felt heavy as I asked, “So, who won?” I was holding back my tears. “A band called A Happy Accident. They were quite good,” she said calmly. A moment later, a big smile spread across Immy’s face, and the others began to cheer. “Wait, what? That’s us!” I said. Immy laughed and said, “Since you were late, we decided to play a joke on you! We made it!” I was filled with joy. We jumped up and hugged each other. My heart was racing with excitement.",
+   "q": "다음 글에서 ‘I’가 의자에 털썩 주저앉은 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "음악실까지 달려오느라 다리가 몹시 아프고 숨이 차서",
+    "Immy가 자기 옆 의자에 앉으라고 손짓해서",
+    "오디션에서 부를 곡의 가사가 기억나지 않아서",
+    "부원들의 표정을 보고 오디션에서 떨어졌다고 여겨서",
+    "다른 밴드의 공연을 보고 깊이 감동해서"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "I ran into the music room, breathing heavily. The rest of the band were sitting with long faces. Immy looked up at me and shook her head. I sank into a chair. I had truly believed we would make it; our audition had been flawless. My chest felt heavy as I asked, “So, who won?” I was holding back my tears. “A band called A Happy Accident. They were quite good,” she said calmly. A moment later, a big smile spread across Immy’s face, and the others began to cheer. “Wait, what? That’s us!” I said. Immy laughed and said, “Since you were late, we decided to play a joke on you! We made it!” I was filled with joy. We jumped up and hugged each other. My heart was racing with excitement.",
+   "q": "글의 처음 부분에 묘사된 음악실의 분위기로 가장 적절한 것은?",
+   "choices": [
+    "festive and lively",
+    "calm and peaceful",
+    "tense and frightening",
+    "noisy and chaotic",
+    "gloomy and somber"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Frederick Law Olmsted, known as the father of American landscape architecture, was born in 1822. When Olmsted was young, he often went on trips to the countryside with his father, who loved scenery. At age 14, he was preparing himself to study at Yale College, but he could not enter due to a severe sumac poisoning that damaged his eyesight. Instead of attending a college, he gained experience working as a clerk, a sailor, and a farmer. In 1858, he worked with Calvert Vaux and won the design competition for New York City’s Central Park with the “Greensward Plan.” During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission. Although he passed away in 1903, his sons and successors continued his design philosophy. In 1979, the National Park Service designated his home and office in Brookline, Massachusetts, as a National Historic Site to honor his legacy.\n* sumac: 옻나무",
+   "q": "다음 중 때와 Olmsted에 관한 사실이 바르게 짝지어진 것은?",
+   "choices": [
+    "1822년 – Yale College에 입학했다",
+    "1858년 – Central Park 공모전에서 당선되었다",
+    "1903년 – 미국 위생 위원회의 사무총장으로 일하기 시작했다",
+    "1979년 – 아들들과 함께 사무실을 열었다",
+    "14세 – 아버지와 처음 시골 여행을 떠났다"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Frederick Law Olmsted, known as the father of American landscape architecture, was born in 1822. When Olmsted was young, he often went on trips to the countryside with his father, who loved scenery. At age 14, he was preparing himself to study at Yale College, but he could not enter due to a severe sumac poisoning that damaged his eyesight. Instead of attending a college, he gained experience working as a clerk, a sailor, and a farmer. In 1858, he worked with Calvert Vaux and won the design competition for New York City’s Central Park with the “Greensward Plan.” During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission. Although he passed away in 1903, his sons and successors continued his design philosophy. In 1979, the National Park Service designated his home and office in Brookline, Massachusetts, as a National Historic Site to honor his legacy.\n* sumac: 옻나무",
+   "q": "다음 글로 미루어 알 수 있는 것으로 가장 적절한 것은?",
+   "choices": [
+    "Olmsted는 시력을 잃어 평생 설계를 하지 못했다.",
+    "Olmsted는 평생 한 가지 직업만 가졌다.",
+    "Olmsted는 남북 전쟁 이후 조경 일을 그만두었다.",
+    "Olmsted의 업적은 그가 죽은 뒤에도 공식적으로 인정받았다.",
+    "Olmsted는 Calvert Vaux와 경쟁하여 공모전에서 이겼다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Frederick Law Olmsted, known as the father of American landscape architecture, was born in 1822. When Olmsted was young, he often went on trips to the countryside with his father, who loved scenery. At age 14, he was preparing himself to study at Yale College, but he could not enter due to a severe sumac poisoning that damaged his eyesight. Instead of attending a college, he gained experience working as a clerk, a sailor, and a farmer. In 1858, he worked with Calvert Vaux and won the design competition for New York City’s Central Park with the “Greensward Plan.” During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission. Although he passed away in 1903, his sons and successors continued his design philosophy. In 1979, the National Park Service designated his home and office in Brookline, Massachusetts, as a National Historic Site to honor his legacy.\n* sumac: 옻나무",
+   "q": "다음 글에서 Olmsted가 대학에 가는 대신 한 일로 가장 적절한 것은?",
+   "choices": [
+    "군대에 들어가 장군으로 전쟁에 나갔다.",
+    "아버지와 함께 시골의 공원을 설계했다.",
+    "점원, 선원, 농부로 일해 보았다.",
+    "유럽으로 건너가 조경 건축을 공부했다.",
+    "국립공원관리청에서 직원으로 일했다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Ashwood Dunes Reforestation Event Join us for a meaningful morning at the annual Ashwood Dunes Reforestation. Volunteers will plant native tree seedlings to help restore the local environment. No special skills required, feel free to join us. When and Where • September 5th, 2026, 8 a.m.-11 a.m. • Ashwood Dunes Wilderness Participation Fee: Free Rewards: All participants will get a commemorative badge. • Plant 5 trees: Receive a reusable water bottle • Plant 10 or more trees: Receive a T-shirt Registration: Online registration is encouraged, but on-site sign-ups will be available on the day of the event. Event Guidelines • Bring a hat and gloves; shovels and water will be prepared. • Follow instructions from the event staff. For more information, please visit www.ashwooddunes.com.",
+   "q": "안내문에 따르면, 참가자가 받을 수 있는 것에 관한 설명으로 옳은 것은?",
+   "choices": [
+    "나무를 한 그루만 심어도 기념 배지를 받는다.",
+    "나무를 5그루 심으면 모자와 장갑을 받는다.",
+    "나무를 10그루 이상 심으면 물병만 받는다.",
+    "온라인으로 미리 등록한 사람만 기념 배지를 받는다.",
+    "가장 많이 심은 사람은 삽을 선물로 받는다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Ashwood Dunes Reforestation Event Join us for a meaningful morning at the annual Ashwood Dunes Reforestation. Volunteers will plant native tree seedlings to help restore the local environment. No special skills required, feel free to join us. When and Where • September 5th, 2026, 8 a.m.-11 a.m. • Ashwood Dunes Wilderness Participation Fee: Free Rewards: All participants will get a commemorative badge. • Plant 5 trees: Receive a reusable water bottle • Plant 10 or more trees: Receive a T-shirt Registration: Online registration is encouraged, but on-site sign-ups will be available on the day of the event. Event Guidelines • Bring a hat and gloves; shovels and water will be prepared. • Follow instructions from the event staff. For more information, please visit www.ashwooddunes.com.",
+   "q": "안내문의 내용으로 보아, 행사에 참가하려는 사람이 할 일로 가장 적절한 것은?",
+   "choices": [
+    "행사 시작 한 시간 전까지 현장에 도착한다.",
+    "행사 전날까지 반드시 현장에 가서 등록한다.",
+    "나무 심기 기술을 미리 배워 둔다.",
+    "모자와 장갑을 챙기고 직원의 안내를 따른다.",
+    "참가비를 미리 온라인으로 낸다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Ashwood Dunes Reforestation Event Join us for a meaningful morning at the annual Ashwood Dunes Reforestation. Volunteers will plant native tree seedlings to help restore the local environment. No special skills required, feel free to join us. When and Where • September 5th, 2026, 8 a.m.-11 a.m. • Ashwood Dunes Wilderness Participation Fee: Free Rewards: All participants will get a commemorative badge. • Plant 5 trees: Receive a reusable water bottle • Plant 10 or more trees: Receive a T-shirt Registration: Online registration is encouraged, but on-site sign-ups will be available on the day of the event. Event Guidelines • Bring a hat and gloves; shovels and water will be prepared. • Follow instructions from the event staff. For more information, please visit www.ashwooddunes.com.",
+   "q": "다음 안내문의 Registration에 관한 설명으로 가장 적절한 것은?",
+   "choices": [
+    "온라인 등록이 권장되며 당일 현장 등록도 된다.",
+    "현장 등록은 행사 전날까지만 받는다.",
+    "현장 등록만 받으며 온라인 등록은 받지 않는다.",
+    "등록은 행사 전날 오후에 마감된다.",
+    "등록하려면 전화로 미리 연락해야 한다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "2026 Footnote Dance Program The 2026 Footnote Dance Program is a modern dance program created for youth aged 13-18. When: Wednesday, October 21st-Friday, October 23rd (5 p.m.-8 p.m. each day) Where: Footnote Studio, 70 Elm Street Cost: $50 per workshop, or $120 for all three workshops Workshop Schedule • [Day 1] Dance Lesson: Build creative confidence through guided movement exercises. • [Day 2] Performance Practice: Refine your performance skills and learn to connect with your audience. • [Day 3] Open Studio: Friends and family are invited to see what participants have created! Information • A free shuttle bus service will be provided for all participants and visitors. • Pre-registration is required. [click here]",
+   "q": "안내문에 따르면, 워크숍 두 개만 신청하는 참가자가 내야 할 비용은?",
+   "choices": [
+    "$50",
+    "$60",
+    "$100",
+    "$120",
+    "$150"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "2026 Footnote Dance Program The 2026 Footnote Dance Program is a modern dance program created for youth aged 13-18. When: Wednesday, October 21st-Friday, October 23rd (5 p.m.-8 p.m. each day) Where: Footnote Studio, 70 Elm Street Cost: $50 per workshop, or $120 for all three workshops Workshop Schedule • [Day 1] Dance Lesson: Build creative confidence through guided movement exercises. • [Day 2] Performance Practice: Refine your performance skills and learn to connect with your audience. • [Day 3] Open Studio: Friends and family are invited to see what participants have created! Information • A free shuttle bus service will be provided for all participants and visitors. • Pre-registration is required. [click here]",
+   "q": "안내문의 셔틀버스에 관한 설명으로 가장 적절한 것은?",
+   "choices": [
+    "프로그램 참가자만 이용할 수 있다.",
+    "왕복 요금으로 한 사람당 5달러를 내야 한다.",
+    "셋째 날 오후에만 운행된다.",
+    "미리 신청한 사람만 탈 수 있다.",
+    "참가자와 방문객 모두 무료로 탈 수 있다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "2026 Footnote Dance Program The 2026 Footnote Dance Program is a modern dance program created for youth aged 13-18. When: Wednesday, October 21st-Friday, October 23rd (5 p.m.-8 p.m. each day) Where: Footnote Studio, 70 Elm Street Cost: $50 per workshop, or $120 for all three workshops Workshop Schedule • [Day 1] Dance Lesson: Build creative confidence through guided movement exercises. • [Day 2] Performance Practice: Refine your performance skills and learn to connect with your audience. • [Day 3] Open Studio: Friends and family are invited to see what participants have created! Information • A free shuttle bus service will be provided for all participants and visitors. • Pre-registration is required. [click here]",
+   "q": "다음 안내문의 목적으로 가장 적절한 것은?",
+   "choices": [
+    "무용 대회의 최종 심사 결과를 알리려고",
+    "청소년 현대 무용 프로그램을 홍보하려고",
+    "스튜디오 이전 소식을 전하려고",
+    "셔틀버스 운행 중단을 안내하려고",
+    "무용 강사를 모집하려고"
+   ],
+   "ans": "②"
   }
  ],
  "writing": [
@@ -1179,6 +2023,154 @@
    "k": "fix",
    "q": "Many students hate being interrupted while they practice, and most of them also strongly dislike to compare with their classmates.",
    "ans": "to compare → being compared"
+  },
+  {
+   "k": "arrange",
+   "ko": "전국 시험 결과는 내일 아침 9시에 공식 웹사이트에 발표될 것이다.",
+   "bogi": "be / on the official website at nine o’clock tomorrow morning / the results of the national exam / announce / will",
+   "ans": "The results of the national exam will be announced on the official website at nine o’clock tomorrow morning.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "등산로의 상세한 지도가 그 여행에 등록한 각 참가자에게 주어졌다.",
+   "bogi": "who registered for the tour / be given / a detailed map of the hiking trails / to each participant",
+   "ans": "A detailed map of the hiking trails was given to each participant who registered for the tour.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "신입 직원들은 첫날 가게 매니저에게서 커피 기계 작동법을 안내받았다.",
+   "bogi": "by the store manager on their first day / be shown how to operate / the new employees / the coffee machine",
+   "ans": "The new employees were shown how to operate the coffee machine by the store manager on their first day.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "근로자들은 공사 현장에 있는 동안 항상 안전모를 써야 했다.",
+   "bogi": "to wear helmets at all times while they were on the construction site / the workers / be made",
+   "ans": "The workers were made to wear helmets at all times while they were on the construction site.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이웃들이 밤늦게 큰 소리로 말다툼하는 소리가 들려서, 마침내 누군가 경찰을 불렀다.",
+   "bogi": "the neighbors / argue loudly late at night, so someone finally called the police / be heard",
+   "ans": "The neighbors were heard arguing loudly late at night, so someone finally called the police.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "시청 옆에 새 도서관이 지어지고 있으며, 내년 봄에 시민들에게 개방될 것이다.",
+   "bogi": "next to the city hall / build / and will be opened to the public next spring / a new library / is being",
+   "ans": "A new library is being built next to the city hall and will be opened to the public next spring.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "물을 오염시켰던 화학 공장이 문을 닫은 이후로 그 습지에서 많은 희귀 조류가 발견되어 왔다.",
+   "bogi": "in the wetland since the chemical factory that had contaminated the water was closed / have been spot / many rare species of birds",
+   "ans": "Many rare species of birds have been spotted in the wetland since the chemical factory that had contaminated the water was closed.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 젊은 의사는 모든 환자를 인내심과 존중으로 대하기 때문에 많은 동료들에게 존경받는다.",
+   "bogi": "because she treats every patient with patience and respect / up to / the young doctor / be looked / by many of her colleagues",
+   "ans": "The young doctor is looked up to by many of her colleagues because she treats every patient with patience and respect.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "인쇄 업체가 소책자들이 잘못된 색으로 인쇄되었다는 것을 알았을 때 심각한 문제가 생겼다.",
+   "bogi": "that the brochures had been printed in the wrong colors / a serious problem / arise when the printing company realized",
+   "ans": "A serious problem arose when the printing company realized that the brochures had been printed in the wrong colors.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 유명한 피아니스트는 어렸을 때 하루에 여덟 시간씩 연습했다고 전해진다.",
+   "bogi": "to have practiced for eight hours a day when she was young / be said / the famous pianist",
+   "ans": "The famous pianist is said to have practiced for eight hours a day when she was young.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "대부분의 십대는 특히 친구들과 외출할 때 부모에게서 무엇을 입으라는 말을 듣는 것을 좋아하지 않는다.",
+   "bogi": "by their parents, especially when they are going out with friends / be told what to wear / most teenagers do not like",
+   "ans": "Most teenagers do not like being told what to wear by their parents, especially when they are going out with friends.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "세 출판사에게 거절당한 뒤, 그 소설은 한 작은 회사에서 인쇄된 후 마침내 베스트셀러가 되었다.",
+   "bogi": "after it was printed by a small company / have been rejected by three publishers, / the novel finally became a bestseller",
+   "ans": "Having been rejected by three publishers, the novel finally became a bestseller after it was printed by a small company.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "작년에 그 박물관에서 도난당한 그림들이 항구 근처 버려진 창고에서 발견되었다.",
+   "bogi": "the paintings / be found in an abandoned warehouse near the port / steal from the museum last year",
+   "ans": "The paintings stolen from the museum last year were found in an abandoned warehouse near the port.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 마을은 20년 전에 그곳에서 촬영된 텔레비전 드라마 덕분에 유명해졌다.",
+   "bogi": "that was filmed there twenty years ago / famous / by a television drama / the village / be made",
+   "ans": "The village was made famous by a television drama that was filmed there twenty years ago.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The final round of the speech competition will hold in the main hall of the city’s cultural center next Saturday.",
+   "ans": "will hold → will be held"
+  },
+  {
+   "k": "fix",
+   "q": "Thousands of volunteers who were joined the cleanup campaign collected more than ten tons of trash from the beaches, which had been contaminated by an oil spill.",
+   "ans": "were joined → joined"
+  },
+  {
+   "k": "fix",
+   "q": "A full scholarship was given for the student who had achieved the highest score on the entrance exam, which is notorious for its difficulty.",
+   "ans": "for → to"
+  },
+  {
+   "k": "fix",
+   "q": "The young players were made run ten laps around the field because they had arrived late for practice.",
+   "ans": "run → to run"
+  },
+  {
+   "k": "fix",
+   "q": "The old theater in the city center is renovating this year, so all performances are being held at a temporary venue.",
+   "ans": "is renovating → is being renovated"
+  },
+  {
+   "k": "fix",
+   "q": "The poor families in the village were taken care by a local charity during the long and bitterly cold winter.",
+   "ans": "taken care → taken care of"
+  },
+  {
+   "k": "fix",
+   "q": "A huge traffic jam was occurred on the highway when a truck carrying thousands of chickens overturned near the exit.",
+   "ans": "was occurred → occurred"
+  },
+  {
+   "k": "fix",
+   "q": "The fireworks at the end of the festival were so amazed that the crowd kept cheering for several minutes.",
+   "ans": "amazed → amazing"
+  },
+  {
+   "k": "fix",
+   "q": "The ancient coins found in the field last year are believed to be buried by a wealthy merchant who lived two thousand years ago.",
+   "ans": "to be buried → to have been buried"
+  },
+  {
+   "k": "fix",
+   "q": "Damaging by the heavy storm, the old wooden fence around the botanical garden had to be replaced before spring arrived and the first visitors came.",
+   "ans": "Damaging → Damaged"
   }
  ],
  "translation": [
@@ -1214,6 +2206,16 @@
   },
   {
    "k": "tr",
+   "q": "Thank you very much for your time and assistance.",
+   "ans": "시간을 내어 도와주셔서 대단히 감사합니다."
+  },
+  {
+   "k": "tr",
+   "q": "I look forward to your response.",
+   "ans": "답변을 기다리겠습니다."
+  },
+  {
+   "k": "tr",
    "q": "I ran into the music room, breathing heavily.",
    "ans": "나는 숨을 가쁘게 쉬며 음악실로 뛰어 들어갔다."
   },
@@ -1226,6 +2228,11 @@
    "k": "tr",
    "q": "Immy looked up at me and shook her head.",
    "ans": "Immy는 나를 올려다보며 고개를 가로저었다."
+  },
+  {
+   "k": "tr",
+   "q": "I sank into a chair.",
+   "ans": "나는 의자에 털썩 주저앉았다."
   },
   {
    "k": "tr",
@@ -1254,8 +2261,18 @@
   },
   {
    "k": "tr",
+   "q": "“Wait, what? That’s us!” I said.",
+   "ans": "“잠깐, 뭐라고? 그거 우리잖아!” 내가 말했다."
+  },
+  {
+   "k": "tr",
    "q": "Immy laughed and said, “Since you were late, we decided to play a joke on you! We made it!”",
    "ans": "Immy가 웃으며 말했다. “네가 늦어서 우리가 장난을 좀 치기로 했지! 우리가 해냈어!”"
+  },
+  {
+   "k": "tr",
+   "q": "I was filled with joy.",
+   "ans": "나는 기쁨으로 가득 찼다."
   },
   {
    "k": "tr",
@@ -1314,6 +2331,16 @@
   },
   {
    "k": "tr",
+   "q": "No special skills required, feel free to join us.",
+   "ans": "특별한 기술은 필요 없으니, 부담 없이 함께해 주세요."
+  },
+  {
+   "k": "tr",
+   "q": "All participants will get a commemorative badge.",
+   "ans": "모든 참가자는 기념 배지를 받을 것입니다."
+  },
+  {
+   "k": "tr",
    "q": "Online registration is encouraged, but on-site sign-ups will be available on the day of the event.",
    "ans": "온라인 등록을 권장하지만, 행사 당일에는 현장 등록도 가능합니다."
   },
@@ -1326,6 +2353,21 @@
    "k": "tr",
    "q": "The 2026 Footnote Dance Program is a modern dance program created for youth aged 13-18.",
    "ans": "2026 Footnote Dance Program은 13~18세 청소년을 위해 만들어진 현대 무용 프로그램입니다."
+  },
+  {
+   "k": "tr",
+   "q": "Build creative confidence through guided movement exercises.",
+   "ans": "지도에 따른 동작 연습을 통해 창의적인 자신감을 기르세요."
+  },
+  {
+   "k": "tr",
+   "q": "Refine your performance skills and learn to connect with your audience.",
+   "ans": "공연 기술을 다듬고 관객과 교감하는 법을 배우세요."
+  },
+  {
+   "k": "tr",
+   "q": "Friends and family are invited to see what participants have created!",
+   "ans": "친구와 가족 여러분이 참가자들이 만든 작품을 보러 오시도록 초대합니다!"
   },
   {
    "k": "tr",

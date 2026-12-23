@@ -309,7 +309,7 @@
   },
   {
    "k": "context",
-   "q": "After searching for their lost dog for three days without any success, the family almost gave up in ____.",
+   "q": "After searching for their lost dog for three days without finding any trace of it, the family almost gave up in ____.",
    "hint": "d",
    "ans": "despair",
    "ko": "잃어버린 개를 사흘 동안 찾고도 아무 성과가 없자, 그 가족은 절망하여 거의 포기할 뻔했다."
@@ -369,6 +369,196 @@
    "hint": "m",
    "ans": "molecule",
    "ko": "모든 물 분자는 단단히 결합된 수소 원자 두 개와 산소 원자 한 개로 이루어져 있다."
+  },
+  {
+   "k": "spell",
+   "q": "적응, 조정 (명사 · a로 시작)",
+   "ans": "adjustment"
+  },
+  {
+   "k": "spell",
+   "q": "정확성, 정밀함 (명사 · p로 시작)",
+   "ans": "precision"
+  },
+  {
+   "k": "spell",
+   "q": "부족, 결핍 (‘부족한, 희귀한’의 명사형 · s로 시작)",
+   "ans": "scarcity"
+  },
+  {
+   "k": "spell",
+   "q": "감사, 진가를 알아봄 (명사 · a로 시작)",
+   "ans": "appreciation"
+  },
+  {
+   "k": "spell",
+   "q": "(빛·열·가스 등을) 내뿜다 (동사 · e로 시작)",
+   "ans": "emit"
+  },
+  {
+   "k": "spell",
+   "q": "만족(감) (명사 · c로 시작)",
+   "ans": "contentment"
+  },
+  {
+   "k": "spell",
+   "q": "움직이지 않음, 부동 (명사 · i로 시작)",
+   "ans": "immobility"
+  },
+  {
+   "k": "spell",
+   "q": "저항하다, 참다 (동사 · r로 시작)",
+   "ans": "resist"
+  },
+  {
+   "k": "spell",
+   "q": "공정한, 치우치지 않은 (형용사 · i로 시작)",
+   "ans": "impartial"
+  },
+  {
+   "k": "spell",
+   "q": "분자의 (형용사 · m으로 시작)",
+   "ans": "molecular"
+  },
+  {
+   "k": "context",
+   "q": "Unlike his ambitious brother, my uncle was ____ to stay in his hometown and run the small family bakery for the rest of his life.",
+   "hint": "c",
+   "ans": "content",
+   "ko": "야망이 큰 형제와 달리, 우리 삼촌은 고향에 머물며 평생 작은 가족 빵집을 꾸리는 것에 만족했다."
+  },
+  {
+   "k": "context",
+   "q": "While she was living abroad, she often ____ the taste of her mother’s kimchi stew, which she had not had for years.",
+   "hint": "l",
+   "ans": "longed for",
+   "ko": "외국에 사는 동안 그녀는 몇 년 동안 먹지 못한 어머니의 김치찌개 맛을 자주 그리워했다."
+  },
+  {
+   "k": "context",
+   "q": "The response to the free concert was so ____ that the gates closed an hour early.",
+   "hint": "o",
+   "ans": "overwhelming",
+   "ko": "무료 공연에 대한 반응이 너무 압도적이어서 문이 한 시간 일찍 닫혔다."
+  },
+  {
+   "k": "context",
+   "q": "Having lived near the airport for decades, the residents had grown ____ to the noise of planes taking off at night.",
+   "hint": "a",
+   "ans": "accustomed",
+   "ko": "수십 년 동안 공항 근처에 살아서 주민들은 밤에 비행기가 이륙하는 소음에 익숙해져 있었다."
+  },
+  {
+   "k": "context",
+   "q": "Few people understood the ____ of the discovery at first, but it later changed the entire field of medicine.",
+   "hint": "s",
+   "ans": "significance",
+   "ko": "처음에는 그 발견의 중요성을 이해한 사람이 거의 없었지만, 그것은 나중에 의학 분야 전체를 바꾸었다."
+  },
+  {
+   "k": "context",
+   "q": "Only after I started cooking for myself did I truly ____ how much effort my parents had put into every meal.",
+   "hint": "a",
+   "ans": "appreciate",
+   "ko": "내가 직접 요리를 하기 시작하고 나서야 부모님이 끼니마다 얼마나 많은 노력을 들이셨는지 제대로 알게 되었다."
+  },
+  {
+   "k": "context",
+   "q": "The government plans to spend billions on new ____, such as roads, bridges, and high-speed railways, to reduce the severe traffic congestion around the capital.",
+   "hint": "i",
+   "ans": "infrastructure",
+   "ko": "정부는 수도 주변의 심각한 교통 혼잡을 줄이기 위해 도로, 다리, 고속 철도 같은 새 기반 시설에 수십억을 쓸 계획이다."
+  },
+  {
+   "k": "context",
+   "q": "Constant criticism from parents can ____ a child’s confidence and make the child afraid of trying new things.",
+   "hint": "u",
+   "ans": "undermine",
+   "ko": "부모의 끊임없는 비판은 아이의 자신감을 약화시키고, 아이가 새로운 것을 시도하기를 두려워하게 만들 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The country promised to cut its carbon ____ by half by 2040 by replacing coal plants with solar and wind farms.",
+   "hint": "e",
+   "ans": "emissions",
+   "ko": "그 나라는 석탄 발전소를 태양광·풍력 발전 단지로 바꾸어 2040년까지 탄소 배출을 절반으로 줄이겠다고 약속했다."
+  },
+  {
+   "k": "context",
+   "q": "After the fall, the injured climber lay ____ in the snow for hours until the rescue helicopter finally arrived.",
+   "hint": "i",
+   "ans": "immobile",
+   "ko": "추락한 뒤, 다친 등반가는 구조 헬기가 마침내 도착할 때까지 몇 시간 동안 눈 속에 움직이지 못한 채 누워 있었다."
+  },
+  {
+   "k": "context",
+   "q": "Rubbing your hands together quickly creates ____, which produces heat and warms your fingers on a cold day.",
+   "hint": "f",
+   "ans": "friction",
+   "ko": "두 손을 빠르게 비비면 마찰이 생기고, 그것이 열을 내어 추운 날 손가락을 따뜻하게 해 준다."
+  },
+  {
+   "k": "context",
+   "q": "The plan to build a chemical factory near the elementary school met strong ____ from parents and local residents.",
+   "hint": "r",
+   "ans": "resistance",
+   "ko": "초등학교 근처에 화학 공장을 짓겠다는 계획은 학부모와 지역 주민들의 강한 저항에 부딪혔다."
+  },
+  {
+   "k": "context",
+   "q": "Large companies sometimes ____ pressure on the government to change the laws in their favor.",
+   "hint": "e",
+   "ans": "exert",
+   "ko": "대기업들은 때때로 법을 자기들에게 유리하게 바꾸도록 정부에 압력을 가한다."
+  },
+  {
+   "k": "context",
+   "q": "A good referee must judge every play ____, no matter which team the fans in the stadium support.",
+   "hint": "i",
+   "ans": "impartially",
+   "ko": "좋은 심판은 경기장의 팬들이 어느 팀을 응원하든 모든 플레이를 공정하게 판정해야 한다."
+  },
+  {
+   "k": "context",
+   "q": "Fireflies ____ light from their bodies to attract partners on warm summer nights.",
+   "hint": "e",
+   "ans": "emit",
+   "ko": "반딧불이는 따뜻한 여름밤에 짝을 끌기 위해 몸에서 빛을 낸다."
+  },
+  {
+   "k": "context",
+   "q": "Studies show that even lottery winners soon return to their personal happiness ____, feeling about as happy as they did before their big win.",
+   "hint": "b",
+   "ans": "baseline",
+   "ko": "연구에 따르면 복권 당첨자들조차 곧 자신의 행복 기준선으로 돌아가, 큰 당첨 이전과 거의 비슷하게 행복하다고 느낀다."
+  },
+  {
+   "k": "context",
+   "q": "The smell of freshly baked bread was so good that I could not ____ buying two loaves on my way home.",
+   "hint": "r",
+   "ans": "resist",
+   "ko": "갓 구운 빵 냄새가 너무 좋아서 나는 집에 오는 길에 빵 두 덩이를 사지 않을 수 없었다."
+  },
+  {
+   "k": "context",
+   "q": "The new scale in our science lab measures weight with a ____ of 0.01 grams, so even a single grain of rice can be weighed.",
+   "hint": "p",
+   "ans": "precision",
+   "ko": "우리 과학실의 새 저울은 0.01그램의 정밀도로 무게를 재기 때문에, 쌀 한 톨도 잴 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The scientist found only ____ support for her theory: some of the results agreed with it, but others did not.",
+   "hint": "p",
+   "ans": "partial",
+   "ko": "그 과학자는 자신의 이론에 대해 부분적인 뒷받침만 얻었다. 결과 일부는 이론과 맞았지만 나머지는 그렇지 않았다."
+  },
+  {
+   "k": "context",
+   "q": "My new glasses kept sliding down my nose, so the optician made a quick ____ by tightening the tiny screws on the frame.",
+   "hint": "a",
+   "ans": "adjustment",
+   "ko": "새 안경이 자꾸 코에서 흘러내려서, 안경사가 테의 작은 나사를 조여 재빨리 조정해 주었다."
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "When I visited the old village last spring, I felt as if I <u>①had gone</u> back in time. The houses looked as if they <u>②had been</u> built hundreds of years ago. An old man told me that there <u>③would be</u> a busy market in the square before the war destroyed most of the buildings. He said that the villagers <u>④would</u> gather there every Sunday to sell fresh vegetables and livestock. I wish I <u>⑤had brought</u> my camera with me that day to capture the magnificent old buildings.",
    "ans": "③"
+  },
+  {
+   "k": "pick",
+   "q": "The lights in the gym are still on at midnight, so the basketball team [ can't / must ] be practicing late for the upcoming tournament.",
+   "ans": "must"
+  },
+  {
+   "k": "pick",
+   "q": "That luxury watch [ must / can't ] be genuine, because the seller was offering it for only ten dollars at a crowded street market near the station.",
+   "ans": "can't"
+  },
+  {
+   "k": "pick",
+   "q": "The package [ can't / may ] arrive tomorrow or the day after, depending on how severe the congestion at the port is this week.",
+   "ans": "may"
+  },
+  {
+   "k": "pick",
+   "q": "The soil under the pine trees is completely dry, so it [ can't have rained / must have rained ] in the forest last night, despite the weather forecast.",
+   "ans": "can't have rained"
+  },
+  {
+   "k": "pick",
+   "q": "We got lost twice on the way to the campsite; we [ must have downloaded / should have downloaded ] the map before leaving the city, where the signal was strong.",
+   "ans": "should have downloaded"
+  },
+  {
+   "k": "pick",
+   "q": "My brother [ should have left / may have left ] his phone on the bus, but he is not certain, so he is calling the bus company to check now.",
+   "ans": "may have left"
+  },
+  {
+   "k": "pick",
+   "q": "The coach demanded that every player [ arrive / arrives ] at the stadium two hours before the kickoff for a thorough warm-up and a short meeting.",
+   "ans": "arrive"
+  },
+  {
+   "k": "pick",
+   "q": "The committee proposed that the abandoned factory [ is turned / be turned ] into a public library with a rooftop garden for local residents, and the proposal was approved unanimously.",
+   "ans": "be turned"
+  },
+  {
+   "k": "pick",
+   "q": "The results of the national survey suggest that many teenagers [ spend / should spend ] more than five hours a day on their smartphones, which worries their parents.",
+   "ans": "spend"
+  },
+  {
+   "k": "pick",
+   "q": "This elegant building [ used to / would ] be a hospital, but it was renovated into a modern art museum about ten years ago.",
+   "ans": "used to"
+  },
+  {
+   "k": "pick",
+   "q": "Having worked night shifts for many years, the nurse is used to [ sleep / sleeping ] during the day with thick curtains closed.",
+   "ans": "sleeping"
+  },
+  {
+   "k": "pick",
+   "q": "In this village, wood [ is used to / used to ] build traditional houses because it is cheap and easy to find in the nearby forests.",
+   "ans": "is used to"
+  },
+  {
+   "k": "pick",
+   "q": "You had better [ not to leave / not leave ] your valuables in the car, because there have been several thefts in this parking lot recently.",
+   "ans": "not leave"
+  },
+  {
+   "k": "pick",
+   "q": "Many students would rather [ study / to study ] in a quiet library than at a noisy café.",
+   "ans": "study"
+  },
+  {
+   "k": "pick",
+   "q": "The patient said that she would rather [ have / having ] the operation now than wait until summer.",
+   "ans": "have"
+  },
+  {
+   "k": "pick",
+   "q": "If I [ am / were ] a chef, I would cook a special dinner for my parents tonight.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "If the municipal subway ran later at night, many workers [ will / would ] not have to pay for expensive taxis after their late shifts.",
+   "ans": "would"
+  },
+  {
+   "k": "pick",
+   "q": "If smartphones did not exist, people [ would rely / would have relied ] more on paper maps and their own memory to find their way around a city.",
+   "ans": "would rely"
+  },
+  {
+   "k": "pick",
+   "q": "If the firefighters [ had not arrived / did not arrive ] so quickly, the fire would have spread to the apartments next door and forced hundreds of residents to evacuate.",
+   "ans": "had not arrived"
+  },
+  {
+   "k": "pick",
+   "q": "If I had known that the museum was closed on Mondays, I [ would not go / would not have gone ] all the way there by bus yesterday.",
+   "ans": "would not have gone"
+  },
+  {
+   "k": "pick",
+   "q": "If the engineers [ checked / had checked ] the old bridge more thoroughly last year, the tragic accident could have been prevented.",
+   "ans": "had checked"
+  },
+  {
+   "k": "pick",
+   "q": "If I had taken the prescription medicine before going to bed last night, I [ would feel / would have felt ] much better now.",
+   "ans": "would feel"
+  },
+  {
+   "k": "pick",
+   "q": "If the city [ had not built / did not build ] the subway line twenty years ago, the traffic downtown would be even worse today.",
+   "ans": "had not built"
+  },
+  {
+   "k": "pick",
+   "q": "If my parents had not moved to this town when I was a baby, I [ would not have known / would not know ] my best friend today.",
+   "ans": "would not know"
+  },
+  {
+   "k": "pick",
+   "q": "I wish my school [ provided / provides ] free breakfast for students who arrive early for morning classes.",
+   "ans": "provided"
+  },
+  {
+   "k": "pick",
+   "q": "I wish there [ is / were ] a quiet place to study near my house, but the nearest library is twenty minutes away by bus.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "I wish I [ had brought / brought ] my camera to the festival; the fireworks were spectacular.",
+   "ans": "had brought"
+  },
+  {
+   "k": "pick",
+   "q": "[ Had / Were ] it not for the generous donations from local businesses, the shelter could not feed hundreds of homeless people every winter.",
+   "ans": "Were"
+  },
+  {
+   "k": "pick",
+   "q": "[ Had / Were ] I known about the severe congestion on the highway, I would have taken the subway instead of driving to the airport.",
+   "ans": "Had"
+  },
+  {
+   "k": "pick",
+   "q": "[ Should / Had ] the flight be delayed because of the storm, passengers will receive a meal voucher and free accommodation near the airport.",
+   "ans": "Should"
+  },
+  {
+   "k": "ox",
+   "q": "The phone keeps ringing in the empty office, so the manager <u>must be</u> away from her desk.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The new Italian restaurant was crowded with guests every evening for three consecutive months, so the food there <u>can't be</u> delicious.",
+   "ans": "X → must be"
+  },
+  {
+   "k": "ox",
+   "q": "I <u>should have apologized</u> to my friend right after the argument; now she will not answer my calls.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The car windows are broken, so someone <u>must break</u> into it while the owner was shopping at the mall last night.",
+   "ans": "X → must have broken"
+  },
+  {
+   "k": "ox",
+   "q": "The airline requests that all passengers <u>remain</u> seated with their seatbelts fastened until the plane reaches the gate and the seatbelt sign is turned off.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "My English teacher recommended that I <u>reads</u> at least one novel in English during the winter vacation to expand my vocabulary.",
+   "ans": "X → read"
+  },
+  {
+   "k": "ox",
+   "q": "Even after his retirement, my grandfather <u>is used to</u> getting up at five every morning.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "There <u>would</u> be a small family bakery on this corner, but it closed down when the rent increased sharply two years ago.",
+   "ans": "X → used to"
+  },
+  {
+   "k": "ox",
+   "q": "You <u>had better</u> charge your laptop before the meeting, because there are no power outlets in the conference room.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Most of my classmates would rather play soccer outside than <u>staying</u> in the classroom during the lunch break.",
+   "ans": "X → stay"
+  },
+  {
+   "k": "ox",
+   "q": "If I <u>knew</u> the answer to this puzzle, I would gladly tell you, but I have no idea how to solve it either.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "If the public library <u>opens</u> on Sundays, more students could use it to prepare for their exams, but sadly it is closed every weekend.",
+   "ans": "X → opened"
+  },
+  {
+   "k": "ox",
+   "q": "If we had booked the concert tickets a month earlier, we <u>could have saved</u> a substantial amount of money.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "If the driver had paid more attention to the road, the accident <u>would not happen</u> on the icy highway last night.",
+   "ans": "X → would not have happened"
+  },
+  {
+   "k": "ox",
+   "q": "If I had eaten breakfast this morning, I <u>would not be</u> so hungry during this long meeting.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "If my cousin <u>did not miss</u> the flight yesterday, he would be on a beach in Hawaii now.",
+   "ans": "X → had not missed"
+  },
+  {
+   "k": "ox",
+   "q": "The lonely old man treats the stray cat as if it <u>were</u> his own child.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "I wish I <u>did not spend</u> so much money on clothes last month; now I cannot afford a ticket to the concert.",
+   "ans": "X → had not spent"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Had</u> it not been for your honest advice, I would have made a terrible mistake in my essay.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Were it not for the strong wind, we <u>would have gone</u> sailing on the lake right now.",
+   "ans": "X → would go"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandmother lives alone in a small village surrounded by mountains and rice fields. She says that she would rather <u>①living</u> there than move into our crowded apartment in the city. If she <u>②lived</u> with us, she would miss her garden, her chickens, and her old friends next door. Last winter, the only road to her house was blocked by an avalanche for two weeks, and we <u>③should have visited</u> her before the storm. She <u>④must have felt</u> weary and isolated during those long and silent weeks. So my father suggested that she <u>⑤buy</u> a satellite phone as a precaution for future emergencies.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "When I was in elementary school, I <u>①used to</u> walk to school with my older sister every morning, rain or shine. We <u>②would</u> stop at a small shop near the school gate to buy snacks and chat with the elegant old lady who ran it. Now I am used to <u>③taking</u> the bus alone, but I sometimes miss those mornings. She is studying at a prestigious university abroad now, and I wish she <u>④lives</u> closer to us. If she <u>⑤were</u> here, we could walk to the park together again on weekends.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The final exam was much harder than I had initially expected, especially the last section on world history. If I <u>①had reviewed</u> the last chapter thoroughly, I would have answered the essay question without difficulty. My friend <u>②must study</u> very hard last night, because she finished the whole test in only forty minutes. After the exam, our teacher recommended that we <u>③form</u> small study groups to prepare for the next semester. I would rather <u>④prepare</u> with friends than study alone in my room until midnight. <u>⑤Had</u> I known this earlier, I would have joined a study group at the beginning of the year.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Last month, our town held its first marathon along the river, and more than three thousand people took part. Most of the runners <u>①must have trained</u> for months before the race, because the course was long and hilly. Because of the heat, the organizers insisted that every runner <u>②carry</u> a bottle of water, and the rule was mandatory for all ages. If the weather <u>③had been</u> any hotter, many runners would have given up halfway. The winner, a renowned runner from Kenya, said that she <u>④would never have finished</u> without the support of the cheering crowd. I was sick on the day of the race, but if I <u>⑤were not</u> sick that day, I would have run it with my older brother.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Have you ever imagined what your daily life would be like in a world without electricity? If there <u>①were</u> no electricity, our daily lives would be completely different from today. We <u>②would</u> go to bed as soon as the sun set, because there would be no lights except candles. Our refrigerators would be useless, and food <u>③will</u> spoil quickly in the summer heat, causing serious problems with hygiene. Yet our ancestors <u>④used to</u> live like this only two hundred years ago, and they survived without much difficulty. We <u>⑤had better</u> value the comfort that electricity gives us and stop wasting it every day.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "My little brother’s face and hands are covered with chocolate, so he <u>①must eat</u> the cake that was in the refrigerator. My mother <u>②had told</u> him not to touch it, because it was for my father’s birthday party. Now he is sitting on the sofa and looks as if he <u>③had done</u> nothing wrong at all. My mother said that he <u>④had better</u> apologize to my father before the guests arrived for dinner. If he <u>⑤had waited</u> patiently until the party, he could have had the biggest piece of the cake.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Some scientists believe that dinosaurs <u>①might have survived</u> if the giant asteroid had missed the Earth about sixty-six million years ago. If they <u>②had survived</u> the disaster, the world would be a very different place today, with huge reptiles living alongside other animals. Humans <u>③might not exist</u> at all, and prehistoric creatures would probably still rule the land and the seas. I sometimes wish I <u>④could</u> see a living dinosaur with my own eyes. Many young children talk about dinosaurs as if they <u>⑤have</u> actually seen one walking through the forest.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "When my family moved to Canada three years ago, I <u>①was not used to</u> the freezing weather and the long, dark winters at all. I wish I <u>②brought</u> more warm clothes from Korea before we left, because winter coats were very expensive there. A kind neighbor suggested that I <u>③buy</u> a thick coat and waterproof boots at a local store that offered substantial discounts. Now, after three long winters, I <u>④am used to</u> walking to school in the snow, even when the temperature drops below minus twenty. If I <u>⑤had not moved</u> here, I would never have learned to ski or to skate on a frozen lake.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Our class is planning a three-day field trip to Jeju Island next spring, and the itinerary has already been posted online. The teacher demanded that each student <u>①submit</u> a permission form signed by a parent or guardian by Friday. Some students <u>②may</u> not be able to go because of the high cost. If the trip <u>③were</u> cheaper, everyone in our class could join without worrying about money. Personally, I would rather <u>④to stay</u> at a small guesthouse near the beach than at a luxurious hotel downtown. <u>⑤Should</u> you have any questions about the accommodations, please ask the teacher in charge.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The old library downtown <u>①used to</u> be a busy train station about a hundred years ago. Trains <u>②would</u> stop there several times a day before the new railway line was built outside the city. If the city <u>③did not renovate</u> the building ten years ago, it would be empty and dangerous now. After the renovation, visitors often say that the building looks as if it <u>④had been</u> built only yesterday. You <u>⑤had better</u> visit it on a weekday, because it gets extremely crowded and chaotic on weekends.",
+   "ans": "③"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "방이 엉망진창이니, 우리가 외출한 동안 내 남동생이 친구들을 데려왔음에 틀림없다.",
    "bogi": "while we were out / must have had his friends over / the room is a complete mess, / so my little brother",
    "ans": "The room is a complete mess, so my little brother must have had his friends over while we were out.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "Whether the school festival is held indoors or outdoors depends on the weather forecast for that weekend.",
+   "ans": "[Whether the school festival is held indoors or outdoors] depends on / the weather forecast for that weekend. / 학교 축제가 실내에서 열릴지 야외에서 열릴지는 그 주말의 일기 예보에 달려 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Whether a new restaurant succeeds or fails is often decided in its first year by the reviews of its early customers.",
+   "ans": "[Whether a new restaurant succeeds or fails] is often decided / in its first year / by the reviews of its early customers. / 새 식당이 성공할지 실패할지는 흔히 첫해에 초기 손님들의 후기에 의해 결정된다."
+  },
+  {
+   "k": "chunk",
+   "q": "Whether we accept the proposal or reject it makes little difference to the final budget, because the project will be funded by a substantial donation.",
+   "ans": "[Whether we accept the proposal or reject it] makes little difference / to the final budget, / because the project will be funded / by a substantial donation. / 우리가 그 제안을 받아들이든 거절하든 최종 예산에는 거의 차이가 없는데, 그 사업은 상당한 기부금으로 비용이 마련될 것이기 때문이다."
+  },
+  {
+   "k": "chunk",
+   "q": "The heavy fog made it impossible for the pilots to land safely, so the flight was diverted to another airport.",
+   "ans": "[The heavy fog] made it impossible / for the pilots / to land safely, / so the flight was diverted to another airport. / 짙은 안개 때문에 조종사들이 안전하게 착륙하는 것이 불가능해서, 그 항공편은 다른 공항으로 방향을 바꾸었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Online dictionaries have made it much easier for students to check the exact meaning of unfamiliar words.",
+   "ans": "[Online dictionaries] have made it much easier / for students / to check the exact meaning of unfamiliar words. / 온라인 사전은 학생들이 낯선 단어의 정확한 뜻을 확인하는 것을 훨씬 더 쉽게 만들었다."
+  },
+  {
+   "k": "chunk",
+   "q": "The noise from the construction site next door made it hard for me to concentrate on my homework all afternoon.",
+   "ans": "[The noise from the construction site next door] made it hard / for me / to concentrate on my homework / all afternoon. / 옆집 공사장의 소음 때문에 나는 오후 내내 숙제에 집중하기가 어려웠다."
+  },
+  {
+   "k": "chunk",
+   "q": "My older sister passed the driving test on her first try, and so did her best friend from high school.",
+   "ans": "[My older sister] passed the driving test / on her first try, / and so did / her best friend from high school. / 우리 언니는 첫 시도에 운전면허 시험에 합격했고, 언니의 고등학교 시절 가장 친한 친구도 그랬다."
+  },
+  {
+   "k": "chunk",
+   "q": "My father can speak three foreign languages fluently, and so can my mother, who used to work as a tour guide.",
+   "ans": "[My father] can speak three foreign languages fluently, / and so can my mother, / who used to work as a tour guide. / 우리 아버지는 외국어 세 개를 유창하게 하실 수 있고, 예전에 관광 안내원으로 일하셨던 어머니도 그러하시다."
+  },
+  {
+   "k": "chunk",
+   "q": "The museum extended its opening hours during the vacation, allowing more families to enjoy the exhibition in the evening.",
+   "ans": "[The museum] extended its opening hours / during the vacation, / allowing more families / to enjoy the exhibition in the evening. / 그 박물관은 방학 동안 개관 시간을 늘려서, 더 많은 가족이 저녁에 전시를 즐길 수 있게 했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The new software automatically translates the lectures into ten languages, allowing foreign students to follow the lessons in real time.",
+   "ans": "[The new software] automatically translates the lectures / into ten languages, / allowing foreign students / to follow the lessons in real time. / 그 새 소프트웨어는 강의를 열 개 언어로 자동 번역하여, 외국인 학생들이 수업을 실시간으로 따라갈 수 있게 해 준다."
+  },
+  {
+   "k": "chunk",
+   "q": "Without the help of dedicated volunteers, the small animal shelter would have closed many years ago.",
+   "ans": "Without the help of dedicated volunteers, / [the small animal shelter] would have closed / many years ago. / 헌신적인 자원봉사자들의 도움이 없었다면, 그 작은 동물 보호소는 여러 해 전에 문을 닫았을 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "I would be grateful if you could send me the revised schedule for the conference by Friday afternoon.",
+   "ans": "[I] would be grateful / if you could send me the revised schedule for the conference / by Friday afternoon. / 금요일 오후까지 수정된 학회 일정을 보내 주시면 감사하겠습니다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 시험에 합격하느냐 떨어지느냐는 마지막 한 달 동안 네가 얼마나 꾸준히 공부하느냐에 달려 있다.",
+   "bogi": "depends on / how steadily you study during the last month. / whether you pass or fail the exam",
+   "ans": "Whether you pass or fail the exam depends on how steadily you study during the last month.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "주민들이 그 새 주차 계획을 지지하느냐 반대하느냐는 시 의회에게 아직 분명하지 않다.",
+   "bogi": "is still unclear / whether the residents support or oppose / to the city council. / the new parking plan",
+   "ans": "Whether the residents support or oppose the new parking plan is still unclear to the city council.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 새 앱은 맞벌이 부모들이 휴대 전화로 자녀의 학교 일정을 확인하는 것을 쉽게 만들었다.",
+   "bogi": "to check their children’s school schedules on their phones. / for working parents / the new app / has made it easy",
+   "ans": "The new app has made it easy for working parents to check their children’s school schedules on their phones.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "두껍게 쌓인 눈과 눈사태의 위험 때문에 등산객들은 해가 지기 전에 정상에 도착하는 것이 불가능했다.",
+   "bogi": "to reach the summit before sunset. / made it impossible / the thick snow and the risk of an avalanche / for the hikers",
+   "ans": "The thick snow and the risk of an avalanche made it impossible for the hikers to reach the summit before sunset.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 학교 학생들은 그 환경 캠페인에 참여할 것이고, 선생님들도 그럴 것이다.",
+   "bogi": "and so will / the students at our school will take part in the environmental campaign, / the teachers",
+   "ans": "The students at our school will take part in the environmental campaign, and so will the teachers.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 빵집의 빵은 작년에 눈에 띄게 더 비싸졌고, 커피도 그랬다.",
+   "bogi": "and so do / the coffee. / bread at the bakery became noticeably more expensive last year,",
+   "ans": "Bread at the bakery became noticeably more expensive last year, and so did the coffee.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "독감이 크게 번진 뒤, 그 회사는 재택근무를 도입하여 직원들이 출퇴근 시간을 아낄 수 있게 해 주었다.",
+   "bogi": "to save time on commuting. / after the outbreak of the flu, the company introduced remote work, / allowing its employees",
+   "ans": "After the outbreak of the flu, the company introduced remote work, allowing its employees to save time on commuting.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 다리는 강의 양쪽을 연결하여, 주민들이 몇 분 만에 시내에 도착할 수 있게 해 준다.",
+   "bogi": "allowing residents / to reach downtown in a few minutes. / the bridge connects both sides of the river,",
+   "ans": "The bridge connects both sides of the river, allowing residents to reach downtown in a few minutes.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 학교는 지붕에 태양광 패널을 설치하여, 전기 요금을 절반으로 줄일 수 있었다.",
+   "bogi": "the school installed solar panels on the roof, / to cut its electricity bill by half. / allow it",
+   "ans": "The school installed solar panels on the roof, allowing it to cut its electricity bill by half.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "조금만 더 연습했다면, 우리 합창단은 전국 대회에서 1등 상을 받았을 것이다.",
+   "bogi": "would have won first prize / with a little more practice, / at the national contest. / our choir",
+   "ans": "With a little more practice, our choir would have won first prize at the national contest.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "해외 자원봉사자로서의 경험에 대해 몇 가지 질문을 드리고 싶습니다.",
+   "bogi": "a few questions / about your experience as a volunteer abroad. / I would like to ask you",
+   "ans": "I would like to ask you a few questions about your experience as a volunteer abroad.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "진정한 친구라면 네가 곤경에 처했을 때 너를 외면하지 않을 것이다.",
+   "bogi": "would not turn away / from you when you are in trouble. / a true friend",
+   "ans": "A true friend would not turn away from you when you are in trouble.",
    "change": false
   }
  ],
@@ -1080,11 +1714,11 @@
    "choices": [
     "how to ride a bicycle faster and more safely on a level road",
     "the history of bicycle brakes",
-    "friction as a force that slows down moving objects",
+    "the benefits of cycling for your health",
     "why carts need more than two wheels",
-    "the benefits of cycling for your health"
+    "friction as a force that slows down moving objects"
    ],
-   "ans": "③"
+   "ans": "⑤"
   },
   {
    "k": "mcq",
@@ -1094,11 +1728,11 @@
    "choices": [
     "페달 밟기를 멈추면 평평한 길에서도 자전거는 점점 속도가 느려진다.",
     "브레이크는 바퀴 테두리를 잡고 문질러 힘을 가한다.",
-    "마찰은 운동과 반대 방향으로 작용한다.",
+    "브레이크를 걸지 않으면 자전거에는 어떤 마찰력도 작용하지 않는다.",
     "공기 저항은 자전거를 탄 사람을 뒤로 미는 힘이다.",
-    "브레이크를 걸지 않으면 자전거에는 어떤 마찰력도 작용하지 않는다."
+    "마찰은 운동과 반대 방향으로 작용한다."
    ],
-   "ans": "⑤"
+   "ans": "③"
   },
   {
    "k": "mcq",
@@ -1237,6 +1871,146 @@
     "Photographs Always Show Exactly What We Expect to See",
     "Seeing Like a Camera Is Harder Than It Sounds",
     "Our Eyes Never Make Mistakes"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Whether we feel happy or sad, content or discontent, is not determined merely by each individual successive moment of life experience — a good thing happens and I'm happy, a bad thing happens and I'm sad. While our experiences affect our mood, we are not blown in a completely new direction by each gust of wind. As humans, we adjust — to new information and events both good and bad — and return to our personal default level of well-being. There will be highs and lows, but over time, like water seeking its own level, we are pulled toward our baseline — back up after bad news and back down after good. The euphoria of first love fades, and so does the despair of a break-up. This tendency is best seen with little kids and their toy joy: When they get what they've longed for, they believe they will be happy for the rest of their lives. And for the first few minutes of the rest of their lives, they are. But then the kids — like adults — adapt.\n* euphoria: (극도의) 행복감",
+   "q": "윗글의 ‘And for the first few minutes of the rest of their lives, they are.’에서 they are 뒤에 생략된 말로 가장 적절한 것은?",
+   "choices": [
+    "sad",
+    "happy",
+    "bored",
+    "angry",
+    "worried"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Although you may put off going to sleep in order to squeeze more activities into your day, eventually your need for sleep becomes overwhelming and you are forced to get some sleep. This daily drive for sleep appears to be due, in part, to a compound known as adenosine. This natural chemical builds up in your blood as time awake increases. While you sleep, your body breaks down the adenosine. Thus, this molecule may be what your body uses to keep track of lost sleep and to trigger sleep when needed. An accumulation of adenosine and other factors might explain why, after several nights of less than optimal amounts of sleep, you build up a sleep debt that you must make up by sleeping longer than normal. Because of such built-in molecular feedback, you can't become accustomed to getting less sleep than your body needs. Eventually, a lack of sleep catches up with you.\n* compound: 화합물 ** accumulation: 축적",
+   "q": "윗글의 ‘this molecule’이 가리키는 것으로 가장 적절한 것은?",
+   "choices": [
+    "your blood",
+    "a sleep debt",
+    "your activities",
+    "your body",
+    "adenosine"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "One of the things that makes uncertainty difficult for members of the public to appreciate is that the significance of uncertainty is relative. Take, for example, the distance between Earth and the sun: 1.49597 x 10⁸ km, as measured at one point during the year. This seems relatively precise; after all, using six significant digits means I know the distance to an accuracy of one part in a million or so. However, if the next digit is uncertain, that means the uncertainty in knowing the precise Earth-sun distance is larger than the distance between New York and Chicago! Whether or not the quoted number is “precise” therefore depends on what I'm intending to do with it. If I care only about what minute the sun will rise tomorrow, then the number quoted here is fine. If I want to send a satellite to orbit just above the sun, however, then I would need to know distances more accurately.\n* significant digit: 유효 숫자",
+   "q": "윗글에서 필자가 뉴욕과 시카고 사이의 거리를 언급한 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "자리 하나의 오차도 엄청난 거리일 수 있음을 보이려고",
+    "두 도시 사이의 거리를 정확히 재는 방법을 알리려고",
+    "지구와 태양의 거리가 해마다 크게 바뀜을 밝히려고",
+    "미국의 큰 도시들이 서로 멀리 떨어져 있음을 강조하려고",
+    "위성을 쏘아 올리기에 알맞은 장소를 소개하려고"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Richard Heinberg, an American journalist, argues that in building the renewable energy infrastructure to stop global warming, we are actually involved in one of the greatest change projects in human history. In addition to solar panels and wind turbines, we have to build an alternative transport infrastructure, farming procedures and industrial processes. This transformation cannot happen without fossil fuels. For instance, production of concrete structures and steel elements require amounts of energy that is only possible to produce with fossil energy. Production of solar panels requires scarce and expensive minerals which must be excavated, again requiring the use of fossil fuels. Thus, the harder we push towards a renewable energy system, the faster we have to use fossil energy for the construction process. This is not only expensive, but also an undermining factor for our efforts to cut global emissions. Heinberg remarks that the cost of building this new energy infrastructure is seldom counted in transition proposals, which tend to focus just on energy supply requirements.\n* excavate: 발굴하다",
+   "q": "윗글의 ‘an undermining factor’와 뜻이 가장 가까운 것은?",
+   "choices": [
+    "a supporting reason",
+    "a helpful tool",
+    "a weakening element",
+    "a hidden cost",
+    "a final result"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Humans for centuries have dreamed of machines that could become intelligent and make human-like decisions. There have been myths about robots, automatons, and artificial beings since ancient Greece (e.g., the myth of Pandora, who released ills upon the world). Likewise, literature throughout history has dreamed of creating human-like creatures and thinking machines (e.g., Mary Shelley’s Frankenstein). In 1950, British mathematician Alan Turing asked whether machines could think and reason like humans and then developed the Turing test to measure a machine’s intelligence and whether the machines can think autonomously. A few years later, MIT professor John McCarthy coined “artificial intelligence,” replacing the previously used expression “automata studies.” Since then, artificial intelligence has become the study and practice of “making intelligent machines” that are programmed to think like humans — endowed by their creators with reasoning and learning.\n* automaton: 자동 장치 ** endow: 부여하다",
+   "q": "윗글에서 언급되지 않은 것은?",
+   "choices": [
+    "판도라 신화",
+    "소설 『Frankenstein』",
+    "튜링 테스트",
+    "인공 지능이 처음 상품으로 팔린 해",
+    "‘automata studies’라는 옛 표현"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "The desert tortoise has a simple solution for coping with Death Valley's extreme heat: It avoids it. The slow-moving creature hibernates during the winter and stays in its tunnel for much of the summer, meaning that it spends more than 90 percent of its life immobile. In fact, the tortoise usually only surfaces after a good rain. Then, it gets to work. The tortoise stocks up on water by eating plants and digging holes to collect rain. But to stay supplied with water through its extended hibernation, the reptile relies on something else — its highly sophisticated bladder. Unlike most animals, the tortoise's bladder acts as a holding tank, allowing it to reabsorb water back into its body. Incredibly, a desert tortoise can go a full year without taking in any freshwater at all. And because its bladder is so important to a tortoise's survival, park rangers often remind visitors not to stop and help the slow-movers across the road. Tortoises become so terrified when people pick them up that they empty their bladders, losing their precious water reserves.\n* hibernation: 동면 ** bladder: 방광",
+   "q": "윗글에서 사막거북의 방광이 하는 일로 가장 적절한 것은?",
+   "choices": [
+    "몸속의 열을 바깥으로 빠르게 내보낸다.",
+    "모은 물을 몸속으로 다시 흡수하게 한다.",
+    "먹은 식물을 더 잘 소화하도록 돕는다.",
+    "동면하는 동안 산소를 따로 저장해 둔다.",
+    "빗물을 걸러 깨끗한 물로 만든다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 7,
+   "passage": "Imagine you are pedalling your bicycle on a level road. You stop pedalling: no force is now acting to move you forward. What happens? You gradually slow down. How could you slow down more suddenly, in a shorter distance? By putting the brakes on. Because the brakes change your movement, making you slow down more suddenly, they must be exerting a force on the bicycle and you, as they grip and rub on the wheel-rims. This is the force called friction, which tends to slow down moving things by acting in the direction opposite to movement, that is backwards. Even without the brakes on, there are other friction forces acting on you and your bicycle, which also slow you down. One of these is friction in the wheels rubbing on the axles. Another is air resistance, which you can feel, pushing you backwards as you and the bicycle move forwards. When you apply these ideas to something around you, like a cart, you can see what could be generating friction: mainly the axles rubbing on the body as they rotate.\n* axle: (바퀴의) 축 ** rim: 테두리",
+   "q": "윗글에서 마찰을 일으키는 것으로 언급되지 않은 것은?",
+   "choices": [
+    "브레이크가 바퀴 테두리를 붙잡고 문지르는 것",
+    "바퀴가 축에 닿아 문질러지는 것",
+    "앞으로 가는 몸을 뒤로 미는 공기",
+    "수레의 축이 돌면서 몸체에 문질러지는 것",
+    "타이어가 젖은 도로 위에서 미끄러지는 것"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 8,
+   "passage": "All editing systems are now nonlinear computer-based systems that allow random access to any video shot or scene without having to fast forward or fast reverse to find it. Nonlinear systems can create a range of special effects, such as slow motion, wipes and dissolves. Another highlight of a digital nonlinear system is its random access process that makes it easy for an editor to find desired shots or scenes without having to spend time fast forwarding or rewinding videotape. With nonlinear editing, shots or scenes can be easily added or removed anywhere in the program, and the computer adjusts the program length automatically. Linear editing was like composing a paper on a typewriter. If a mistake was made or new information needed to be added the whole piece had to be retyped. Nonlinear editing, on the other hand, is like using a word processing program. If a mistake is made, it is easily deleted and fixed with a few keystrokes, and new information can be added easily.\n* linear: 선형의",
+   "q": "윗글에서 비선형 편집을 워드 프로세서에 빗댄 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "둘 다 컴퓨터와 같은 해에 발명되어서",
+    "둘 다 갖가지 특수 효과를 만들 수 있어서",
+    "실수를 고치고 내용을 더하기 쉬워서",
+    "둘 다 글자를 넣는 자판을 써서",
+    "실수하면 둘 다 처음부터 다시 쳐야 해서"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 9,
+   "passage": "A morally good person is one who does morally bad actions significantly less often than most and does morally good ones significantly more often than most. In judging a person not only her actions but also her intentions and motives are relevant. A morally good person must intend to do morally good actions and intend to avoid morally bad ones. A person who unintentionally prevents harm to others and does not harm them simply because things do not turn out as she intends is not morally good. Although this kind of situation generally occurs only in slapstick movies, it is worth mentioning to avoid the false impression that it is the actual consequences of a person's actions that count toward her being judged morally good or bad. But actual consequences are important. A person who always tries to prevent harm but never does, is not generally thought of as morally good. Of such a person, it may be said that she means well; but, contrary to Kant, some results are necessary before she is regarded as morally good.",
+   "q": "윗글에서 필자가 slapstick movies를 언급하며 피하려 한 잘못된 생각으로 가장 적절한 것은?",
+   "choices": [
+    "실제 결과만이 판단을 좌우한다는 생각",
+    "의도와 동기도 판단에 관련된다는 생각",
+    "선한 사람은 나쁜 행동을 덜 한다는 생각",
+    "영화는 도덕 교육에 쓸모없다는 생각",
+    "누구나 좋은 의도로 행동한다는 생각"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 10,
+   "passage": "Vision is influenced by our preconceptions about reality. In viewing a scene, we establish unconscious hierarchies that reflect our functional relationship to objects and our momentary priorities. For example, when visualizing a hammer in our mind's eye, we tend to “see” it in profile or at some other “ready for use” angle. One would probably not visualize a hammer as seen from the top so that the handle is hidden by the hammer's head. The functional relationship we have with objects creates visual expectations that interfere with our ability to see “like a camera.” The camera, like the human eye, sees only shapes and colors. It documents the world impartially through a lens that is similar to the eye. When we look at them carefully, photographs are often surprising because they don't interpret confusing details but simply serve them up to us with a mechanical indifference. And because of their flatness, photographs often contain areas that appear as unrecognizable colors and shapes.",
+   "q": "윗글의 ‘When we look at them carefully’에서 them이 가리키는 것으로 가장 적절한 것은?",
+   "choices": [
+    "shapes and colors",
+    "objects in our mind",
+    "our priorities",
+    "photographs",
+    "hammers"
    ],
    "ans": "④"
   }
@@ -1389,6 +2163,154 @@
    "k": "fix",
    "q": "My family is used to eat dinner together at seven every evening, even on busy weekdays.",
    "ans": "eat → eating"
+  },
+  {
+   "k": "arrange",
+   "ko": "부엌에서 타는 냄새가 나는 걸 보니, 누군가 냄비를 가스레인지 위에 올려 둔 채 잊었음에 틀림없다.",
+   "bogi": "must have left / so someone / a pot on the stove. / there is a burning smell in the kitchen,",
+   "ans": "There is a burning smell in the kitchen, so someone must have left a pot on the stove.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 관리자는 그 이메일을 썼을 리가 없다. 그녀는 그때 휴가로 해외에 있었기 때문이다.",
+   "bogi": "because she was abroad on vacation at that time. / can't have / write the email, / the manager",
+   "ans": "The manager can't have written the email, because she was abroad on vacation at that time.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 원작 소설을 먼저 읽었어야 했다. 영화의 결말이 나에게는 전혀 이해가 되지 않았기 때문이다.",
+   "bogi": "because the ending of the movie / I should have read / made no sense to me. / the original novel first,",
+   "ans": "I should have read the original novel first, because the ending of the movie made no sense to me.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "안전 요원은 예방 차원에서 모든 아이가 배에 타기 전에 구명조끼를 입어야 한다고 주장했다.",
+   "bogi": "before getting into the boat as a precaution. / the lifeguard insisted / wear a life jacket / that every child",
+   "ans": "The lifeguard insisted that every child wear a life jacket before getting into the boat as a precaution.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 선생님은 우리가 에세이를 쓰기 전에 그 문제에 대해 소그룹으로 토론할 것을 제안하셨다.",
+   "bogi": "our teacher suggested / before writing our essays. / that we discuss the issue in small groups",
+   "ans": "Our teacher suggested that we discuss the issue in small groups before writing our essays.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 반 학생들 대부분은 노트북으로 온라인 수업을 듣는 데 익숙하다.",
+   "bogi": "are used to / most students in our class / take online classes / on their laptops.",
+   "ans": "Most students in our class are used to taking online classes on their laptops.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "지금 이 아름다운 시립 공원이 있는 자리에는 예전에 거대한 화학 공장이 있었다.",
+   "bogi": "where this beautiful municipal park stands now. / a huge chemical factory / there used to be",
+   "ans": "There used to be a huge chemical factory where this beautiful municipal park stands now.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "잠이 부족하면 집중력이 떨어질 수 있으니, 너는 중요한 시험 전날 밤에 늦게까지 깨어 있지 않는 게 좋겠다.",
+   "bogi": "the night before an important exam, / stay up late / you had better not / because your concentration can deteriorate without enough sleep.",
+   "ans": "You had better not stay up late the night before an important exam, because your concentration can deteriorate without enough sleep.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 너라면, 나는 싱가포르에 있는 그 일류 국제 기업의 일자리 제안을 받아들일 것이다.",
+   "bogi": "I would accept / if I be you, / the job offer from the prestigious international company in Singapore.",
+   "ans": "If I were you, I would accept the job offer from the prestigious international company in Singapore.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 지도를 꼼꼼히 확인했더라면, 숲에서 길을 잃지 않았을 것이다.",
+   "bogi": "we would not have gotten lost / if we had checked the map carefully, / in the forest.",
+   "ans": "If we had checked the map carefully, we would not have gotten lost in the forest.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "삼촌이 20대에 그 기회를 잡았더라면, 지금 유명한 배우가 되어 있을 것이다.",
+   "bogi": "he would be / if my uncle / have / take that chance in his twenties, / a renowned actor now.",
+   "ans": "If my uncle had taken that chance in his twenties, he would be a renowned actor now.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "어렸을 때 피아노 치는 법을 배웠더라면 좋을 텐데.",
+   "bogi": "when I was a child. / I wish / I had learned to play the piano",
+   "ans": "I wish I had learned to play the piano when I was a child.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 어린 소년은 자신도 거의 이해하지 못하는 어려운 단어를 쓰면서 마치 어른인 것처럼 말한다.",
+   "bogi": "as if he were an adult, / the little boy talks / using difficult words he hardly understands.",
+   "ans": "The little boy talks as if he were an adult, using difficult words he hardly understands.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 그 취소에 관한 사실을 알았더라면, 너에게 바로 말해 주었을 것이다.",
+   "bogi": "I would have told you / had I known the truth about the cancellation, / right away.",
+   "ans": "Had I known the truth about the cancellation, I would have told you right away.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "The keys are not in my bag, so I must leave them on the kitchen table this morning.",
+   "ans": "must leave → must have left"
+  },
+  {
+   "k": "fix",
+   "q": "The principal demanded that every student wears a school uniform on the day of the graduation ceremony.",
+   "ans": "wears → wear"
+  },
+  {
+   "k": "fix",
+   "q": "There would be a cinema in this building, but it was replaced by a shopping mall last year.",
+   "ans": "would → used to"
+  },
+  {
+   "k": "fix",
+   "q": "Many teenagers today are used to send text messages instead of making phone calls to their friends.",
+   "ans": "send → sending"
+  },
+  {
+   "k": "fix",
+   "q": "On weekends, my father would rather to cook a big meal at home than eat at a crowded restaurant.",
+   "ans": "would rather to cook → would rather cook"
+  },
+  {
+   "k": "fix",
+   "q": "If I have wings, I would fly over the mountains to visit my grandparents every weekend.",
+   "ans": "have → had"
+  },
+  {
+   "k": "fix",
+   "q": "If the referee had seen the foul, he would give the other team a penalty kick in the final minute of yesterday’s match.",
+   "ans": "would give → would have given"
+  },
+  {
+   "k": "fix",
+   "q": "If my brother had not broken his leg last month, he would have played in tonight’s final match.",
+   "ans": "would have played → would play"
+  },
+  {
+   "k": "fix",
+   "q": "She acts as if she is the leader of our group, but nobody ever chose her for the role.",
+   "ans": "is → were"
+  },
+  {
+   "k": "fix",
+   "q": "Had the hotel staff checked the fire alarms more often, all the guests would escape safely during last night’s fire.",
+   "ans": "would escape → would have escaped"
   }
  ],
  "translation": [
@@ -1396,6 +2318,11 @@
    "k": "tr",
    "q": "Whether we feel happy or sad, content or discontent, is not determined merely by each individual successive moment of life experience — a good thing happens and I'm happy, a bad thing happens and I'm sad.",
    "ans": "우리가 행복하다고 느끼는지 슬프다고 느끼는지, 만족하는지 불만족하는지는 단지 삶의 경험의 각각의 연속적인 순간에 의해서만 결정되는 것은 아니다 — 좋은 일이 일어나면 나는 행복하고, 나쁜 일이 일어나면 나는 슬프다는 식으로."
+  },
+  {
+   "k": "tr",
+   "q": "While our experiences affect our mood, we are not blown in a completely new direction by each gust of wind.",
+   "ans": "우리의 경험은 기분에 영향을 미치지만, 우리는 돌풍이 불 때마다 완전히 새로운 방향으로 날려 가지는 않는다."
   },
   {
    "k": "tr",
@@ -1409,8 +2336,18 @@
   },
   {
    "k": "tr",
+   "q": "The euphoria of first love fades, and so does the despair of a break-up.",
+   "ans": "첫사랑의 극도의 행복감은 사라지고, 이별의 절망도 그러하다."
+  },
+  {
+   "k": "tr",
    "q": "Although you may put off going to sleep in order to squeeze more activities into your day, eventually your need for sleep becomes overwhelming and you are forced to get some sleep.",
    "ans": "여러분은 하루에 더 많은 활동을 밀어 넣으려고 잠자리에 드는 것을 미룰지도 모르지만, 결국 수면 욕구가 압도적이 되어 어쩔 수 없이 잠을 조금이라도 자게 된다."
+  },
+  {
+   "k": "tr",
+   "q": "This natural chemical builds up in your blood as time awake increases.",
+   "ans": "이 천연 화학 물질은 깨어 있는 시간이 늘어날수록 혈액 속에 쌓인다."
   },
   {
    "k": "tr",
@@ -1439,8 +2376,18 @@
   },
   {
    "k": "tr",
+   "q": "If I want to send a satellite to orbit just above the sun, however, then I would need to know distances more accurately.",
+   "ans": "하지만 태양 바로 위 궤도를 돌도록 위성을 보내고 싶다면, 나는 거리를 더 정확하게 알아야 할 것이다."
+  },
+  {
+   "k": "tr",
    "q": "Richard Heinberg, an American journalist, argues that in building the renewable energy infrastructure to stop global warming, we are actually involved in one of the greatest change projects in human history.",
    "ans": "미국의 언론인 Richard Heinberg는 지구 온난화를 막기 위해 재생 에너지 기반 시설을 구축하면서 우리가 실제로는 인류 역사상 가장 큰 변화 프로젝트 중 하나에 관여하고 있다고 주장한다."
+  },
+  {
+   "k": "tr",
+   "q": "Production of solar panels requires scarce and expensive minerals which must be excavated, again requiring the use of fossil fuels.",
+   "ans": "태양광 패널 생산에는 채굴되어야 하는 부족하고 값비싼 광물이 필요하고, 이것은 또다시 화석 연료의 사용을 요구한다."
   },
   {
    "k": "tr",
@@ -1479,6 +2426,11 @@
   },
   {
    "k": "tr",
+   "q": "Unlike most animals, the tortoise's bladder acts as a holding tank, allowing it to reabsorb water back into its body.",
+   "ans": "대부분의 동물과 달리, 거북의 방광은 저장 탱크 역할을 하여 거북이 물을 몸속으로 다시 흡수할 수 있게 해 준다."
+  },
+  {
+   "k": "tr",
    "q": "Tortoises become so terrified when people pick them up that they empty their bladders, losing their precious water reserves.",
    "ans": "거북은 사람들이 자신을 들어 올리면 너무 겁에 질려 방광을 비우게 되고, 그로 인해 소중한 저장 수분을 잃는다."
   },
@@ -1486,6 +2438,11 @@
    "k": "tr",
    "q": "You stop pedalling: no force is now acting to move you forward.",
    "ans": "여러분이 페달 밟기를 멈추면, 이제 여러분을 앞으로 움직이게 하는 힘은 전혀 작용하지 않는다."
+  },
+  {
+   "k": "tr",
+   "q": "Because the brakes change your movement, making you slow down more suddenly, they must be exerting a force on the bicycle and you, as they grip and rub on the wheel-rims.",
+   "ans": "브레이크는 여러분의 움직임을 바꾸어 더 갑자기 속도를 줄이게 하므로, 바퀴 테두리를 붙잡고 문지를 때 자전거와 여러분에게 힘을 가하고 있는 것이 틀림없다."
   },
   {
    "k": "tr",
@@ -1504,6 +2461,11 @@
   },
   {
    "k": "tr",
+   "q": "With nonlinear editing, shots or scenes can be easily added or removed anywhere in the program, and the computer adjusts the program length automatically.",
+   "ans": "비선형 편집에서는 장면을 프로그램의 어느 곳에든 쉽게 넣거나 뺄 수 있고, 컴퓨터가 프로그램 길이를 자동으로 조정한다."
+  },
+  {
+   "k": "tr",
    "q": "If a mistake was made or new information needed to be added the whole piece had to be retyped.",
    "ans": "실수가 생기거나 새로운 정보를 추가해야 하면 글 전체를 다시 타자로 쳐야 했다."
   },
@@ -1519,6 +2481,11 @@
   },
   {
    "k": "tr",
+   "q": "In judging a person not only her actions but also her intentions and motives are relevant.",
+   "ans": "사람을 판단할 때에는 그 사람의 행동뿐 아니라 의도와 동기도 관련이 있다."
+  },
+  {
+   "k": "tr",
    "q": "A person who unintentionally prevents harm to others and does not harm them simply because things do not turn out as she intends is not morally good.",
    "ans": "단지 일이 자신이 의도한 대로 되지 않았다는 이유로 의도치 않게 다른 사람들에게 해가 가는 것을 막고 그들에게 해를 끼치지 않는 사람은 도덕적으로 선하지 않다."
   },
@@ -1531,6 +2498,11 @@
    "k": "tr",
    "q": "Vision is influenced by our preconceptions about reality.",
    "ans": "시각은 현실에 대한 우리의 선입견에 영향을 받는다."
+  },
+  {
+   "k": "tr",
+   "q": "One would probably not visualize a hammer as seen from the top so that the handle is hidden by the hammer's head.",
+   "ans": "사람들은 아마 손잡이가 망치 머리에 가려지도록 위에서 본 모습으로 망치를 떠올리지는 않을 것이다."
   },
   {
    "k": "tr",

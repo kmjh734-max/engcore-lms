@@ -369,6 +369,196 @@
    "hint": "c",
    "ans": "cognitive",
    "ko": "상당한 양의 임상 연구에 따르면, 규칙적인 신체 운동은 많은 사람들이 나이 들면서 겪는 인지 능력 저하를 늦추는 것으로 밝혀졌다."
+  },
+  {
+   "k": "context",
+   "q": "The new smartphone ____ the previous model so closely that most customers cannot tell the difference between them.",
+   "hint": "r",
+   "ans": "resembles",
+   "ko": "그 새 스마트폰은 이전 모델과 너무 닮아서 대부분의 고객은 둘의 차이를 구별하지 못한다."
+  },
+  {
+   "k": "context",
+   "q": "In the experiment, the room temperature was kept ____ at 25°C, while only the amount of light was changed.",
+   "hint": "c",
+   "ans": "constant",
+   "ko": "그 실험에서 방 온도는 25도로 일정하게 유지되었고, 빛의 양만 바뀌었다."
+  },
+  {
+   "k": "context",
+   "q": "Runners should increase the ____ of their training gradually, or they may suffer serious injuries before the race.",
+   "hint": "i",
+   "ans": "intensity",
+   "ko": "달리기 선수들은 훈련 강도를 서서히 높여야 하는데, 그렇지 않으면 경주 전에 심하게 다칠 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "After losing its first two games, the national team was ____ from the tournament and flew home earlier than expected.",
+   "hint": "e",
+   "ans": "eliminated",
+   "ko": "첫 두 경기에서 진 뒤 그 국가대표팀은 대회에서 탈락해 예상보다 일찍 귀국했다."
+  },
+  {
+   "k": "context",
+   "q": "Jazz musicians often play a familiar melody first and then a ____ on it, changing the rhythm and adding new notes.",
+   "hint": "v",
+   "ans": "variation",
+   "ko": "재즈 음악가들은 흔히 익숙한 선율을 먼저 연주한 다음, 리듬을 바꾸고 새로운 음을 더해 그 선율의 변주를 연주한다."
+  },
+  {
+   "k": "context",
+   "q": "Clay soil can ____ water much longer than sandy soil, which is why rice farmers prefer fields with plenty of clay.",
+   "hint": "r",
+   "ans": "retain",
+   "ko": "점토질 흙은 모래흙보다 물을 훨씬 오래 머금을 수 있어서, 벼농사를 짓는 농부들은 점토가 많은 논을 더 좋아한다."
+  },
+  {
+   "k": "context",
+   "q": "Unlike an electric guitar, an ____ guitar does not need an amplifier, so it is easy to play in a park or on a beach.",
+   "hint": "a",
+   "ans": "acoustic",
+   "ko": "전기 기타와 달리 어쿠스틱 기타(통기타)는 앰프가 필요 없어서 공원이나 해변에서 연주하기 쉽다."
+  },
+  {
+   "k": "context",
+   "q": "Television stations ____ their programs through the air as radio waves, which antennas on rooftops then pick up.",
+   "hint": "t",
+   "ans": "transmit",
+   "ko": "텔레비전 방송국은 프로그램을 전파로 공중에 내보내고, 지붕 위 안테나가 그것을 받는다."
+  },
+  {
+   "k": "context",
+   "q": "The study used ____ data, such as test scores and attendance rates, rather than interviews with students and teachers.",
+   "hint": "q",
+   "ans": "quantitative",
+   "ko": "그 연구는 학생 및 교사와의 면담 대신 시험 점수와 출석률 같은 정량적 자료를 사용했다."
+  },
+  {
+   "k": "context",
+   "q": "A map is only a simplified ____ of a real place, so it cannot show every tree, house, or road.",
+   "hint": "r",
+   "ans": "representation",
+   "ko": "지도는 실제 장소를 단순하게 나타낸 것일 뿐이라서, 모든 나무와 집과 길을 보여 줄 수는 없다."
+  },
+  {
+   "k": "context",
+   "q": "A rainbow is a natural ____ that occurs when sunlight passes through tiny drops of water in the air.",
+   "hint": "p",
+   "ans": "phenomenon",
+   "ko": "무지개는 햇빛이 공기 중의 작은 물방울을 통과할 때 일어나는 자연 현상이다."
+  },
+  {
+   "k": "context",
+   "q": "The company’s sales fell sharply last year; ____, none of its employees received a bonus.",
+   "hint": "a",
+   "ans": "accordingly",
+   "ko": "그 회사의 매출은 작년에 급격히 떨어졌고, 그에 따라 직원 누구도 상여금을 받지 못했다."
+  },
+  {
+   "k": "context",
+   "q": "Several factors ____ the recent rise in housing prices, including low interest rates and a shortage of land.",
+   "hint": "u",
+   "ans": "underlie",
+   "ko": "낮은 금리와 토지 부족을 포함한 여러 요인이 최근 집값 상승의 기저를 이룬다."
+  },
+  {
+   "k": "context",
+   "q": "The chapters of this textbook should be read ____, from the first to the last, because each chapter builds on the ideas explained in the one before it.",
+   "hint": "s",
+   "ans": "sequentially",
+   "ko": "이 교과서의 장들은 첫 장부터 마지막 장까지 순서대로 읽어야 하는데, 각 장이 앞 장에서 설명한 생각을 바탕으로 하기 때문이다."
+  },
+  {
+   "k": "context",
+   "q": "The judge dismissed the case on ____ grounds, because the police had failed to follow the correct legal steps when they arrested the suspect.",
+   "hint": "p",
+   "ans": "procedural",
+   "ko": "판사는 경찰이 용의자를 체포할 때 올바른 법적 절차를 따르지 않았다는 절차상의 이유로 그 사건을 기각했다."
+  },
+  {
+   "k": "context",
+   "q": "After finishing medical school, she ____ in heart surgery, and she now works at the country’s leading heart hospital.",
+   "hint": "s",
+   "ans": "specialized",
+   "ko": "의대를 마친 뒤 그녀는 심장 수술을 전문으로 했고, 지금은 그 나라 최고의 심장 전문 병원에서 일한다."
+  },
+  {
+   "k": "context",
+   "q": "Writers of formal reports are expected to follow the ____s of academic writing, such as citing every source and avoiding slang.",
+   "hint": "c",
+   "ans": "conventions",
+   "ko": "공식 보고서를 쓰는 사람은 모든 출처를 밝히고 속어를 피하는 것 같은 학술적 글쓰기의 관행을 따라야 한다."
+  },
+  {
+   "k": "context",
+   "q": "Prices for the same product can ____ greatly from one store to another, so it pays to compare them before buying.",
+   "hint": "v",
+   "ans": "vary",
+   "ko": "같은 제품이라도 가격은 가게마다 크게 다를 수 있으니, 사기 전에 비교해 보면 이득이다."
+  },
+  {
+   "k": "context",
+   "q": "The cyclist was banned from racing for two years after testing positive for drugs that ____ physical performance.",
+   "hint": "e",
+   "ans": "enhance",
+   "ko": "그 사이클 선수는 신체 능력을 높여 주는 약물에 양성 반응을 보인 뒤 2년 동안 경기 출전을 금지당했다."
+  },
+  {
+   "k": "context",
+   "q": "When it comes to friendship, quality matters far more than ____: one true friend is worth more than fifty classmates who only say hello.",
+   "hint": "q",
+   "ans": "quantity",
+   "ko": "우정에 관해서는 질이 양보다 훨씬 더 중요하다. 진정한 친구 한 명이 인사만 하는 반 친구 쉰 명보다 더 값지다."
+  },
+  {
+   "k": "spell",
+   "q": "닮음, 유사함 (「닮다, 비슷하다」의 명사)",
+   "ans": "resemblance"
+  },
+  {
+   "k": "spell",
+   "q": "제거 (「제거하다, 없애다」의 명사)",
+   "ans": "elimination"
+  },
+  {
+   "k": "spell",
+   "q": "순응 (「따르다, 순응하다」의 명사)",
+   "ans": "conformity"
+  },
+  {
+   "k": "spell",
+   "q": "다르다, 달라지다 (「변주, 변화」의 동사)",
+   "ans": "vary"
+  },
+  {
+   "k": "spell",
+   "q": "위반하다 (「위반, 어김」의 동사)",
+   "ans": "violate"
+  },
+  {
+   "k": "spell",
+   "q": "인식, 지각 (「인식하다, 지각하다」의 명사)",
+   "ans": "perception"
+  },
+  {
+   "k": "spell",
+   "q": "전달, 전송 (「전달하다, 전송하다」의 명사)",
+   "ans": "transmission"
+  },
+  {
+   "k": "spell",
+   "q": "인지 (「인지의」의 명사)",
+   "ans": "cognition"
+  },
+  {
+   "k": "spell",
+   "q": "양 (「정량적인, 양적인」의 명사)",
+   "ans": "quantity"
+  },
+  {
+   "k": "spell",
+   "q": "향상 (「향상시키다, 높이다」의 명사)",
+   "ans": "enhancement"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "Whoever <u>①visits</u> the old castle on the hill is amazed by the sheer size of its stone walls. The walls, <u>②which</u> were built in the fifteenth century, are still in remarkably good condition today. The king <u>③who</u> ordered their construction wanted a fortress <u>④what</u> no enemy army could ever conquer, so he spent an immense amount of money on its thick walls. The hall <u>⑤in which</u> he later signed a famous peace treaty is now a popular museum.",
    "ans": "④"
+  },
+  {
+   "k": "pick",
+   "q": "The nurse [ who / which ] took care of my grandmother during her long stay in the hospital sent our family a handwritten card on her birthday every year.",
+   "ans": "who"
+  },
+  {
+   "k": "pick",
+   "q": "The smartphone app [ which / who ] my brother designed in high school is now used by thousands of students to plan their study schedules and track their progress.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "The scientist interviewed several farmers who [ grows / grow ] rice without any chemical fertilizers in the remote mountain villages of the region, where the soil is unusually rich.",
+   "ans": "grow"
+  },
+  {
+   "k": "pick",
+   "q": "The students who [ was / were ] chosen for the exchange program will leave for Canada in early August and stay with local families for an entire semester.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "The volunteers who [ teach / teaches ] reading to refugee children at the community center every Saturday morning have not missed a single class this year.",
+   "ans": "teach"
+  },
+  {
+   "k": "pick",
+   "q": "The novel [ my teacher recommended / my teacher recommended it ] last semester turned out to be the most moving story that I have ever read in my life.",
+   "ans": "my teacher recommended"
+  },
+  {
+   "k": "pick",
+   "q": "The company [ whose / which ] products were found to contain harmful chemicals has apologized publicly and promised to refund every customer who bought them last year.",
+   "ans": "whose"
+  },
+  {
+   "k": "pick",
+   "q": "The old man [ who / whose ] house was destroyed in the fire is now staying with his daughter until the city finishes rebuilding it.",
+   "ans": "whose"
+  },
+  {
+   "k": "pick",
+   "q": "[ That / What ] the students found most difficult about the final exam was the long reading passage about economic history.",
+   "ans": "What"
+  },
+  {
+   "k": "pick",
+   "q": "The present [ what / that ] my grandparents gave me for my graduation was an old watch that had belonged to my great-grandfather.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The teacher listened carefully to [ what / that ] each student had to say about the school’s controversial new phone policy before making a final decision.",
+   "ans": "what"
+  },
+  {
+   "k": "pick",
+   "q": "The hospital [ which / where ] I was born was torn down last year to make room for a large shopping mall and a parking garage.",
+   "ans": "where"
+  },
+  {
+   "k": "pick",
+   "q": "The hospital [ which / where ] the city built last year already has more patients than it can handle during the flu season, when many children and elderly people fall ill.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "I still remember the day [ which / when ] our team won the national championship after losing in the final three years in a row.",
+   "ans": "when"
+  },
+  {
+   "k": "pick",
+   "q": "The documentary explains [ the way how / how ] honeybees tell each other where to find flowers that are full of nectar.",
+   "ans": "how"
+  },
+  {
+   "k": "pick",
+   "q": "The speed [ at which / which ] the ice in the Arctic is melting has alarmed climate scientists and coastal cities all over the world.",
+   "ans": "at which"
+  },
+  {
+   "k": "pick",
+   "q": "The coach [ with whom / with who ] the young swimmer trained for six years was invited to the opening ceremony of the Olympic Games.",
+   "ans": "with whom"
+  },
+  {
+   "k": "pick",
+   "q": "The small apartment [ in which / which ] the famous painter spent his last years has been turned into a museum that attracts visitors from abroad.",
+   "ans": "in which"
+  },
+  {
+   "k": "pick",
+   "q": "The city introduced a new bike-sharing system last spring, [ which / that ] has considerably reduced traffic congestion in the downtown area, according to the city council.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "Our flight was delayed for six hours because of the snowstorm, [ what / which ] meant that we missed our connecting flight to Paris.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "My aunt, [ that / who ] has worked as a nurse for thirty years, is planning to retire next spring and travel around the world.",
+   "ans": "who"
+  },
+  {
+   "k": "pick",
+   "q": "This is the most delicious soup [ that / what ] I have ever tasted in any restaurant in this city, and the price is surprisingly low.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "Everything [ that / what ] the guide told us about the old palace turned out to be based on historical records from the fifteenth century.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "[ Whatever / Whoever ] finishes the test early may leave the classroom quietly without disturbing the other students who are still writing.",
+   "ans": "Whoever"
+  },
+  {
+   "k": "pick",
+   "q": "The new manager promised to do [ whoever / whatever ] was necessary to improve the working conditions in the factory, where many workers had quit.",
+   "ans": "whatever"
+  },
+  {
+   "k": "pick",
+   "q": "[ Wherever / Whatever ] you go in this city, you will find small cafés that serve excellent coffee at reasonable prices.",
+   "ans": "Wherever"
+  },
+  {
+   "k": "pick",
+   "q": "The research team interviewed two hundred nurses, most of [ them / whom ] said that they had felt exhausted during their night shifts.",
+   "ans": "whom"
+  },
+  {
+   "k": "pick",
+   "q": "The museum displays dozens of ancient swords, some of [ which / them ] were discovered by farmers plowing their fields near the river.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "The fact [ which / that ] the ancient city had an underground sewer system surprised the archaeologists who excavated it last year, since such systems were rare at that time.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The rumor [ what / that ] spread through the school last week turned out to be completely false, and the student who started it apologized.",
+   "ans": "that"
+  },
+  {
+   "k": "ox",
+   "q": "The architect <u>who</u> designed the new public library won an international award for making the building completely energy-efficient and accessible to wheelchair users.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The robot <u>who</u> the engineers built for the hospital can climb stairs and carry heavy boxes up to the fifth floor.",
+   "ans": "X → which (that)"
+  },
+  {
+   "k": "ox",
+   "q": "Students who <u>uses</u> the library after nine o’clock at night must show their student cards to the guard at the entrance.",
+   "ans": "X → use"
+  },
+  {
+   "k": "ox",
+   "q": "Most of the clothes <u>we donated</u> last winter were sent to families who had lost their homes in the flood.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The writer <u>whose</u> first book sold millions of copies has finally published her second novel after a silence of ten years.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The boy <u>who</u> bicycle was stolen from the school yard yesterday reported the theft to a police officer at the station.",
+   "ans": "X → whose"
+  },
+  {
+   "k": "ox",
+   "q": "<u>That</u> the doctor recommended to the patient was a short walk after every meal and much less salt in the food.",
+   "ans": "X → What"
+  },
+  {
+   "k": "ox",
+   "q": "The advice <u>that</u> my grandfather gave me before I left home has helped me through many difficult times, especially during my first lonely year at university.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The park <u>which</u> we used to play soccer after school has been turned into a parking lot for the new shopping mall.",
+   "ans": "X → where (in which)"
+  },
+  {
+   "k": "ox",
+   "q": "The beach <u>which</u> we visited last summer was so crowded that we could hardly find a place to sit down, so we left after an hour.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The teacher showed us <u>the way how</u> the ancient Egyptians built the enormous pyramids with very simple tools and thousands of skilled workers.",
+   "ans": "X → the way (how)"
+  },
+  {
+   "k": "ox",
+   "q": "The chair <u>on which</u> the king sat during his coronation ceremony is now displayed in the national museum, protected behind a thick glass case.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The friends <u>with who</u> I went camping last weekend are already planning another trip to the mountains in the spring.",
+   "ans": "X → with whom"
+  },
+  {
+   "k": "ox",
+   "q": "The final match was canceled because of the heavy rain, <u>which</u> disappointed thousands of fans who had traveled a long way.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Our new English teacher, <u>that</u> came from Canada last year, teaches grammar through songs, games, and short plays that the students write themselves.",
+   "ans": "X → who"
+  },
+  {
+   "k": "ox",
+   "q": "She was the only person in the room <u>that</u> knew the answer to the professor’s difficult question about black holes.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Whatever</u> broke the window in the classroom should tell the teacher honestly before the end of the day.",
+   "ans": "X → Whoever"
+  },
+  {
+   "k": "ox",
+   "q": "The teacher has twenty students in her class, all of <u>whom</u> passed the national math exam last month, which made the principal extremely proud.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Scientists have found clear evidence <u>which</u> a large river once flowed through the desert thousands of years ago, long before the climate became dry.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "The evidence <u>that</u> the police found at the scene clearly pointed to the driver who had disappeared that night.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "The volunteers <u>①who</u> run the animal shelter in our town work every weekend without pay. The shelter, <u>②that</u> was opened ten years ago, now cares for more than two hundred dogs and cats. Most of the animals <u>③that</u> arrive there have been abandoned by their owners. The volunteers look for families <u>④whose</u> homes have enough space for a pet. They also keep in touch with the new owners, <u>⑤most of whom</u> send photos of their pets every month.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The ancient city <u>①which</u> archaeologists discovered in the desert last year was once home to about fifty thousand people. The streets <u>②where</u> merchants sold spices and silk are still clearly visible. The scientists also found a large building <u>③whose</u> walls were covered with colorful paintings. <u>④What</u> surprised them most was a system of pipes that carried water into every house. They believe <u>⑤which</u> the city was abandoned after a long drought.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Students who <u>①has</u> a part-time job often find it hard to balance work and study. The hours <u>②that</u> they spend at work leave little time for homework and sleep. Some schools now offer evening classes <u>③in which</u> working students can catch up on their lessons. Teachers <u>④whose</u> classes run late are paid extra, <u>⑤which</u> encourages more of them to volunteer for the program.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandfather, <u>①who</u> worked as a fisherman for forty years, still goes to the harbor every morning. He knows every boat <u>②that</u> sails out of our small port. The house <u>③which</u> he was born is only a few steps from the sea. <u>④What</u> he loves most is telling his grandchildren stories about the storms <u>⑤that</u> he survived when he was young.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The new science museum has an exhibition hall <u>①where</u> visitors can experience an earthquake safely. The guides <u>②who</u> work there explain how buildings are designed to survive strong shaking. Children love the room <u>③in which</u> they can build towers with blocks and test them on a moving floor. <u>④Whatever</u> visits the museum on a weekday can join a free guided tour, <u>⑤which</u> lasts about an hour.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The scientists studied two hundred children, <u>①most of whom</u> spent more than three hours a day in front of screens. They found <u>②what</u> children who played outside every day slept better and concentrated longer. The children <u>③whose</u> parents limited screen time also had fewer problems with their eyes. The results, <u>④which</u> were published last month, have led many schools to change the way <u>⑤that</u> they use tablets in class.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The old bookstore <u>①where</u> I bought my first novel closed last month after sixty years in business. The owner, <u>②whose</u> father had opened the store, said that online shopping had made it impossible to survive. Many customers <u>③who</u> had visited the store for decades came to say goodbye. <u>④What</u> they will miss most is the smell of old paper and the owner’s warm advice. The building, <u>⑤that</u> was built in the 1950s, will be turned into a café.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The idea <u>①that</u> plants can communicate with each other once sounded like science fiction. However, scientists have discovered that trees send chemical signals through networks of fungi <u>②that</u> connect their roots. A tree <u>③who</u> is attacked by insects can warn nearby trees, which then produce chemicals to protect themselves. The forest <u>④in which</u> these networks were first studied is in Canada. <u>⑤What</u> the researchers learned there has changed the way we think about forests.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The professor gave us a long list of books <u>①what</u> we had to read before the final exam. Most of the books <u>②that</u> she chose were about the history of science. The one <u>③which</u> I enjoyed most described how ancient sailors used the stars to find their way. The library, <u>④where</u> all the books were available, stayed open late during exam week, <u>⑤which</u> helped us a lot.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Every year thousands of people visit the small island <u>①where</u> the famous poet spent his childhood. His house, <u>②which</u> has been carefully restored, displays the desk at which he wrote his first poems. Visitors <u>③who</u> want to see the house must book a tour in advance. The guide explains the reason <u>④which</u> the poet left the island at the age of twenty. <u>⑤Whoever</u> reads his poems can feel how much he missed his home.",
+   "ans": "④"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "그 마을에는 수십 명의 노인이 사는데, 그 가운데 몇몇은 가까이에 가족 없이 혼자 산다.",
    "bogi": "some of whom / the village has / live alone without any family nearby / dozens of elderly residents,",
    "ans": "The village has dozens of elderly residents, some of whom live alone without any family nearby.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "Of course, most scientists want to do both — discover something and convince others of their discovery.",
+   "ans": "Of course, / [most scientists] want to do both / — discover something / and convince others / of their discovery. / 물론 대부분의 과학자는 둘 다, 즉 무언가를 발견하는 것과 다른 사람들에게 자신의 발견을 납득시키는 것을 하고 싶어 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "The researcher begins with self-experiments that, if all goes well, find large effects and/or generate and eliminate many hypotheses.",
+   "ans": "[The researcher] begins with self-experiments / that, / if all goes well, / find large effects / and/or generate and eliminate / many hypotheses. / 연구자는, 모든 것이 잘 진행된다면, 큰 효과를 발견하고/또는 많은 가설을 만들어 내고 제거하는 자가 실험으로 시작한다."
+  },
+  {
+   "k": "chunk",
+   "q": "This exploratory and theory-building phase lasts until a convenient solution or large effect is found.",
+   "ans": "[This exploratory and theory-building phase] lasts / until a convenient solution or large effect / is found. / 이 탐색적이고 이론을 세우는 단계는 손쉬운 해결책이나 큰 효과가 발견될 때까지 계속된다."
+  },
+  {
+   "k": "chunk",
+   "q": "These violations can occur in any domain ― the domain of pitch, rhythm, tempo, and so on ― but occur they must.",
+   "ans": "[These violations] can occur in any domain / ― the domain of pitch, rhythm, tempo, and so on ― / but occur they must. / 이러한 위반은 음높이, 리듬, 템포 등 어떤 영역에서든 일어날 수 있지만, 반드시 일어나야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "In addition, subjects who’d taken pains to describe not only how they’d been nice to others but how people responded were likely to donate significantly less than those who focused purely on the actions themselves.",
+   "ans": "In addition, / [subjects / who’d taken pains to describe / not only how they’d been nice to others / but how people responded] were likely to donate / significantly less / than those / who focused purely on the actions themselves. / 게다가 자신이 다른 사람들에게 얼마나 친절했는지뿐 아니라 사람들이 어떻게 반응했는지까지 공들여 묘사한 피실험자들은 순전히 행동 그 자체에만 초점을 맞춘 사람들보다 훨씬 적게 기부하는 경향이 있었다."
+  },
+  {
+   "k": "chunk",
+   "q": "However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals.",
+   "ans": "However, / unlike many other mammals, / [dolphins] have a highly specialized auditory cortex / with distinct areas / dedicated to processing / different aspects of echolocation signals. / 그러나 다른 많은 포유류와 달리, 돌고래는 반향 정위 신호의 서로 다른 측면을 처리하는 데 쓰이는 별개의 구역들을 가진 고도로 특화된 청각 피질을 가지고 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment.",
+   "ans": "[This parallel processing] reduces the cognitive load / associated with echolocation, / allowing dolphins / to react quickly / to changes in their environment. / 이러한 병렬 처리는 반향 정위와 관련된 인지 부하를 줄여, 돌고래가 환경의 변화에 빠르게 반응할 수 있게 해 준다."
+  },
+  {
+   "k": "chunk",
+   "q": "This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially.",
+   "ans": "[This specialization] allows the dolphin’s brain / to process echo information / in parallel, / rather than sequentially. / 이러한 특화 덕분에 돌고래의 뇌는 반사음 정보를 순차적으로가 아니라 병렬로 처리할 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies.",
+   "ans": "[Phenomena / such as prices being charged / and products being sold] exist, / but [the categories and classification frameworks / supporting the collection, aggregation, and organisation / of official statistics] are devised / to serve the purposes of the state, / for macroeconomic or for social policies. / 매겨지는 가격과 팔리는 상품 같은 현상은 존재하지만, 공식 통계의 수집, 집계, 정리를 뒷받침하는 범주와 분류 체계는 거시 경제 정책이나 사회 정책을 위해 국가의 목적에 이바지하도록 고안된다."
+  },
+  {
+   "k": "chunk",
+   "q": "Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.",
+   "ans": "[Theodore Porter] described the use of statistics / to create state authority: / “Quantification is a way of making decisions / without seeming to decide”, / characterising it as a “social technology” / intended to build trust in authority. / Theodore Porter는 국가 권위를 만들어 내는 통계의 쓰임을 ‘정량화는 결정하는 것처럼 보이지 않으면서 결정을 내리는 방법이다’라고 묘사하며, 그것을 권위에 대한 신뢰를 쌓기 위한 ‘사회적 기술’이라고 특징지었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others.",
+   "ans": "Just as [an expert / in the taste and colour of wine] will gain much / by being aware of the chemistry / that underlies those qualities, / so [each perspective on the body] can potentially enhance / the others. / 와인의 맛과 색의 전문가가 그러한 특성들의 기저에 있는 화학을 알게 됨으로써 많은 것을 얻듯이, 신체에 대한 각각의 관점도 잠재적으로 다른 관점들을 향상시킬 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary.",
+   "ans": "And yet [every scientific tool, / from microscopes to mathematics, / and every aspect of the body, / from the brain to the microorganism,] requires such depth of expertise / that this tends not to happen: / [we] tend to study the human body / in silos, / each community sectioned from the others / by its own specialised vocabulary. / 하지만 현미경에서 수학에 이르는 모든 과학적 도구와 뇌에서 미생물에 이르는 신체의 모든 측면은 너무 깊은 전문 지식을 요구해서 이런 일은 잘 일어나지 않는다. 즉, 우리는 각 공동체가 자기만의 전문 어휘로 다른 공동체와 구분된 채 인간의 신체를 개별적으로 분리해서 연구하는 경향이 있다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 학교는, 교사들에 따르면, 학생들의 읽기 실력을 극적으로 향상시킨 새 프로그램을 도입했다.",
+   "bogi": "has improved students’ reading skills dramatically / the school introduced / according to teachers, / a new program that,",
+   "ans": "The school introduced a new program that, according to teachers, has improved students’ reading skills dramatically.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "과학자들은, 대부분의 경우, 심장과 폐에 영향을 주는 희귀병으로부터 사람들을 지켜 주는 유전자를 발견했다.",
+   "bogi": "protects people from a rare disease that affects the heart and lungs / scientists have found / in most cases, / a gene that,",
+   "ans": "Scientists have found a gene that, in most cases, protects people from a rare disease that affects the heart and lungs.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "어젯밤 그 위성이 찍은 사진들은 폭풍이 해안 쪽으로 움직이고 있음을 보여 준다.",
+   "bogi": "show that the storm is moving toward the coast / by the satellite last night / the photos / take",
+   "ans": "The photos taken by the satellite last night show that the storm is moving toward the coast.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이 시장에서 파는 채소 대부분은 근처 마을에 사는 농부들이 기른 것이다.",
+   "bogi": "are grown by farmers / most of the vegetables / living in nearby villages / sold at this market",
+   "ans": "Most of the vegetables sold at this market are grown by farmers living in nearby villages.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "운전 중에 휴대폰을 쓰고 제한 속도를 무시하는 운전자들은 사고를 낼 가능성이 훨씬 높다.",
+   "bogi": "are far more likely to cause accidents / and ignore speed limits / drivers who use their phones while driving",
+   "ans": "Drivers who use their phones while driving and ignore speed limits are far more likely to cause accidents.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "겨울에 그 섬을 방문해 일주일 넘게 머무는 관광객들은 호텔 객실 할인을 받는다.",
+   "bogi": "receive a discount on their hotel rooms / tourists who visit the island in winter / and stay for more than a week",
+   "ans": "Tourists who visit the island in winter and stay for more than a week receive a discount on their hotel rooms.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리는 알프스의 작은 마을에 머물렀는데, 그곳 주민들은 아직도 오래된 방언을 쓴다.",
+   "bogi": "where the residents / we stayed in a small village in the Alps, / still speak an old dialect",
+   "ans": "We stayed in a small village in the Alps, where the residents still speak an old dialect.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생들은 국립 박물관에 갔는데, 그곳에서 순금으로 만든 왕관을 보았다.",
+   "bogi": "where they saw / the students went to the national museum, / made of pure gold / a crown",
+   "ans": "The students went to the national museum, where they saw a crown made of pure gold.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "금융 문해력, 즉 돈을 어떻게 저축하고 언제 써야 하는지 아는 것은 모든 고등학교에서 가르쳐야 한다.",
+   "bogi": "should be taught in every high school / financial literacy, / know how to save money and when to spend it,",
+   "ans": "Financial literacy, knowing how to save money and when to spend it, should be taught in every high school.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "잘 듣기, 즉 다른 사람들이 무엇을 뜻하는지와 왜 그렇게 느끼는지를 이해하는 것은 갈등을 해결하는 첫걸음이다.",
+   "bogi": "is the first step toward solving conflicts / good listening, / and why they feel that way, / understanding what others mean",
+   "ans": "Good listening, understanding what others mean and why they feel that way, is the first step toward solving conflicts.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "노래가 정부에 의해 금지되었던 그 가수는 젊은이들에게 자유의 상징이 되었다.",
+   "bogi": "became a symbol of freedom for young people / were banned by the government / the singer whose songs",
+   "ans": "The singer whose songs were banned by the government became a symbol of freedom for young people.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오케스트라에는 단원이 80명 있는데, 그 가운데 절반은 일곱 살이 되기 전에 음악을 시작했다.",
+   "bogi": "started playing music before the age of seven / half of whom / the orchestra has eighty members,",
+   "ans": "The orchestra has eighty members, half of whom started playing music before the age of seven.",
    "change": false
   }
  ],
@@ -1029,6 +1663,216 @@
     "오늘날에는 어떤 것의 전체를 다 아는 전문가가 많다."
    ],
    "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "When self-experimentation and conventional experiments are both possible, the difference between them often resembles the difference between learning and showing: Self experiments are better for discovery but worse for convincing others that the solution is helpful or the answer is correct. Of course, most scientists want to do both — discover something and convince others of their discovery. Thus, psychologists should consider doing both self-experiments and conventional ones. The best use of resources may often be self-experiments followed by conventional ones. The researcher begins with self-experiments that, if all goes well, find large effects and/or generate and eliminate many hypotheses. This exploratory and theory-building phase lasts until a convenient solution or large effect is found. Then the researcher uses self-experiments to find the procedural parameters (e.g., duration, time of day, intensity) that optimize the solution or maximize the effect. Only then would the researcher begin conventional experiments, using the optimized parameters.\n* parameter: 매개 변수 ** optimize: 최적화하다",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the ethical problems of experimenting on oneself",
+    "why conventional experiments are always more reliable",
+    "combining self-experiments with conventional ones",
+    "how to reduce the cost of large psychology studies",
+    "the difference between teaching and learning at school"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "When self-experimentation and conventional experiments are both possible, the difference between them often resembles the difference between learning and showing: Self experiments are better for discovery but worse for convincing others that the solution is helpful or the answer is correct. Of course, most scientists want to do both — discover something and convince others of their discovery. Thus, psychologists should consider doing both self-experiments and conventional ones. The best use of resources may often be self-experiments followed by conventional ones. The researcher begins with self-experiments that, if all goes well, find large effects and/or generate and eliminate many hypotheses. This exploratory and theory-building phase lasts until a convenient solution or large effect is found. Then the researcher uses self-experiments to find the procedural parameters (e.g., duration, time of day, intensity) that optimize the solution or maximize the effect. Only then would the researcher begin conventional experiments, using the optimized parameters.\n* parameter: 매개 변수 ** optimize: 최적화하다",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "자가 실험은 다른 사람을 납득시키는 데는 덜 유리하다.",
+    "대부분의 과학자는 발견보다 설득에만 관심이 있다.",
+    "탐색 단계는 큰 효과가 나오기 전에 미리 끝난다.",
+    "매개 변수는 전통적인 실험 단계에서 처음 찾는다.",
+    "연구자는 자가 실험 없이 곧바로 전통적인 실험을 한다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The brain needs to create a model of a constant pulse ― a schema ― so that we know when the musicians are not conforming to it. This is similar to variations of a melody: We need to have a mental representation of what the melody is in order to know ― and appreciate ― when the musician is taking liberties with it. Metrical extraction, knowing what the pulse is and when we expect it to occur, is a crucial part of musical emotion. Music communicates to us emotionally through systematic violations of expectations. These violations can occur in any domain ― the domain of pitch, rhythm, tempo, and so on ― but occur they must. Music is organized sound, but the organization has to involve some element of the unexpected or it is emotionally flat and robotic. Too much organization may technically still be music, but it would be music that no one wants to listen to.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "음악가는 박자를 언제나 정확하게 지켜야 한다.",
+    "음악의 감정은 선율의 아름다움에서만 나온다.",
+    "조직화되지 않은 소리일수록 감동을 더 많이 준다.",
+    "음악은 예측을 세운 뒤 그것을 어길 때 감동을 준다.",
+    "박자보다 음높이가 음악적 감정에 언제나 훨씬 더 중요하다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The brain needs to create a model of a constant pulse ― a schema ― so that we know when the musicians are not conforming to it. This is similar to variations of a melody: We need to have a mental representation of what the melody is in order to know ― and appreciate ― when the musician is taking liberties with it. Metrical extraction, knowing what the pulse is and when we expect it to occur, is a crucial part of musical emotion. Music communicates to us emotionally through systematic violations of expectations. These violations can occur in any domain ― the domain of pitch, rhythm, tempo, and so on ― but occur they must. Music is organized sound, but the organization has to involve some element of the unexpected or it is emotionally flat and robotic. Too much organization may technically still be music, but it would be music that no one wants to listen to.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nTo feel emotion in music, listeners need a mental (A) ______ of what to expect, which musicians then (B) ______ in a systematic way.",
+   "choices": [
+    "image … obey",
+    "model … violate",
+    "record … repeat",
+    "model … memorize",
+    "map … follow"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Our adult brains retain a preference for perpetuating good, fair behavior. Simply perceiving ourselves as people who do good deeds and behaving accordingly motivates us to do greater good in the future. In one paid study of one hundred college students, subjects who wrote down a list of past good deeds and were then asked to donate money to a charity gave, on average, over half the earnings they’d made from the study — almost twice as much as those who had been instructed to recall previous bad deeds. In addition, subjects who’d taken pains to describe not only how they’d been nice to others but how people responded were likely to donate significantly less than those who focused purely on the actions themselves. In other words, people who seemed concerned about appearances (e.g., the impact of their good deed, as much as the deed itself) were less generous than those who cared more about doing good for its own sake.\n* perpetuate: 영속시키다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Students Need Money More Than Praise",
+    "Bad Memories Make Us More Generous",
+    "The Business of Running a Large Charity",
+    "Looking Good: The Secret of Real Kindness",
+    "Seeing Ourselves as Good Makes Us Do Good"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Our adult brains retain a preference for perpetuating good, fair behavior. Simply perceiving ourselves as people who do good deeds and behaving accordingly motivates us to do greater good in the future. In one paid study of one hundred college students, subjects who wrote down a list of past good deeds and were then asked to donate money to a charity gave, on average, over half the earnings they’d made from the study — almost twice as much as those who had been instructed to recall previous bad deeds. In addition, subjects who’d taken pains to describe not only how they’d been nice to others but how people responded were likely to donate significantly less than those who focused purely on the actions themselves. In other words, people who seemed concerned about appearances (e.g., the impact of their good deed, as much as the deed itself) were less generous than those who cared more about doing good for its own sake.\n* perpetuate: 영속시키다",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "그 연구에는 돈을 받고 참가한 대학생 천 명이 참여했다.",
+    "나쁜 행동을 떠올린 학생들도 비슷한 금액을 기부했다.",
+    "선행을 떠올린 학생들은 그 반대 집단의 거의 두 배를 기부했다.",
+    "행동 자체에만 집중한 학생들이 가장 적게 기부했다.",
+    "성인의 뇌는 선하고 공정한 행동을 이어 가려는 성향을 점차 잃는다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. One key adaptation is the structure of the dolphin’s auditory pathway. The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound. However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. Imagine a factory assembly line, where different workers are responsible for different tasks. By dividing the work among specialized areas, the brain can process information much faster and more efficiently. This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how dolphins communicate with other animals living in the sea",
+    "how specialized brain areas help dolphins process echoes",
+    "why factory assembly lines are more efficient today",
+    "the slow evolution of hearing in land mammals",
+    "the harmful effects of ocean noise on dolphins’ health"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. One key adaptation is the structure of the dolphin’s auditory pathway. The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound. However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. Imagine a factory assembly line, where different workers are responsible for different tasks. By dividing the work among specialized areas, the brain can process information much faster and more efficiently. This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "돌고래의 뇌에는 반향 정위에 쓰이는 특화된 영역이 있다.",
+    "청각 피질은 소리 처리를 담당하는 뇌 영역이다.",
+    "어떤 구역은 소리의 주파수나 세기에 집중한다.",
+    "돌고래의 뇌는 모든 일을 한 구역에서 처리한다.",
+    "병렬 처리 덕분에 돌고래는 환경 변화에 빠르게 반응한다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. One key adaptation is the structure of the dolphin’s auditory pathway. The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound. However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. Imagine a factory assembly line, where different workers are responsible for different tasks. By dividing the work among specialized areas, the brain can process information much faster and more efficiently. This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "돌고래의 뇌는 일을 나누어 반향 정보를 빨리 처리한다.",
+    "돌고래는 다른 포유류보다 소리를 더 크게 낼 수 있다.",
+    "공장의 조립 라인은 돌고래의 뇌를 본떠 만들어졌다.",
+    "돌고래는 반향 정위보다 시각에 더 많이 의존한다.",
+    "돌고래의 청각 피질은 나이가 들수록 점점 약해진다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state. This process occurred in all the industrialised countries as a key part of their becoming modern states. Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”. Yet this is the case. Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies. Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.\n* aggregation: 집계",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Numbers Never Lie: The Pure Science of Statistics",
+    "How Ordinary Citizens Created the First Census",
+    "The Decline of Trust in Modern Governments",
+    "Why Prices Rise Faster Than Wages Today",
+    "Statistics: A Social Technology of the State"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state. This process occurred in all the industrialised countries as a key part of their becoming modern states. Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”. Yet this is the case. Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies. Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.\n* aggregation: 집계",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "통계는 현실을 있는 그대로 객관적으로 보여 준다.",
+    "통계는 개인이 자유롭게 정한 분류에 따라 만들어진다.",
+    "통계는 국가의 필요에 따라 만들어진 사회적 도구이다.",
+    "근대 국가는 통계 없이도 시민의 신뢰를 쉽게 얻었다.",
+    "가격과 상품 같은 현상은 실제로는 존재하지 않는다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state. This process occurred in all the industrialised countries as a key part of their becoming modern states. Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”. Yet this is the case. Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies. Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.\n* aggregation: 집계",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "통계의 이러한 변화는 일부 산업 국가에서만 일어났다.",
+    "필자는 Desrosières의 말이 사실이라고 본다.",
+    "필자는 통계의 분류 체계가 자연스럽게 생겨났다고 본다.",
+    "Porter는 정량화가 결정을 숨기지 못한다고 보았다.",
+    "정량화는 권위에 대한 사람들의 신뢰를 오히려 약하게 만든다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others. And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary. Research communities may be dedicated to one type of scientific tool or a specific component of the body, such as one type of cell. How different types of cell communicate with one another becomes its own specialist topic. Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex. As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’. Today, nobody is an expert in the whole of anything.\n* in silos: 개별적으로 분리해서",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the chemistry behind the taste of fine wine",
+    "why microscopes are more useful than mathematics",
+    "how cells communicate with one another in the body",
+    "the problem of overly specialized body research",
+    "the history of The Times newspaper since 1890"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others. And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary. Research communities may be dedicated to one type of scientific tool or a specific component of the body, such as one type of cell. How different types of cell communicate with one another becomes its own specialist topic. Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex. As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’. Today, nobody is an expert in the whole of anything.\n* in silos: 개별적으로 분리해서",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "In Silos: Why No One Studies the Whole Body",
+    "Wine and Chemistry: A Perfect Match for Experts",
+    "The Simple Life of Single-Celled Organisms",
+    "Why Human Knowledge Has Shrunk Since 1890",
+    "Microscopes: The Most Important Scientific Tool"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others. And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary. Research communities may be dedicated to one type of scientific tool or a specific component of the body, such as one type of cell. How different types of cell communicate with one another becomes its own specialist topic. Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex. As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’. Today, nobody is an expert in the whole of anything.\n* in silos: 개별적으로 분리해서",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "와인 전문가는 화학을 몰라도 아무런 손해가 없다.",
+    "과학 도구를 다루는 데는 깊은 전문 지식이 필요 없다.",
+    "연구 공동체들은 모두 같은 전문 어휘를 함께 쓴다.",
+    "1890년에 The Times는 지식이 다룰 만한 규모라고 했다.",
+    "단순한 생명체조차 이제는 전체로서 연구되는 일이 드물다."
+   ],
+   "ans": "⑤"
   }
  ],
  "writing": [
@@ -1179,6 +2023,154 @@
    "k": "fix",
    "q": "The writer whose the novels were made into popular movies still lives in the small town where she was born.",
    "ans": "whose the novels → whose novels"
+  },
+  {
+   "k": "arrange",
+   "ko": "전국 글쓰기 대회에서 우승한 그 학생은 상금 전부를 지역 어린이 도서관에 기부했다.",
+   "bogi": "donated all of her prize money to the local children’s library / who / win the national essay contest / the student",
+   "ans": "The student who won the national essay contest donated all of her prize money to the local children’s library.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 지난주 도서관에서 빌린 책은 아프리카에서 일했던 의사가 쓴 것이었다.",
+   "bogi": "was written by a doctor / the book that I borrowed / who worked in Africa / from the library last week",
+   "ans": "The book that I borrowed from the library last week was written by a doctor who worked in Africa.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "혈압이 높은 환자들은 짠 음식을 피하고 규칙적으로 운동해야 한다.",
+   "bogi": "should avoid salty food and exercise regularly / patients / is high / whose blood pressure",
+   "ans": "Patients whose blood pressure is high should avoid salty food and exercise regularly.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 첫 직장에서 배운 것은 다른 사람들과 한 약속을 지키는 것의 중요성이었다.",
+   "bogi": "was the importance of / what I / keep the promises I make to others / learned from my first job",
+   "ans": "What I learned from my first job was the importance of keeping the promises I make to others.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "젊은 가족 대부분이 도시로 옮겨 가서, 우리 아버지가 자란 마을에는 오늘날 학교도 병원도 없다.",
+   "bogi": "has no school or hospital today because most young families have moved to the city / where my father / the village / grow up",
+   "ans": "The village where my father grew up has no school or hospital today because most young families have moved to the city.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 언덕 꼭대기에서 처음으로 바다를 본 순간을 결코 잊지 못할 것이다.",
+   "bogi": "when I first saw the ocean from the top of the hill / I will never forget / the moment",
+   "ans": "I will never forget the moment when I first saw the ocean from the top of the hill.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "어젯밤 그 오케스트라와 함께 공연한 피아니스트는 겨우 열여섯 살이다.",
+   "bogi": "is only sixteen years old / with whom / the pianist / the orchestra performed last night",
+   "ans": "The pianist with whom the orchestra performed last night is only sixteen years old.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 마을은 소방관들을 위한 축제를 열었는데, 그들은 산불 동안 많은 생명을 구했다.",
+   "bogi": "who had / the town held a festival for the firefighters, / save many lives during the forest fire",
+   "ans": "The town held a festival for the firefighters, who had saved many lives during the forest fire.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "버스가 고속도로에서 고장 났고, 그 때문에 모든 승객이 회사에 지각했다.",
+   "bogi": "late for work / the bus broke down on the highway, / which made all the passengers",
+   "ans": "The bus broke down on the highway, which made all the passengers late for work.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그녀는 작년에 우리 반에서 선생님의 생신을 기억한 유일한 학생이었다.",
+   "bogi": "that remembered our teacher’s birthday last year / she was / the only student in our class",
+   "ans": "She was the only student in our class that remembered our teacher’s birthday last year.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "방을 마지막으로 나가는 사람은 누구든 불을 끄고 문을 잠가야 한다.",
+   "bogi": "must turn off the lights / whoever / and lock the door / leave the room last",
+   "ans": "Whoever leaves the room last must turn off the lights and lock the door.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 농부는 열 가지 사과를 기르는데, 그 가운데 몇몇은 그 지역 시장에서만 팔린다.",
+   "bogi": "are sold only at the local market / some of / the farmer grows ten kinds of apples, / which",
+   "ans": "The farmer grows ten kinds of apples, some of which are sold only at the local market.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 학교가 전국 과학 대회에서 우승했다는 소식은 마을 사람 모두를 자랑스럽게 만들었다.",
+   "bogi": "made everyone in the town proud / that our school / the news / had won the national science contest",
+   "ans": "The news that our school had won the national science contest made everyone in the town proud.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "탐험가들이 잠을 잔 텐트는 강한 바람에 거의 날아갈 뻔했다.",
+   "bogi": "was almost blown away by the strong wind / in which / the tent / the explorers slept",
+   "ans": "The tent in which the explorers slept was almost blown away by the strong wind.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "The machine who cleans the floors of the shopping mall at night was invented by a student from our school.",
+   "ans": "who → which (that)"
+  },
+  {
+   "k": "fix",
+   "q": "People who exercises regularly for at least thirty minutes a day tend to sleep better at night and feel less stressed at work.",
+   "ans": "exercises → exercise"
+  },
+  {
+   "k": "fix",
+   "q": "The woman who car broke down on the highway called for help from a nearby gas station, and a mechanic arrived within twenty minutes.",
+   "ans": "who → whose"
+  },
+  {
+   "k": "fix",
+   "q": "The teacher explained that we should do if a fire broke out while we were in the science laboratory.",
+   "ans": "that → what"
+  },
+  {
+   "k": "fix",
+   "q": "The restaurant which we had dinner last night is famous for its seafood pasta and its view of the harbor.",
+   "ans": "which → where (at which)"
+  },
+  {
+   "k": "fix",
+   "q": "The manager to who I sent my application two weeks ago has not replied to my email yet, so I am going to call the office tomorrow.",
+   "ans": "to who → to whom"
+  },
+  {
+   "k": "fix",
+   "q": "Mount Halla, that is the highest mountain in South Korea, attracts thousands of hikers every weekend in autumn.",
+   "ans": "that → which"
+  },
+  {
+   "k": "fix",
+   "q": "The hikers found three caves in the valley, two of them had been used by ancient people as shelters.",
+   "ans": "them → which"
+  },
+  {
+   "k": "fix",
+   "q": "There is little doubt which the new traffic law will reduce the number of serious accidents on the highway.",
+   "ans": "which → that"
+  },
+  {
+   "k": "fix",
+   "q": "The gift what my brother bought for our parents’ anniversary was a three-day trip to Jeju Island.",
+   "ans": "what → that (which)"
   }
  ],
  "translation": [
@@ -1189,13 +2181,28 @@
   },
   {
    "k": "tr",
+   "q": "Of course, most scientists want to do both — discover something and convince others of their discovery.",
+   "ans": "물론 대부분의 과학자는 둘 다, 즉 무언가를 발견하는 것과 다른 사람들에게 자신의 발견을 납득시키는 것을 하고 싶어 한다."
+  },
+  {
+   "k": "tr",
    "q": "Thus, psychologists should consider doing both self-experiments and conventional ones.",
    "ans": "그러므로 심리학자들은 자가 실험과 전통적인 실험을 둘 다 하는 것을 고려해야 한다."
   },
   {
    "k": "tr",
+   "q": "The best use of resources may often be self-experiments followed by conventional ones.",
+   "ans": "자원을 가장 잘 활용하는 방법은 흔히 자가 실험을 한 뒤 전통적인 실험을 하는 것일 수 있다."
+  },
+  {
+   "k": "tr",
    "q": "The researcher begins with self-experiments that, if all goes well, find large effects and/or generate and eliminate many hypotheses.",
    "ans": "연구자는, 모든 것이 잘 진행된다면, 큰 효과를 발견하고/또는 많은 가설을 만들어 내고 제거하는 자가 실험으로 시작한다."
+  },
+  {
+   "k": "tr",
+   "q": "This exploratory and theory-building phase lasts until a convenient solution or large effect is found.",
+   "ans": "이 탐색적이고 이론을 세우는 단계는 손쉬운 해결책이나 큰 효과가 발견될 때까지 계속된다."
   },
   {
    "k": "tr",
@@ -1229,8 +2236,18 @@
   },
   {
    "k": "tr",
+   "q": "These violations can occur in any domain ― the domain of pitch, rhythm, tempo, and so on ― but occur they must.",
+   "ans": "이러한 위반은 음높이, 리듬, 템포 등 어떤 영역에서든 일어날 수 있지만, 반드시 일어나야 한다."
+  },
+  {
+   "k": "tr",
    "q": "Music is organized sound, but the organization has to involve some element of the unexpected or it is emotionally flat and robotic.",
    "ans": "음악은 조직화된 소리이지만, 그 조직화는 예상치 못한 요소를 어느 정도 포함해야 하며, 그렇지 않으면 감정적으로 밋밋하고 기계적이다."
+  },
+  {
+   "k": "tr",
+   "q": "Too much organization may technically still be music, but it would be music that no one wants to listen to.",
+   "ans": "지나친 조직화도 기술적으로는 여전히 음악일 수 있지만, 그것은 아무도 듣고 싶어 하지 않는 음악일 것이다."
   },
   {
    "k": "tr",
@@ -1264,6 +2281,11 @@
   },
   {
    "k": "tr",
+   "q": "One key adaptation is the structure of the dolphin’s auditory pathway.",
+   "ans": "한 가지 핵심적인 적응은 돌고래의 청각 경로의 구조이다."
+  },
+  {
+   "k": "tr",
    "q": "The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound.",
    "ans": "귀에서 온 신호는 소리 처리를 담당하는 뇌 영역인 청각 피질로 빠르게 전달된다."
   },
@@ -1281,6 +2303,16 @@
    "k": "tr",
    "q": "This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially.",
    "ans": "이러한 특화 덕분에 돌고래의 뇌는 반사음 정보를 순차적으로가 아니라 병렬로 처리할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "By dividing the work among specialized areas, the brain can process information much faster and more efficiently.",
+   "ans": "특화된 구역들에 일을 나눔으로써, 뇌는 정보를 훨씬 더 빠르고 효율적으로 처리할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment.",
+   "ans": "이러한 병렬 처리는 반향 정위와 관련된 인지 부하를 줄여, 돌고래가 환경의 변화에 빠르게 반응할 수 있게 해 준다."
   },
   {
    "k": "tr",
@@ -1324,6 +2356,11 @@
   },
   {
    "k": "tr",
+   "q": "How different types of cell communicate with one another becomes its own specialist topic.",
+   "ans": "서로 다른 유형의 세포들이 서로 어떻게 소통하는지가 그 자체로 하나의 전문 주제가 된다."
+  },
+  {
+   "k": "tr",
    "q": "Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex.",
    "ans": "지구상의 단순한 생명체조차 이제는 전체로서 연구되는 일이 드물며, 인간의 신체는 분명히 훨씬 더 복잡하다."
   },
@@ -1331,6 +2368,11 @@
    "k": "tr",
    "q": "As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’.",
    "ans": "이미 1890년에 ‘The Times’ 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다."
+  },
+  {
+   "k": "tr",
+   "q": "Today, nobody is an expert in the whole of anything.",
+   "ans": "오늘날 어떤 것의 전체에 대해 전문가인 사람은 아무도 없다."
   }
  ]
 }

@@ -369,6 +369,196 @@
    "hint": "e",
    "ans": "extent",
    "ko": "지진으로 인한 피해의 전체 규모는 이틀 뒤 구조대가 외딴 마을들에 닿고 나서야 알려졌다."
+  },
+  {
+   "k": "context",
+   "q": "Unlike farming and mining, two industries that take raw materials from the earth, ____ is the industry that turns those materials into finished goods in factories.",
+   "hint": "m",
+   "ans": "manufacturing",
+   "ko": "원자재를 땅에서 얻는 두 산업인 농업·광업과 달리, 제조업은 공장에서 그 재료를 완성품으로 바꾸는 산업이다."
+  },
+  {
+   "k": "context",
+   "q": "____, science is a method of asking questions and testing the answers, not a collection of facts that students must memorize.",
+   "hint": "E",
+   "ans": "Essentially",
+   "ko": "본질적으로 과학은 질문을 던지고 그 답을 검증하는 방법이지, 학생들이 외워야 하는 사실의 모음이 아니다."
+  },
+  {
+   "k": "context",
+   "q": "The university has opened a new sports ____ with an indoor pool, three basketball courts, and a fitness center for students and staff.",
+   "hint": "f",
+   "ans": "facility",
+   "ko": "그 대학은 실내 수영장, 농구장 세 곳, 학생과 교직원을 위한 체력 단련실을 갖춘 새 체육 시설을 열었다."
+  },
+  {
+   "k": "context",
+   "q": "The difference between the two groups was not statistically ____, so the researchers could not claim that the new drug actually worked.",
+   "hint": "s",
+   "ans": "significant",
+   "ko": "두 집단 사이의 차이가 통계적으로 유의미하지 않아서, 연구자들은 새 약이 실제로 효과가 있다고 주장할 수 없었다."
+  },
+  {
+   "k": "context",
+   "q": "The national museum hopes to ____ the rare painting at the auction next month, but several wealthy collectors are also planning to bid for it.",
+   "hint": "a",
+   "ans": "acquire",
+   "ko": "국립 박물관은 다음 달 경매에서 그 희귀한 그림을 손에 넣기를 바라지만, 부유한 수집가 몇 명도 입찰할 계획이다."
+  },
+  {
+   "k": "context",
+   "q": "The city’s population is culturally ____, with residents from more than a hundred countries speaking dozens of different languages at home.",
+   "hint": "d",
+   "ans": "diverse",
+   "ko": "그 도시의 인구는 문화적으로 다양해서, 백 개가 넘는 나라에서 온 주민들이 집에서 수십 가지 언어를 쓴다."
+  },
+  {
+   "k": "context",
+   "q": "The small restaurant near the harbor is run by a world-____ chef who once cooked for presidents and kings.",
+   "hint": "r",
+   "ans": "renowned",
+   "ko": "항구 근처의 그 작은 식당은 한때 대통령과 왕들을 위해 요리했던 세계적으로 유명한 요리사가 운영한다."
+  },
+  {
+   "k": "context",
+   "q": "Determined to ____ their authority from the very first day, the new managers gave the staff strict orders and punished anyone who questioned them.",
+   "hint": "a",
+   "ans": "assert",
+   "ko": "첫날부터 자신들의 권위를 내세우기로 마음먹은 새 관리자들은 직원들에게 엄격한 지시를 내리고 그것에 의문을 제기하는 사람은 누구든 벌했다."
+  },
+  {
+   "k": "context",
+   "q": "There is little ____ in temperature near the equator, where it stays warm and humid almost all year round, so farmers can harvest crops several times a year.",
+   "hint": "v",
+   "ans": "variation",
+   "ko": "적도 근처는 거의 일 년 내내 따뜻하고 습해서 기온 변화가 거의 없으므로, 농부들은 한 해에 여러 번 작물을 거둘 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "When it comes to learning a foreign language, there is no ____ for daily practice; apps and videos can only help so much.",
+   "hint": "s",
+   "ans": "substitute",
+   "ko": "외국어를 배우는 데 있어 매일의 연습을 대신할 것은 없다. 앱과 동영상이 도울 수 있는 것은 한계가 있다."
+  },
+  {
+   "k": "context",
+   "q": "The scholarship is awarded each year to an ____ student who has shown both academic excellence and leadership in the community.",
+   "hint": "o",
+   "ans": "outstanding",
+   "ko": "그 장학금은 해마다 학업 성적과 지역 사회에서의 리더십을 모두 보여 준 뛰어난 학생에게 주어진다."
+  },
+  {
+   "k": "context",
+   "q": "Many teenagers ____ their parents’ rules as unfair, even when those rules are meant to protect them from real danger.",
+   "hint": "p",
+   "ans": "perceive",
+   "ko": "많은 십 대들은 부모의 규칙이 실제 위험에서 자신을 지키려는 것일 때조차 그 규칙을 부당하다고 여긴다."
+  },
+  {
+   "k": "context",
+   "q": "Women there still earn far less than men for doing exactly the same work, a form of gender ____ that the new equal-pay law is meant to end.",
+   "hint": "i",
+   "ans": "inequality",
+   "ko": "그곳 여성들은 똑같은 일을 하고도 여전히 남성보다 훨씬 적게 버는데, 새 동일 임금법은 이러한 형태의 성 불평등을 없애려는 것이다."
+  },
+  {
+   "k": "context",
+   "q": "The new legislation protects the right of terminally ill patients to die with ____ and without unnecessary pain, as long as two doctors agree.",
+   "hint": "d",
+   "ans": "dignity",
+   "ko": "새 법률은 의사 두 명이 동의하면 말기 환자들이 존엄성을 지키며 불필요한 고통 없이 죽음을 맞을 권리를 보호한다."
+  },
+  {
+   "k": "context",
+   "q": "The army ____ power in a sudden military coup and dissolved the elected parliament the next morning.",
+   "hint": "s",
+   "ans": "seized",
+   "ko": "군대는 갑작스러운 군사 쿠데타로 권력을 장악하고 다음 날 아침 선출된 의회를 해산했다."
+  },
+  {
+   "k": "context",
+   "q": "Rain falls ____ in the region all year round, so farmers there never need to water their fields.",
+   "hint": "a",
+   "ans": "abundantly",
+   "ko": "그 지역에는 일 년 내내 비가 풍부하게 내려서, 그곳 농부들은 밭에 물을 줄 필요가 전혀 없다."
+  },
+  {
+   "k": "context",
+   "q": "Farmers who depend on a single crop are often advised to ____ by growing several different crops, so that one bad harvest cannot ruin them.",
+   "hint": "d",
+   "ans": "diversify",
+   "ko": "작물 하나에만 기대는 농부들은 흔히 여러 가지 작물을 길러 다각화하라는 조언을 듣는데, 한 번의 흉작으로 망하지 않게 하려는 것이다."
+  },
+  {
+   "k": "context",
+   "q": "A driving ____ sits next to the learner and can stop the car with a second brake pedal on the passenger side.",
+   "hint": "i",
+   "ans": "instructor",
+   "ko": "운전 강사는 연수생 옆에 앉아 조수석 쪽에 있는 두 번째 브레이크 페달로 차를 세울 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Technology companies that fail to stay ____ by constantly developing new products are quickly left behind by their competitors.",
+   "hint": "i",
+   "ans": "innovative",
+   "ko": "끊임없이 새 제품을 개발해 혁신적인 상태를 유지하지 못하는 기술 기업은 경쟁사들에게 금세 뒤처진다."
+  },
+  {
+   "k": "context",
+   "q": "Prices for exactly the same model can ____ widely from store to store, so it pays to compare them before you buy.",
+   "hint": "v",
+   "ans": "vary",
+   "ko": "똑같은 모델이라도 가게마다 가격이 크게 다를 수 있으므로, 사기 전에 비교해 보는 것이 이득이다."
+  },
+  {
+   "k": "spell",
+   "q": "중요성, 의미 (명사, 「중요한, 상당한」의 명사형)",
+   "ans": "significance"
+  },
+  {
+   "k": "spell",
+   "q": "혁신 (명사, 「혁신적인」의 명사형)",
+   "ans": "innovation"
+  },
+  {
+   "k": "spell",
+   "q": "다양성 (명사, 「다양한」의 명사형)",
+   "ans": "diversity"
+  },
+  {
+   "k": "spell",
+   "q": "인식, 지각 (명사, 「인식하다, 여기다」의 명사형)",
+   "ans": "perception"
+  },
+  {
+   "k": "spell",
+   "q": "습득, 획득 (명사, 「습득하다, 얻다」의 명사형)",
+   "ans": "acquisition"
+  },
+  {
+   "k": "spell",
+   "q": "복원, 회복 (명사, 「회복하다, 되찾다」의 명사형)",
+   "ans": "restoration"
+  },
+  {
+   "k": "spell",
+   "q": "서로 다르다, 달라지다 (동사, 「변동, 변화」의 동사형)",
+   "ans": "vary"
+  },
+  {
+   "k": "spell",
+   "q": "방해(물), 장애 (명사, 「방해하다, 저해하다」의 명사형)",
+   "ans": "hindrance"
+  },
+  {
+   "k": "spell",
+   "q": "민감성, 세심함 (명사, 「민감한」의 명사형)",
+   "ans": "sensitivity"
+  },
+  {
+   "k": "spell",
+   "q": "시행, 실행 (명사, 「시행하다, 실행하다」의 명사형)",
+   "ans": "implementation"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "The belief that we can do several things at once, which many students <u>①hold</u>, <u>②is</u> not supported by empirical research. People <u>③doing</u> two tasks at the same time usually make more mistakes and work more slowly. Experts advise students <u>④focusing</u> on one task at a time and <u>⑤to take</u> short breaks between tasks.",
    "ans": "④"
+  },
+  {
+   "k": "pick",
+   "q": "The engineers inspected every cable on the deteriorating suspension bridge last month and [ replaced / replacing ] the ones that showed signs of serious rust.",
+   "ans": "replaced"
+  },
+  {
+   "k": "pick",
+   "q": "Local farmers gather in the town square every Saturday morning, set up their stalls, and [ selling / sell ] fresh vegetables grown without pesticides or chemical fertilizers directly to residents.",
+   "ans": "sell"
+  },
+  {
+   "k": "pick",
+   "q": "Several recent studies suggest the habit of reading printed books before bed [ improves / improving ] both the length and the quality of sleep, especially for adolescents who suffer from insomnia.",
+   "ans": "improves"
+  },
+  {
+   "k": "pick",
+   "q": "The mountain village that the researchers visited during their fieldwork in the Andes [ having / has ] almost no access to clean water, basic sanitation, or modern medical facilities.",
+   "ans": "has"
+  },
+  {
+   "k": "pick",
+   "q": "[ Maintain / Maintaining ] a consistent sleep schedule, even on weekends, is one of the most effective ways to reduce daytime fatigue.",
+   "ans": "Maintaining"
+  },
+  {
+   "k": "pick",
+   "q": "[ To master / Master ] a second language as an adult requires far more conscious effort and rigorous practice than picking one up as a young child.",
+   "ans": "To master"
+  },
+  {
+   "k": "pick",
+   "q": "Whether the city can afford to rebuild the damaged stadium before the international tournament [ remaining / remains ] a matter of intense debate among municipal officials and local residents.",
+   "ans": "remains"
+  },
+  {
+   "k": "pick",
+   "q": "Even under intense scrutiny from the press, the minister denied [ to know / knowing ] anything about the secret payments made to the construction firm.",
+   "ans": "knowing"
+  },
+  {
+   "k": "pick",
+   "q": "Because the rent had doubled in just two years, the young couple could no longer afford [ to live / living ] in the city center and moved to a quiet suburb.",
+   "ans": "to live"
+  },
+  {
+   "k": "pick",
+   "q": "Most customers would not mind [ waiting / to wait ] a few extra days for delivery if it reduced the company’s fuel consumption and carbon emissions.",
+   "ans": "waiting"
+  },
+  {
+   "k": "pick",
+   "q": "The hospital installed solar panels on its roof [ cut / to cut ] its electricity bills, which had risen sharply because of inflation over the past winter.",
+   "ans": "to cut"
+  },
+  {
+   "k": "pick",
+   "q": "[ To prevent / Prevent ] the spread of the virus among patients, the nurses followed strict hygiene rules and wore masks and gloves at all times during their shifts.",
+   "ans": "To prevent"
+  },
+  {
+   "k": "pick",
+   "q": "In order [ protect / to protect ] the fragile coral reefs, the government has limited the number of divers allowed in the national marine park each day.",
+   "ans": "to protect"
+  },
+  {
+   "k": "pick",
+   "q": "Much of the surplus food [ wasted / wasting ] by restaurants and supermarkets every day could feed thousands of people who struggle to buy enough to eat.",
+   "ans": "wasted"
+  },
+  {
+   "k": "pick",
+   "q": "The letters [ writing / written ] by soldiers during the war reveal how deeply they missed their families and how uncertain their future seemed.",
+   "ans": "written"
+  },
+  {
+   "k": "pick",
+   "q": "A sudden power failure struck the hospital in the middle of the night, [ forcing / forced ] the surgeons to finish an emergency operation by the light of their phones.",
+   "ans": "forcing"
+  },
+  {
+   "k": "pick",
+   "q": "The river rose rapidly after three days of heavy rain, [ flooded / flooding ] the farmland and destroying most of the rice crops and irrigation channels in the valley.",
+   "ans": "flooding"
+  },
+  {
+   "k": "pick",
+   "q": "The new online archive allows visitors to explore the museum’s entire collection without [ leave / leaving ] their homes.",
+   "ans": "leaving"
+  },
+  {
+   "k": "pick",
+   "q": "Many famous athletes contribute to [ raising / raise ] public awareness of mental health by speaking openly about their struggles with anxiety.",
+   "ans": "raising"
+  },
+  {
+   "k": "pick",
+   "q": "Instead of [ blaming / blame ] the players for the painful defeat, the coach took full responsibility and promised to change his tactics.",
+   "ans": "blaming"
+  },
+  {
+   "k": "pick",
+   "q": "The patient’s condition remained [ stable / stably ] throughout the night, so the doctors decided to postpone the second operation until the following week.",
+   "ans": "stable"
+  },
+  {
+   "k": "pick",
+   "q": "Many parents find the new rules restricting smartphone use during class [ reasonably / reasonable ], though some students strongly object to them.",
+   "ans": "reasonable"
+  },
+  {
+   "k": "pick",
+   "q": "The new software lets employees [ to work / work ] from home by giving them secure access to all of the company’s files and programs.",
+   "ans": "work"
+  },
+  {
+   "k": "pick",
+   "q": "Strict environmental legislation requires factories [ to treat / treat ] their waste water before discharging it into nearby rivers or the sea.",
+   "ans": "to treat"
+  },
+  {
+   "k": "pick",
+   "q": "The landlord finally had the broken heating system [ repaired / repair ] after the tenants had complained about the cold for three weeks.",
+   "ans": "repaired"
+  },
+  {
+   "k": "pick",
+   "q": "[ Having saved / Saved ] money from a part-time job for three years, the student was finally able to buy the expensive camera she had always wanted.",
+   "ans": "Having saved"
+  },
+  {
+   "k": "pick",
+   "q": "[ Exhausting / Exhausted ] after a twelve-hour shift spent evacuating residents from a burning apartment building, the firefighters slept on the floor of the station.",
+   "ans": "Exhausted"
+  },
+  {
+   "k": "pick",
+   "q": "The marathon runner crossed the finish line with her arms [ raising / raised ] high above her head and tears running down her face.",
+   "ans": "raised"
+  },
+  {
+   "k": "pick",
+   "q": "The claim that sugar makes children hyperactive, which countless parents still accept, [ having / has ] little support from carefully controlled scientific studies.",
+   "ans": "has"
+  },
+  {
+   "k": "pick",
+   "q": "The car slid off the icy road and stopped in a snowy field with its engine still [ running / ran ] and its headlights shining into the dark.",
+   "ans": "running"
+  },
+  {
+   "k": "ox",
+   "q": "The volunteers planted young trees along the riverbank and <u>building</u> small wooden fences to protect the seedlings from deer and livestock.",
+   "ans": "X → built"
+  },
+  {
+   "k": "ox",
+   "q": "The theory most scientists initially accepted without question <u>was</u> finally overturned by a series of experiments conducted in the 1990s.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The city now fines residents for <u>throw</u> old electronic devices into ordinary trash bins, since toxic metals from them can leak into the soil and contaminate underground water.",
+   "ans": "X → throwing"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Learning</u> to accept criticism without becoming defensive is one of the most valuable skills a young employee can develop.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The two pharmaceutical companies agreed <u>sharing</u> the enormous cost of building a new research facility near the university campus.",
+   "ans": "X → to share"
+  },
+  {
+   "k": "ox",
+   "q": "Many drivers have given up <u>using</u> the old mountain road since the new tunnel opened, so the restaurants along it have lost most of their customers.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The library extended its opening hours during the exam period <u>help</u> students who had no quiet place to study at home.",
+   "ans": "X → to help"
+  },
+  {
+   "k": "ox",
+   "q": "<u>To lower</u> the number of accidents near schools, the city has cut the speed limit to thirty kilometers per hour in every school zone.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Applicants <u>submitted</u> their documents after the deadline will not be considered, no matter how well they meet the other criteria.",
+   "ans": "X → submitting"
+  },
+  {
+   "k": "ox",
+   "q": "The vaccines <u>developed</u> during the pandemic were tested on tens of thousands of volunteers in rigorous trials before the government approved them.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The earthquake shook the city for nearly a minute, <u>damages</u> hundreds of buildings and cutting off power to the entire downtown area.",
+   "ans": "X → damaging"
+  },
+  {
+   "k": "ox",
+   "q": "The tour guide led the group through the streets of the old town, <u>pointing</u> out buildings that had survived the war and ruins that had recently been excavated nearby.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The young engineer is used to <u>work</u> late at night, so the long hours of the hazardous tunnel project did not bother her at all.",
+   "ans": "X → working"
+  },
+  {
+   "k": "ox",
+   "q": "By <u>volunteering</u> at the local hospital every weekend, the medical students gained practical experience that their textbooks could not provide.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The fresh bread from the small bakery on the corner always smells <u>wonderfully</u>, so customers line up outside before it opens.",
+   "ans": "X → wonderful"
+  },
+  {
+   "k": "ox",
+   "q": "Most critics considered the director’s latest film <u>disappointing</u>, although it attracted a large audience during its first week.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The new municipal regulations will allow small shops in the old market <u>stay</u> open until midnight during the holiday season.",
+   "ans": "X → to stay"
+  },
+  {
+   "k": "ox",
+   "q": "The teacher made every student <u>rewrite</u> the essay because most of them had copied whole sentences directly from websites without checking their accuracy.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Surrounding</u> by high mountains on three sides, the small village is often cut off from the outside world during heavy snowstorms.",
+   "ans": "X → Surrounded"
+  },
+  {
+   "k": "ox",
+   "q": "The two children fell asleep in the back seat of the car with their heads <u>resting</u> on each other’s shoulders.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "The researchers who <u>①surveyed</u> more than two thousand teenagers found that those <u>②spending</u> over four hours a day online were twice as likely to feel lonely. <u>③Reduce</u> screen time alone, however, did not automatically make them happier or less anxious, according to a follow-up survey conducted a year later. The study suggests that schools should help students <u>④build</u> real friendships, <u>⑤encouraging</u> them to join clubs and sports teams.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The bridge <u>①connected</u> the two islands was built in 1975, and it is now too narrow for modern traffic. Engineers <u>②hired</u> by the city have proposed <u>③replacing</u> it with a wider one. Construction will begin next spring, and the old bridge will remain <u>④open</u> until the new one is ready, <u>⑤allowing</u> residents to travel as usual.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Having spent</u> most of her career in large hospitals, the doctor decided <u>②to open</u> a small clinic in her hometown. Many elderly residents, who had once traveled for hours <u>③to see</u> a specialist, now find medical care much <u>④easier</u> to reach. The clinic, <u>⑤supporting</u> by donations from local businesses, offers free checkups once a month.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Many people believe that <u>①drinking</u> coffee late in the day only makes it harder to fall asleep. However, researchers <u>②studied</u> sleep patterns have found that caffeine also <u>③reduces</u> the amount of deep sleep people get. They advise coffee lovers <u>④to stop</u> drinking it at least six hours before bed and <u>⑤to replace</u> it with herbal tea.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The old theater, <u>①built</u> more than a century ago, was almost torn down in 2010. A group of residents <u>②determined</u> to save it raised money for years, and the city finally agreed <u>③to renovate</u> the building. Today the theater looks <u>④beautifully</u> again, and its stage, <u>⑤used</u> by local schools and drama clubs, is busy almost every night.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The rumor that the old factory would soon close, which spread quickly through the town last spring, <u>①causing</u> many young workers to look for jobs in other cities. Local officials <u>②worried</u> about the rumor and its effect on the local economy met with the company’s managers. The managers had their staff <u>③explain</u> the company’s real plans at a public meeting, and they kept the meeting <u>④open</u> to all residents, <u>⑤hoping</u> to calm people’s fears.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "A small company in Busan has developed a robot <u>①designed</u> to help farmers pick strawberries. The robot moves slowly along the rows, <u>②using</u> cameras to find ripe fruit. Farmers who <u>③testing</u> it last year say that it saved them a great deal of time. The company now plans <u>④to sell</u> the robot abroad and is looking forward to <u>⑤expanding</u> its factory.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Writing</u> a diary every night is a habit that many successful people share. It helps them <u>②reflect</u> on what happened during the day and keeps their minds <u>③clear</u>. Psychologists <u>④studying</u> this habit have found that it can also reduce stress and anxiety. For this reason, they recommend <u>⑤to write</u> for just ten minutes every evening, preferably before going to bed and after turning off all electronic devices.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The storm hit the coast late on Friday night, <u>①knocking</u> down power lines across the region. Thousands of families <u>②leaving</u> without electricity spent the weekend in freezing homes, and some elderly residents had to be evacuated to nearby shelters. Repair crews worked day and night <u>③to repair</u> the damaged lines, and by Monday most homes <u>④had</u> electricity again. <u>⑤Exhausted</u> but proud, the workers finally went home to rest after one of the longest and most difficult weeks of their careers.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Volunteers <u>①hoping</u> to work at the international film festival must complete an online course before August. The course teaches them how <u>②to guide</u> visitors and what to do in an emergency. Those who pass it <u>③receive</u> a certificate, and the organizers let them <u>④to watch</u> some of the films for free, <u>⑤making</u> the experience even more rewarding.",
+   "ans": "④"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "매 수업에 짧은 게임을 넣음으로써, 그 선생님은 수업이 끝날 때까지 학생들이 흥미를 잃지 않게 할 수 있었다.",
    "bogi": "to keep her students interested / by incorporating short games into each lesson, / the teacher managed / until the end of class",
    "ans": "By incorporating short games into each lesson, the teacher managed to keep her students interested until the end of class.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "In a thesis-based doctoral programme, students typically spend a significant amount of time and effort researching a specific topic.",
+   "ans": "In a thesis-based doctoral programme, / [students] typically spend / a significant amount of time and effort / researching a specific topic. / 논문 기반 박사 과정에서 학생들은 보통 특정 주제를 연구하는 데 상당한 시간과 노력을 들인다."
+  },
+  {
+   "k": "chunk",
+   "q": "By incorporating coursework, seminars, workshops and internships into the curriculum, they aim to provide students with a broader skill set and better prepare them for a variety of career paths beyond academia.",
+   "ans": "By incorporating coursework, seminars, workshops and internships / into the curriculum, / [they] aim to provide students / with a broader skill set / and better prepare them / for a variety of career paths / beyond academia. / 수업, 세미나, 워크숍, 인턴십을 교육 과정에 통합함으로써, 그것들은 학생들에게 더 폭넓은 기술을 제공하고 학계를 넘어선 다양한 진로에 그들을 더 잘 대비시키는 것을 목표로 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Not only do we expect them to save us money, we also expect them to save us the time and mental energy required to think about how to do it.",
+   "ans": "Not only do [we] expect them / to save us money, / [we] also expect them / to save us the time and mental energy / required to think about / how to do it. / 우리는 그것들이 우리에게 돈을 아껴 주기를 기대할 뿐만 아니라, 그것을 어떻게 할지 생각하는 데 필요한 시간과 정신적 에너지도 아껴 주기를 기대한다."
+  },
+  {
+   "k": "chunk",
+   "q": "For instance, with its new product range, a high-end mobile phone manufacturer is aiming at the 3% of millionaire households with assets of more than $2.5 million; those are customers who are ready to accept the price range the manufacturer has set.",
+   "ans": "For instance, / with its new product range, / [a high-end mobile phone manufacturer] is aiming at / the 3% of millionaire households / with assets of more than $2.5 million; / [those] are customers / who are ready to accept / the price range / the manufacturer has set. / 예를 들어, 한 고급 휴대 전화 제조업체는 새 제품군으로 자산이 250만 달러가 넘는 백만장자 가구의 3%를 겨냥하고 있는데, 그들은 그 제조업체가 정한 가격대를 받아들일 준비가 된 고객들이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Some people are more likely to cheat and steal after purchasing “eco-friendly” products, probably because they feel licensed to do so since they morally account the “eco-friendly” choice as a “good” deed.",
+   "ans": "[Some people] are more likely / to cheat and steal / after purchasing “eco-friendly” products, / probably because they feel licensed / to do so / since they morally account / the “eco-friendly” choice / as a “good” deed. / 어떤 사람들은 ‘친환경’ 제품을 구매한 뒤 부정행위를 하거나 물건을 훔칠 가능성이 더 높은데, 아마 ‘친환경’ 선택을 도덕적으로 ‘선한’ 행위로 셈하기 때문에 그렇게 해도 된다는 허가를 받았다고 느끼기 때문일 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "In their search for such a balance, people are inclined to believe in “quick-fixes,” because they want to re-establish the moral balance and escape the guilt as quickly and easily as possible.",
+   "ans": "In their search for such a balance, / [people] are inclined / to believe in “quick-fixes,” / because they want / to re-establish the moral balance / and escape the guilt / as quickly and easily as possible. / 그러한 균형을 찾는 과정에서 사람들은 ‘임시방편’을 믿는 경향이 있는데, 가능한 한 빠르고 쉽게 도덕적 균형을 되찾고 죄책감에서 벗어나고 싶어 하기 때문이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Modern zoos do more than just display wild animals; many of them also run breeding programs that help protect endangered species from extinction.",
+   "ans": "[Modern zoos] do more than just display wild animals; / [many of them] also run breeding programs / that help protect endangered species / from extinction. / 현대의 동물원은 단지 야생 동물을 전시하는 것 이상의 일을 한다. 그중 다수는 멸종 위기종을 멸종으로부터 보호하는 데 도움이 되는 번식 프로그램도 운영한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Many young doctors spend most of their first year at the hospital learning how to communicate bad news to patients and their families.",
+   "ans": "[Many young doctors] spend most of their first year / at the hospital / learning how to communicate bad news / to patients and their families. / 많은 젊은 의사들은 병원에서의 첫해 대부분을 환자와 그 가족에게 나쁜 소식을 전하는 법을 배우는 데 보낸다."
+  },
+  {
+   "k": "chunk",
+   "q": "Most employers expect new graduates to have not only strong technical skills but also the ability to work well in diverse teams.",
+   "ans": "[Most employers] expect new graduates / to have not only strong technical skills / but also the ability / to work well in diverse teams. / 대부분의 고용주는 신입 졸업생이 뛰어난 기술적 역량뿐 아니라 다양한 사람들로 이루어진 팀에서 잘 일하는 능력도 갖추기를 기대한다."
+  },
+  {
+   "k": "chunk",
+   "q": "The promises the candidates made during the election campaign would cost far more than the city could afford to spend.",
+   "ans": "[The promises / the candidates made / during the election campaign] / would cost far more / than the city could afford to spend. / 후보자들이 선거 운동 중에 한 약속들을 지키려면 시가 쓸 수 있는 것보다 훨씬 많은 돈이 들 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "By offering free public transportation on weekends, the city hopes to reduce traffic in the downtown area and attract more visitors to local shops.",
+   "ans": "By offering free public transportation / on weekends, / [the city] hopes to reduce traffic / in the downtown area / and attract more visitors / to local shops. / 주말에 대중교통을 무료로 제공함으로써, 그 도시는 도심 지역의 교통량을 줄이고 지역 상점에 더 많은 방문객을 끌어들이기를 바란다."
+  },
+  {
+   "k": "chunk",
+   "q": "The photographs the astronauts took from the space station show how much of the forest the region has lost over the past twenty years.",
+   "ans": "[The photographs / the astronauts took / from the space station] / show / how much of the forest / the region has lost / over the past twenty years. / 우주 비행사들이 우주 정거장에서 찍은 사진은 그 지역이 지난 20년 동안 숲을 얼마나 많이 잃었는지를 보여 준다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 앱은 단지 단어를 번역하는 것 이상의 일을 한다. 사용자들이 원어민처럼 단어를 발음하도록 돕기도 한다.",
+   "bogi": "it also helps users / the app / pronounce them like native speakers / does more than just translate words;",
+   "ans": "The app does more than just translate words; it also helps users pronounce them like native speakers.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "유능한 교사는 정보를 전달하는 것 이상의 일을 한다. 그들은 학생들이 주변 세상에 대해 질문하도록 고무한다.",
+   "bogi": "to ask questions about the world around them / effective teachers / they inspire students / do more than deliver information;",
+   "ans": "Effective teachers do more than deliver information; they inspire students to ask questions about the world around them.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "자원봉사자들은 여름 축제 동안 관광객들이 해변에 남기고 간 플라스틱 쓰레기를 치우는 데 주말 내내 시간을 보냈다.",
+   "bogi": "the plastic waste that tourists had left on the beach during the summer festival / the volunteers / cleaning up / spent the entire weekend",
+   "ans": "The volunteers spent the entire weekend cleaning up the plastic waste that tourists had left on the beach during the summer festival.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 회사가 직원들이 새 소프트웨어를 쓰고 새로 바뀐 안전 규정을 따르도록 교육하는 데 해마다 수백만 달러를 쓴다.",
+   "bogi": "training employees / many companies / to use new software and follow updated safety regulations / spend millions of dollars every year",
+   "ans": "Many companies spend millions of dollars every year training employees to use new software and follow updated safety regulations.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 가족은 아이들의 학교 근처에서 형편에 맞는 아파트를 찾는 데 거의 여섯 달을 보냈다.",
+   "bogi": "search for an apartment / the family / they could afford near the children’s school / spent nearly six months",
+   "ans": "The family spent nearly six months searching for an apartment they could afford near the children’s school.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "대부분의 유권자는 새 시장이 선거 운동 중에 했던 약속, 특히 낡은 공립 학교를 보수하겠다는 약속을 지키기를 기대한다.",
+   "bogi": "especially the promise to renovate the old public schools / most voters / to keep the promises made during the campaign, / expect the new mayor",
+   "ans": "Most voters expect the new mayor to keep the promises made during the campaign, especially the promise to renovate the old public schools.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 코치는 모든 선수가 연습이 시작되기 적어도 30분 전에 도착하기를 기대한다.",
+   "bogi": "every player / the coach expects / to arrive at least thirty minutes before practice begins",
+   "ans": "The coach expects every player to arrive at least thirty minutes before practice begins.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "환자들은 치료에 동의하기 전에 의사가 그 치료의 잠재적 위험을 분명히 설명해 주기를 기대한다.",
+   "bogi": "to explain the potential risks of a treatment clearly before they agree to it / patients / expect doctors",
+   "ans": "Patients expect doctors to explain the potential risks of a treatment clearly before they agree to it.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 젊을 때 저지르는 실수는 흔히 책에서는 결코 배울 수 없는 교훈을 우리에게 가르쳐 준다.",
+   "bogi": "we could never learn from books / the mistakes we make when we are young / often teach us lessons",
+   "ans": "The mistakes we make when we are young often teach us lessons we could never learn from books.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 조부모님이 전쟁 뒤에 지으신 집은 지금도 마을로 이어지는 길 끝에 서 있다.",
+   "bogi": "still stands at the end of the road leading to the village / the house / my grandparents built after the war",
+   "ans": "The house my grandparents built after the war still stands at the end of the road leading to the village.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "나눠 주는 비닐봉지의 수를 줄임으로써, 그 슈퍼마켓은 5년 안에 쓰레기를 절반으로 줄이는 것을 목표로 한다.",
+   "bogi": "to cut its waste by half within five years / the supermarket / by reducing the number of plastic bags it hands out, / aims",
+   "ans": "By reducing the number of plastic bags it hands out, the supermarket aims to cut its waste by half within five years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "지역 농부들과 긴밀히 협력함으로써, 그 식당은 신선한 채소를 적당한 가격에 내놓을 수 있다.",
+   "bogi": "the restaurant manages / to serve fresh vegetables at reasonable prices / by working closely with local farmers,",
+   "ans": "By working closely with local farmers, the restaurant manages to serve fresh vegetables at reasonable prices.",
    "change": false
   }
  ],
@@ -1071,6 +1705,174 @@
     "환경 훼손의 증거를 보고 나면 사람들은 청원서에 서명하기를 더 꺼리게 된다."
    ],
    "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The Industrial Revolution did more than just invent new materials or machines. It invented a new process for manufacturing: the modern factory. Prior to around 1850, most piano shops used an apprentice system in which a master builder taught younger workers the skills of the trade, usually over the course of many years. The larger piano shops did have specialists — for example, one person who specialized in soundboards, another who made hammers, and so on. But even the largest piano makers of that time produced no more than 5-10 pianos per year per worker, as pianos were still made essentially one at a time. The development of a true piano factory occurred first in the United States, led by Jonas Chickering in Boston and later the Steinway family in New York City. These factories led to improvements in both efficiency and quality. For example, one of the factories of the time had its own iron casting facility where it made its metal plates, which were thought to be the best available.\n* apprentice: 견습생",
+   "q": "글에 따르면, 1850년경 이전의 견습생 제도에 대한 설명으로 가장 적절한 것은?",
+   "choices": [
+    "견습생이 1년 안에 피아노 제작 기술을 모두 익히게 했다.",
+    "미국의 대형 피아노 공장에서 처음 만들어진 제도였다.",
+    "1850년 이후에야 대부분의 작업장으로 널리 퍼졌다.",
+    "장인이 여러 해에 걸쳐 젊은 일꾼에게 기술을 가르쳤다.",
+    "금속판을 만드는 기술만 따로 떼어 가르치는 제도였다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The Industrial Revolution did more than just invent new materials or machines. It invented a new process for manufacturing: the modern factory. Prior to around 1850, most piano shops used an apprentice system in which a master builder taught younger workers the skills of the trade, usually over the course of many years. The larger piano shops did have specialists — for example, one person who specialized in soundboards, another who made hammers, and so on. But even the largest piano makers of that time produced no more than 5-10 pianos per year per worker, as pianos were still made essentially one at a time. The development of a true piano factory occurred first in the United States, led by Jonas Chickering in Boston and later the Steinway family in New York City. These factories led to improvements in both efficiency and quality. For example, one of the factories of the time had its own iron casting facility where it made its metal plates, which were thought to be the best available.\n* apprentice: 견습생",
+   "q": "글에 따르면, 진정한 피아노 공장의 발달에 대한 설명으로 가장 적절한 것은?",
+   "choices": [
+    "보스턴의 Jonas Chickering이 이끌었다.",
+    "뉴욕의 Steinway 가문이 가장 먼저 공장을 열었다.",
+    "유럽의 큰 작업장들에서 먼저 시작되었다.",
+    "효율은 높였지만 품질은 오히려 떨어뜨렸다.",
+    "금속판은 모두 외국 회사에서 사들여 썼다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "In a thesis-based doctoral programme, students typically spend a significant amount of time and effort researching a specific topic. While this deep dive into a particular area allows for thorough exploration and understanding, it can also result in narrowing the focus. As students become deeply absorbed in their research, they may spend less time exploring related fields or acquiring skills outside their immediate area of study. Consequently, this singular focus may limit the breadth of knowledge and skills developed during the programme, potentially hindering students’ ability to adapt to diverse career paths or address interdisciplinary challenges. Some universities in Europe have recognised the limitations of traditional thesis-based doctoral programmes and have started to implement more structured approaches. These structured programmes often combine research with coursework and training in transferable skills. By incorporating coursework, seminars, workshops and internships into the curriculum, they aim to provide students with a broader skill set and better prepare them for a variety of career paths beyond academia.\n* thesis-based: 논문 기반의",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Doctoral Students Should Avoid Internships",
+    "The Hidden Cost of Studying Abroad in Europe",
+    "Academia: The Only Career Path for PhD Holders",
+    "How to Choose a Research Topic in One Week",
+    "Deep but Narrow: Rethinking the Thesis PhD"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "In a thesis-based doctoral programme, students typically spend a significant amount of time and effort researching a specific topic. While this deep dive into a particular area allows for thorough exploration and understanding, it can also result in narrowing the focus. As students become deeply absorbed in their research, they may spend less time exploring related fields or acquiring skills outside their immediate area of study. Consequently, this singular focus may limit the breadth of knowledge and skills developed during the programme, potentially hindering students’ ability to adapt to diverse career paths or address interdisciplinary challenges. Some universities in Europe have recognised the limitations of traditional thesis-based doctoral programmes and have started to implement more structured approaches. These structured programmes often combine research with coursework and training in transferable skills. By incorporating coursework, seminars, workshops and internships into the curriculum, they aim to provide students with a broader skill set and better prepare them for a variety of career paths beyond academia.\n* thesis-based: 논문 기반의",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "박사 과정 학생은 한 주제만 깊이 연구해야 학계에서 성공할 수 있다.",
+    "인턴십은 연구 시간을 빼앗으므로 박사 과정에서 줄여야 한다.",
+    "논문 기반 과정의 좁은 초점을 보완하는 과정이 생기고 있다.",
+    "유럽 대학들은 박사 과정을 마치는 데 드는 기간을 크게 줄이고 있다.",
+    "학제 간 연구는 학생들의 연구 깊이를 떨어뜨리는 결과를 낳는다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "The renowned British philosopher Alfred North Whitehead asserted that “civilization advances by extending the number of operations we can perform without thinking about them.” Take, for example, the “advance” offered to civilization by the discount coupon, which allows consumers to assume that they will receive a reduced purchase price by presenting the coupon. The extent to which we have learned to operate mechanically on that assumption is illustrated in the experience of one automobile-tire company. Mailed-out coupons that ― because of a printing error ― offered no savings to recipients produced just as much customer response as did error-free coupons that offered substantial savings. The obvious but instructive point here is that we expect discount coupons to do double duty. Not only do we expect them to save us money, we also expect them to save us the time and mental energy required to think about how to do it. In today’s world, we need the first advantage to handle pocketbook strain; but we need the second advantage to handle something potentially more important ― brain strain.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the history of discount coupons in the automobile-tire industry",
+    "how coupons let us act without thinking and save effort",
+    "the mistakes companies often make when printing coupons",
+    "a philosopher’s criticism of modern consumer culture",
+    "the financial losses caused by misleading coupons"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "The renowned British philosopher Alfred North Whitehead asserted that “civilization advances by extending the number of operations we can perform without thinking about them.” Take, for example, the “advance” offered to civilization by the discount coupon, which allows consumers to assume that they will receive a reduced purchase price by presenting the coupon. The extent to which we have learned to operate mechanically on that assumption is illustrated in the experience of one automobile-tire company. Mailed-out coupons that ― because of a printing error ― offered no savings to recipients produced just as much customer response as did error-free coupons that offered substantial savings. The obvious but instructive point here is that we expect discount coupons to do double duty. Not only do we expect them to save us money, we also expect them to save us the time and mental energy required to think about how to do it. In today’s world, we need the first advantage to handle pocketbook strain; but we need the second advantage to handle something potentially more important ― brain strain.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "Whitehead는 생각 없이 하는 일이 늘면 문명이 후퇴한다고 했다.",
+    "인쇄 오류로 할인이 없던 쿠폰은 고객 반응을 거의 얻지 못했다.",
+    "타이어 회사의 경험은 우리가 쿠폰에 기계적으로 반응함을 보여 준다.",
+    "필자는 돈을 아끼는 것이 생각을 아끼는 것보다 더 중요하다고 본다.",
+    "오류 없는 쿠폰도 고객에게 할인을 전혀 제공하지 않았다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Usually, innovative high-tech products have low price elasticity. This means that high variation in price, an increase as well as a decrease, does not significantly modify demand. These high-tech products have few substitutes, meaning that the costs to switch to another product are high. Additionally, at the first stage of the technology, buyers ― either innovators or forerunners ― are less sensitive to price than to additional performance; they often have deep pockets or are ready to spend a lot for a new innovative and outstanding product. For instance, with its new product range, a high-end mobile phone manufacturer is aiming at the 3% of millionaire households with assets of more than $2.5 million; those are customers who are ready to accept the price range the manufacturer has set. At that stage, the competitors are not interested in lowering their price significantly whatsoever, because they are chasing the same categories of customers, not sensitive to price. Furthermore, the high price of these products is often perceived as a sign of quality and reinforces a customer’s confidence in the company.\n* elasticity: 탄력성",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why High Prices Don’t Scare Off Early Tech Buyers",
+    "Cutting Prices: The Fastest Way to Win Early Buyers",
+    "How Millionaires Choose Their Mobile Phones",
+    "The Rapid Fall of High-Tech Product Prices",
+    "Competition Drives Innovation in the Phone Market"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Usually, innovative high-tech products have low price elasticity. This means that high variation in price, an increase as well as a decrease, does not significantly modify demand. These high-tech products have few substitutes, meaning that the costs to switch to another product are high. Additionally, at the first stage of the technology, buyers ― either innovators or forerunners ― are less sensitive to price than to additional performance; they often have deep pockets or are ready to spend a lot for a new innovative and outstanding product. For instance, with its new product range, a high-end mobile phone manufacturer is aiming at the 3% of millionaire households with assets of more than $2.5 million; those are customers who are ready to accept the price range the manufacturer has set. At that stage, the competitors are not interested in lowering their price significantly whatsoever, because they are chasing the same categories of customers, not sensitive to price. Furthermore, the high price of these products is often perceived as a sign of quality and reinforces a customer’s confidence in the company.\n* elasticity: 탄력성",
+   "q": "글의 내용으로 보아, 첨단 기술 초기 단계에 경쟁사들이 가격을 크게 낮추지 않는 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "생산 비용이 너무 높아 가격을 낮출 여유가 없어서",
+    "정부가 첨단 제품의 가격을 미리 정해 두어서",
+    "고객들이 낮은 가격을 품질이 좋다는 표시로 여겨서",
+    "가격에 민감하지 않은 고객을 함께 쫓고 있어서",
+    "대체재가 많아 고객이 쉽게 다른 제품으로 옮겨 가서"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap — or potentially cheap — natures. Reproducing life within the cash nexus is expensive, and it grows more expensive over time. Workers’ wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we’ve recently seen bring about populist protests in the United States and the United Kingdom. Workers demand dignity, and their labor becomes expensive. Production processes burn through an island, and energy is no longer cheap. The climate changes, and crops can no longer grow as abundantly as they once did. Frontiers are so important in these processes because they offer places where the new cheap things can be seized — and the cheap work of humans and other natures can be forcefully taken.\n* cash nexus: 현금 거래 관계",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Cash Everywhere: The Strength of Modern Capitalism",
+    "Why Capitalism Keeps Searching for New Frontiers",
+    "How Populist Protests Changed Economic Policy",
+    "Cheap Energy: A Gift That Never Runs Out",
+    "The Climate Crisis and the Future of Farming"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Capitalism is not a system where cash is everywhere but rather one in which islands of cash exchange exist within oceans of cheap — or potentially cheap — natures. Reproducing life within the cash nexus is expensive, and it grows more expensive over time. Workers’ wages can be frozen, even rolled back, but in the end inequality leads to crises of the kind we’ve recently seen bring about populist protests in the United States and the United Kingdom. Workers demand dignity, and their labor becomes expensive. Production processes burn through an island, and energy is no longer cheap. The climate changes, and crops can no longer grow as abundantly as they once did. Frontiers are so important in these processes because they offer places where the new cheap things can be seized — and the cheap work of humans and other natures can be forcefully taken.\n* cash nexus: 현금 거래 관계",
+   "q": "글에서 값싼 것들이 비싸지는 예로 언급되지 않은 것은?",
+   "choices": [
+    "노동자들이 존엄성을 요구해 노동이 비싸진다.",
+    "생산 과정이 섬을 고갈시켜 에너지가 값싸지 않게 된다.",
+    "기후가 변해 작물이 예전만큼 풍부하게 자라지 못한다.",
+    "임금을 묶어 두어도 불평등이 결국 위기로 이어진다.",
+    "원자재 수입 관세가 올라 공장 운영비가 늘어난다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Some people are more likely to cheat and steal after purchasing “eco-friendly” products, probably because they feel licensed to do so since they morally account the “eco-friendly” choice as a “good” deed. Moral licensing has also been observed in the context of cooperation for the good of the environment. When people are reminded of deeds they have done that they know were harmful to the environment, they might be left with a feeling of “eco-guilt.” People who experience eco-guilt seek pro-environmental actions to compensate for this guilt and restore balance. In their search for such a balance, people are inclined to believe in “quick-fixes,” because they want to re-establish the moral balance and escape the guilt as quickly and easily as possible. In the same way that people may change their attitudes to reduce inconsistencies between attitudes and behavior, people may also change their evaluation of past environmentally burdening behaviors and future environmentally friendly behaviors. For instance, people are more likely to sign a petition addressing environmental damage after viewing evidence of human-caused environmental damage.\n* petition: 청원서",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "환경 죄책감을 느끼면 도덕적 균형을 되찾으려 친환경 행동을 한다.",
+    "친환경 제품을 사는 사람들은 대체로 다른 일에서도 더 도덕적으로 행동한다.",
+    "환경 죄책감은 사람들이 환경 문제를 외면하고 잊어버리게 만든다.",
+    "빠르고 쉬운 임시방편은 환경 문제를 해결하는 가장 효과적인 방법이다.",
+    "청원서에 서명하는 일은 환경 보호에 실질적인 도움이 되지 않는다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Some people are more likely to cheat and steal after purchasing “eco-friendly” products, probably because they feel licensed to do so since they morally account the “eco-friendly” choice as a “good” deed. Moral licensing has also been observed in the context of cooperation for the good of the environment. When people are reminded of deeds they have done that they know were harmful to the environment, they might be left with a feeling of “eco-guilt.” People who experience eco-guilt seek pro-environmental actions to compensate for this guilt and restore balance. In their search for such a balance, people are inclined to believe in “quick-fixes,” because they want to re-establish the moral balance and escape the guilt as quickly and easily as possible. In the same way that people may change their attitudes to reduce inconsistencies between attitudes and behavior, people may also change their evaluation of past environmentally burdening behaviors and future environmentally friendly behaviors. For instance, people are more likely to sign a petition addressing environmental damage after viewing evidence of human-caused environmental damage.\n* petition: 청원서",
+   "q": "글의 내용으로 보아, 다음 빈칸에 들어갈 말로 가장 적절한 것은?\nAfter buying “eco-friendly” products, some people may feel ______ to behave badly, because they count the purchase as a good deed.",
+   "choices": [
+    "afraid",
+    "ashamed",
+    "entitled",
+    "forced",
+    "unwilling"
+   ],
+   "ans": "③"
   }
  ],
  "writing": [
@@ -1105,7 +1907,7 @@
   {
    "k": "arrange",
    "ko": "할인 쿠폰은 소비자들이 그것을 제시함으로써 할인된 가격을 받을 것이라고 가정하게 해 준다.",
-   "bogi": "by present them / allow consumers / discount coupons / assume that they will receive a reduced price",
+   "bogi": "by present them / allow consumers / discount coupons / to assume that they will receive a reduced price",
    "ans": "Discount coupons allow consumers to assume that they will receive a reduced price by presenting them.",
    "change": true
   },
@@ -1221,9 +2023,162 @@
    "k": "fix",
    "q": "The report that the committee published last month warning that the city’s water supply will not be adequate by 2035.",
    "ans": "warning → warns"
+  },
+  {
+   "k": "arrange",
+   "ko": "운전하면서 문자 메시지를 보내는 것은 대부분의 운전자가 믿는 것보다 훨씬 더 위험한데, 이 때문에 많은 나라가 그것을 불법으로 정했다.",
+   "bogi": "than most drivers believe, / which is why many countries have made it illegal / send text messages while driving / is far more dangerous",
+   "ans": "Sending text messages while driving is far more dangerous than most drivers believe, which is why many countries have made it illegal.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 시장은 도심의 고질적인 교통 체증을 줄이기 위해 새 버스 전용 차로를 만들겠다고 약속했다.",
+   "bogi": "to build new bus lanes / promised / the mayor / to reduce the chronic traffic congestion in the city center",
+   "ans": "The mayor promised to build new bus lanes to reduce the chronic traffic congestion in the city center.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "화재로 피해를 입은 가족들은 시가 제공한 임시 주택에서 겨울을 보냈다.",
+   "bogi": "spent the winter / provide by the city / the families affect by the fire / in temporary housing",
+   "ans": "The families affected by the fire spent the winter in temporary housing provided by the city.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 콘서트는 폭우 때문에 취소되어, 다른 도시에서 찾아온 수천 명의 팬을 실망시켰다.",
+   "bogi": "disappoint thousands of fans / who had traveled from other cities / the concert was canceled because of the heavy rain,",
+   "ans": "The concert was canceled because of the heavy rain, disappointing thousands of fans who had traveled from other cities.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 학생이 반 친구들 앞에서 바보처럼 보일까 봐 두려워서 수업 중에 질문하기를 피한다.",
+   "bogi": "because they are afraid of looking foolish in front of their classmates / asking questions in class / many students avoid",
+   "ans": "Many students avoid asking questions in class because they are afraid of looking foolish in front of their classmates.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "여행 전에 우리는 브레이크가 제대로 작동하는지 확인하려고 정비사에게 차를 점검받았다.",
+   "bogi": "check by a mechanic / to make sure the brakes were working properly / before the trip, we had our car",
+   "ans": "Before the trip, we had our car checked by a mechanic to make sure the brakes were working properly.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "온라인 뱅킹은 고객들이 지점을 방문하지 않고도 언제든지 송금할 수 있게 해 주는데, 이는 시골 지역에 사는 사람들에게 특히 편리하다.",
+   "bogi": "enables customers / which is especially convenient for people living in rural areas / to transfer money at any time without visiting a branch, / online banking",
+   "ans": "Online banking enables customers to transfer money at any time without visiting a branch, which is especially convenient for people living in rural areas.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "세 번 실패한 뒤, 그 연구팀은 마침내 쥐에게 효과가 있는 백신을 만들어 내는 데 성공했다.",
+   "bogi": "the research team finally succeeded in / produce a vaccine that worked on mice / having fail three times,",
+   "ans": "Having failed three times, the research team finally succeeded in producing a vaccine that worked on mice.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 늙은 개는 주인이 늘 집으로 돌아오던 길에 눈을 고정한 채 문 옆에 누워 있었다.",
+   "bogi": "its owner usually took home / fix on the road / the old dog lay by the door with its eyes",
+   "ans": "The old dog lay by the door with its eyes fixed on the road its owner usually took home.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "수술 후 의사가 내게 해 준 조언은 내가 예상보다 훨씬 더 빨리 회복해 한 달 안에 직장에 복귀하도록 도와주었다.",
+   "bogi": "helped me recover much faster than expected / the advice / and return to work within a month / the doctor gave me after the surgery",
+   "ans": "The advice the doctor gave me after the surgery helped me recover much faster than expected and return to work within a month.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "자신이 먹는 것을 일지로 기록하는 것은 건강하지 못한 습관을 알아차리는 가장 쉬운 방법 중 하나이다.",
+   "bogi": "one of the easiest ways to notice unhealthy habits / keep a journal of what you eat / is",
+   "ans": "Keeping a journal of what you eat is one of the easiest ways to notice unhealthy habits.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "나이 든 주인은 자기 가족이 3대에 걸쳐 운영해 온 빵집을 팔기를 거부했다.",
+   "bogi": "that his family had run / the elderly owner / for three generations / refused to sell the bakery",
+   "ans": "The elderly owner refused to sell the bakery that his family had run for three generations.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "새 지하철 노선이 지난달 개통되어, 두 도시 사이의 이동 시간을 거의 절반으로 줄였다.",
+   "bogi": "by almost half / cut the travel time between the two cities / the new subway line opened last month,",
+   "ans": "The new subway line opened last month, cutting the travel time between the two cities by almost half.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 학생이 점심을 많이 먹은 뒤 오후에 집중하기가 어렵다고 느끼는데, 환기가 잘 안 되는 교실에서는 특히 그렇다.",
+   "bogi": "it difficult / many students find / especially in classrooms with poor ventilation / to concentrate in the afternoon after a heavy lunch,",
+   "ans": "Many students find it difficult to concentrate in the afternoon after a heavy lunch, especially in classrooms with poor ventilation.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "The museum staff cleaned the ancient statues carefully and covering them with soft cloth before moving them to the new building.",
+   "ans": "covering → covered"
+  },
+  {
+   "k": "fix",
+   "q": "The documents the police found in the suspect’s car proving that he had been in the city on the night of the robbery.",
+   "ans": "proving → proved"
+  },
+  {
+   "k": "fix",
+   "q": "Many teenagers suffer from insomnia as a result of spend hours on social media late at night.",
+   "ans": "spend → spending"
+  },
+  {
+   "k": "fix",
+   "q": "Although the train was delayed for three hours, most of the passengers did not mind to wait because the staff kept them informed.",
+   "ans": "to wait → waiting"
+  },
+  {
+   "k": "fix",
+   "q": "The farmers built a high electric fence around their fields keep wild boars from destroying the crops at night.",
+   "ans": "keep → to keep"
+  },
+  {
+   "k": "fix",
+   "q": "The seats reserving for elderly passengers on the subway are often taken by young people who pretend not to notice.",
+   "ans": "reserving → reserved"
+  },
+  {
+   "k": "fix",
+   "q": "The fire spread quickly through the dry forest, destroyed dozens of homes and forcing thousands of people to leave the area.",
+   "ans": "destroyed → destroying"
+  },
+  {
+   "k": "fix",
+   "q": "The young chef became famous for combine traditional Korean ingredients with French cooking techniques in an unprecedented way.",
+   "ans": "combine → combining"
+  },
+  {
+   "k": "fix",
+   "q": "The new manager made all of the employees to attend a mandatory two-day training session on customer service and workplace hygiene.",
+   "ans": "to attend → attend"
+  },
+  {
+   "k": "fix",
+   "q": "Building more than five hundred years ago, the stone bridge is still used by farmers to cross the river every day.",
+   "ans": "Building → Built"
   }
  ],
  "translation": [
+  {
+   "k": "tr",
+   "q": "The Industrial Revolution did more than just invent new materials or machines.",
+   "ans": "산업 혁명은 단지 새로운 재료나 기계를 발명하는 것 이상의 일을 했다."
+  },
   {
    "k": "tr",
    "q": "It invented a new process for manufacturing: the modern factory.",
@@ -1251,6 +2206,21 @@
   },
   {
    "k": "tr",
+   "q": "These factories led to improvements in both efficiency and quality.",
+   "ans": "이러한 공장들은 효율과 품질 모두의 향상으로 이어졌다."
+  },
+  {
+   "k": "tr",
+   "q": "For example, one of the factories of the time had its own iron casting facility where it made its metal plates, which were thought to be the best available.",
+   "ans": "예를 들어, 당시 공장들 중 하나는 자체 철 주조 시설을 갖추고 그곳에서 금속판을 만들었는데, 그 금속판은 구할 수 있는 것 중 최고로 여겨졌다."
+  },
+  {
+   "k": "tr",
+   "q": "In a thesis-based doctoral programme, students typically spend a significant amount of time and effort researching a specific topic.",
+   "ans": "논문 기반 박사 과정에서 학생들은 보통 특정 주제를 연구하는 데 상당한 시간과 노력을 들인다."
+  },
+  {
+   "k": "tr",
    "q": "While this deep dive into a particular area allows for thorough exploration and understanding, it can also result in narrowing the focus.",
    "ans": "특정 분야로 이렇게 깊이 파고드는 것은 철저한 탐구와 이해를 가능하게 하지만, 초점을 좁히는 결과를 낳을 수도 있다."
   },
@@ -1268,6 +2238,11 @@
    "k": "tr",
    "q": "Some universities in Europe have recognised the limitations of traditional thesis-based doctoral programmes and have started to implement more structured approaches.",
    "ans": "유럽의 일부 대학들은 전통적인 논문 기반 박사 과정의 한계를 인식하고 더 구조화된 방식을 시행하기 시작했다."
+  },
+  {
+   "k": "tr",
+   "q": "These structured programmes often combine research with coursework and training in transferable skills.",
+   "ans": "이러한 구조화된 과정은 흔히 연구를 수업 및 여러 분야에 옮겨 쓸 수 있는 기술의 훈련과 결합한다."
   },
   {
    "k": "tr",
@@ -1301,6 +2276,16 @@
   },
   {
    "k": "tr",
+   "q": "Not only do we expect them to save us money, we also expect them to save us the time and mental energy required to think about how to do it.",
+   "ans": "우리는 그것들이 우리에게 돈을 아껴 주기를 기대할 뿐만 아니라, 그것을 어떻게 할지 생각하는 데 필요한 시간과 정신적 에너지도 아껴 주기를 기대한다."
+  },
+  {
+   "k": "tr",
+   "q": "In today’s world, we need the first advantage to handle pocketbook strain; but we need the second advantage to handle something potentially more important ― brain strain.",
+   "ans": "오늘날 세상에서 우리는 주머니 사정의 부담을 다루기 위해 첫 번째 이점이 필요하지만, 잠재적으로 더 중요한 것, 즉 두뇌의 부담을 다루기 위해 두 번째 이점이 필요하다."
+  },
+  {
+   "k": "tr",
    "q": "Usually, innovative high-tech products have low price elasticity.",
    "ans": "대개 혁신적인 첨단 기술 제품은 가격 탄력성이 낮다."
   },
@@ -1313,6 +2298,16 @@
    "k": "tr",
    "q": "These high-tech products have few substitutes, meaning that the costs to switch to another product are high.",
    "ans": "이러한 첨단 기술 제품은 대체재가 거의 없는데, 이는 다른 제품으로 바꾸는 비용이 높다는 것을 의미한다."
+  },
+  {
+   "k": "tr",
+   "q": "Additionally, at the first stage of the technology, buyers ― either innovators or forerunners ― are less sensitive to price than to additional performance; they often have deep pockets or are ready to spend a lot for a new innovative and outstanding product.",
+   "ans": "게다가 기술의 첫 단계에서 구매자들은, 혁신가이든 선구자이든, 추가 성능보다 가격에 덜 민감하다. 그들은 흔히 돈이 많거나 새롭고 혁신적이며 뛰어난 제품에 많은 돈을 쓸 준비가 되어 있다."
+  },
+  {
+   "k": "tr",
+   "q": "For instance, with its new product range, a high-end mobile phone manufacturer is aiming at the 3% of millionaire households with assets of more than $2.5 million; those are customers who are ready to accept the price range the manufacturer has set.",
+   "ans": "예를 들어, 한 고급 휴대 전화 제조업체는 새 제품군으로 자산이 250만 달러가 넘는 백만장자 가구의 3%를 겨냥하고 있는데, 그들은 그 제조업체가 정한 가격대를 받아들일 준비가 된 고객들이다."
   },
   {
    "k": "tr",

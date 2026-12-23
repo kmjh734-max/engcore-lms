@@ -369,6 +369,196 @@
    "hint": "o",
    "ans": "outweigh",
    "ko": "대부분의 사람들에게 규칙적인 운동의 이점은 다칠 수 있는 작은 위험보다 훨씬 더 크다."
+  },
+  {
+   "k": "context",
+   "q": "Please ____ my thanks to your parents for the wonderful dinner they made for us last night.",
+   "hint": "c",
+   "ans": "convey",
+   "ko": "어젯밤 우리를 위해 멋진 저녁을 만들어 주신 너희 부모님께 고맙다는 내 말을 전해 줘."
+  },
+  {
+   "k": "context",
+   "q": "Every year, the city ____ a large part of its budget on cleaning the streets after the spring festival.",
+   "hint": "e",
+   "ans": "expends",
+   "ko": "해마다 그 시는 예산의 많은 부분을 봄 축제 뒤 거리를 청소하는 데 쓴다."
+  },
+  {
+   "k": "context",
+   "q": "Because every road into the city was closed by the flood, a long delay was ____: there was simply no way to prevent it.",
+   "hint": "u",
+   "ans": "unavoidable",
+   "ko": "도시로 들어가는 모든 도로가 홍수로 막혀서 긴 지연은 피할 수 없었다. 그것을 막을 방법이 전혀 없었다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ of the tax system makes it difficult for ordinary people to fill out the forms without help.",
+   "hint": "c",
+   "ans": "complexity",
+   "ko": "세금 제도의 복잡성 때문에 보통 사람들은 도움 없이 서류를 작성하기 어렵다."
+  },
+  {
+   "k": "context",
+   "q": "Doctors decided to ____ the sick patient in a separate room to stop the disease from spreading.",
+   "hint": "i",
+   "ans": "isolate",
+   "ko": "의사들은 병이 퍼지는 것을 막기 위해 그 아픈 환자를 별도의 방에 격리하기로 했다."
+  },
+  {
+   "k": "context",
+   "q": "Parents should set clear ____ for how much time their children spend on smartphones and games, especially on nights before important exams.",
+   "hint": "b",
+   "ans": "boundaries",
+   "ko": "부모는 특히 중요한 시험 전날 밤에 자녀가 스마트폰과 게임에 쓰는 시간에 분명한 경계(한계)를 정해야 한다."
+  },
+  {
+   "k": "context",
+   "q": "Careful ____ of the birds over several months showed that they always returned to the same tree at sunset.",
+   "hint": "o",
+   "ans": "observation",
+   "ko": "몇 달에 걸쳐 새들을 주의 깊게 관찰한 결과, 새들이 해 질 무렵 늘 같은 나무로 돌아온다는 것이 드러났다."
+  },
+  {
+   "k": "context",
+   "q": "The school offers both ____ activities, such as soccer and swimming, and cultural activities, such as music and art.",
+   "hint": "a",
+   "ans": "athletic",
+   "ko": "그 학교는 축구와 수영 같은 운동 활동과 음악과 미술 같은 문화 활동을 모두 제공한다."
+  },
+  {
+   "k": "context",
+   "q": "After three hours of walking on a broken ankle, the hiker could not ____ the pain any longer and called for help.",
+   "hint": "e",
+   "ans": "endure",
+   "ko": "부러진 발목으로 세 시간을 걸은 뒤, 그 등산객은 더 이상 고통을 견딜 수 없어 도움을 요청했다."
+  },
+  {
+   "k": "context",
+   "q": "Some common garden plants are ____ to cats; even a small bite of their leaves can make a cat seriously ill.",
+   "hint": "t",
+   "ans": "toxic",
+   "ko": "흔한 정원 식물 가운데 일부는 고양이에게 독성이 있어서, 잎을 조금만 씹어도 고양이가 심하게 아플 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Charts and photos are ____ aids that help students understand difficult ideas through their eyes rather than their ears.",
+   "hint": "v",
+   "ans": "visual",
+   "ko": "도표와 사진은 학생들이 어려운 개념을 귀보다 눈을 통해 이해하도록 돕는 시각 자료이다."
+  },
+  {
+   "k": "context",
+   "q": "Compared with modern LED bulbs, old-fashioned light bulbs are highly ____, turning most of their electricity into heat instead of light.",
+   "hint": "i",
+   "ans": "inefficient",
+   "ko": "현대의 LED 전구와 비교하면 옛날식 전구는 매우 비효율적이어서, 전기의 대부분을 빛이 아니라 열로 바꾼다."
+  },
+  {
+   "k": "context",
+   "q": "My little brother is so ____ with dinosaurs that he can name more than a hundred different kinds.",
+   "hint": "o",
+   "ans": "obsessed",
+   "ko": "내 남동생은 공룡에 너무 사로잡혀 있어서 백 가지가 넘는 종류의 이름을 댈 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Three loud explosions were heard in quick ____, one right after another, near the old factory.",
+   "hint": "s",
+   "ans": "succession",
+   "ko": "오래된 공장 근처에서 큰 폭발음 세 번이 하나 바로 뒤에 또 하나씩 빠르게 연달아 들렸다."
+  },
+  {
+   "k": "context",
+   "q": "The first lesson of the course was purely ____, covering the ideas behind the experiment rather than how to actually carry it out.",
+   "hint": "c",
+   "ans": "conceptual",
+   "ko": "그 강좌의 첫 수업은 순전히 개념적인 것이어서, 실험을 실제로 어떻게 하는지보다 그 바탕에 있는 생각을 다루었다."
+  },
+  {
+   "k": "context",
+   "q": "Much of the information in this old guidebook is of little ____ to today’s travelers, because most of the shops and hotels it lists have closed.",
+   "hint": "r",
+   "ans": "relevance",
+   "ko": "이 오래된 안내 책자의 정보 대부분은 오늘날의 여행자와 거의 관련이 없는데, 거기 실린 가게와 호텔 대부분이 문을 닫았기 때문이다."
+  },
+  {
+   "k": "context",
+   "q": "This small snake carries a powerful ____ in its bite that can stop a person’s breathing within an hour.",
+   "hint": "t",
+   "ans": "toxin",
+   "ko": "이 작은 뱀은 한 시간 안에 사람의 호흡을 멈추게 할 수 있는 강력한 독소를 이빨에 지니고 있다."
+  },
+  {
+   "k": "context",
+   "q": "The two buttons on the machine look so similar that they often ____ new users, who end up pressing the wrong one.",
+   "hint": "c",
+   "ans": "confuse",
+   "ko": "그 기계의 두 버튼은 아주 비슷해 보여서 처음 쓰는 사람들을 자주 헷갈리게 하고, 그들은 결국 엉뚱한 버튼을 누르게 된다."
+  },
+  {
+   "k": "context",
+   "q": "Without the ____ of television and smartphones, the children at the summer camp spent their evenings reading and talking with one another.",
+   "hint": "d",
+   "ans": "distraction",
+   "ko": "텔레비전과 스마트폰에 주의를 빼앗기는 일이 없자, 여름 캠프의 아이들은 저녁 시간을 책을 읽고 서로 이야기하며 보냈다."
+  },
+  {
+   "k": "context",
+   "q": "The new digital thermometer measures body temperature with great ____ in just two seconds.",
+   "hint": "a",
+   "ans": "accuracy",
+   "ko": "새 디지털 체온계는 단 2초 만에 체온을 매우 정확하게 잰다."
+  },
+  {
+   "k": "spell",
+   "q": "단순화하다 (‘단순화된’의 동사형)",
+   "ans": "simplify"
+  },
+  {
+   "k": "spell",
+   "q": "관련 있는, 적절한 (‘적절성, 관련성’의 형용사형)",
+   "ans": "relevant"
+  },
+  {
+   "k": "spell",
+   "q": "효율, 능률 (‘비효율적인’과 어원이 같은 명사)",
+   "ans": "efficiency"
+  },
+  {
+   "k": "spell",
+   "q": "운동선수 (‘운동의, 운동 경기의’와 어원이 같은 명사)",
+   "ans": "athlete"
+  },
+  {
+   "k": "spell",
+   "q": "개념 (‘개념의’의 명사형)",
+   "ans": "concept"
+  },
+  {
+   "k": "spell",
+   "q": "망설이다, 주저하다 (‘주저하는’의 동사형)",
+   "ans": "hesitate"
+  },
+  {
+   "k": "spell",
+   "q": "고립, 분리 (‘분리하다, 고립시키다’의 명사형)",
+   "ans": "isolation"
+  },
+  {
+   "k": "spell",
+   "q": "효과, 영향 (‘효과적인’과 어원이 같은 명사)",
+   "ans": "effect"
+  },
+  {
+   "k": "spell",
+   "q": "시력, 시야 (‘시각적인’과 어원이 같은 명사)",
+   "ans": "vision"
+  },
+  {
+   "k": "spell",
+   "q": "피하다 (‘피할 수 없는’과 어원이 같은 동사)",
+   "ans": "avoid"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "The new history museum, <u>①designed</u> by a young local architect, opened near the river last spring. Inside, visitors can see clay pots <u>②made</u> by people who lived in this area thousands of years ago. The museum guides <u>③explaining</u> the history of each pot with simple and clear words, and many children enjoy <u>④asking</u> them questions. Visitors are not allowed <u>⑤to touch</u> the pots, but they can take photos.",
    "ans": "③"
+  },
+  {
+   "k": "pick",
+   "q": "As part of a major renovation project, the municipal workers repaired the broken streetlights on our block and [ replaced / replacing ] the old benches near the bus stop.",
+   "ans": "replaced"
+  },
+  {
+   "k": "pick",
+   "q": "Every morning my grandfather reads the newspaper on the balcony and [ writing / writes ] short notes about the news he finds interesting.",
+   "ans": "writes"
+  },
+  {
+   "k": "pick",
+   "q": "The guide at the national museum smiled at the visitors and [ explained / explaining ] the history of each painting in simple language.",
+   "ans": "explained"
+  },
+  {
+   "k": "pick",
+   "q": "The bicycle that my uncle gave me for my birthday [ needing / needs ] new tires before the long ride next weekend.",
+   "ans": "needs"
+  },
+  {
+   "k": "pick",
+   "q": "Most teachers agree that a good night’s sleep before an important exam [ improves / improving ] students’ memory and concentration far more than a night of intensive studying.",
+   "ans": "improves"
+  },
+  {
+   "k": "pick",
+   "q": "The documentary we watched in science class yesterday [ showing / showed ] how plastic waste travels from rivers to the open ocean.",
+   "ans": "showed"
+  },
+  {
+   "k": "pick",
+   "q": "[ Recycling / Recycle ] old newspapers and glass bottles at home is one of the easiest ways to protect the environment.",
+   "ans": "Recycling"
+  },
+  {
+   "k": "pick",
+   "q": "[ Learn / Learning ] to play a musical instrument at an early age helps children develop patience and confidence.",
+   "ans": "Learning"
+  },
+  {
+   "k": "pick",
+   "q": "[ To explain / Explain ] complex scientific ideas in simple words requires a deep understanding of the subject.",
+   "ans": "To explain"
+  },
+  {
+   "k": "pick",
+   "q": "The students in the drama club have decided [ performing / to perform ] a short play at the school festival in December.",
+   "ans": "to perform"
+  },
+  {
+   "k": "pick",
+   "q": "Most of the passengers on the crowded train didn’t mind [ standing / to stand ] for the short trip to the next city.",
+   "ans": "standing"
+  },
+  {
+   "k": "pick",
+   "q": "After a prolonged debate, the two teams finally agreed [ sharing / to share ] the prize money from the science competition.",
+   "ans": "to share"
+  },
+  {
+   "k": "pick",
+   "q": "The scientists traveled to a remote island [ to observe / observe ] the rare birds that nest there every spring, when the island is closed to tourists.",
+   "ans": "to observe"
+  },
+  {
+   "k": "pick",
+   "q": "[ Reach / To reach ] the top of the mountain before sunset, the climbers left their camp at four in the morning.",
+   "ans": "To reach"
+  },
+  {
+   "k": "pick",
+   "q": "My older sister saves part of her allowance every month [ buying / to buy ] a new camera for the photography class she started at the community center.",
+   "ans": "to buy"
+  },
+  {
+   "k": "pick",
+   "q": "The paintings [ displayed / were displayed ] in the main hall of the gallery were created by young artists from local high schools, according to the curator.",
+   "ans": "displayed"
+  },
+  {
+   "k": "pick",
+   "q": "The enthusiastic students [ waited / waiting ] in line outside the concert hall for several hours were given free bottles of water by the staff.",
+   "ans": "waiting"
+  },
+  {
+   "k": "pick",
+   "q": "The bridge [ connecting / connects ] the two villages on either side of the river was built more than a century ago.",
+   "ans": "connecting"
+  },
+  {
+   "k": "pick",
+   "q": "The strong wind blew all night along the coast, [ knocked / knocking ] down several trees and power lines in the village.",
+   "ans": "knocking"
+  },
+  {
+   "k": "pick",
+   "q": "The audience stood up at the end of the concert, [ clapping / clapped ] loudly for the young pianist for several minutes.",
+   "ans": "clapping"
+  },
+  {
+   "k": "pick",
+   "q": "The old factory released toxic chemicals into the river for years without any inspection, [ killing / kills ] thousands of fish and birds in the area.",
+   "ans": "killing"
+  },
+  {
+   "k": "pick",
+   "q": "Before [ submit / submitting ] your essay to the teacher, read it aloud once to check for spelling and grammar mistakes that you may have missed.",
+   "ans": "submitting"
+  },
+  {
+   "k": "pick",
+   "q": "The children learned a lot about the ocean by [ visiting / visit ] the aquarium with their science teacher last month.",
+   "ans": "visiting"
+  },
+  {
+   "k": "pick",
+   "q": "My father is used to [ getting / get ] up at five in the morning because he has worked at a bakery for twenty years.",
+   "ans": "getting"
+  },
+  {
+   "k": "pick",
+   "q": "The participants remained [ silently / silent ] while the principal announced the results of the national science contest.",
+   "ans": "silent"
+  },
+  {
+   "k": "pick",
+   "q": "Many visitors find the narrow streets of the old town [ charming / charmingly ], especially in the early evening.",
+   "ans": "charming"
+  },
+  {
+   "k": "pick",
+   "q": "The fresh flowers on the kitchen table made the whole room smell [ sweetly / sweet ] for several days.",
+   "ans": "sweet"
+  },
+  {
+   "k": "pick",
+   "q": "The coach had all the players [ to drink / drink ] plenty of water during the break because the weather was extremely hot and humid that day.",
+   "ans": "drink"
+  },
+  {
+   "k": "pick",
+   "q": "The librarian asked the noisy students [ to lower / lower ] their voices because other people were trying to study.",
+   "ans": "to lower"
+  },
+  {
+   "k": "pick",
+   "q": "Volunteers at the animal shelter helped the injured dog [ walking / walk ] again after weeks of patient training and a careful diagnosis by a local vet.",
+   "ans": "walk"
+  },
+  {
+   "k": "ox",
+   "q": "The museum staff cleaned the ancient statues carefully and <u>covering</u> them with soft cloth before the long winter break.",
+   "ans": "X → covered"
+  },
+  {
+   "k": "ox",
+   "q": "The farmers harvested the rice in early October and <u>stored</u> it in a dry warehouse near the village.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The novel that my English teacher recommends to every new student <u>telling</u> the story of a girl who loses her memory after a car accident.",
+   "ans": "X → tells"
+  },
+  {
+   "k": "ox",
+   "q": "Researchers found that the small fish in this lake <u>depend</u> on the plants along the shore, so the town carefully protects the lake’s biodiversity.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Make</u> new friends and getting used to new teachers can be hard at first for students who change schools in the middle of the year.",
+   "ans": "X → Making"
+  },
+  {
+   "k": "ox",
+   "q": "<u>To speak</u> in front of a large audience without any notes requires a lot of practice and confidence.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "My brother finally finished <u>to paint</u> the fence around our garden after working on it all weekend.",
+   "ans": "X → painting"
+  },
+  {
+   "k": "ox",
+   "q": "Many young people hope <u>to find</u> jobs that allow them to work from home a few days a week, even if the pay is lower.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Our class went to the park early on Sunday morning <u>pick</u> up the trash left after the festival.",
+   "ans": "X → to pick"
+  },
+  {
+   "k": "ox",
+   "q": "<u>To get</u> good seats for the concert, my friends and I arrived at the hall two hours early.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The letters <u>sent</u> by the students to the soldiers overseas were full of warm and hopeful messages.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The woman <u>delivered</u> packages in our neighborhood greets every child she meets with a big smile.",
+   "ans": "X → delivering"
+  },
+  {
+   "k": "ox",
+   "q": "The little boy ran across the playground, <u>shouted</u> his friend’s name with great excitement.",
+   "ans": "X → shouting"
+  },
+  {
+   "k": "ox",
+   "q": "The heavy fog covered the airport all morning, <u>delaying</u> dozens of flights and causing substantial confusion among the passengers waiting at the gates.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Many office workers relax after a long day by <u>listen</u> to calm music or taking a warm bath.",
+   "ans": "X → listening"
+  },
+  {
+   "k": "ox",
+   "q": "The children cleaned their rooms without <u>being</u> asked by their parents, which surprised everyone in the family.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The city park looked <u>beautiful</u> in autumn, with red and yellow leaves covering every path.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The warm blanket kept the baby <u>comfortably</u> during the long night flight to Australia.",
+   "ans": "X → comfortable"
+  },
+  {
+   "k": "ox",
+   "q": "The new teacher made every student <u>introduce</u> themselves to the class on the first day of school.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The manager didn’t allow the workers <u>leave</u> the factory before the mandatory safety check was finished.",
+   "ans": "X → to leave"
+  },
+  {
+   "k": "mcq",
+   "q": "Many students find it hard <u>①to focus</u> during long study sessions, especially in the late afternoon. Experts say that taking a short break every fifty minutes <u>②help</u> the brain store new information. During the break, students should avoid <u>③checking</u> their phones, because social media can easily distract them. Instead, they can stretch or walk around the room <u>④to refresh</u> their minds, which keeps them <u>⑤alert</u> for the next session.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The old library <u>①built</u> in the center of our town has finally reopened after two years of repairs. Visitors can now enjoy <u>②reading</u> in a bright room with large windows that face the river. The workers kept the original wooden shelves, <u>③giving</u> the building a warm and traditional feel. The municipal council hopes <u>④to attract</u> more young readers by offering free classes, and many parents already find the new space <u>⑤usefully</u>.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Protect</u> wild animals in cities is becoming more important as towns grow larger. Some cities build small bridges over busy roads <u>②to help</u> animals cross safely. Researchers <u>③studying</u> these bridges have found that deer, foxes, and even frogs use them regularly. The bridges also make drivers <u>④feel</u> safer, because fewer animals run onto the road and <u>⑤cause</u> accidents.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "When my family moved to a new city in the middle of the school year, I was hesitant <u>①to talk</u> to my classmates at first. One day, a student <u>②sitting</u> next to me invited me to join the school choir. I was nervous at first, but singing with others soon <u>③making</u> me feel at home. Now I look forward to <u>④practicing</u> with the choir every Tuesday, and our teacher says our songs sound <u>⑤wonderful</u>.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "In the past, people <u>①living</u> near the sea depended on fishing for most of their food. They went out in small boats early in the morning <u>②to catch</u> fish before the wind grew strong. Fishing was an unavoidable risk for these families, and sudden storms often <u>③destroyed</u> their boats. Even so, the fishermen kept <u>④to go</u> out to sea, because there was no other way <u>⑤to feed</u> their families.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The members of our science club <u>①spending</u> a whole month on a project about air pollution last semester. They placed small sensors around the school <u>②to measure</u> the quality of the air. The data <u>③collected</u> by the sensors showed that pollution was highest in the morning, when traffic congestion near the school was at its worst. The members presented their results to the principal, <u>④suggesting</u> that cars should not stop near the school gate, and the school agreed <u>⑤to change</u> its rules.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Writing a short diary every night is a habit <u>①loved</u> by many successful people. It helps them <u>②remember</u> the important events of the day and plan the next one. Some people prefer <u>③writing</u> by hand, while others use an app on their phones. Either way, the habit keeps the mind <u>④organized</u>, and many writers say that it <u>⑤making</u> their thoughts much clearer.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Sea turtles <u>①returning</u> to the same beach every year lay their eggs in the warm sand. After about two months, the baby turtles break out of their shells and hurry toward the sea, <u>②following</u> the light of the moon. Bright lights from hotels near the beach, however, can confuse the babies and <u>③leading</u> them away from the water toward the busy roads behind the hotels. Some towns turn off their streetlights at night <u>④to protect</u> the turtles, which allows more of them <u>⑤to reach</u> the water safely.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandmother has a small garden <u>①filled</u> with vegetables and flowers behind her house. Every morning she <u>②watering</u> the plants carefully before the summer sun gets too hot. She says that working in the garden for an hour every day keeps her <u>③healthy</u> and cheerful. Last summer, she let me <u>④help</u> her pick tomatoes, and I really enjoyed <u>⑤eating</u> them fresh from the garden.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Many people believe that drinking coffee late in the day <u>①makes</u> it hard to fall asleep at night. Scientists <u>②studying</u> sleep in young adults have conducted rigorous experiments that support this idea. Caffeine stays in the body for several hours, <u>③keeping</u> the brain active long after the last cup. For this reason, doctors advise people <u>④stop</u> drinking coffee after lunch if they want <u>⑤to sleep</u> well.",
+   "ans": "④"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "정전이 저녁 내내 이어져서, 많은 학생들이 숙제를 끝내지 못했다.",
    "bogi": "preventing many students / the power failure lasted all evening, / from finishing their homework",
    "ans": "The power failure lasted all evening, preventing many students from finishing their homework.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "A conceptual model is an explanation, usually highly simplified, of how something works.",
+   "ans": "[A conceptual model] is an explanation, / usually highly simplified, / of how something works. / 개념 모델은 어떤 것이 어떻게 작동하는지에 대한, 대개 매우 단순화된 설명이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Through the written word, authors have the unique ability to explore the depths of human emotion, the nuances of relationships, and the challenges and triumphs of the human spirit.",
+   "ans": "Through the written word, / [authors] have the unique ability / to explore the depths of human emotion, / the nuances of relationships, / and the challenges and triumphs / of the human spirit. / 글을 통해 작가들은 인간 감정의 깊이, 관계의 미묘한 차이, 그리고 인간 정신의 시련과 승리를 탐구하는 독특한 능력을 지닌다."
+  },
+  {
+   "k": "chunk",
+   "q": "When reading e-mail or visiting a website, the material appears to be on the device, for that is where it is displayed and used.",
+   "ans": "When reading e-mail / or visiting a website, / [the material] appears to be on the device, / for that is where / it is displayed and used. / 이메일을 읽거나 웹사이트를 방문할 때 자료는 기기 위에 있는 것처럼 보이는데, 그곳이 자료가 표시되고 사용되는 곳이기 때문이다."
+  },
+  {
+   "k": "chunk",
+   "q": "The conceptual model is of one, coherent image, whereas it may actually consist of parts, each located on different machines that could be almost anywhere in the world.",
+   "ans": "[The conceptual model] is of one, coherent image, / whereas it may actually consist of parts, / each located on different machines / that could be almost anywhere / in the world. / 개념 모델은 하나의 일관된 이미지로 되어 있지만, 실제로는 여러 부분으로 이루어져 있을 수 있고, 각 부분은 세계 거의 어디에나 있을 수 있는 서로 다른 기계에 놓여 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "We should do more of it — almost everybody agrees — and some of the current trends should be reversed.",
+   "ans": "[We] should do more of it / — almost everybody agrees — / and [some of the current trends] / should be reversed. / 우리는 그것(걷기)을 더 많이 해야 하며 — 거의 모든 사람이 동의한다 — 현재의 몇몇 추세는 뒤집혀야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Ironically, among the most popular exercise machines in health clubs and in homes are tread-mills that simulate walking, which could be otherwise accomplished with a transport purpose on the street.",
+   "ans": "Ironically, / among the most popular exercise machines / in health clubs and in homes / are [tread-mills that simulate walking], / which could be otherwise accomplished / with a transport purpose / on the street. / 아이러니하게도 헬스클럽과 가정에서 가장 인기 있는 운동 기구 가운데에는 걷기를 흉내 내는 러닝머신이 있는데, 그 걷기는 달리 하면 거리에서 이동이라는 목적을 가지고 해낼 수도 있는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Literature, in its essence, is a testament to the enduring power of human creativity and expression.",
+   "ans": "[Literature], / in its essence, / is a testament / to the enduring power / of human creativity and expression. / 문학은 본질적으로 인간의 창의성과 표현이 지닌 오래 지속되는 힘의 증거이다."
+  },
+  {
+   "k": "chunk",
+   "q": "It can support hesitant children by giving a boundary to what they are looking at and it can help children who find it hard to keep track of where and what they are looking at, by bringing them back to the same area each time they look and look back.",
+   "ans": "[It] can support hesitant children / by giving a boundary / to what they are looking at / and [it] can help children / who find it hard to keep track of / where and what they are looking at, / by bringing them back to the same area / each time they look and look back. / 그것은 아이들이 보고 있는 것에 경계를 주어 주저하는 아이들을 도울 수 있고, 볼 때마다 같은 영역으로 다시 데려옴으로써 자신이 어디를, 무엇을 보고 있는지 계속 파악하기 어려워하는 아이들을 도울 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "The sickness, muscle weakness, and sweating you experience after you’ve pushed it too hard at the gym is the feeling of anaerobic overload.",
+   "ans": "[The sickness, muscle weakness, and sweating] / you experience / after you’ve pushed it too hard / at the gym / is the feeling / of anaerobic overload. / 헬스장에서 자신을 지나치게 몰아붙인 뒤 겪게 되는 메스꺼움, 근육 약화, 그리고 땀은 바로 무산소 과부하의 느낌이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Anaerobic energy is generated only with glucose (a simple sugar), and it’s quicker and easier for our bodies to access.",
+   "ans": "[Anaerobic energy] is generated / only with glucose (a simple sugar), / and [it]’s quicker and easier / for our bodies to access. / 무산소 에너지는 포도당(단순당)으로만 만들어지며, 우리 몸이 이용하기에 더 빠르고 쉽다."
+  },
+  {
+   "k": "chunk",
+   "q": "Our lungs and respiratory system haven’t caught up to supply the oxygen our bodies need, and so the body has to use anaerobic respiration.",
+   "ans": "[Our lungs and respiratory system] haven’t caught up / to supply the oxygen / our bodies need, / and so [the body] has to use / anaerobic respiration. / 우리의 폐와 호흡계는 아직 우리 몸이 필요로 하는 산소를 공급할 만큼 따라잡지 못했기 때문에, 몸은 무산소 호흡을 사용할 수밖에 없다."
+  },
+  {
+   "k": "chunk",
+   "q": "I’m thinking of all those tiny paragraphs — verbless wonders — written by modern journalists trying to make their articles quick ‘n’ easy.",
+   "ans": "[I]’m thinking of / all those tiny paragraphs / — verbless wonders — / written by modern journalists / trying to make their articles / quick ‘n’ easy. / 나는 자기 기사를 빠르고 쉽게 만들려고 애쓰는 현대 기자들이 쓴 그 모든 아주 짧은 단락들, 즉 동사 없는 경이로운 것들을 생각하고 있다."
+  },
+  {
+   "k": "arrange",
+   "ko": "봉사 활동에 참여하는 것은 십 대들이 다른 사람들의 어려움을 더 깊이 이해하도록 돕는다.",
+   "bogi": "understand the difficulties of other people more deeply / taking part in volunteer work / teenagers / helps",
+   "ans": "Taking part in volunteer work helps teenagers understand the difficulties of other people more deeply.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "시험 전 선생님의 짧은 설명은 우리가 그 시의 숨은 의미를 이해하도록 도와주었다.",
+   "bogi": "the hidden meaning of the poem / helped us / the teacher’s short explanation before the test / understand",
+   "ans": "The teacher’s short explanation before the test helped us understand the hidden meaning of the poem.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "새 인도가 생긴 이후로 걸어서 등교하는 학생의 수가 크게 늘었다.",
+   "bogi": "has increased greatly since the new sidewalk was built / who walk to school / the number of students",
+   "ans": "The number of students who walk to school has increased greatly since the new sidewalk was built.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "자기 전에 따뜻한 우유 한 잔을 마시는 것은 많은 사람들이 더 빨리 잠드는 데 도움이 된다.",
+   "bogi": "fall asleep faster / drinking a glass of warm milk before bed / helps / many people",
+   "ans": "Drinking a glass of warm milk before bed helps many people fall asleep faster.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 방에 있는 그림 하나하나는 우리 학교 학생이 그린 것이다.",
+   "bogi": "was created / by a student from our school / each of the paintings in this room",
+   "ans": "Each of the paintings in this room was created by a student from our school.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 반은 매주 금요일 교실 쓰레기를 분리함으로써 쓰레기의 양을 크게 줄였다.",
+   "bogi": "the trash in our classroom every Friday / our class / greatly reduced the amount of waste by sorting",
+   "ans": "Our class greatly reduced the amount of waste by sorting the trash in our classroom every Friday.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선수들은 매일 아침 경기장 근처의 가파른 언덕을 뛰어 올라감으로써 다리 근력을 키웠다.",
+   "bogi": "up the steep hill near the stadium every morning / the players / built up strength in their legs by running",
+   "ans": "The players built up strength in their legs by running up the steep hill near the stadium every morning.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "온라인 지도는 여행자들이 몇 초 만에 목적지까지 가장 빠른 길을 찾을 수 있게 해 준다.",
+   "bogi": "travelers / to find the fastest route to their destination in a few seconds / online maps allow",
+   "ans": "Online maps allow travelers to find the fastest route to their destination in a few seconds.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "의사는 환자들에게 2주 동안 먹은 것을 기록해 달라고 요청했다.",
+   "bogi": "the patients / to keep a record of what they ate for two weeks / the doctor asked",
+   "ans": "The doctor asked the patients to keep a record of what they ate for two weeks.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "교실의 큰 창문은 학생들이 낮 동안 충분한 자연광을 누릴 수 있게 해 준다.",
+   "bogi": "to enjoy plenty of natural light during the day / allow students / large windows in the classroom",
+   "ans": "Large windows in the classroom allow students to enjoy plenty of natural light during the day.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "안내원은 왜 그 고대 도시가 그렇게 높은 산꼭대기에 지어졌는지 설명해 주었다.",
+   "bogi": "was built on top of such a high mountain / the guide explained / why the ancient city",
+   "ans": "The guide explained why the ancient city was built on top of such a high mountain.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 도표는 왜 매년 여름 채소 가격이 급격히 오르는지를 분명하게 설명해 준다.",
+   "bogi": "rises sharply every summer / why the price of vegetables / this chart clearly explains",
+   "ans": "This chart clearly explains why the price of vegetables rises sharply every summer.",
    "change": false
   }
  ],
@@ -1029,6 +1663,216 @@
     "필자는 짧은 단락의 이점이 위험보다 크다고 본다."
    ],
    "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "A conceptual model is an explanation, usually highly simplified, of how something works. It doesn’t have to be complete or even accurate as long as it is useful. The files, folders, and icons you see displayed on a computer screen help people create the conceptual model of documents and folders inside the computer, or of apps or applications on the screen. In fact, there are no folders inside the computer — those are effective conceptualizations designed to make them easier to use. Sometimes these depictions can add to the confusion, however. When reading e-mail or visiting a website, the material appears to be on the device, for that is where it is displayed and used. But in fact, in many cases the actual material is “in the cloud,” located on some distant machine. The conceptual model is of one, coherent image, whereas it may actually consist of parts, each located on different machines that could be almost anywhere in the world.\n*depiction: 묘사 **coherent: 일관된",
+   "q": "글에 따르면, 이메일이나 웹사이트의 자료가 기기 위에 있는 것처럼 보이는 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "자료가 실제로 그 기기 안에 저장되어 있기 때문에",
+    "자료가 바로 그 기기에서 표시되고 사용되기 때문에",
+    "클라우드가 기기보다 자료를 더 빨리 보여 주기 때문에",
+    "화면의 아이콘이 자료의 실제 위치를 알려 주기 때문에",
+    "자료가 언제나 하나의 기계에만 저장되기 때문에"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "A conceptual model is an explanation, usually highly simplified, of how something works. It doesn’t have to be complete or even accurate as long as it is useful. The files, folders, and icons you see displayed on a computer screen help people create the conceptual model of documents and folders inside the computer, or of apps or applications on the screen. In fact, there are no folders inside the computer — those are effective conceptualizations designed to make them easier to use. Sometimes these depictions can add to the confusion, however. When reading e-mail or visiting a website, the material appears to be on the device, for that is where it is displayed and used. But in fact, in many cases the actual material is “in the cloud,” located on some distant machine. The conceptual model is of one, coherent image, whereas it may actually consist of parts, each located on different machines that could be almost anywhere in the world.\n*depiction: 묘사 **coherent: 일관된",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nA conceptual model gives users a simple and (A) ______ picture, even though the real system may be (B) ______ across many machines.",
+   "choices": [
+    "complex … united",
+    "accurate … unified",
+    "coherent … simplified",
+    "coherent … scattered",
+    "confusing … scattered"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The principal transportation mode in the developing world, even in large cities, is still walking because of constraints on the resources needed to operate extensive transit systems. People cover long distances on foot every day and expend human energy that they can hardly spare. Walking under those conditions is an unavoidable burden that consumes productive capability. In North America and Western Europe, however, the attitude and policies are just the opposite: walking is efficient, healthful, and natural. We should do more of it — almost everybody agrees — and some of the current trends should be reversed. Ironically, among the most popular exercise machines in health clubs and in homes are tread-mills that simulate walking, which could be otherwise accomplished with a transport purpose on the street.\n*constraint: 제약 **transit: 운송",
+   "q": "글에 따르면, 개발 도상국에서 걷기가 여전히 주요 교통수단인 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "대규모 운송 체계를 운영할 자원이 부족하기 때문에",
+    "걷기가 건강에 가장 좋은 활동으로 여겨지기 때문에",
+    "대도시 안의 이동 거리가 대체로 아주 짧기 때문에",
+    "정부가 도심에서 자동차 운행을 금지하기 때문에",
+    "사람들이 헬스클럽의 러닝머신을 쓸 수 없기 때문에"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The principal transportation mode in the developing world, even in large cities, is still walking because of constraints on the resources needed to operate extensive transit systems. People cover long distances on foot every day and expend human energy that they can hardly spare. Walking under those conditions is an unavoidable burden that consumes productive capability. In North America and Western Europe, however, the attitude and policies are just the opposite: walking is efficient, healthful, and natural. We should do more of it — almost everybody agrees — and some of the current trends should be reversed. Ironically, among the most popular exercise machines in health clubs and in homes are tread-mills that simulate walking, which could be otherwise accomplished with a transport purpose on the street.\n*constraint: 제약 **transit: 운송",
+   "q": "글에서 필자가 ‘Ironically’라고 말한 상황으로 가장 적절한 것은?",
+   "choices": [
+    "개발 도상국이 대규모 운송 체계를 제대로 갖추지 못한 것",
+    "걷기가 건강에 좋다는 데 거의 모든 사람이 기꺼이 동의하는 것",
+    "거리에서 할 수 있는 걷기를 사람들이 실내 기계로 하는 것",
+    "헬스클럽에 일반 가정보다 운동 기구가 훨씬 더 많은 것",
+    "북미 사람들이 걷기를 비효율적인 활동으로 여기는 것"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "The principal transportation mode in the developing world, even in large cities, is still walking because of constraints on the resources needed to operate extensive transit systems. People cover long distances on foot every day and expend human energy that they can hardly spare. Walking under those conditions is an unavoidable burden that consumes productive capability. In North America and Western Europe, however, the attitude and policies are just the opposite: walking is efficient, healthful, and natural. We should do more of it — almost everybody agrees — and some of the current trends should be reversed. Ironically, among the most popular exercise machines in health clubs and in homes are tread-mills that simulate walking, which could be otherwise accomplished with a transport purpose on the street.\n*constraint: 제약 **transit: 운송",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nIn the developing world, walking is a(n) (A) ______ burden, while in North America and Western Europe it is (B) ______ as healthful and natural.",
+   "choices": [
+    "unavoidable … rejected",
+    "optional … promoted",
+    "pleasant … rejected",
+    "productive … ignored",
+    "unavoidable … promoted"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Literature, in its essence, is a testament to the enduring power of human creativity and expression. It transcends time and space, connecting us with the thoughts and emotions of people from all walks of life, across centuries and cultures. Despite the rise of new technologies and the ever-changing landscape of media, literature has retained its relevance and significance as a timeless art form. One reason for literature’s enduring power is its ability to capture and convey the complexities of the human experience. Through the written word, authors have the unique ability to explore the depths of human emotion, the nuances of relationships, and the challenges and triumphs of the human spirit. Literature allows us to see ourselves reflected in the pages of a book, to empathize with characters different from ourselves, and to gain a deeper understanding of the human condition.\n*testament: 증거 **transcend: 초월하다 ***nuance: 미묘한 차이",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "문학은 인간의 창의성과 표현이 지닌 힘의 증거이다.",
+    "새로운 기술이 등장하면서 문학은 그 관련성을 잃었다.",
+    "문학은 여러 세기와 문화를 넘어 사람들을 이어 준다.",
+    "작가는 글을 통해 인간 감정의 깊이를 탐구할 수 있다.",
+    "문학은 우리와 다른 인물에게 공감하게 해 준다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Literature, in its essence, is a testament to the enduring power of human creativity and expression. It transcends time and space, connecting us with the thoughts and emotions of people from all walks of life, across centuries and cultures. Despite the rise of new technologies and the ever-changing landscape of media, literature has retained its relevance and significance as a timeless art form. One reason for literature’s enduring power is its ability to capture and convey the complexities of the human experience. Through the written word, authors have the unique ability to explore the depths of human emotion, the nuances of relationships, and the challenges and triumphs of the human spirit. Literature allows us to see ourselves reflected in the pages of a book, to empathize with characters different from ourselves, and to gain a deeper understanding of the human condition.\n*testament: 증거 **transcend: 초월하다 ***nuance: 미묘한 차이",
+   "q": "글에서 retained의 의미로 가장 적절한 것은?",
+   "choices": [
+    "kept",
+    "lost",
+    "shared",
+    "replaced",
+    "questioned"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "A viewfinder is a piece of card with a hole cut through it in the middle, which can be used to isolate a part of a picture or object. It allows us to concentrate on one small part or area without being distracted by the whole of what can be seen. It is a useful tool that can help children focus or organise their observation and drawing. It can support hesitant children by giving a boundary to what they are looking at and it can help children who find it hard to keep track of where and what they are looking at, by bringing them back to the same area each time they look and look back. When you are making viewfinders for use with the children you are supporting, take into consideration the size of the card. You need enough card around the hole to block out the rest of the visual information from the child’s field of vision, but it should not be too big and unwieldy.\n*unwieldy: 다루기 힘든",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "The Bigger the Card, the Better the Viewfinder",
+    "Why Children Should Avoid Using Art Tools",
+    "Viewfinders: Tools for Professional Artists Only",
+    "A Small Hole for Big Focus: The Viewfinder",
+    "Making Bigger Cards for Better Art Classes"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "A viewfinder is a piece of card with a hole cut through it in the middle, which can be used to isolate a part of a picture or object. It allows us to concentrate on one small part or area without being distracted by the whole of what can be seen. It is a useful tool that can help children focus or organise their observation and drawing. It can support hesitant children by giving a boundary to what they are looking at and it can help children who find it hard to keep track of where and what they are looking at, by bringing them back to the same area each time they look and look back. When you are making viewfinders for use with the children you are supporting, take into consideration the size of the card. You need enough card around the hole to block out the rest of the visual information from the child’s field of vision, but it should not be too big and unwieldy.\n*unwieldy: 다루기 힘든",
+   "q": "글에 따르면, 뷰파인더가 도움을 줄 수 있는 아이로 언급된 것은?",
+   "choices": [
+    "여러 색을 서로 구별하기 어려워하는 아이",
+    "그림을 언제나 지나치게 빨리 그려 버리는 아이",
+    "자신이 어디를 보고 있는지 놓치기 쉬운 아이",
+    "언제나 큰 그림만 그리려고 하는 아이",
+    "친구와 함께 그림 그리기를 싫어하는 아이"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "A viewfinder is a piece of card with a hole cut through it in the middle, which can be used to isolate a part of a picture or object. It allows us to concentrate on one small part or area without being distracted by the whole of what can be seen. It is a useful tool that can help children focus or organise their observation and drawing. It can support hesitant children by giving a boundary to what they are looking at and it can help children who find it hard to keep track of where and what they are looking at, by bringing them back to the same area each time they look and look back. When you are making viewfinders for use with the children you are supporting, take into consideration the size of the card. You need enough card around the hole to block out the rest of the visual information from the child’s field of vision, but it should not be too big and unwieldy.\n*unwieldy: 다루기 힘든",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nA viewfinder helps children (A) ______ on one part of a picture, and its card should block out other information without being too (B) ______ to handle.",
+   "choices": [
+    "focus … small",
+    "draw … light",
+    "look … thin",
+    "relax … big",
+    "focus … big"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "To understand how breathing affects athletic performance, we first need to understand how the body makes energy from air and food. There are two options: with oxygen, a process known as aerobic respiration, and without it, which is called anaerobic respiration. Anaerobic energy is generated only with glucose (a simple sugar), and it’s quicker and easier for our bodies to access. It’s a kind of backup system and turbo boost when the body doesn’t have enough oxygen. But anaerobic energy is inefficient and can be toxic, creating too much lactic acid. The sickness, muscle weakness, and sweating you experience after you’ve pushed it too hard at the gym is the feeling of anaerobic overload. This process explains why the first few minutes of an intense workout are often so miserable. Our lungs and respiratory system haven’t caught up to supply the oxygen our bodies need, and so the body has to use anaerobic respiration. This also explains why, after we’re warmed up, exercise feels easier. The body has switched from anaerobic to aerobic respiration.\n*aerobic respiration: 유산소 호흡　**lactic acid: 젖산",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "how the body produces energy during exercise",
+    "the dangers of eating too much sugar before races",
+    "ways to breathe more deeply while sleeping",
+    "why lactic acid makes our muscles stronger",
+    "the best sports for building strong lungs and hearts"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "To understand how breathing affects athletic performance, we first need to understand how the body makes energy from air and food. There are two options: with oxygen, a process known as aerobic respiration, and without it, which is called anaerobic respiration. Anaerobic energy is generated only with glucose (a simple sugar), and it’s quicker and easier for our bodies to access. It’s a kind of backup system and turbo boost when the body doesn’t have enough oxygen. But anaerobic energy is inefficient and can be toxic, creating too much lactic acid. The sickness, muscle weakness, and sweating you experience after you’ve pushed it too hard at the gym is the feeling of anaerobic overload. This process explains why the first few minutes of an intense workout are often so miserable. Our lungs and respiratory system haven’t caught up to supply the oxygen our bodies need, and so the body has to use anaerobic respiration. This also explains why, after we’re warmed up, exercise feels easier. The body has switched from anaerobic to aerobic respiration.\n*aerobic respiration: 유산소 호흡　**lactic acid: 젖산",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "몸은 공기와 음식으로부터 에너지를 만든다.",
+    "운동 초반에는 폐가 산소를 충분히 공급한다.",
+    "무산소 에너지는 산소가 부족할 때 쓰는 일종의 예비 장치이다.",
+    "지나친 운동 뒤의 메스꺼움과 땀은 무산소 과부하의 느낌이다.",
+    "몸이 에너지를 만드는 방법에는 두 가지가 있다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Keep your paragraphs short. Writing is visual — it catches the eye before it has a chance to catch the brain. Short paragraphs put air around what you write and make it look inviting, whereas a long chunk of type can discourage a reader from even starting to read. Newspaper paragraphs should be only two or three sentences long; newspaper type is set in a narrow width, and the inches quickly add up. You may think such frequent paragraphing will damage the development of your point. Obviously The New Yorker is obsessed by this fear — a reader can go for miles without relief. Don’t worry; the gains far outweigh the hazards. But don’t go too far. A succession of tiny paragraphs is as annoying as a paragraph that’s too long. I’m thinking of all those tiny paragraphs — verbless wonders — written by modern journalists trying to make their articles quick ‘n’ easy. Actually they make the reader’s job harder by chopping up a natural train of thought.\n*type: 활자　**hazard: 위험성",
+   "q": "글에 따르면, 필자가 짧은 단락을 권하는 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "신문 활자가 넓은 폭으로 짜여 있어서",
+    "동사 없는 문장을 쓰기가 쉬워져서",
+    "글의 요점이 더 깊이 있게 전개되어서",
+    "The New Yorker가 그렇게 쓰기를 권해서",
+    "글에 여백이 생겨 읽고 싶게 보여서"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Keep your paragraphs short. Writing is visual — it catches the eye before it has a chance to catch the brain. Short paragraphs put air around what you write and make it look inviting, whereas a long chunk of type can discourage a reader from even starting to read. Newspaper paragraphs should be only two or three sentences long; newspaper type is set in a narrow width, and the inches quickly add up. You may think such frequent paragraphing will damage the development of your point. Obviously The New Yorker is obsessed by this fear — a reader can go for miles without relief. Don’t worry; the gains far outweigh the hazards. But don’t go too far. A succession of tiny paragraphs is as annoying as a paragraph that’s too long. I’m thinking of all those tiny paragraphs — verbless wonders — written by modern journalists trying to make their articles quick ‘n’ easy. Actually they make the reader’s job harder by chopping up a natural train of thought.\n*type: 활자　**hazard: 위험성",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "필자는 단락을 자주 나누면 글의 전개가 늘 망가진다고 단언한다.",
+    "신문 활자는 넓은 폭으로 짜여 단락이 짧아 보인다.",
+    "The New Yorker는 잦은 단락 나누기를 두려워한다.",
+    "필자는 아주 짧은 단락이 독자의 일을 쉽게 한다고 본다.",
+    "필자는 긴 활자 덩어리가 독자를 더 잘 끌어들인다고 주장한다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Keep your paragraphs short. Writing is visual — it catches the eye before it has a chance to catch the brain. Short paragraphs put air around what you write and make it look inviting, whereas a long chunk of type can discourage a reader from even starting to read. Newspaper paragraphs should be only two or three sentences long; newspaper type is set in a narrow width, and the inches quickly add up. You may think such frequent paragraphing will damage the development of your point. Obviously The New Yorker is obsessed by this fear — a reader can go for miles without relief. Don’t worry; the gains far outweigh the hazards. But don’t go too far. A succession of tiny paragraphs is as annoying as a paragraph that’s too long. I’m thinking of all those tiny paragraphs — verbless wonders — written by modern journalists trying to make their articles quick ‘n’ easy. Actually they make the reader’s job harder by chopping up a natural train of thought.\n*type: 활자　**hazard: 위험성",
+   "q": "글에서 ‘verbless wonders’가 가리키는 것으로 가장 적절한 것은?",
+   "choices": [
+    "동사를 많이 쓴 긴 문장들",
+    "신문의 좁은 활자 폭",
+    "The New Yorker의 긴 단락들",
+    "현대 기자들이 쓴 아주 짧은 단락들",
+    "독자의 자연스러운 생각의 흐름"
+   ],
+   "ans": "④"
   }
  ],
  "writing": [
@@ -1179,6 +2023,154 @@
    "k": "fix",
    "q": "Many experts say that sleeping less than seven hours a night weaken the immune system, especially in teenagers preparing for important exams.",
    "ans": "weaken → weakens"
+  },
+  {
+   "k": "arrange",
+   "ko": "도서관에서 조용히 공부하던 학생들은 갑작스러운 화재 경보에 놀랐다.",
+   "bogi": "by the sudden fire alarm / studying quietly in the library / were surprised / the students",
+   "ans": "The students studying quietly in the library were surprised by the sudden fire alarm.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "마을 사람들은 긴 겨울 동안 쓸 장작을 모으려고 이른 아침에 숲으로 들어갔다.",
+   "bogi": "early in the morning to collect firewood for the long winter / the villagers / go into the forest",
+   "ans": "The villagers went into the forest early in the morning to collect firewood for the long winter.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "외국어를 매일 조금씩 공부하는 것이 한 번에 몇 시간씩 공부하는 것보다 더 효과적이다.",
+   "bogi": "is more effective / than studying it for hours at once / studying a foreign language / a little every day",
+   "ans": "Studying a foreign language a little every day is more effective than studying it for hours at once.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "연구자들은 그 동굴에서 발견된 고대 벽화를 연구하며 석 달을 보냈다.",
+   "bogi": "the ancient wall paintings found in the cave / study / the researchers spent three months",
+   "ans": "The researchers spent three months studying the ancient wall paintings found in the cave.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 언니는 시험 기간 동안 휴대폰 사용을 피하려고 노력한다.",
+   "bogi": "to avoid / my older sister tries / using her phone during the exam period",
+   "ans": "My older sister tries to avoid using her phone during the exam period.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오래된 성에서 발견된 보물은 국립 박물관에 전시될 것이다.",
+   "bogi": "will be displayed in the national museum / find in the old castle / the treasure",
+   "ans": "The treasure found in the old castle will be displayed in the national museum.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 회사는 작년에 그 지역에 새 공장을 열어, 몇 년 동안 일자리가 없던 지역 주민들에게 수백 개의 일자리를 만들어 주었다.",
+   "bogi": "creating hundreds of jobs for local residents / the company opened / who had been out of work for years / a new factory in the region last year,",
+   "ans": "The company opened a new factory in the region last year, creating hundreds of jobs for local residents who had been out of work for years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "작은 실수를 걱정하는 대신, 너는 다음 시험을 준비하는 데 집중해야 한다.",
+   "bogi": "instead of worry about small mistakes, / you should focus on / prepare for the next test",
+   "ans": "Instead of worrying about small mistakes, you should focus on preparing for the next test.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "카페의 경쾌한 음악은 손님들이 긴 하루 일을 마친 뒤 편안함을 느끼게 해 주었다.",
+   "bogi": "made the customers / feel relaxed after a long day at work / the cheerful music in the café",
+   "ans": "The cheerful music in the café made the customers feel relaxed after a long day at work.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "부모님은 내가 숙제를 끝낸 뒤 주말마다 공원에서 친구들과 축구를 하게 해 주신다.",
+   "bogi": "in the park every weekend after I finish my homework / my parents let me play / soccer with my friends",
+   "ans": "My parents let me play soccer with my friends in the park every weekend after I finish my homework.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "선생님은 우리에게 다음 수업 전까지 그 소설의 첫 장을 읽어 오라고 하셨다.",
+   "bogi": "the first chapter of the novel before the next class / our teacher told us / to read",
+   "ans": "Our teacher told us to read the first chapter of the novel before the next class.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 다리를 건너는 차들의 수는 지난 10년 동안 두 배가 되었다.",
+   "bogi": "crossing the bridge / has doubled over the past ten years / the number of cars",
+   "ans": "The number of cars crossing the bridge has doubled over the past ten years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "주의 깊게 듣는 것은 좋은 대화를 나누는 데 가장 중요한 기술 가운데 하나이다.",
+   "bogi": "listen carefully / is one of the most important skills / for / have a good conversation",
+   "ans": "Listening carefully is one of the most important skills for having a good conversation.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이른 아침 공원을 산책하던 노부부는 벤치 아래에서 길 잃은 강아지를 발견했다.",
+   "bogi": "found a lost puppy under a bench / the elderly couple / walking in the park early in the morning",
+   "ans": "The elderly couple walking in the park early in the morning found a lost puppy under a bench.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "The jacket that my aunt sent me from Canada last winter keep me warm even when the temperature drops far below zero.",
+   "ans": "keep → keeps"
+  },
+  {
+   "k": "fix",
+   "q": "The shy boy avoided to answer the teacher’s questions because he was afraid of making mistakes in front of everyone.",
+   "ans": "to answer → answering"
+  },
+  {
+   "k": "fix",
+   "q": "Thousands of tourists visit the small agricultural village every autumn see the beautiful red leaves covering the mountains around it.",
+   "ans": "see → to see"
+  },
+  {
+   "k": "fix",
+   "q": "The cookies baking by my grandmother for the school festival were sold out within an hour.",
+   "ans": "baking → baked"
+  },
+  {
+   "k": "fix",
+   "q": "The children ran out of the classroom at the end of the day, laughed and talking about their weekend plans.",
+   "ans": "laughed → laughing"
+  },
+  {
+   "k": "fix",
+   "q": "After finish his homework, my little brother always goes out to play basketball with his friends.",
+   "ans": "finish → finishing"
+  },
+  {
+   "k": "fix",
+   "q": "The music from the small café on the corner sounded wonderfully to the tired travelers walking past.",
+   "ans": "wonderfully → wonderful"
+  },
+  {
+   "k": "fix",
+   "q": "The heavy snow and freezing wind made the school to cancel all of its outdoor activities, including the sports festival, for the rest of the week.",
+   "ans": "to cancel → cancel"
+  },
+  {
+   "k": "fix",
+   "q": "Eat too much sugar every day and drinking sweet sodas can cause serious health problems such as diabetes and heart disease.",
+   "ans": "Eat → Eating"
+  },
+  {
+   "k": "fix",
+   "q": "Last Saturday, my friends and I visited the science museum and watching a short film about black holes.",
+   "ans": "watching → watched"
   }
  ],
  "translation": [
@@ -1186,6 +2178,11 @@
    "k": "tr",
    "q": "A conceptual model is an explanation, usually highly simplified, of how something works.",
    "ans": "개념 모델은 어떤 것이 어떻게 작동하는지에 대한, 대개 매우 단순화된 설명이다."
+  },
+  {
+   "k": "tr",
+   "q": "It doesn’t have to be complete or even accurate as long as it is useful.",
+   "ans": "그것은 유용하기만 하다면 완전하거나 심지어 정확할 필요도 없다."
   },
   {
    "k": "tr",
@@ -1199,6 +2196,11 @@
   },
   {
    "k": "tr",
+   "q": "Sometimes these depictions can add to the confusion, however.",
+   "ans": "하지만 때때로 이러한 묘사는 혼란을 더할 수 있다."
+  },
+  {
+   "k": "tr",
    "q": "When reading e-mail or visiting a website, the material appears to be on the device, for that is where it is displayed and used.",
    "ans": "이메일을 읽거나 웹사이트를 방문할 때 자료는 기기 위에 있는 것처럼 보이는데, 그곳이 자료가 표시되고 사용되는 곳이기 때문이다."
   },
@@ -1206,6 +2208,11 @@
    "k": "tr",
    "q": "But in fact, in many cases the actual material is “in the cloud,” located on some distant machine.",
    "ans": "그러나 실제로는 많은 경우 실제 자료는 어떤 먼 곳의 기계에 있는 ‘클라우드 속’에 있다."
+  },
+  {
+   "k": "tr",
+   "q": "The conceptual model is of one, coherent image, whereas it may actually consist of parts, each located on different machines that could be almost anywhere in the world.",
+   "ans": "개념 모델은 하나의 일관된 이미지로 되어 있지만, 실제로는 여러 부분으로 이루어져 있을 수 있고, 각 부분은 세계 거의 어디에나 있을 수 있는 서로 다른 기계에 놓여 있다."
   },
   {
    "k": "tr",
@@ -1226,6 +2233,11 @@
    "k": "tr",
    "q": "In North America and Western Europe, however, the attitude and policies are just the opposite: walking is efficient, healthful, and natural.",
    "ans": "그러나 북미와 서유럽에서는 태도와 정책이 정반대인데, 걷기는 효율적이고, 건강에 좋으며, 자연스럽다는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "We should do more of it — almost everybody agrees — and some of the current trends should be reversed.",
+   "ans": "우리는 그것(걷기)을 더 많이 해야 하며 — 거의 모든 사람이 동의한다 — 현재의 몇몇 추세는 뒤집혀야 한다."
   },
   {
    "k": "tr",
@@ -1254,6 +2266,11 @@
   },
   {
    "k": "tr",
+   "q": "Through the written word, authors have the unique ability to explore the depths of human emotion, the nuances of relationships, and the challenges and triumphs of the human spirit.",
+   "ans": "글을 통해 작가들은 인간 감정의 깊이, 관계의 미묘한 차이, 그리고 인간 정신의 시련과 승리를 탐구하는 독특한 능력을 지닌다."
+  },
+  {
+   "k": "tr",
    "q": "Literature allows us to see ourselves reflected in the pages of a book, to empathize with characters different from ourselves, and to gain a deeper understanding of the human condition.",
    "ans": "문학은 우리가 책의 페이지에 비친 자신을 보고, 우리와 다른 인물에게 공감하며, 인간의 조건을 더 깊이 이해하게 해 준다."
   },
@@ -1274,6 +2291,11 @@
   },
   {
    "k": "tr",
+   "q": "It can support hesitant children by giving a boundary to what they are looking at and it can help children who find it hard to keep track of where and what they are looking at, by bringing them back to the same area each time they look and look back.",
+   "ans": "그것은 아이들이 보고 있는 것에 경계를 주어 주저하는 아이들을 도울 수 있고, 볼 때마다 같은 영역으로 다시 데려옴으로써 자신이 어디를, 무엇을 보고 있는지 계속 파악하기 어려워하는 아이들을 도울 수 있다."
+  },
+  {
+   "k": "tr",
    "q": "When you are making viewfinders for use with the children you are supporting, take into consideration the size of the card.",
    "ans": "당신이 돕고 있는 아이들과 함께 쓸 뷰파인더를 만들 때는 카드의 크기를 고려하라."
   },
@@ -1286,6 +2308,16 @@
    "k": "tr",
    "q": "To understand how breathing affects athletic performance, we first need to understand how the body makes energy from air and food.",
    "ans": "호흡이 운동 수행에 어떻게 영향을 미치는지 이해하려면, 우리는 먼저 몸이 공기와 음식으로부터 어떻게 에너지를 만드는지 이해해야 한다."
+  },
+  {
+   "k": "tr",
+   "q": "There are two options: with oxygen, a process known as aerobic respiration, and without it, which is called anaerobic respiration.",
+   "ans": "두 가지 방식이 있는데, 하나는 유산소 호흡이라고 알려진 과정인 산소를 이용하는 것이고, 다른 하나는 무산소 호흡이라고 불리는 산소 없이 하는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Anaerobic energy is generated only with glucose (a simple sugar), and it’s quicker and easier for our bodies to access.",
+   "ans": "무산소 에너지는 포도당(단순당)으로만 만들어지며, 우리 몸이 이용하기에 더 빠르고 쉽다."
   },
   {
    "k": "tr",
@@ -1319,6 +2351,11 @@
   },
   {
    "k": "tr",
+   "q": "Newspaper paragraphs should be only two or three sentences long; newspaper type is set in a narrow width, and the inches quickly add up.",
+   "ans": "신문 단락은 두세 문장 길이여야 한다. 신문 활자는 좁은 폭으로 짜여 있어서 (단락의) 길이가 금세 늘어나기 때문이다."
+  },
+  {
+   "k": "tr",
    "q": "You may think such frequent paragraphing will damage the development of your point.",
    "ans": "당신은 그렇게 자주 단락을 나누면 요점의 전개가 망가질 것이라고 생각할지도 모른다."
   },
@@ -1326,6 +2363,11 @@
    "k": "tr",
    "q": "A succession of tiny paragraphs is as annoying as a paragraph that’s too long.",
    "ans": "아주 짧은 단락이 연달아 이어지는 것은 너무 긴 단락만큼이나 짜증스럽다."
+  },
+  {
+   "k": "tr",
+   "q": "I’m thinking of all those tiny paragraphs — verbless wonders — written by modern journalists trying to make their articles quick ‘n’ easy.",
+   "ans": "나는 자기 기사를 빠르고 쉽게 만들려고 애쓰는 현대 기자들이 쓴 그 모든 아주 짧은 단락들, 즉 동사 없는 경이로운 것들을 생각하고 있다."
   },
   {
    "k": "tr",

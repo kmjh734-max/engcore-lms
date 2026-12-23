@@ -369,6 +369,196 @@
    "hint": "i",
    "ans": "identify",
    "ko": "경찰은 사고를 내고 달아난 운전자를 확인하려고 감시 카메라 영상을 이용했다."
+  },
+  {
+   "k": "context",
+   "q": "Small fish often swim together in huge groups to protect themselves from sharks, seabirds, and other ____.",
+   "hint": "p",
+   "ans": "predators",
+   "ko": "작은 물고기들은 상어, 바닷새, 그리고 다른 포식자들로부터 자신을 지키려고 흔히 거대한 무리를 지어 함께 헤엄친다."
+  },
+  {
+   "k": "context",
+   "q": "Giant pandas ____ very slowly in the wild, since a female usually gives birth to only one cub every two or three years.",
+   "hint": "r",
+   "ans": "reproduce",
+   "ko": "자이언트판다는 야생에서 매우 느리게 번식하는데, 암컷이 보통 2~3년에 한 번 새끼를 한 마리만 낳기 때문이다."
+  },
+  {
+   "k": "context",
+   "q": "Over millions of years, some small four-legged animals that lived near the shore ____ into the huge whales of today’s oceans.",
+   "hint": "e",
+   "ans": "evolved",
+   "ko": "수백만 년에 걸쳐, 해안 가까이에 살던 일부 작은 네발 동물이 오늘날 바다의 거대한 고래로 진화했다."
+  },
+  {
+   "k": "context",
+   "q": "The old wooden bridge was not ____ strong to carry heavy trucks, so the city allowed only cars and bicycles to cross it.",
+   "hint": "s",
+   "ans": "sufficiently",
+   "ko": "그 오래된 나무다리는 무거운 트럭을 견딜 만큼 충분히 튼튼하지 않아서, 시는 승용차와 자전거만 건너도록 허락했다."
+  },
+  {
+   "k": "context",
+   "q": "Stealth fighter jets are specially shaped and painted to make radar ____ almost impossible.",
+   "hint": "d",
+   "ans": "detection",
+   "ko": "스텔스 전투기는 레이더 탐지가 거의 불가능하도록 특별한 모양으로 만들어지고 도색된다."
+  },
+  {
+   "k": "context",
+   "q": "Many linguists believe that the ____ of a first language happens most naturally between the ages of one and five.",
+   "hint": "a",
+   "ans": "acquisition",
+   "ko": "많은 언어학자는 모국어 습득이 한 살에서 다섯 살 사이에 가장 자연스럽게 일어난다고 믿는다."
+  },
+  {
+   "k": "context",
+   "q": "Patients have the right to refuse treatment as long as they are mentally ____ to make their own decisions.",
+   "hint": "c",
+   "ans": "competent",
+   "ko": "환자는 스스로 결정을 내릴 만큼 정신적으로 판단 능력이 있는 한 치료를 거부할 권리가 있다."
+  },
+  {
+   "k": "context",
+   "q": "Thanks to the oil boom, people in the small town lived in great ____ for decades: almost every family owned a large house and two cars.",
+   "hint": "p",
+   "ans": "prosperity",
+   "ko": "석유 호황 덕분에 그 작은 마을 사람들은 수십 년 동안 크게 번영을 누리며 살았다. 거의 모든 가정이 큰 집과 차 두 대를 가지고 있었다."
+  },
+  {
+   "k": "context",
+   "q": "Damascus is one of the oldest cities in the world: it has been ____ inhabited for at least four thousand years.",
+   "hint": "c",
+   "ans": "continuously",
+   "ko": "다마스쿠스는 세계에서 가장 오래된 도시 가운데 하나로, 적어도 4천 년 동안 사람이 끊임없이 살아 왔다."
+  },
+  {
+   "k": "context",
+   "q": "The James Webb Space Telescope is one of the most technologically ____ machines ever built: it can capture light from galaxies that formed more than 13 billion years ago.",
+   "hint": "s",
+   "ans": "sophisticated",
+   "ko": "제임스 웹 우주 망원경은 지금까지 만들어진 기계 가운데 기술적으로 가장 정교한 것 중 하나로, 130억 년도 더 전에 생겨난 은하의 빛을 잡아낼 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Seat belts and airbags are designed to ____ injuries when a car crash happens.",
+   "hint": "m",
+   "ans": "minimize",
+   "ko": "안전띠와 에어백은 자동차 충돌 사고가 났을 때 부상을 최소화하도록 만들어진다."
+  },
+  {
+   "k": "context",
+   "q": "Charles Darwin’s theory of ____ explains how living things gradually change over many generations.",
+   "hint": "e",
+   "ans": "evolution",
+   "ko": "찰스 다윈의 진화론은 생물이 여러 세대에 걸쳐 어떻게 서서히 변하는지를 설명한다."
+  },
+  {
+   "k": "context",
+   "q": "Many firefighters who have witnessed terrible accidents suffer from post-____ stress disorder, which can cause nightmares and sudden panic.",
+   "hint": "t",
+   "ans": "traumatic",
+   "ko": "끔찍한 사고를 목격한 많은 소방관이 외상 후 스트레스 장애를 겪는데, 이는 악몽과 갑작스러운 공황을 일으킬 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Turning off the lights in empty rooms is one of the simplest forms of energy ____.",
+   "hint": "c",
+   "ans": "conservation",
+   "ko": "빈방의 불을 끄는 것은 가장 간단한 에너지 절약 방법 가운데 하나이다."
+  },
+  {
+   "k": "context",
+   "q": "As the music grew louder, even the shyest guests lost their ____ and began to sing and dance in front of complete strangers.",
+   "hint": "i",
+   "ans": "inhibitions",
+   "ko": "음악 소리가 커지자 가장 수줍음 많은 손님들조차 거리낌을 떨치고 생판 모르는 사람들 앞에서 노래하고 춤추기 시작했다."
+  },
+  {
+   "k": "context",
+   "q": "Bees play an important role in the ____ of many flowering plants, because they carry pollen from one flower to another.",
+   "hint": "r",
+   "ans": "reproduction",
+   "ko": "벌은 꽃가루를 이 꽃에서 저 꽃으로 옮기기 때문에 많은 꽃식물의 번식에 중요한 역할을 한다."
+  },
+  {
+   "k": "context",
+   "q": "Scientists used to think that the adult brain was static, but we now know that it is a ____ organ that keeps forming new connections throughout life.",
+   "hint": "d",
+   "ans": "dynamic",
+   "ko": "과학자들은 예전에 성인의 뇌가 변하지 않는다고 생각했지만, 이제 우리는 뇌가 평생 새로운 연결을 계속 만들어 내는 역동적인 기관이라는 것을 안다."
+  },
+  {
+   "k": "context",
+   "q": "In many cultures, the white dove is ____ of peace, which is why it often appears on posters calling for an end to war.",
+   "hint": "s",
+   "ans": "symbolic",
+   "ko": "많은 문화에서 흰 비둘기는 평화를 상징하는데, 그래서 전쟁을 끝내자고 호소하는 포스터에 자주 나온다."
+  },
+  {
+   "k": "context",
+   "q": "Doctors say that genes are not the only ____ of a child’s height, because diet and sleep also play important roles.",
+   "hint": "d",
+   "ans": "determinant",
+   "ko": "의사들은 유전자가 아이 키의 유일한 결정 요인은 아니라고 말하는데, 식단과 수면도 중요한 역할을 하기 때문이다."
+  },
+  {
+   "k": "context",
+   "q": "Psychologists use the term “____ bias” for unfair attitudes toward other groups that people hold without being aware of them.",
+   "hint": "i",
+   "ans": "implicit",
+   "ko": "심리학자들은 사람들이 스스로 알아차리지 못한 채 지니고 있는, 다른 집단에 대한 불공정한 태도를 「암묵적 편향」이라는 용어로 부른다."
+  },
+  {
+   "k": "spell",
+   "q": "범주 (「분류하다」의 명사)",
+   "ans": "category"
+  },
+  {
+   "k": "spell",
+   "q": "상징 (「상징하다」의 명사)",
+   "ans": "symbol"
+  },
+  {
+   "k": "spell",
+   "q": "번식 (「번식하다」의 명사)",
+   "ans": "reproduction"
+  },
+  {
+   "k": "spell",
+   "q": "진화 (「진화하다」의 명사)",
+   "ans": "evolution"
+  },
+  {
+   "k": "spell",
+   "q": "번영하는 (「번영」의 형용사)",
+   "ans": "prosperous"
+  },
+  {
+   "k": "spell",
+   "q": "최소화하다 (「최대화하다」의 반대말)",
+   "ans": "minimize"
+  },
+  {
+   "k": "spell",
+   "q": "탐지하다 (「탐지, 발견」의 동사)",
+   "ans": "detect"
+  },
+  {
+   "k": "spell",
+   "q": "보존 (「보존하다」의 명사)",
+   "ans": "conservation"
+  },
+  {
+   "k": "spell",
+   "q": "습득하다 (「습득」의 동사)",
+   "ans": "acquire"
+  },
+  {
+   "k": "spell",
+   "q": "모호함 (「모호한」의 명사)",
+   "ans": "ambiguity"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "Children acquire much more than words when they learn their first language at home. They gradually develop the ability <u>①to function</u> as competent communicators in a wide range of social situations. In some cultures, it is considered rude <u>②of</u> speakers to express their opinions too directly or explicitly. Children there get used to <u>③speak</u> indirectly, and they learn <u>④to avoid</u> strong words like “absolutely.” Their parents expect them <u>⑤to follow</u> these implicit rules without ever being taught them.",
    "ans": "③"
+  },
+  {
+   "k": "pick",
+   "q": "It is nearly impossible [ for / of ] ordinary citizens to understand the tax forms that the government sends out every spring without paying a substantial fee for professional help.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "The lecture on quantum physics was far too complicated [ for / of ] the first-year students to follow, so the professor repeated the key points slowly.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "The new bridge over the river is wide enough [ of / for ] two large trucks to pass each other safely, even during the busy morning rush hour.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "It was generous [ for / of ] the elderly couple to donate their entire savings to the children’s hospital that had once saved their grandson’s life.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "It was foolish [ of / for ] the tourists to swim in the river after the park rangers had warned them about the strong currents near the waterfall.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "It is necessary [ of / for ] every passenger to show a valid ticket and an identity card before boarding the overnight train to the capital.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "My parents strongly objected to [ my / I ] taking a part-time job at a convenience store during the semester before my college entrance exam.",
+   "ans": "my"
+  },
+  {
+   "k": "pick",
+   "q": "Everyone at the meeting was surprised at [ he / his ] suddenly resigning from the position that he had held for more than fifteen years.",
+   "ans": "his"
+  },
+  {
+   "k": "pick",
+   "q": "The ancient manuscript is believed [ to be written / to have been written ] by monks living in a remote mountain monastery about nine hundred years ago.",
+   "ans": "to have been written"
+  },
+  {
+   "k": "pick",
+   "q": "Judging from his fluent Spanish, the new manager seems [ to live / to have lived ] in South America for quite a long time before joining our company.",
+   "ans": "to have lived"
+  },
+  {
+   "k": "pick",
+   "q": "The famous scientist is said [ to have failed / to fail ] the mathematics entrance exam twice before she was finally admitted to the university.",
+   "ans": "to have failed"
+  },
+  {
+   "k": "pick",
+   "q": "The chemical company was heavily fined for [ to have dumped / having dumped ] toxic waste into the river, which contaminated the drinking water of three nearby towns for several months.",
+   "ans": "having dumped"
+  },
+  {
+   "k": "pick",
+   "q": "The student was embarrassed about [ having forgotten / to have forgotten ] the name of the guest speaker whom she had introduced only minutes earlier.",
+   "ans": "having forgotten"
+  },
+  {
+   "k": "pick",
+   "q": "All the documents for the visa application need [ to translate / to be translated ] into English and signed by a certified official before the deadline.",
+   "ans": "to be translated"
+  },
+  {
+   "k": "pick",
+   "q": "Satellite images are now used [ to track / to tracking ] the movement of melting ice in the Arctic and to predict how quickly sea levels will rise.",
+   "ans": "to track"
+  },
+  {
+   "k": "pick",
+   "q": "Every safety helmet in the factory is required [ to be inspected / to inspect ] at least once a month by a qualified engineer, and damaged ones must be replaced immediately.",
+   "ans": "to be inspected"
+  },
+  {
+   "k": "pick",
+   "q": "Most young children dislike [ telling / being told ] what to do by adults whom they have never met before, even when the advice is kind.",
+   "ans": "being told"
+  },
+  {
+   "k": "pick",
+   "q": "The veteran actor was proud of [ having been nominated / having nominated ] for the award five times during his long and remarkable career.",
+   "ans": "having been nominated"
+  },
+  {
+   "k": "pick",
+   "q": "Some birds have the remarkable ability [ to find / finding ] their way home across thousands of kilometers of open ocean without any landmarks, a skill that scientists still cannot fully explain.",
+   "ans": "to find"
+  },
+  {
+   "k": "pick",
+   "q": "The coach told the players [ not to argue / to not argue ] with the referee, no matter how unfair the decisions seemed during the match.",
+   "ans": "not to argue"
+  },
+  {
+   "k": "pick",
+   "q": "The hotel apologized for [ cleaning not / not cleaning ] the rooms properly before the guests from the international conference arrived late at night.",
+   "ans": "not cleaning"
+  },
+  {
+   "k": "pick",
+   "q": "[ The introduction / Introducing ] strict rules on plastic packaging has encouraged many supermarkets to sell fresh vegetables without wrapping them, which has substantially reduced the amount of waste.",
+   "ans": "Introducing"
+  },
+  {
+   "k": "pick",
+   "q": "[ Removal / Removing ] the old trees along the main street angered the residents who had enjoyed their shade for several decades.",
+   "ans": "Removing"
+  },
+  {
+   "k": "pick",
+   "q": "[ Protecting / Protection ] the coral reefs from rising sea temperatures will require global cooperation and enormous financial support from rich countries.",
+   "ans": "Protecting"
+  },
+  {
+   "k": "pick",
+   "q": "Judging from the smile on her face right now, the winner of the contest seems [ to be / to have been ] extremely pleased with the results.",
+   "ans": "to be"
+  },
+  {
+   "k": "pick",
+   "q": "The government is reported [ to consider / to be considering ] a new tax on sugary drinks at this moment, and an official announcement is expected next week.",
+   "ans": "to be considering"
+  },
+  {
+   "k": "pick",
+   "q": "The missing cat appears [ to hide / to have been hiding ] in the neighbor’s garage for three days before it was finally found by a delivery driver.",
+   "ans": "to have been hiding"
+  },
+  {
+   "k": "pick",
+   "q": "If the city is [ to host / host ] the next Olympic Games, it must build a new stadium and greatly improve its public transportation system.",
+   "ans": "to host"
+  },
+  {
+   "k": "pick",
+   "q": "According to the airline’s rules, all passengers are [ fasten / to fasten ] their seat belts while the airplane is taking off or landing.",
+   "ans": "to fasten"
+  },
+  {
+   "k": "pick",
+   "q": "Many farmers in the region spend most of the winter [ repairing / to repair ] their tools and preparing their fields for spring planting.",
+   "ans": "repairing"
+  },
+  {
+   "k": "ox",
+   "q": "It was thoughtful <u>of</u> the neighbors to water our plants and feed our cat while we were away on vacation for two weeks.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "It is difficult <u>of</u> people with poor eyesight to read the tiny print on medicine bottles without a magnifying glass, so many pharmacies now print labels in larger letters.",
+   "ans": "X → for"
+  },
+  {
+   "k": "ox",
+   "q": "The manager could not accept <u>they</u> leaving the office early every Friday without asking for permission, so she finally called a meeting to discuss the problem.",
+   "ans": "X → their (them)"
+  },
+  {
+   "k": "ox",
+   "q": "The whole class was delighted at <u>his</u> being chosen to represent our school at the national science fair in Busan.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The ancient coins discovered beneath the farm are believed <u>to be buried</u> by merchants who were fleeing from invaders nearly two thousand years ago.",
+   "ans": "X → to have been buried"
+  },
+  {
+   "k": "ox",
+   "q": "The sailors are said <u>to have discovered</u> the small island by accident while they were escaping from a violent storm in 1820.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The driver was accused of <u>to have caused</u> the accident by sending a text message while he was driving on the highway.",
+   "ans": "X → having caused"
+  },
+  {
+   "k": "ox",
+   "q": "The tourists deeply regretted <u>not having bought</u> travel insurance before their luggage was stolen at the airport.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The outdated software on all the school computers needs <u>to update</u> before the new semester starts next month, or the students cannot access their online textbooks.",
+   "ans": "X → to be updated (updating)"
+  },
+  {
+   "k": "ox",
+   "q": "The final results of the national survey are expected <u>to be announced</u> next week, after experts have checked all the data.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The rescued dog was so terrified of <u>abandoning</u> again that it followed its new owner everywhere around the house, even into the bathroom.",
+   "ans": "X → being abandoned"
+  },
+  {
+   "k": "ox",
+   "q": "The writer was proud of <u>having been selected</u> as one of the judges for the international poetry contest last year.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The guide warned the tourists <u>to not feed</u> the monkeys, because the animals can become aggressive when they expect food.",
+   "ans": "X → not to feed"
+  },
+  {
+   "k": "ox",
+   "q": "The company was criticized for <u>not testing</u> the new car’s brakes carefully before selling it to thousands of customers.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The <u>discover</u> of oil off the coast completely changed the economy of the small fishing country within a single generation, turning poor fishermen into wealthy business owners.",
+   "ans": "X → discovery"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Reducing</u> food waste in school cafeterias could save enough money to hire two more teachers every year, according to the report.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Judging from the broken window and the muddy footprints on the carpet, the burglar seems <u>to enter</u> the house through the back garden late last night.",
+   "ans": "X → to have entered"
+  },
+  {
+   "k": "ox",
+   "q": "The two famous musicians are rumored <u>to be working</u> on a new album together at a small studio in London, although neither of them has confirmed the rumor publicly.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The volunteers spent the whole weekend <u>to clean</u> up the beach after the oil spill had seriously damaged the coastline and threatened thousands of seabirds.",
+   "ans": "X → cleaning"
+  },
+  {
+   "k": "ox",
+   "q": "If developing countries <u>are to escape</u> poverty, they need fair access to education, clean water, and international markets, as well as freedom from corruption.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "It was wise <u>①of</u> the city to plant thousands of trees along its busiest roads last spring. The young trees need <u>②to water</u> every few days during the hot summer months, so volunteers take turns visiting them. Many residents seem <u>③to appreciate</u> the cooler air, and some enjoy <u>④being invited</u> to the planting events held every weekend. The city hopes <u>⑤to plant</u> another ten thousand trees by the end of next year.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The old diary <u>①discovered</u> in the attic is thought <u>②to have been written</u> by a nurse during the Second World War. It describes in detail her <u>③treating</u> wounded soldiers in a field hospital near the front line. Historians are excited about the diary, because few such records seem <u>④to survive</u> the bombing of the city in 1944. The city museum plans <u>⑤to display</u> it to the public next year.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "It is essential <u>①of</u> hikers to check the weather forecast before climbing the mountain in winter. <u>②Getting</u> caught in a sudden snowstorm can be deadly, even for experienced climbers. Rangers advise visitors <u>③not to leave</u> the marked trails, and they recommend <u>④carrying</u> extra food and warm clothes. Hikers who ignore these warnings are often found <u>⑤to have underestimated</u> the danger.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "The ancient stone bridge <u>①is believed</u> to have been built by Roman engineers almost two thousand years ago. It is still strong enough <u>②for</u> cars to cross, although it was designed only for people and horses. Recently, however, engineers have warned that if the bridge is <u>③last</u> another hundred years, it must be repaired immediately. <u>④Closing</u> it to traffic for a few months would anger local drivers, but the city council seems <u>⑤to be considering</u> that option now.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Children who grow up in bilingual families are said <u>①to have</u> some advantages in learning new languages later in life. Their parents’ <u>②speaking</u> two languages at home exposes them to a wide variety of sounds from birth. It is natural <u>③for</u> such children to switch between languages without thinking. They also seem less afraid of <u>④being corrected</u> when they make mistakes. Some experts, however, warn parents <u>⑤not mixing</u> the two languages in a single sentence too often.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The rescue team <u>①is reported</u> to be searching for two climbers who went missing near the summit. The climbers seem <u>②to lose</u> their way in the thick fog on Saturday evening, when visibility suddenly dropped. It was brave <u>③of</u> the volunteers to join the search despite the freezing temperatures. If the team is <u>④to find</u> the climbers alive, it must reach them before another storm arrives. <u>⑤Locating</u> them quickly is now the top priority for the rescue team, the police, and the climbers’ worried families.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The <u>①invention</u> of the printing press made it possible <u>②for</u> ordinary people to own books for the first time. Before that, every copy of a book had <u>③to be written</u> by hand, which often took several months. Monks in monasteries spent years <u>④copying</u> religious texts in quiet, cold rooms. In the fifteenth century, the printing press is said <u>⑤to spread</u> new ideas across Europe faster than ever before.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The professor apologized for <u>①informing not</u> the students earlier that the final exam had been moved to Monday. <u>②Changing</u> the schedule at the last minute caused a great deal of confusion. Some students complained about <u>③having been given</u> only two days to prepare. It was considerate <u>④of</u> the professor to offer an extra review session, and most students appear <u>⑤to have attended</u> it.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Migratory birds have an amazing ability <u>①to find</u> their way across thousands of kilometers. Scientists believe that the birds use the earth’s magnetic field, the stars, and familiar landmarks <u>②to navigate</u>. Young birds seem <u>③to know</u> some of these routes from birth, because they can migrate without adults. However, bright city lights at night make it difficult <u>④of</u> birds to follow their routes, and millions die each year from <u>⑤being confused</u> by artificial light.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The famous chef is said <u>①to have opened</u> her first restaurant with only a few hundred dollars. She was determined <u>②to introduce</u> the spicy dishes of her hometown to the capital. At first, local customers were not used to <u>③eat</u> such spicy food, but they soon came to love it. Today, critics praise her for <u>④having changed</u> the way people think about regional cooking, and she spends most of her time <u>⑤training</u> young cooks.",
+   "ans": "③"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "그 연구원들은 그 새 약이 만성 심장병을 앓는 노인 환자들에게도 효과가 있는지 확인하면서 3년을 보냈다.",
    "bogi": "whether the new medicine worked / the researchers spent / for elderly patients with chronic heart disease as well / three years testing",
    "ans": "The researchers spent three years testing whether the new medicine worked for elderly patients with chronic heart disease as well.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "As we look and think, we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made.",
+   "ans": "As we look and think, / [we] may be given clues / about what the work means / by where it is, / when it was made, / what culture it came from, / who created it, / or why it was made. / 우리가 보고 생각하는 동안, 우리는 작품이 어디에 있는지, 언제 만들어졌는지, 어떤 문화에서 왔는지, 누가 만들었는지, 또는 왜 만들어졌는지를 통해 그 작품이 무엇을 의미하는지에 관한 단서를 얻을 수도 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "And then, using all the contextual information we have gathered, we interpret the work of art’s content to discover what it means or symbolizes.",
+   "ans": "And then, / using all the contextual information / we have gathered, / [we] interpret the work of art’s content / to discover / what it means or symbolizes. / 그런 다음, 우리는 모은 모든 맥락 정보를 사용하여, 그 예술 작품이 무엇을 의미하거나 상징하는지 알아내기 위해 그 내용을 해석한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Digital twins are not new; engineering teams in various industries have used 3D renderings of computer-aided design models, asset models, and process simulations for years.",
+   "ans": "[Digital twins] are not new; / [engineering teams / in various industries] have used / 3D renderings / of computer-aided design models, asset models, and process simulations / for years. / 디지털 트윈은 새로운 것이 아니다. 여러 산업의 엔지니어링 팀들은 컴퓨터 지원 설계 모델, 자산 모델, 공정 시뮬레이션의 3D 렌더링을 수년 동안 사용해 왔다."
+  },
+  {
+   "k": "chunk",
+   "q": "When sensors collect data from a connected device, the sensor data can be used to continuously update the digital twin.",
+   "ans": "When sensors collect data / from a connected device, / [the sensor data] can be used / to continuously update / the digital twin. / 센서가 연결된 장치에서 데이터를 수집하면, 그 센서 데이터는 디지털 트윈을 지속적으로 갱신하는 데 사용될 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "But as they slowly evolved into more and more efficient hunters, the situation changed.",
+   "ans": "But / as they slowly evolved / into more and more efficient hunters, / [the situation] changed. / 그러나 그들이 서서히 점점 더 효율적인 사냥꾼으로 진화하면서 상황이 바뀌었다."
+  },
+  {
+   "k": "chunk",
+   "q": "At the end of the long hunting era, before they turned to farming, they were already enjoying some degree of affluence.",
+   "ans": "At the end of the long hunting era, / before they turned to farming, / [they] were already enjoying / some degree of affluence. / 긴 사냥 시대가 끝날 무렵, 농경으로 넘어가기 전에, 그들은 이미 어느 정도의 풍요를 누리고 있었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Did you come to a sudden stop, freeze all your movements, and hold your breath as you scanned the environment for a threat?",
+   "ans": "Did [you] come to a sudden stop, / freeze all your movements, / and hold your breath / as you scanned the environment / for a threat? / 여러분은 위협이 있는지 주변을 살피면서 갑자기 멈춰 서고, 모든 움직임을 멈추고, 숨을 참았는가?"
+  },
+  {
+   "k": "chunk",
+   "q": "Because of this, the freeze response results in the inhibition of language in highly stressful and traumatic situations.",
+   "ans": "Because of this, / [the freeze response] results in / the inhibition of language / in highly stressful and traumatic situations. / 이 때문에, 얼어붙는 반응은 스트레스가 매우 심하고 정신적 충격이 큰 상황에서 언어의 억제를 낳는다."
+  },
+  {
+   "k": "chunk",
+   "q": "When the threat passes, we begin to relax and find our voices again, perhaps even to laugh at our own reactions.",
+   "ans": "When the threat passes, / [we] begin to relax / and find our voices again, / perhaps even to laugh / at our own reactions. / 위협이 지나가면 우리는 긴장을 풀고 다시 목소리를 되찾기 시작하며, 어쩌면 우리 자신의 반응을 보고 웃기까지 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "As sophisticated as language has become, it is still the creation of sound that might give away our location to a potential predator.",
+   "ans": "As sophisticated as language has become, / it is still the creation of sound / that might give away our location / to a potential predator. / 언어가 아무리 정교해졌다 해도, 잠재적인 포식자에게 우리의 위치를 드러낼지도 모르는 것은 여전히 바로 소리를 내는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs.",
+   "ans": "[Many studies] have shown / that not only do animals have a remarkable ability / to seek out the best available locations / for the necessities of life, / but that they are able to anticipate / how a setting will serve their future needs. / 많은 연구는 동물이 삶의 필수 요소를 위해 이용할 수 있는 최적의 장소를 찾아내는 놀라운 능력을 가지고 있을 뿐 아니라, 어떤 환경이 자신들의 미래 필요를 어떻게 채워 줄지 예측할 수 있다는 것을 보여 주었다."
+  },
+  {
+   "k": "chunk",
+   "q": "For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees.",
+   "ans": "For example, / [the black-throated green warbler], / a small songbird / that nests in spruce forests of eastern North America, / establishes territories / preferentially among the red spruce trees / early in the summer months, / even though these trees offer less food / than the neighboring white spruce trees. / 예를 들어, 북미 동부의 가문비나무 숲에 둥지를 트는 작은 명금인 검은목초록솔새는 이른 여름철에 붉은 가문비나무 사이에 우선적으로 영역을 정하는데, 이 나무들이 이웃한 흰 가문비나무보다 먹이를 덜 주는데도 그렇다."
+  },
+  {
+   "k": "arrange",
+   "ko": "소방관들은 아무리 지쳤어도 새벽까지 무너진 건물에서 생존자를 계속 찾았는데, 그때 마지막 아이가 마침내 구조되었다.",
+   "bogi": "they continued searching / as tired as / the collapsed building for survivors until dawn, when the last child was finally rescued / the firefighters were,",
+   "ans": "As tired as the firefighters were, they continued searching the collapsed building for survivors until dawn, when the last child was finally rescued.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "온라인 쇼핑이 아무리 편리해졌다 해도, 우리 동네에서 가장 신선한 과일을 파는 곳은 여전히 바로 그 지역 시장이다.",
+   "bogi": "that offers the freshest fruit in our town / it is still the local market / as convenient as online shopping has become,",
+   "ans": "As convenient as online shopping has become, it is still the local market that offers the freshest fruit in our town.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "제주는 내가 온 가족과 함께 세 번 넘게 가 본 한국의 유일한 곳이다.",
+   "bogi": "that I have visited / Jeju is the only place in Korea / more than three times with my whole family",
+   "ans": "Jeju is the only place in Korea that I have visited more than three times with my whole family.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "바이올린은 할아버지가 악기 가게의 다른 모든 것을 판 뒤에도 간직한 유일한 악기이다.",
+   "bogi": "after he sold everything else in his music shop / the violin is the only instrument / that my grandfather kept",
+   "ans": "The violin is the only instrument that my grandfather kept after he sold everything else in his music shop.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 백신이 없었다면, 지난 세기에 수백만 명의 아이들이 그 병으로 죽었을 것이다.",
+   "bogi": "from the disease during the last century / would have / without the vaccine, millions of children / die",
+   "ans": "Without the vaccine, millions of children would have died from the disease during the last century.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "고대의 선원들은 밤에 넓은 바다를 건너 길을 찾기 위해 별을 이용했을 것이다.",
+   "bogi": "would have used / the ancient sailors / the stars to find their way across the open sea at night",
+   "ans": "The ancient sailors would have used the stars to find their way across the open sea at night.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 폭풍은 수백 채의 집을 파괴했을 뿐 아니라 일주일 동안 도시 전체의 전기도 끊어 버렸다.",
+   "bogi": "but it also cut off electricity / not only did the storm / destroy hundreds of homes, / to the entire city for a week",
+   "ans": "Not only did the storm destroy hundreds of homes, but it also cut off electricity to the entire city for a week.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "규칙적인 운동은 심장을 튼튼하게 해 줄 뿐 아니라 기분과 기억력도 좋게 해 준다.",
+   "bogi": "but it also improves your mood and memory / regular exercise / not only / do / strengthen your heart,",
+   "ans": "Not only does regular exercise strengthen your heart, but it also improves your mood and memory.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 학교는 모든 학생이 자전거를 타고 등교할 때 헬멧을 쓸 것을 요구한다.",
+   "bogi": "wear a helmet / the school requires / when riding a bicycle to school / that every student",
+   "ans": "The school requires that every student wear a helmet when riding a bicycle to school.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "코치는 모든 선수가 경기 두 시간 전에 경기장에 도착해야 한다고 주장했다.",
+   "bogi": "arrive / the coach insisted / that each player / at the stadium two hours before the match",
+   "ans": "The coach insisted that each player arrive at the stadium two hours before the match.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "보건 전문가들은 두 살 미만의 아이들이 텔레비전이나 동영상을 전혀 보지 말 것을 권한다.",
+   "bogi": "not watch / health experts recommend / any television or videos at all / that children under the age of two",
+   "ans": "Health experts recommend that children under the age of two not watch any television or videos at all.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 작은 카페는 우리 거리에서 자정 이후에도 문을 열어 둘 수 있도록 허락된 유일한 가게이다.",
+   "bogi": "that is allowed / this small café is / to stay open after midnight / the only shop on our street",
+   "ans": "This small café is the only shop on our street that is allowed to stay open after midnight.",
    "change": false
   }
  ],
@@ -1029,6 +1663,216 @@
     "How Grammar Rules Have Changed Over the Centuries"
    ],
    "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The process we go through when we look at a work of art to determine if we recognize and can make sense of its content is not just a visual one. It is a mental process as well, largely based on the elements within and about the work we can identify and categorize. As we look and think, we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made. Any information we can gather helps us understand the work’s context, that is, for what historical, social, personal, political, or scientific reasons the work of art was made. And then, using all the contextual information we have gathered, we interpret the work of art’s content to discover what it means or symbolizes.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "예술 작품의 가치는 그 작품을 만든 작가의 명성에 달려 있다.",
+    "예술 작품은 맥락 정보 없이 눈으로만 감상하는 것이 가장 좋다.",
+    "작품의 의미를 알려면 작가에게 직접 물어보는 것이 가장 정확하다.",
+    "작품을 이해하려면 맥락 정보를 모아 그 내용을 해석해야 한다.",
+    "작품이 만들어진 시대보다 작품의 형식이 이해에 더 중요하다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The process we go through when we look at a work of art to determine if we recognize and can make sense of its content is not just a visual one. It is a mental process as well, largely based on the elements within and about the work we can identify and categorize. As we look and think, we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made. Any information we can gather helps us understand the work’s context, that is, for what historical, social, personal, political, or scientific reasons the work of art was made. And then, using all the contextual information we have gathered, we interpret the work of art’s content to discover what it means or symbolizes.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nUnderstanding a work of art is not only a visual process but also a (A) ______ one, in which we use (B) ______ information to interpret its meaning.",
+   "choices": [
+    "mental … contextual",
+    "physical … personal",
+    "mental … financial",
+    "social … visual",
+    "emotional … limited"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Digital twins are digital replicas of assets or activities using modeling and sensors to create digital representations. Digital twins are not new; engineering teams in various industries have used 3D renderings of computer-aided design models, asset models, and process simulations for years. However, faster wireless networks and the resulting availability of real-time data enable much more detailed and dynamic digital representations. When sensors collect data from a connected device, the sensor data can be used to continuously update the digital twin. The digital twin becomes a real-time accurate copy of a physical object’s properties and states. For instance, digital twins of physical assets such as power-generation turbines, jet engines, and train engines are becoming common when the assets are very valuable and when downtime would be very costly.\n* replica: 복제본 ** downtime: 비가동 시간",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Hackers: A Growing Threat to Our Wireless Networks",
+    "Why Jet Engines Break Down More Often Than Before",
+    "Digital Twins: Real-Time Copies of Physical Objects",
+    "The End of Computer-Aided Design in Modern Industry",
+    "How to Build a Faster and Safer Wireless Network"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Digital twins are digital replicas of assets or activities using modeling and sensors to create digital representations. Digital twins are not new; engineering teams in various industries have used 3D renderings of computer-aided design models, asset models, and process simulations for years. However, faster wireless networks and the resulting availability of real-time data enable much more detailed and dynamic digital representations. When sensors collect data from a connected device, the sensor data can be used to continuously update the digital twin. The digital twin becomes a real-time accurate copy of a physical object’s properties and states. For instance, digital twins of physical assets such as power-generation turbines, jet engines, and train engines are becoming common when the assets are very valuable and when downtime would be very costly.\n* replica: 복제본 ** downtime: 비가동 시간",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "디지털 트윈은 모델링과 센서를 사용해 디지털 표현물을 만든다.",
+    "여러 산업의 엔지니어링 팀은 수년간 3D 렌더링을 사용해 왔다.",
+    "실시간 데이터 덕분에 더 상세하고 역동적인 표현이 가능해졌다.",
+    "디지털 트윈은 물체의 속성과 상태를 실시간으로 정확히 복사한다.",
+    "디지털 트윈은 비가동 비용이 적은 장비에 주로 사용되고 있다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Digital twins are digital replicas of assets or activities using modeling and sensors to create digital representations. Digital twins are not new; engineering teams in various industries have used 3D renderings of computer-aided design models, asset models, and process simulations for years. However, faster wireless networks and the resulting availability of real-time data enable much more detailed and dynamic digital representations. When sensors collect data from a connected device, the sensor data can be used to continuously update the digital twin. The digital twin becomes a real-time accurate copy of a physical object’s properties and states. For instance, digital twins of physical assets such as power-generation turbines, jet engines, and train engines are becoming common when the assets are very valuable and when downtime would be very costly.\n* replica: 복제본 ** downtime: 비가동 시간",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nThanks to faster networks and (A) ______ data from sensors, digital twins have become more (B) ______ copies, which are especially useful for valuable assets.",
+   "choices": [
+    "historical … simple",
+    "real-time … accurate",
+    "personal … expensive",
+    "real-time … abstract",
+    "stored … temporary"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "For most animals the struggle to survive takes up all their time. Finding food and drink, keeping warm and clean, avoiding predators, migrating and reproducing use up all their energies. If they do have any time to spare, they spend it resting or sleeping. Only very young animals, under the protection of their parents, have enough surplus energy to engage in lively bouts of play. This was also true for our early ancestors. The constant search for food would have put heavy demands upon them. But as they slowly evolved into more and more efficient hunters, the situation changed. The secret of their success was the development of much greater intelligence. They used brain not brawn to kill their prey. At the end of the long hunting era, before they turned to farming, they were already enjoying some degree of affluence. In certain regions, at particular times of year, the prey was sufficiently plentiful and their hunting techniques sufficiently advanced for them to experience a remarkable degree of prosperity. They had time on their hands.\n* brawn: 근육 ** affluence: 풍부함 *** bout: 한 차례",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the reasons why most animals migrate in winter",
+    "the dangers that early humans faced from predators",
+    "how farming changed the diet of early humans",
+    "how intelligence gave early humans free time",
+    "the importance of play for young animals’ growth"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "For most animals the struggle to survive takes up all their time. Finding food and drink, keeping warm and clean, avoiding predators, migrating and reproducing use up all their energies. If they do have any time to spare, they spend it resting or sleeping. Only very young animals, under the protection of their parents, have enough surplus energy to engage in lively bouts of play. This was also true for our early ancestors. The constant search for food would have put heavy demands upon them. But as they slowly evolved into more and more efficient hunters, the situation changed. The secret of their success was the development of much greater intelligence. They used brain not brawn to kill their prey. At the end of the long hunting era, before they turned to farming, they were already enjoying some degree of affluence. In certain regions, at particular times of year, the prey was sufficiently plentiful and their hunting techniques sufficiently advanced for them to experience a remarkable degree of prosperity. They had time on their hands.\n* brawn: 근육 ** affluence: 풍부함 *** bout: 한 차례",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "어린 동물은 부모의 보호 없이도 놀 에너지가 충분하다.",
+    "초기 인류는 처음부터 먹이를 쉽게 구할 수 있었다.",
+    "초기 인류는 점차 더 효율적인 사냥꾼으로 진화했다.",
+    "초기 인류는 사냥할 때 주로 근육의 힘에 의존했다.",
+    "사냥 기술은 어느 지역에서나 같은 속도로 발전했다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Think about a time when you were startled. Did you come to a sudden stop, freeze all your movements, and hold your breath as you scanned the environment for a threat? All these responses maximize our ability to avoid detection, locate the source of possible danger, and prepare to fight or flee. As sophisticated as language has become, it is still the creation of sound that might give away our location to a potential predator. Because of this, the freeze response results in the inhibition of language in highly stressful and traumatic situations. Natural selection promoted the evolution of language but conserved the freeze rule. When the threat passes, we begin to relax and find our voices again, perhaps even to laugh at our own reactions. But what if we can never relax? What if our experiences shape our brain to be in a constant state of fear? This interference with the proper development and integration of neural networks can result in chronic stress and even mental illness.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Frozen by Fear: Why We Fall Silent in Danger",
+    "Laughter: The Best Medicine for Daily Stress",
+    "How Predators Use Sound to Find Their Prey",
+    "The Long and Surprising History of Language",
+    "Simple Breathing Techniques for Staying Calm"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Think about a time when you were startled. Did you come to a sudden stop, freeze all your movements, and hold your breath as you scanned the environment for a threat? All these responses maximize our ability to avoid detection, locate the source of possible danger, and prepare to fight or flee. As sophisticated as language has become, it is still the creation of sound that might give away our location to a potential predator. Because of this, the freeze response results in the inhibition of language in highly stressful and traumatic situations. Natural selection promoted the evolution of language but conserved the freeze rule. When the threat passes, we begin to relax and find our voices again, perhaps even to laugh at our own reactions. But what if we can never relax? What if our experiences shape our brain to be in a constant state of fear? This interference with the proper development and integration of neural networks can result in chronic stress and even mental illness.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "놀랐을 때 우리는 위협을 찾아 주변을 살피기도 한다.",
+    "얼어붙는 반응은 싸우거나 달아날 준비를 돕는다.",
+    "스트레스가 큰 상황에서는 언어가 억제될 수 있다.",
+    "위협이 지나가면 우리는 다시 긴장을 풀기 시작한다.",
+    "위협 앞에서 소리를 내면 포식자가 대개 달아난다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Think about a time when you were startled. Did you come to a sudden stop, freeze all your movements, and hold your breath as you scanned the environment for a threat? All these responses maximize our ability to avoid detection, locate the source of possible danger, and prepare to fight or flee. As sophisticated as language has become, it is still the creation of sound that might give away our location to a potential predator. Because of this, the freeze response results in the inhibition of language in highly stressful and traumatic situations. Natural selection promoted the evolution of language but conserved the freeze rule. When the threat passes, we begin to relax and find our voices again, perhaps even to laugh at our own reactions. But what if we can never relax? What if our experiences shape our brain to be in a constant state of fear? This interference with the proper development and integration of neural networks can result in chronic stress and even mental illness.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "언어는 위험을 알리는 데 가장 효과적인 수단이다.",
+    "위협 앞에서 말을 잃는 것은 생존을 위한 반응이다.",
+    "긴장을 풀려면 자신의 반응을 보고 웃는 것이 좋다.",
+    "자연 선택은 언어보다 신체 능력을 더 발달시켰다.",
+    "정신 질환은 대부분 유전적인 원인에서 비롯된다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of the most important determinants of biological success — measured as survival to reproductive age and the production of offspring. Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs. For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees. Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers the easier pickings. Somehow, the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.\n* forage: 먹이를 찾아다니다 ** spruce: 가문비나무",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Songbirds Sing So Loudly in Early Spring",
+    "The Disappearing Spruce Forests of North America",
+    "Choosing Where to Live with the Future in Mind",
+    "How Baby Birds Learn to Build Their Own Nests",
+    "Food: The Only Thing That Animals Really Need"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of the most important determinants of biological success — measured as survival to reproductive age and the production of offspring. Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations for the necessities of life, but that they are able to anticipate how a setting will serve their future needs. For example, the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food than the neighboring white spruce trees. Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers the easier pickings. Somehow, the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.\n* forage: 먹이를 찾아다니다 ** spruce: 가문비나무",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "그 솔새는 이른 여름에 붉은 가문비나무 사이에 영역을 정한다.",
+    "흰 가문비나무 숲은 새끼를 기를 때 먹이를 더 쉽게 구하게 해 준다.",
+    "솔새는 둥지를 다 지은 뒤 흰 가문비나무 숲으로 옮겨 간다.",
+    "동물은 살 곳을 고를 때 지금 당장의 먹이만을 고려한다.",
+    "살 곳을 고르는 능력은 생물학적 성공과 거의 관계가 없다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Language is a manifestation of culture. At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction that enable them to function as competent communicators in different situational contexts. They develop a culture-specific communication style that is, for example, direct and explicit in individualistic cultures or indirect and implicit in collectivistic cultures. Examples of words linked with the direct style are categorical words like absolutely, certainly, or positively. By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably. The English language is the only language in the world that spells I with a capital letter. This phenomenon may reflect the fact that the roots of individualism are in England. There is no Japanese equivalent for the English I. Different words are used to refer to the self, depending on the social situation, the speaker’s gender, age, and the other social attributes relative to the listener.\n* per se: 그 자체로",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the history of capital letters in European languages",
+    "why Japanese is harder to learn than English",
+    "how children learn grammar rules at school",
+    "the decline of individualism in modern England",
+    "how culture shapes the way people communicate"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Language is a manifestation of culture. At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction that enable them to function as competent communicators in different situational contexts. They develop a culture-specific communication style that is, for example, direct and explicit in individualistic cultures or indirect and implicit in collectivistic cultures. Examples of words linked with the direct style are categorical words like absolutely, certainly, or positively. By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably. The English language is the only language in the world that spells I with a capital letter. This phenomenon may reflect the fact that the roots of individualism are in England. There is no Japanese equivalent for the English I. Different words are used to refer to the self, depending on the social situation, the speaker’s gender, age, and the other social attributes relative to the listener.\n* per se: 그 자체로",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "언어는 문화가 겉으로 드러난 것이다.",
+    "아이들은 상황에 맞는 언어 상호 작용 양식을 배운다.",
+    "개인주의 문화의 의사소통 양식은 직접적이고 명시적이다.",
+    "집단주의자들은 certainly 같은 말을 즐겨 쓴다.",
+    "일본어에서는 상황에 따라 자신을 가리키는 말이 달라진다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Language is a manifestation of culture. At different language acquisition stages, children do not learn language per se; rather they learn the various patterns and styles of language interaction that enable them to function as competent communicators in different situational contexts. They develop a culture-specific communication style that is, for example, direct and explicit in individualistic cultures or indirect and implicit in collectivistic cultures. Examples of words linked with the direct style are categorical words like absolutely, certainly, or positively. By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably. The English language is the only language in the world that spells I with a capital letter. This phenomenon may reflect the fact that the roots of individualism are in England. There is no Japanese equivalent for the English I. Different words are used to refer to the self, depending on the social situation, the speaker’s gender, age, and the other social attributes relative to the listener.\n* per se: 그 자체로",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nChildren learn not just language itself but a (A) ______ communication style, which tends to be direct in individualistic cultures and (B) ______ in collectivistic ones.",
+   "choices": [
+    "universal … explicit",
+    "culture-specific … indirect",
+    "culture-specific … categorical",
+    "personal … direct",
+    "simple … ambiguous"
+   ],
+   "ans": "②"
   }
  ],
  "writing": [
@@ -1179,6 +2023,154 @@
    "k": "fix",
    "q": "The missing painting is believed to be stolen from the gallery by a group of professional thieves at least ten years ago, but it has never been found.",
    "ans": "to be stolen → to have been stolen"
+  },
+  {
+   "k": "arrange",
+   "ko": "야생 동물이 쉽게 해를 입을 수 있으므로, 등산객들이 축제가 끝난 뒤 캠프장에 쓰레기를 두고 간 것은 부주의한 일이었다.",
+   "bogi": "to leave their trash / it was careless / at the campsite after the festival, since wild animals could easily be harmed by it / of the hikers",
+   "ans": "It was careless of the hikers to leave their trash at the campsite after the festival, since wild animals could easily be harmed by it.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "대부분의 사람이 수년 동안 만든 모든 비밀번호를 기억하는 것은 불가능하다.",
+   "bogi": "every password they have created over the years / to remember / it is impossible for most people",
+   "ans": "It is impossible for most people to remember every password they have created over the years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 유명한 절은 약 800년 전에 쇠못 하나 없이 지어졌다고 전해진다.",
+   "bogi": "without a single iron nail about eight hundred years ago / the famous temple / build / is said to have been",
+   "ans": "The famous temple is said to have been built without a single iron nail about eight hundred years ago.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 학생들은 어린이 병원을 위해 천 권이 넘는 책을 모은 것으로 칭찬받았다.",
+   "bogi": "more than a thousand books for the children’s hospital / the students were praised / collect / for having",
+   "ans": "The students were praised for having collected more than a thousand books for the children’s hospital.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 노인은 마치 더는 스스로 결정을 내릴 수 없는 사람처럼 대우받는 것을 싫어한다.",
+   "bogi": "as if they could no longer make their own decisions / many elderly people hate / treat / being",
+   "ans": "Many elderly people hate being treated as if they could no longer make their own decisions.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오래된 편지들은 일반인에게 공개되기 전에 한국어로 번역되어야 한다.",
+   "bogi": "into Korean before they can be shown to the public / the old letters need / translate / to be",
+   "ans": "The old letters need to be translated into Korean before they can be shown to the public.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 매니저는 배송 지연에 대해 불평한 고객들에게 더 일찍 답하지 않은 것에 대해 사과했다.",
+   "bogi": "to the customers who had complained about the delayed deliveries / the manager apologized for / reply sooner / not",
+   "ans": "The manager apologized for not replying sooner to the customers who had complained about the delayed deliveries.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 두 과학자는 거의 10년 동안 같은 문제를 연구해 온 것으로 보인다.",
+   "bogi": "on the same problem for nearly ten years / the two scientists appear / work / to have been",
+   "ans": "The two scientists appear to have been working on the same problem for nearly ten years.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "새 법은 모든 식당이 적어도 1년에 두 번 식품 안전 점검을 받도록 요구한다.",
+   "bogi": "for food safety at least twice a year / the new law requires / check / all restaurants to be",
+   "ans": "The new law requires all restaurants to be checked for food safety at least twice a year.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 산호초를 보호하려면, 농장에서 바다로 흘러드는 오염을 막아야 한다.",
+   "bogi": "we must stop the pollution / if we are / that flows into the sea from farms / to protect our coral reefs,",
+   "ans": "If we are to protect our coral reefs, we must stop the pollution that flows into the sea from farms.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "대부분의 사람은 아무 설명 없이 20분 넘게 기다리게 되는 것을 좋아하지 않는다.",
+   "bogi": "for more than twenty minutes without any explanation / most people do not like / keep waiting / being",
+   "ans": "Most people do not like being kept waiting for more than twenty minutes without any explanation.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "아이들은 할머니가 어제 파티를 위해 구운 쿠키를 다 먹어 버린 것으로 보인다.",
+   "bogi": "that their grandmother baked for the party yesterday / all the cookies / the children seem / eat / to have",
+   "ans": "The children seem to have eaten all the cookies that their grandmother baked for the party yesterday.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 승객이 기차 안의 다른 모든 사람이 자려고 하는 동안 큰 소리로 통화한 것은 무례했다.",
+   "bogi": "on the phone while everyone else on the train was trying to sleep / it was rude / to talk loudly / of the passenger",
+   "ans": "It was rude of the passenger to talk loudly on the phone while everyone else on the train was trying to sleep.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그가 도쿄행 비행기를 타려고 회의에서 일찍 나가는 것에 아무도 반대하지 않았다.",
+   "bogi": "to catch his flight to Tokyo / nobody objected to / leave the meeting early / he",
+   "ans": "Nobody objected to his leaving the meeting early to catch his flight to Tokyo.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "It was very generous for the old farmer to give free vegetables to every family in the village during the long winter.",
+   "ans": "for → of"
+  },
+  {
+   "k": "fix",
+   "q": "It is dangerous of drivers to look at their phones even for a few seconds, because a car moving at 100 km/h travels almost thirty meters in a single second.",
+   "ans": "of → for"
+  },
+  {
+   "k": "fix",
+   "q": "The teacher was surprised at they finishing the difficult science project two weeks before the deadline, since the project had required months of careful research.",
+   "ans": "they → their (them)"
+  },
+  {
+   "k": "fix",
+   "q": "The famous castle is believed to build by a powerful king who ruled the region in the twelfth century.",
+   "ans": "to build → to have been built"
+  },
+  {
+   "k": "fix",
+   "q": "The suspect denied to have stolen the expensive watch from the jewelry store, but the police found it in his car.",
+   "ans": "to have stolen → having stolen (stealing)"
+  },
+  {
+   "k": "fix",
+   "q": "All the windows in the old school building need to replace before the cold winter weather arrives next month, because the heating bills last year were unbearably high.",
+   "ans": "to replace → to be replaced (replacing)"
+  },
+  {
+   "k": "fix",
+   "q": "The players were angry about treating unfairly by the referee during the final match, and several of them refused to shake hands with him afterwards.",
+   "ans": "treating → being treated (having been treated)"
+  },
+  {
+   "k": "fix",
+   "q": "The museum guard asked the visitors to not use a flash when photographing the ancient paintings, because strong light can damage their colors.",
+   "ans": "to not use → not to use"
+  },
+  {
+   "k": "fix",
+   "q": "The arrive of the new president was delayed for two hours because of a heavy snowstorm at the airport.",
+   "ans": "arrive → arrival"
+  },
+  {
+   "k": "fix",
+   "q": "Thousands of fans are said to be waited outside the stadium right now, although the concert will not begin for another five hours.",
+   "ans": "to be waited → to be waiting"
   }
  ],
  "translation": [
@@ -1229,6 +2221,11 @@
   },
   {
    "k": "tr",
+   "q": "The digital twin becomes a real-time accurate copy of a physical object’s properties and states.",
+   "ans": "디지털 트윈은 물리적 대상의 속성과 상태를 실시간으로 정확하게 복사한 것이 된다."
+  },
+  {
+   "k": "tr",
    "q": "For instance, digital twins of physical assets such as power-generation turbines, jet engines, and train engines are becoming common when the assets are very valuable and when downtime would be very costly.",
    "ans": "예를 들어, 발전용 터빈, 제트 엔진, 기차 엔진 같은 물리적 자산의 디지털 트윈은 그 자산이 매우 가치 있을 때와 비가동 시간의 비용이 매우 클 때 흔해지고 있다."
   },
@@ -1241,6 +2238,11 @@
    "k": "tr",
    "q": "Finding food and drink, keeping warm and clean, avoiding predators, migrating and reproducing use up all their energies.",
    "ans": "먹이와 마실 것을 찾고, 몸을 따뜻하고 깨끗하게 유지하고, 포식자를 피하고, 이동하고 번식하는 일이 그들의 모든 에너지를 다 써 버린다."
+  },
+  {
+   "k": "tr",
+   "q": "If they do have any time to spare, they spend it resting or sleeping.",
+   "ans": "그들에게 정말로 남는 시간이 있다면, 그들은 그 시간을 쉬거나 자면서 보낸다."
   },
   {
    "k": "tr",
@@ -1259,6 +2261,16 @@
   },
   {
    "k": "tr",
+   "q": "The secret of their success was the development of much greater intelligence.",
+   "ans": "그들이 성공한 비결은 훨씬 더 뛰어난 지능의 발달이었다."
+  },
+  {
+   "k": "tr",
+   "q": "At the end of the long hunting era, before they turned to farming, they were already enjoying some degree of affluence.",
+   "ans": "긴 사냥 시대가 끝날 무렵, 농경으로 넘어가기 전에, 그들은 이미 어느 정도의 풍요를 누리고 있었다."
+  },
+  {
+   "k": "tr",
    "q": "In certain regions, at particular times of year, the prey was sufficiently plentiful and their hunting techniques sufficiently advanced for them to experience a remarkable degree of prosperity.",
    "ans": "특정 지역에서는, 1년 중 특정 시기에, 먹잇감이 충분히 풍부했고 그들의 사냥 기술도 충분히 발전해서 그들은 놀라운 정도의 번영을 누릴 수 있었다."
   },
@@ -1274,13 +2286,28 @@
   },
   {
    "k": "tr",
+   "q": "As sophisticated as language has become, it is still the creation of sound that might give away our location to a potential predator.",
+   "ans": "언어가 아무리 정교해졌다 해도, 잠재적인 포식자에게 우리의 위치를 드러낼지도 모르는 것은 여전히 바로 소리를 내는 것이다."
+  },
+  {
+   "k": "tr",
    "q": "Because of this, the freeze response results in the inhibition of language in highly stressful and traumatic situations.",
    "ans": "이 때문에, 얼어붙는 반응은 스트레스가 매우 심하고 정신적 충격이 큰 상황에서 언어의 억제를 낳는다."
   },
   {
    "k": "tr",
+   "q": "Natural selection promoted the evolution of language but conserved the freeze rule.",
+   "ans": "자연 선택은 언어의 진화를 촉진했지만 얼어붙는 규칙은 보존했다."
+  },
+  {
+   "k": "tr",
    "q": "When the threat passes, we begin to relax and find our voices again, perhaps even to laugh at our own reactions.",
    "ans": "위협이 지나가면 우리는 긴장을 풀고 다시 목소리를 되찾기 시작하며, 어쩌면 우리 자신의 반응을 보고 웃기까지 한다."
+  },
+  {
+   "k": "tr",
+   "q": "What if our experiences shape our brain to be in a constant state of fear?",
+   "ans": "만약 우리의 경험이 우리 뇌를 끊임없는 두려움의 상태에 있도록 만든다면 어떻게 될까?"
   },
   {
    "k": "tr",
@@ -1324,8 +2351,23 @@
   },
   {
    "k": "tr",
+   "q": "Examples of words linked with the direct style are categorical words like absolutely, certainly, or positively.",
+   "ans": "직접적인 양식과 연결된 낱말의 예로는 absolutely, certainly, positively 같은 단정적인 낱말이 있다."
+  },
+  {
+   "k": "tr",
    "q": "By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably.",
    "ans": "대조적으로, 상호 의존과 조화라는 문화적 전제는 집단주의자들이 maybe, perhaps, probably 같은 말을 쓰면서 암시적이고 심지어 모호한 낱말 사용으로 스스로를 제한할 것을 요구한다."
+  },
+  {
+   "k": "tr",
+   "q": "The English language is the only language in the world that spells I with a capital letter.",
+   "ans": "영어는 세계에서 I를 대문자로 쓰는 유일한 언어이다."
+  },
+  {
+   "k": "tr",
+   "q": "This phenomenon may reflect the fact that the roots of individualism are in England.",
+   "ans": "이 현상은 개인주의의 뿌리가 잉글랜드에 있다는 사실을 반영하는 것일 수도 있다."
   },
   {
    "k": "tr",

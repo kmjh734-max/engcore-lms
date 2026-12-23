@@ -302,17 +302,17 @@
   },
   {
    "k": "context",
-   "q": "Doctors warn that working with strong chemicals in a room without proper ventilation can be extremely ____ to your lungs.",
+   "q": "Despite modern safety equipment, coal mining remains one of the most ____ occupations in the world: hundreds of miners are killed in accidents every year.",
    "hint": "h",
    "ans": "hazardous",
-   "ko": "의사들은 제대로 환기가 되지 않는 방에서 강한 화학 물질을 다루는 것이 폐에 매우 위험할 수 있다고 경고한다."
+   "ko": "현대식 안전 장비에도 불구하고 석탄 채굴은 여전히 세계에서 가장 위험한 직업 중 하나로, 해마다 수백 명의 광부가 사고로 목숨을 잃는다."
   },
   {
    "k": "context",
-   "q": "The art museum carefully ____ its collection so that visitors see only the most prominent works of each period.",
-   "hint": "c",
-   "ans": "curates",
-   "ko": "그 미술관은 방문객들이 각 시기의 가장 두드러진 작품들만 보도록 소장품을 신중하게 선별한다."
+   "q": "The author never states directly that the narrator is lying; instead, she ____ hints at it through tiny contradictions that only careful readers notice.",
+   "hint": "s",
+   "ans": "subtly",
+   "ko": "작가는 화자가 거짓말을 하고 있다고 직접 말하지 않는다. 대신 주의 깊은 독자만 알아차리는 작은 모순들을 통해 그것을 미묘하게 암시한다."
   },
   {
    "k": "context",
@@ -323,17 +323,17 @@
   },
   {
    "k": "context",
-   "q": "Good teachers try to ____ a love of reading in young students by letting them choose books that match their own interests, regardless of difficulty.",
+   "q": "Farmers in this valley have ____ rice on narrow terraces carved into the mountainside for more than a thousand years, using water from melting snow.",
    "hint": "c",
-   "ans": "cultivate",
-   "ko": "좋은 교사는 어린 학생들이 난이도에 상관없이 자신의 관심사에 맞는 책을 고르게 함으로써 그들에게 독서에 대한 애정을 길러 주려고 한다."
+   "ans": "cultivated",
+   "ko": "이 골짜기의 농부들은 천 년도 넘게 눈 녹은 물을 이용해 산비탈을 깎아 만든 좁은 계단식 논에서 벼를 재배해 왔다."
   },
   {
    "k": "context",
-   "q": "After failing the entrance exam for the third time, he fell into deep ____ and stopped answering calls from his friends.",
+   "q": "The soldier’s diary records his swings between hope and ____ during the long months he spent in the prison camp, far away from his family.",
    "hint": "d",
    "ans": "despair",
-   "ko": "입학시험에 세 번째로 떨어진 뒤, 그는 깊은 절망에 빠져 친구들의 전화도 받지 않았다."
+   "ko": "그 병사의 일기에는 가족과 멀리 떨어져 포로수용소에서 보낸 긴 몇 달 동안 그가 희망과 절망 사이를 오간 마음이 담겨 있다."
   },
   {
    "k": "context",
@@ -365,10 +365,200 @@
   },
   {
    "k": "context",
-   "q": "Instead of ____ scrolling through social media before bed, try reading a few pages of a book, which can dramatically improve the quality of your sleep.",
+   "q": "Many people ____ eat snacks while watching TV, finishing a whole bag of chips without even noticing how much they have eaten.",
    "hint": "m",
    "ans": "mindlessly",
-   "ko": "잠자리에 들기 전에 아무 생각 없이 소셜 미디어 화면을 넘기는 대신 책을 몇 쪽 읽어 보라. 그것은 수면의 질을 극적으로 높여 줄 수 있다."
+   "ko": "많은 사람들이 텔레비전을 보며 아무 생각 없이 과자를 먹다가, 자신이 얼마나 먹었는지 알아차리지도 못한 채 과자 한 봉지를 다 먹어 버린다."
+  },
+  {
+   "k": "context",
+   "q": "The new report ____ the urgent need for more public hospitals in rural areas.",
+   "hint": "h",
+   "ans": "highlights",
+   "ko": "새 보고서는 농촌 지역에 공립 병원을 더 늘려야 할 시급한 필요성을 강조한다."
+  },
+  {
+   "k": "context",
+   "q": "To make the grading fair, the teachers wrote ____ questions, each with a single correct answer that did not depend on the grader’s personal opinion.",
+   "hint": "o",
+   "ans": "objective",
+   "ko": "채점을 공정하게 하려고 선생님들은 채점자의 개인 의견에 좌우되지 않는, 정답이 하나뿐인 객관식 문항을 냈다."
+  },
+  {
+   "k": "context",
+   "q": "The science museum hopes to increase public ____ with science by offering free hands-on workshops for families every weekend.",
+   "hint": "e",
+   "ans": "engagement",
+   "ko": "그 과학관은 주말마다 가족을 위한 무료 체험 워크숍을 열어 과학에 대한 대중의 참여를 늘리기를 바란다."
+  },
+  {
+   "k": "context",
+   "q": "The scandal involved the illegal ____ of stock prices by a small group of investors who had spread false rumors online.",
+   "hint": "m",
+   "ans": "manipulation",
+   "ko": "그 추문은 온라인에 거짓 소문을 퍼뜨린 소수의 투자자들이 주가를 불법으로 조작한 일과 관련되어 있었다."
+  },
+  {
+   "k": "context",
+   "q": "For decades, the region has demanded political ____ from the central government, hoping to make its own laws and collect its own taxes.",
+   "hint": "a",
+   "ans": "autonomy",
+   "ko": "수십 년 동안 그 지역은 스스로 법을 만들고 세금을 걷기를 바라며 중앙 정부에 정치적 자율권을 요구해 왔다."
+  },
+  {
+   "k": "context",
+   "q": "After the accident, the driver lay in a coma for two weeks, and the doctors were not sure whether she would ever be fully ____ again.",
+   "hint": "c",
+   "ans": "conscious",
+   "ko": "사고 뒤 그 운전자는 2주 동안 혼수상태에 빠져 있었고, 의사들은 그녀가 다시 완전히 의식을 되찾을 수 있을지 확신하지 못했다."
+  },
+  {
+   "k": "context",
+   "q": "The referee decided that the foul was ____, not accidental, and immediately showed the player a red card.",
+   "hint": "d",
+   "ans": "deliberate",
+   "ko": "심판은 그 반칙이 우연이 아니라 의도적이었다고 판단하고 곧바로 그 선수에게 레드카드를 보여 주었다."
+  },
+  {
+   "k": "context",
+   "q": "This strong painkiller cannot be bought at an ordinary store; patients need a ____ from a doctor first.",
+   "hint": "p",
+   "ans": "prescription",
+   "ko": "이 강한 진통제는 일반 가게에서 살 수 없어서, 환자들은 먼저 의사의 처방을 받아야 한다."
+  },
+  {
+   "k": "context",
+   "q": "The company signed a contract with an advertising ____ that employs more than two hundred designers and copywriters.",
+   "hint": "a",
+   "ans": "agency",
+   "ko": "그 회사는 디자이너와 카피라이터를 200명 넘게 둔 광고 대행사와 계약을 맺었다."
+  },
+  {
+   "k": "context",
+   "q": "We often ____ people who speak quickly and confidently as more intelligent, even when what they say is not particularly wise.",
+   "hint": "p",
+   "ans": "perceive",
+   "ko": "우리는 흔히 빠르고 자신 있게 말하는 사람들을, 그들의 말이 특별히 현명하지 않을 때에도 더 똑똑하다고 여긴다."
+  },
+  {
+   "k": "context",
+   "q": "The famous businessman died under mysterious ____, and the police have not ruled out the possibility of murder.",
+   "hint": "c",
+   "ans": "circumstances",
+   "ko": "그 유명한 사업가는 의문의 상황에서 죽었고, 경찰은 살인 가능성을 배제하지 않았다."
+  },
+  {
+   "k": "context",
+   "q": "People with ____ health conditions such as diabetes or heart disease face a higher risk from the flu, even when these conditions are well controlled with medicine.",
+   "hint": "u",
+   "ans": "underlying",
+   "ko": "당뇨병이나 심장병 같은 기저 질환이 있는 사람들은 그 질환이 약으로 잘 관리되고 있을 때에도 독감에 걸리면 더 큰 위험에 처한다."
+  },
+  {
+   "k": "context",
+   "q": "The small public library is not ____ funded, so it can afford to buy only a few new books each year and has had to shorten its opening hours.",
+   "hint": "a",
+   "ans": "adequately",
+   "ko": "그 작은 공공 도서관은 자금이 충분히 지원되지 않아서, 해마다 새 책을 몇 권밖에 살 수 없고 개관 시간도 줄여야 했다."
+  },
+  {
+   "k": "context",
+   "q": "“So you’re ____ that I broke the window? If you think I did it, just say it directly!” the boy shouted, insisting that he had been at his grandmother’s house all afternoon.",
+   "hint": "i",
+   "ans": "implying",
+   "ko": "“그러니까 내가 창문을 깨뜨렸다는 말이에요? 내가 했다고 생각하면 그냥 대놓고 말하세요!” 소년은 오후 내내 할머니 댁에 있었다고 주장하며 소리쳤다."
+  },
+  {
+   "k": "context",
+   "q": "Loose electrical wires on the floor of an old building are a serious fire ____ and should be repaired immediately.",
+   "hint": "h",
+   "ans": "hazard",
+   "ko": "오래된 건물 바닥에 늘어진 전선은 심각한 화재 위험 요소이므로 즉시 수리해야 한다."
+  },
+  {
+   "k": "context",
+   "q": "The doctors said the patient’s condition was no longer critical, but they warned that the next forty-eight hours would still be ____ for her recovery.",
+   "hint": "c",
+   "ans": "crucial",
+   "ko": "의사들은 환자의 상태가 더 이상 위독하지는 않다고 했지만, 앞으로 48시간이 여전히 그녀의 회복에 결정적일 것이라고 경고했다."
+  },
+  {
+   "k": "context",
+   "q": "Cutting onions releases a chemical that causes eye ____, which is why people often cry in the kitchen.",
+   "hint": "i",
+   "ans": "irritation",
+   "ko": "양파를 썰면 눈을 자극하는 화학 물질이 나오는데, 그래서 사람들이 부엌에서 자주 눈물을 흘린다."
+  },
+  {
+   "k": "context",
+   "q": "The museum hired a new ____ to choose the artworks for each exhibition and to write the labels that explain them to visitors.",
+   "hint": "c",
+   "ans": "curator",
+   "ko": "그 박물관은 전시마다 작품을 고르고 관람객에게 작품을 설명하는 안내문을 쓸 새 큐레이터를 고용했다."
+  },
+  {
+   "k": "context",
+   "q": "Doctors describe her as ____ deaf, the most severe level of hearing loss: unlike people with partial hearing loss, she cannot hear any sound at all, even with hearing aids.",
+   "hint": "p",
+   "ans": "profoundly",
+   "ko": "의사들은 그녀를 가장 심한 단계의 청력 손실인 고도 난청이라고 말한다. 부분적인 청력 손실이 있는 사람들과 달리, 그녀는 보청기를 껴도 아무 소리도 듣지 못한다."
+  },
+  {
+   "k": "context",
+   "q": "Before the match began, the referee ____ a coin to decide which team would kick off first.",
+   "hint": "f",
+   "ans": "flipped",
+   "ko": "경기가 시작되기 전에 심판은 어느 팀이 먼저 공을 찰지 정하려고 동전을 던졌다."
+  },
+  {
+   "k": "spell",
+   "q": "한가함, 나태 (명사)",
+   "ans": "idleness"
+  },
+  {
+   "k": "spell",
+   "q": "함축, 암시; (예상되는) 영향 (명사)",
+   "ans": "implication"
+  },
+  {
+   "k": "spell",
+   "q": "활용, 이용 (명사)",
+   "ans": "utilization"
+  },
+  {
+   "k": "spell",
+   "q": "(징후로) 나타남, 표명 (명사)",
+   "ans": "manifestation"
+  },
+  {
+   "k": "spell",
+   "q": "깊이, 크게 (부사)",
+   "ans": "profoundly"
+  },
+  {
+   "k": "spell",
+   "q": "아무 생각 없는, 분별없는 (형용사)",
+   "ans": "mindless"
+  },
+  {
+   "k": "spell",
+   "q": "건설적으로 (부사)",
+   "ans": "constructively"
+  },
+  {
+   "k": "spell",
+   "q": "자율적인 (형용사)",
+   "ans": "autonomous"
+  },
+  {
+   "k": "spell",
+   "q": "결정적으로, 중대하게 (부사)",
+   "ans": "crucially"
+  },
+  {
+   "k": "spell",
+   "q": "인식, 지각 (명사)",
+   "ans": "perception"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "Running a full marathon requires <u>①a great deal of</u> preparation, both physical and mental, over many months. Most runners follow a rigorous training plan, and they keep <u>②themselves</u> healthy by eating well and sleeping enough. The weather on race day can be <u>③extremely</u> hot, so the organizers make <u>④possible</u> for runners to get water every few kilometers. Even so, <u>⑤few</u> beginners finish the race without feeling completely exhausted at the end.",
    "ans": "④"
+  },
+  {
+   "k": "pick",
+   "q": "The comprehensive survey of high school students provided valuable [ information / informations ] about how much time teenagers spend online.",
+   "ans": "information"
+  },
+  {
+   "k": "pick",
+   "q": "Before the expedition, the climbers made sure their [ luggages / luggage ] had been thoroughly checked and packed.",
+   "ans": "luggage"
+  },
+  {
+   "k": "pick",
+   "q": "During the harvest season, farmers in the valley rely on heavy [ machineries / machinery ] that they rent from the municipal cooperative at a price far lower than private dealers charge.",
+   "ans": "machinery"
+  },
+  {
+   "k": "pick",
+   "q": "Although the agricultural scientists spent a decade on the project, they found [ little / few ] evidence that the new fertilizer substantially increased crop yields in dry regions.",
+   "ans": "little"
+  },
+  {
+   "k": "pick",
+   "q": "[ A great deal of / A number of ] complaints were filed by angry passengers after the airline abruptly canceled dozens of flights without any warning.",
+   "ans": "A number of"
+  },
+  {
+   "k": "pick",
+   "q": "Only [ a few / a little ] of the paintings in the exhibition were created by the artist; the museum guide explained that most had been painted by the artist’s students.",
+   "ans": "a few"
+  },
+  {
+   "k": "pick",
+   "q": "The new manager has [ much / many ] experience in negotiating with demanding international clients, which is why the company chose her over other qualified candidates with longer careers.",
+   "ans": "much"
+  },
+  {
+   "k": "pick",
+   "q": "The small bakery on the corner prides [ it / itself ] on baking every loaf of bread by hand and using solely organic wheat from nearby farms.",
+   "ans": "itself"
+  },
+  {
+   "k": "pick",
+   "q": "Many teenagers who move abroad to study learn to cook for [ themselves / them ] because the cafeteria in their student accommodation closes early on weekends.",
+   "ans": "themselves"
+  },
+  {
+   "k": "pick",
+   "q": "The anxious patients asked the nurse to explain the possible side effects of the experimental vaccine to [ themselves / them ] before they signed the consent forms for the clinical trial.",
+   "ans": "them"
+  },
+  {
+   "k": "pick",
+   "q": "The royal palace, [ beautiful / beautifully ] decorated with paintings of dragons and flowers, attracts thousands of tourists every spring.",
+   "ans": "beautifully"
+  },
+  {
+   "k": "pick",
+   "q": "The volunteers who cleaned the beach said that [ they / it ] were overwhelmed by the amount of plastic on the shore.",
+   "ans": "they"
+  },
+  {
+   "k": "pick",
+   "q": "The ancient temple, damaged by repeated earthquakes over the centuries, finally lost [ their / its ] roof during a powerful storm last summer.",
+   "ans": "its"
+  },
+  {
+   "k": "pick",
+   "q": "The quality of the air in industrial cities full of pollutants from factories is generally much worse than [ that / those ] in small coastal towns surrounded by thick pine forests.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The tickets for the evening performance sold out within minutes, while [ those / that ] for the afternoon show were still available.",
+   "ans": "those"
+  },
+  {
+   "k": "pick",
+   "q": "The community center offers free English classes to [ them / those ] who have recently moved to the metropolitan area from abroad and want to make new friends in their neighborhood.",
+   "ans": "those"
+  },
+  {
+   "k": "pick",
+   "q": "Of the three routes to the summit, one is too steep for beginners, another is closed for repairs, and [ the other / another ] is perfect for families.",
+   "ans": "the other"
+  },
+  {
+   "k": "pick",
+   "q": "Of the five finalists in the singing contest, two were from Seoul, and [ the other / the others ] were from small towns in the southern provinces.",
+   "ans": "the others"
+  },
+  {
+   "k": "pick",
+   "q": "I lent my dictionary to a classmate last week, but my classmate still hasn’t returned [ one / it ] even though our English exam, which covers six long chapters, is tomorrow.",
+   "ans": "it"
+  },
+  {
+   "k": "pick",
+   "q": "After ten hours of tense negotiation, representatives of both sides remained [ silent / silently ] when reporters asked whether a compromise had been reached.",
+   "ans": "silent"
+  },
+  {
+   "k": "pick",
+   "q": "The unexpected announcement of the merger left the entire team [ speechlessly / speechless ] for a moment before everyone started to cheer and hug one another in the crowded office.",
+   "ans": "speechless"
+  },
+  {
+   "k": "pick",
+   "q": "The soup made for the charity event smelled [ delicious / deliciously ], and every bowl was sold within an hour.",
+   "ans": "delicious"
+  },
+  {
+   "k": "pick",
+   "q": "Although the members of the debate club practiced [ hard / hardly ] every evening for two months, they lost in the semifinal to a team from a small rural school.",
+   "ans": "hard"
+  },
+  {
+   "k": "pick",
+   "q": "The flood destroyed [ near / nearly ] half of the houses in the village, forcing the authorities to evacuate hundreds of families.",
+   "ans": "nearly"
+  },
+  {
+   "k": "pick",
+   "q": "Because of a heavy snowstorm over the Pacific, the flight from Tokyo arrived nearly three hours [ late / lately ], and many passengers missed their connecting flights.",
+   "ans": "late"
+  },
+  {
+   "k": "pick",
+   "q": "The young researcher was not [ enough experienced / experienced enough ] to lead the rigorous international project alone, so the professor asked a senior colleague with decades of experience to assist.",
+   "ans": "experienced enough"
+  },
+  {
+   "k": "pick",
+   "q": "The comedian told [ so / such ] funny stories about growing up in a large family that the audience could not stop laughing.",
+   "ans": "such"
+  },
+  {
+   "k": "pick",
+   "q": "It was [ so / such ] cold in the mountain cabin that the hikers had to wear their coats even while they slept.",
+   "ans": "so"
+  },
+  {
+   "k": "pick",
+   "q": "The security officers thoroughly searched the luggage but did not find [ dangerous anything / anything dangerous ], so the passenger was eventually allowed to board the plane.",
+   "ans": "anything dangerous"
+  },
+  {
+   "k": "pick",
+   "q": "Many parents think [ it important / important ] for their children to learn a second language before they enter elementary school.",
+   "ans": "it important"
+  },
+  {
+   "k": "ox",
+   "q": "The archaeologists who excavated the ancient bones were surprised to find that <u>much</u> of the evidence pointed to a diet based on fish rather than on meat or grain.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The new dormitory rooms come with all the <u>furnitures</u> that students need, including desks and beds.",
+   "ans": "X → furniture"
+  },
+  {
+   "k": "ox",
+   "q": "<u>A great deal of</u> tourists visited the remote island after the famous film festival, previously held in the capital, took place there for the first time last year.",
+   "ans": "X → A number of"
+  },
+  {
+   "k": "ox",
+   "q": "The members of the debate team prepared <u>them</u> for the final round by rehearsing their arguments late into the night.",
+   "ans": "X → themselves"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Few</u> of the passengers on the delayed train complained, because the staff kept them informed.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The elderly woman asked the young volunteers to help <u>her</u> carry the heavy boxes up to her apartment.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The national orchestra, praised for its brilliant performance in Vienna, announced that <u>it</u> would tour several Asian countries next year.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The city’s free rental bicycles are very popular with tourists, but critics complain that <u>it is</u> often left on narrow sidewalks.",
+   "ans": "X → they are"
+  },
+  {
+   "k": "ox",
+   "q": "The ingredients used in traditional Korean dishes, such as fermented soybean paste and red pepper powder, are quite different from <u>that</u> used in most Western cooking.",
+   "ans": "X → those"
+  },
+  {
+   "k": "ox",
+   "q": "I bought a new umbrella at the station yesterday, but I left <u>one</u> on the crowded bus on my way to school this morning, so I got wet again.",
+   "ans": "X → it"
+  },
+  {
+   "k": "ox",
+   "q": "The price of a subway ticket in Seoul is still lower than <u>that</u> in most major European cities, even after the recent increase.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Only three of the twenty students in the class passed the difficult test, so <u>the others</u> have to take it again next week.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The young athlete felt <u>nervous</u> before her first international competition, but she performed brilliantly in the final round and won a silver medal for her country.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The clear instructions made the assembly of the bookshelf <u>easily</u> even for people who had never used a screwdriver before.",
+   "ans": "X → easy"
+  },
+  {
+   "k": "ox",
+   "q": "The museum has been <u>nearly</u> empty lately because its main exhibition hall, which houses the most valuable collections, is closed for extensive repairs.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "After the twelve-hour flight, the exhausted travelers could <u>hard</u> keep their eyes open while waiting for their luggage.",
+   "ans": "X → hardly"
+  },
+  {
+   "k": "ox",
+   "q": "It was <u>so an exciting</u> game that thousands of spectators stayed in the stadium long after the final whistle.",
+   "ans": "X → such an exciting"
+  },
+  {
+   "k": "ox",
+   "q": "The researchers found <u>something surprising</u> in the data: students who slept longer spent less time studying but got better grades.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The <u>carefully</u> planned festival attracted more than fifty thousand visitors despite the cold and rainy weather, generating substantial income for local restaurants and small hotels.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The strict new regulations made <u>difficult</u> for small restaurants to stay open after ten o’clock at night.",
+   "ans": "X → it difficult"
+  },
+  {
+   "k": "mcq",
+   "q": "Many people believe that <u>①those</u> who exercise regularly suffer less from insomnia, and <u>②a number of</u> studies support this idea. However, exercising too late at night can make it <u>③difficultly</u> for the body to relax. Experts recommend finishing workouts at least three hours before bed, so that the heart rate can return to <u>④its</u> normal level and the mind can become <u>⑤calm</u>.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "After the flood, the village received <u>①a number of</u> equipment from charities, including pumps and generators. The volunteers worked <u>②hard</u> to repair the damaged homes and infrastructure, and <u>③nearly</u> all of the families were able to return within a month. The mayor thanked <u>④those</u> who had helped, saying that the village could <u>⑤hardly</u> have recovered so quickly without them.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Two students from the same class presented remarkably different projects at the annual school science fair last month. One had built a small robot, and <u>①the other</u> had designed a simple water filter. The judges found <u>②it</u> hard to choose a winner, because both projects were <u>③highly</u> original. In the end, they gave first prize to the water filter, which seemed <u>④practically</u> for poor rural areas, and the robot’s creator congratulated the winner <u>⑤warmly</u>.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The city’s old subway trains are being replaced because <u>①they</u> break down so often. The new trains are much quieter than <u>②that</u> currently in service, and they are equipped with <u>③a great deal of</u> modern safety equipment. Passengers have <u>④eagerly</u> waited for this change, and many say that the new seats feel <u>⑤comfortable</u>.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "When I moved to a new city for work, I found <u>①it</u> hard to make friends at first. I spent <u>②most</u> evenings alone in my small apartment and taught <u>③myself</u> to cook simple dishes. After a few months, a neighbor invited me to join a hiking club, and I discovered that its members were <u>④surprisingly</u> friendly. Now I <u>⑤don’t hardly</u> spend a single weekend alone, because the club always plans a trip or a gathering.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Few</u> marine scientists now doubt that the gradual warming of the oceans is seriously damaging coral reefs around the world. Researchers have gathered <u>②many evidence</u> showing that reefs are losing their color <u>③rapidly</u> as water temperatures rise. One reef has lost much of <u>④its</u> coral in just a few decades, and scientists warn <u>⑤those</u> who live along tropical coasts that their fishing industries may suffer.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The documentary about street musicians was <u>①warmly</u> received when it was released last year. It follows three performers: one plays the violin in subway stations, <u>②another</u> sings in a park, and <u>③the other</u> plays the drums near the river. The director spent <u>④nearly</u> two years filming them, and many viewers found the final scene <u>⑤movingly</u>.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The guide asked the students to keep <u>①quietly</u> while they walked through the gallery of ancient pottery. Near the end of the tour, she showed them <u>②something unusual</u>: a bowl that the ancient potters had decorated with <u>③their</u> own fingerprints. The students were <u>④so</u> fascinated that they asked <u>⑤a few</u> more questions before leaving the museum.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Many teenagers find <u>①it</u> difficult to manage their time during exam periods, when they must prepare for several subjects at once. Some study late into the night, while <u>②others</u> wake up early to review their notes. Surveys show that students who sleep less than six hours get <u>③significant</u> lower scores than <u>④those</u> who sleep longer, since a tired brain cannot store information <u>⑤efficiently</u>.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "For years, the abandoned factory near the river was considered <u>①dangerous</u> by local residents. Last year, the city spent <u>②a great deal of</u> money renovating it, and a <u>③highly</u> respected architect designed the new interior. The building now looks <u>④elegantly</u>, and <u>⑤few</u> people remember how gloomy it used to be.",
+   "ans": "④"
   }
  ],
  "pattern": [
@@ -817,6 +1307,150 @@
    "bogi": "during their first semester at university. / to balance their studies and club activities / many freshmen / find it hard",
    "ans": "Many freshmen find it hard to balance their studies and club activities during their first semester at university.",
    "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "He had never stopped in the middle of a song, so naturally Ridge looked in his direction.",
+   "ans": "[He] had never stopped / in the middle of a song, / so naturally [Ridge] looked / in his direction. / 그는 노래 중간에 멈춘 적이 한 번도 없었기 때문에, Ridge는 자연스럽게 그가 있는 쪽을 바라보았다."
+  },
+  {
+   "k": "chunk",
+   "q": "It involves cultivating a healthy skepticism towards the seemingly objective outputs of algorithms and remembering that these systems are designed by humans with specific goals, and that their data is a reflection of past realities, not necessarily a prescription for future flourishing.",
+   "ans": "[It] involves / cultivating a healthy skepticism / towards the seemingly objective outputs of algorithms / and remembering / that these systems are designed by humans / with specific goals, / and that their data is a reflection of past realities, / not necessarily a prescription for future flourishing. / 그것은 알고리즘의 겉보기에 객관적인 결과물에 대해 건강한 회의심을 기르고, 이러한 시스템이 특정한 목표를 가진 인간에 의해 설계되었으며 그 데이터는 과거 현실의 반영일 뿐 반드시 미래의 번영을 위한 처방은 아니라는 것을 기억하는 일을 포함한다."
+  },
+  {
+   "k": "chunk",
+   "q": "When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise.",
+   "ans": "When we believe / that the only way to be happy / is by searching for fun activities, / then [we] become dependent on those activities, / and [negative thoughts and emotions] arise. / 행복해지는 유일한 방법이 즐거운 활동을 찾는 것이라고 믿으면, 우리는 그러한 활동에 의존하게 되고, 부정적인 생각과 감정이 생겨난다."
+  },
+  {
+   "k": "chunk",
+   "q": "The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time.",
+   "ans": "[The balance] is / to not see it / as idle time, wasted time, or boredom / but rather as a perfect time / for self-improvement, self-identification, and positive reflection time. / 균형은 그것을 한가한 시간, 낭비된 시간, 또는 무료함으로 보지 않고, 오히려 자기 계발, 자기 정체성 확인, 그리고 긍정적인 성찰을 위한 완벽한 시간으로 보는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone.",
+   "ans": "[Boredom] doesn’t exist / in the presence of danger, / as it is only an indulgence pastime / in a safe zone. / 무료함은 위험이 있는 곳에서는 존재하지 않는데, 그것은 안전지대에서만 누리는 탐닉의 소일거리일 뿐이기 때문이다."
+  },
+  {
+   "k": "chunk",
+   "q": "It represents an occasion to listen, observe, and appreciate before expressing.",
+   "ans": "[It] represents an occasion / to listen, observe, and appreciate / before expressing. / 그것은 표현하기 전에 듣고, 관찰하고, 음미할 기회를 나타낸다."
+  },
+  {
+   "k": "chunk",
+   "q": "The man was playing the guitar on his balcony as usual and Ridge started to mindlessly follow the rhythm.",
+   "ans": "[The man] was playing the guitar / on his balcony / as usual / and [Ridge] started / to mindlessly follow the rhythm. / 그 남자는 평소처럼 발코니에서 기타를 연주하고 있었고, Ridge는 아무 생각 없이 그 리듬을 따라가기 시작했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The man texted, “I want to know how you’re singing lyrics to my songs when I haven’t even added lyrics to them yet.”",
+   "ans": "[The man] texted, / “I want to know / how you’re singing lyrics to my songs / when I haven’t even added lyrics to them yet.” / 그 남자는 “내가 아직 가사를 붙이지도 않았는데 당신이 어떻게 내 노래에 맞춰 가사를 부르고 있는지 알고 싶어요.”라고 문자를 보냈다."
+  },
+  {
+   "k": "chunk",
+   "q": "Online shopping is often perceived as a convenient way to save time, encouraging people to buy things they do not really need.",
+   "ans": "[Online shopping] is often perceived / as a convenient way to save time, / encouraging people / to buy things they do not really need. / 온라인 쇼핑은 흔히 시간을 아끼는 편리한 방법으로 여겨져서, 사람들이 정말로 필요하지 않은 물건을 사도록 부추긴다."
+  },
+  {
+   "k": "chunk",
+   "q": "Our new study schedule is closely aligned with the exam calendar, so that we review each subject a week before its test.",
+   "ans": "[Our new study schedule] is closely aligned / with the exam calendar, / so that we review each subject / a week before its test. / 우리의 새 공부 일정은 시험 일정과 긴밀하게 맞추어져 있어서, 우리는 각 과목을 그 시험 한 주 전에 복습하게 된다."
+  },
+  {
+   "k": "chunk",
+   "q": "Those who speak the loudest in meetings are often the most confident members of the team, not necessarily the ones with the best ideas.",
+   "ans": "[Those / who speak the loudest in meetings] / are often the most confident members of the team, / not necessarily the ones / with the best ideas. / 회의에서 가장 큰 소리로 말하는 사람들은 팀에서 흔히 가장 자신감 있는 구성원일 뿐, 반드시 가장 좋은 생각을 가진 사람들은 아니다."
+  },
+  {
+   "k": "chunk",
+   "q": "The little boy covered his ears with both hands as if to show that he did not want to hear any more bad news.",
+   "ans": "[The little boy] covered his ears / with both hands / as if to show / that he did not want to hear / any more bad news. / 그 어린 소년은 더 이상 나쁜 소식은 듣고 싶지 않다는 것을 보여 주려는 듯 두 손으로 귀를 막았다."
+  },
+  {
+   "k": "arrange",
+   "ko": "그 국경 근처의 작은 섬은 한때 위험한 곳으로 여겨져서, 수십 년 동안 관광객들의 발길을 막았다.",
+   "bogi": "as a dangerous place, / keeping tourists away for decades. / the small island near the border / was once perceived",
+   "ans": "The small island near the border was once perceived as a dangerous place, keeping tourists away for decades.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "패스트푸드는 흔히 비만의 주요 원인으로 여겨져서, 많은 부모들이 자녀가 그것을 먹지 못하게 한다.",
+   "bogi": "leading many parents / fast food / to stop their children from eating it. / is often perceived as a major cause of obesity,",
+   "ans": "Fast food is often perceived as a major cause of obesity, leading many parents to stop their children from eating it.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "은퇴는 흔히 직장 생활의 끝으로 여겨지지만, 많은 노인들에게 그것은 새로운 시작이다.",
+   "bogi": "but for many older people / is often perceive as / it is a new beginning. / retirement / the end of a working life,",
+   "ans": "Retirement is often perceived as the end of a working life, but for many older people it is a new beginning.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "의사들이 주는 조언은 환자들이 듣고 싶어 하는 것과 늘 일치하지는 않는데, 특히 좋아하는 음식을 포기하는 일이 포함될 때 그렇다.",
+   "bogi": "is not always aligned with / particularly when it involves giving up favorite foods. / the advice that doctors give / what patients want to hear,",
+   "ans": "The advice that doctors give is not always aligned with what patients want to hear, particularly when it involves giving up favorite foods.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생들은 자신의 관심사가 수업 내용과 일치할 때 훨씬 더 오래 집중하고 훨씬 더 많이 기억한다.",
+   "bogi": "their personal interests / are aligned with the content of the lesson. / students concentrate much longer and remember far more when",
+   "ans": "Students concentrate much longer and remember far more when their personal interests are aligned with the content of the lesson.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "정부의 경제 정책은 국민의 장기적인 이익과 완전히 일치하지는 않았는데, 특히 관세와 세금 문제에서 그랬다.",
+   "bogi": "particularly when it came to tariffs and taxes. / was not full aligned with / the government’s economic policy / the long-term interests of citizens,",
+   "ans": "The government’s economic policy was not fully aligned with the long-term interests of citizens, particularly when it came to tariffs and taxes.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "소셜 미디어의 많은 팔로워 수는 인기의 표시일 뿐, 반드시 신뢰의 표시는 아니다.",
+   "bogi": "not necessarily a sign of trust. / is a sign of popularity, / a large number of followers on social media",
+   "ans": "A large number of followers on social media is a sign of popularity, not necessarily a sign of trust.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "높은 가격은 흔히 유명 상표의 반영일 뿐, 반드시 더 좋은 품질의 증거는 아니다.",
+   "bogi": "not necessarily evidence of better quality. / is often a reflection / a high price / of a famous brand,",
+   "ans": "A high price is often a reflection of a famous brand, not necessarily evidence of better quality.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "더 오랜 시간 공부한다고 해서 반드시 더 많이 배우는 것은 아닌데, 특히 피곤할 때 그렇다.",
+   "bogi": "does not necessarily mean / especially if you are tired. / studying for more hours / that you learn more,",
+   "ans": "Studying for more hours does not necessarily mean that you learn more, especially if you are tired.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 고양이는 마치 자기를 밖에 내보내 달라고 하려는 듯 문 옆에 앉아 야옹거렸다.",
+   "bogi": "as if to ask us / to let it go outside. / the cat sat by the door and meowed",
+   "ans": "The cat sat by the door and meowed as if to ask us to let it go outside.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 선수는 마치 긴 시즌 동안 보내 준 응원에 대해 팬들에게 감사하려는 듯 두 팔을 높이 들어 올렸다.",
+   "bogi": "for their support during the long season. / as if to thank the fans / the player / raised both arms high",
+   "ans": "The player raised both arms high as if to thank the fans for their support during the long season.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "운동을 시작하기 전에는 몸을 제대로 푸는 것이 필요한데, 특히 추운 날씨에 그렇다.",
+   "bogi": "especially in cold weather. / to warm up proper before you start exercising, / it is necessary",
+   "ans": "It is necessary to warm up properly before you start exercising, especially in cold weather.",
+   "change": true
   }
  ],
  "reading": [
@@ -1029,6 +1663,146 @@
     "기타를 가르쳐 줄 수 있다는 제안"
    ],
    "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The concept of “choice architecture,” popularized in behavioral economics, highlights how the design of the environment in which choices are made can significantly influence the decisions people make. Algorithms are, in essence, sophisticated architects of our digital environments. By curating what we see, what we are recommended, and what options are presented to us, they subtly, and sometimes not so subtly, nudge us towards particular paths. While nudges can be used for beneficial purposes, such as encouraging healthier habits, they also carry the potential for manipulation, particularly when the underlying objectives of the architects are not aligned with the well-being or autonomy of the individual. The question then becomes: how can we cultivate and protect our human agency in an increasingly algorithmic world? It requires a conscious effort to maintain critical engagement with the technologies we use. It means actively seeking out diverse perspectives, challenging algorithmic recommendations, and making deliberate choices that go against the predicted grain. It involves cultivating a healthy skepticism towards the seemingly objective outputs of algorithms and remembering that these systems are designed by humans with specific goals, and that their data is a reflection of past realities, not necessarily a prescription for future flourishing.\n* nudge: 가볍게 자극하다",
+   "q": "윗글의 By curating what we see, … nudge us towards particular paths.에서 they가 가리키는 것으로 가장 적절한 것은?",
+   "choices": [
+    "nudges",
+    "behavioral economists",
+    "algorithms",
+    "particular paths",
+    "healthier habits"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The concept of “choice architecture,” popularized in behavioral economics, highlights how the design of the environment in which choices are made can significantly influence the decisions people make. Algorithms are, in essence, sophisticated architects of our digital environments. By curating what we see, what we are recommended, and what options are presented to us, they subtly, and sometimes not so subtly, nudge us towards particular paths. While nudges can be used for beneficial purposes, such as encouraging healthier habits, they also carry the potential for manipulation, particularly when the underlying objectives of the architects are not aligned with the well-being or autonomy of the individual. The question then becomes: how can we cultivate and protect our human agency in an increasingly algorithmic world? It requires a conscious effort to maintain critical engagement with the technologies we use. It means actively seeking out diverse perspectives, challenging algorithmic recommendations, and making deliberate choices that go against the predicted grain. It involves cultivating a healthy skepticism towards the seemingly objective outputs of algorithms and remembering that these systems are designed by humans with specific goals, and that their data is a reflection of past realities, not necessarily a prescription for future flourishing.\n* nudge: 가볍게 자극하다",
+   "q": "필자가 알고리즘 시대에 권하는 태도로 적절하지 않은 것은?",
+   "choices": [
+    "다양한 관점을 적극적으로 찾아본다.",
+    "알고리즘의 추천에 의문을 제기한다.",
+    "기술을 사용할 때 비판적인 태도를 유지한다.",
+    "겉보기에 객관적인 알고리즘의 결과는 의심하지 않는다.",
+    "시스템이 특정한 목표를 가진 인간이 만든 것임을 기억한다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The concept of “choice architecture,” popularized in behavioral economics, highlights how the design of the environment in which choices are made can significantly influence the decisions people make. Algorithms are, in essence, sophisticated architects of our digital environments. By curating what we see, what we are recommended, and what options are presented to us, they subtly, and sometimes not so subtly, nudge us towards particular paths. While nudges can be used for beneficial purposes, such as encouraging healthier habits, they also carry the potential for manipulation, particularly when the underlying objectives of the architects are not aligned with the well-being or autonomy of the individual. The question then becomes: how can we cultivate and protect our human agency in an increasingly algorithmic world? It requires a conscious effort to maintain critical engagement with the technologies we use. It means actively seeking out diverse perspectives, challenging algorithmic recommendations, and making deliberate choices that go against the predicted grain. It involves cultivating a healthy skepticism towards the seemingly objective outputs of algorithms and remembering that these systems are designed by humans with specific goals, and that their data is a reflection of past realities, not necessarily a prescription for future flourishing.\n* nudge: 가볍게 자극하다",
+   "q": "윗글에서 ‘choice architecture’에 관한 설명으로 가장 적절한 것은?",
+   "choices": [
+    "환경의 설계가 사람들의 결정에 영향을 준다는 개념",
+    "건물을 지을 때 사용자의 선택을 최대한 존중하는 설계 방법",
+    "알고리즘이 사람 대신 모든 중요한 결정을 내리는 기술",
+    "사람은 언제나 합리적으로만 선택한다는 경제 이론",
+    "소비자가 늘 가장 값싼 물건을 고르게 되는 습관"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "The concept of “choice architecture,” popularized in behavioral economics, highlights how the design of the environment in which choices are made can significantly influence the decisions people make. Algorithms are, in essence, sophisticated architects of our digital environments. By curating what we see, what we are recommended, and what options are presented to us, they subtly, and sometimes not so subtly, nudge us towards particular paths. While nudges can be used for beneficial purposes, such as encouraging healthier habits, they also carry the potential for manipulation, particularly when the underlying objectives of the architects are not aligned with the well-being or autonomy of the individual. The question then becomes: how can we cultivate and protect our human agency in an increasingly algorithmic world? It requires a conscious effort to maintain critical engagement with the technologies we use. It means actively seeking out diverse perspectives, challenging algorithmic recommendations, and making deliberate choices that go against the predicted grain. It involves cultivating a healthy skepticism towards the seemingly objective outputs of algorithms and remembering that these systems are designed by humans with specific goals, and that their data is a reflection of past realities, not necessarily a prescription for future flourishing.\n* nudge: 가볍게 자극하다",
+   "q": "윗글의 내용으로 보아, 다음 빈칸에 들어갈 말로 가장 적절한 것은?\nAccording to the writer, the data used by algorithms mainly reflects ______.",
+   "choices": [
+    "the goals of each individual user",
+    "the best future choices",
+    "the opinions of behavioral economists",
+    "the healthiest habits of most people",
+    "the realities of the past"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation if not adequately addressed. When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time. Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, presenting an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation.\n* indulgence: 탐닉 ** paramount: 가장 중요한",
+   "q": "필자가 무료함을 ‘사치(luxury)’라고 부른 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "돈과 여유가 많은 사람들만 느낄 수 있기 때문에",
+    "안전하고 활동이 없는 상황에서만 누릴 수 있기 때문에",
+    "즐거운 활동을 많이 하면 할수록 생겨나기 때문에",
+    "사람을 게으르고 비생산적으로 만들기 때문에",
+    "위험하고 긴박한 상황에서 오히려 더 자주 나타나기 때문에"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation if not adequately addressed. When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time. Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, presenting an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation.\n* indulgence: 탐닉 ** paramount: 가장 중요한",
+   "q": "윗글의 if not adequately addressed에서 addressed와 의미가 가장 가까운 것은?",
+   "choices": [
+    "dealt with",
+    "spoken to",
+    "sent off",
+    "written down",
+    "given up"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation if not adequately addressed. When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time. Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, presenting an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation.\n* indulgence: 탐닉 ** paramount: 가장 중요한",
+   "q": "윗글의 내용과 일치하는 것은?",
+   "choices": [
+    "Boredom always leads to serious depression and despair.",
+    "Fun activities are the only path to true happiness.",
+    "Boredom is caused mainly by a lack of fun activities.",
+    "Boredom lets us observe before we express ourselves.",
+    "Idle time should be filled with as much work as possible."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Ridge was a high school student who wanted to major in music in college. For weeks, on his balcony, every night he listened to a man playing the guitar in the apartment across the courtyard. Although the songs the man played were all new to Ridge, he somehow managed to attach his own made-up lyrics to them. One night, Ridge slid open the balcony door and stepped outside. He told his mom he was going out to the balcony to do his homework. The man was playing the guitar on his balcony as usual and Ridge started to mindlessly follow the rhythm. While Ridge was singing along to the music, the man suddenly stopped playing. He had never stopped in the middle of a song, so naturally Ridge looked in his direction. The man held up his index finger as if to say, “Hold on.” He lifted one sheet of paper, and Ridge narrowed his eyes to get a good look at what was written on it. His phone number and “Text me” were written on the sheet. Then he flipped the paper over and wrote, “I have a question.” Curious about the man’s question, and wondering why he had asked for a text instead of a call, Ridge pulled out his phone and entered the number. He typed, “What’s your question?” The man texted, “I want to know how you’re singing lyrics to my songs when I haven’t even added lyrics to them yet.” Ridge was greatly surprised.",
+   "q": "윗글에서 남자가 종이에 적어 Ridge에게 보여 준 것으로 언급된 것은?",
+   "choices": [
+    "자신의 이름과 사는 집 주소",
+    "Ridge에게 주려고 직접 쓴 노래 가사",
+    "다음 공연이 열릴 날짜와 장소",
+    "기타 연주에 쓸 새 곡의 코드 악보",
+    "전화번호와 “Text me”라는 말"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Ridge was a high school student who wanted to major in music in college. For weeks, on his balcony, every night he listened to a man playing the guitar in the apartment across the courtyard. Although the songs the man played were all new to Ridge, he somehow managed to attach his own made-up lyrics to them. One night, Ridge slid open the balcony door and stepped outside. He told his mom he was going out to the balcony to do his homework. The man was playing the guitar on his balcony as usual and Ridge started to mindlessly follow the rhythm. While Ridge was singing along to the music, the man suddenly stopped playing. He had never stopped in the middle of a song, so naturally Ridge looked in his direction. The man held up his index finger as if to say, “Hold on.” He lifted one sheet of paper, and Ridge narrowed his eyes to get a good look at what was written on it. His phone number and “Text me” were written on the sheet. Then he flipped the paper over and wrote, “I have a question.” Curious about the man’s question, and wondering why he had asked for a text instead of a call, Ridge pulled out his phone and entered the number. He typed, “What’s your question?” The man texted, “I want to know how you’re singing lyrics to my songs when I haven’t even added lyrics to them yet.” Ridge was greatly surprised.",
+   "q": "Ridge가 발코니에 나가면서 엄마에게 한 말로 가장 적절한 것은?",
+   "choices": [
+    "음악을 들으러 발코니에 나간다.",
+    "바람을 쐬러 잠깐 나갔다 온다.",
+    "숙제를 하러 잠깐 발코니에 나간다.",
+    "친구에게 전화하러 밖에 나간다.",
+    "기타 연습을 하러 발코니에 나간다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Ridge was a high school student who wanted to major in music in college. For weeks, on his balcony, every night he listened to a man playing the guitar in the apartment across the courtyard. Although the songs the man played were all new to Ridge, he somehow managed to attach his own made-up lyrics to them. One night, Ridge slid open the balcony door and stepped outside. He told his mom he was going out to the balcony to do his homework. The man was playing the guitar on his balcony as usual and Ridge started to mindlessly follow the rhythm. While Ridge was singing along to the music, the man suddenly stopped playing. He had never stopped in the middle of a song, so naturally Ridge looked in his direction. The man held up his index finger as if to say, “Hold on.” He lifted one sheet of paper, and Ridge narrowed his eyes to get a good look at what was written on it. His phone number and “Text me” were written on the sheet. Then he flipped the paper over and wrote, “I have a question.” Curious about the man’s question, and wondering why he had asked for a text instead of a call, Ridge pulled out his phone and entered the number. He typed, “What’s your question?” The man texted, “I want to know how you’re singing lyrics to my songs when I haven’t even added lyrics to them yet.” Ridge was greatly surprised.",
+   "q": "윗글에서 Ridge가 남자의 기타 연주를 들은 곳과 때로 가장 적절한 것은?",
+   "choices": [
+    "주말마다 학교 음악실에서",
+    "매일 밤 자기 집 발코니에서",
+    "매일 아침 아파트 안뜰에서",
+    "방과 후 남자의 집 거실에서",
+    "가끔 저녁에 동네 공원에서"
+   ],
+   "ans": "②"
   }
  ],
  "writing": [
@@ -1179,6 +1953,154 @@
    "k": "fix",
    "q": "The new subway line is not enough fast to attract commuters who drive to work from the suburbs.",
    "ans": "enough fast → fast enough"
+  },
+  {
+   "k": "arrange",
+   "ko": "그 마을 사람들 중 소수만이 새 공장이 그 지역에 새 일자리와 더 나은 기반 시설을 가져다줄 것이라고 믿었다.",
+   "bogi": "would bring new jobs and better infrastructure to the area. / believed that / only a few of the villagers / the new factory",
+   "ans": "Only a few of the villagers believed that the new factory would bring new jobs and better infrastructure to the area.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이 동네에 전쟁 전에 지어진 집들은 1970년대 건설 붐 동안 지어진 집들보다 훨씬 더 튼튼하다.",
+   "bogi": "than those built during the construction boom of the 1970s. / are much stronger / the houses built in this neighborhood before the war",
+   "ans": "The houses built in this neighborhood before the war are much stronger than those built during the construction boom of the 1970s.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 프로 운동선수들은 중요한 경기 전에 스스로에게 긍정적인 말을 되뇌며 엄청난 압박 속에서도 자신감을 유지한다.",
+   "bogi": "positive words to themselves before an important match. / many professional athletes keep / themselves confident under enormous pressure by repeating",
+   "ans": "Many professional athletes keep themselves confident under enormous pressure by repeating positive words to themselves before an important match.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "도시에 사는 젊은 노동자들의 평균 소득은 농촌 지역에 사는 같은 나이 노동자들의 그것보다 훨씬 더 높다.",
+   "bogi": "than that of workers of the same age in rural areas. / is much higher / the average income of young workers in the city",
+   "ans": "The average income of young workers in the city is much higher than that of workers of the same age in rural areas.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 쌍둥이는 똑같이 생겼지만, 한 명은 수학 문제 푸는 것을 아주 좋아하고 나머지 한 명은 몇 시간씩 그림을 그린다.",
+   "bogi": "and the other spends hours drawing pictures. / look exactly alike, / the twins / but one loves solving math problems",
+   "ans": "The twins look exactly alike, but one loves solving math problems and the other spends hours drawing pictures.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "어떤 사람들은 아침에 운동하기를 좋아하는 반면, 다른 사람들은 퇴근 후 저녁에 운동하기를 더 좋아한다.",
+   "bogi": "while others prefer to work out / some people like / in the evening after work. / to exercise in the morning,",
+   "ans": "Some people like to exercise in the morning, while others prefer to work out in the evening after work.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 새 박물관은 국제적인 상을 여러 번 받은 유명한 건축가에 의해 아름답게 설계되었다.",
+   "bogi": "was beautiful designed / who had won several international awards. / the new museum / by a famous architect",
+   "ans": "The new museum was beautifully designed by a famous architect who had won several international awards.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 할머니의 따뜻한 미소와 넉넉한 환대는 전혀 모르는 사람들조차 시장에 있는 그분의 작은 가게에서 편안함을 느끼게 했다.",
+   "bogi": "made even complete strangers / the old woman’s warm smile and generous hospitality / feel comfortable / in her small shop in the market.",
+   "ans": "The old woman’s warm smile and generous hospitality made even complete strangers feel comfortable in her small shop in the market.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "안개가 너무 짙어서 운전자들은 몇 미터 앞의 도로도 거의 볼 수 없었다.",
+   "bogi": "the road a few meters ahead of them. / the fog was so thick / could hardly see / that drivers",
+   "ans": "The fog was so thick that drivers could hardly see the road a few meters ahead of them.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "창문을 깬 그 학생은 반 전체 앞에서 잘못을 인정할 만큼 충분히 용감했다.",
+   "bogi": "to admit the mistake in front of the whole class. / was brave enough / the student who broke the window",
+   "ans": "The student who broke the window was brave enough to admit the mistake in front of the whole class.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 소설은 너무나 놀라운 결말을 담고 있어서 전 세계 독자들이 몇 년 동안 그 의미를 두고 논쟁했다.",
+   "bogi": "that readers around the world / such a surprising ending / argued about its meaning for years. / the novel had",
+   "ans": "The novel had such a surprising ending that readers around the world argued about its meaning for years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 기자는 지난 선거의 공약을 되풀이한 그 정치인의 연설에서 새로운 것을 전혀 찾지 못했다.",
+   "bogi": "nothing new / which repeated the promises of the last election. / in the politician’s speech, / the reporter found",
+   "ans": "The reporter found nothing new in the politician’s speech, which repeated the promises of the last election.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 직장인들은 아침에 출근하기 전에 아침 식사를 하는 것이 불가능하다고 생각한다.",
+   "bogi": "to eat breakfast / many office workers / find it impossible / before they leave for work in the morning.",
+   "ans": "Many office workers find it impossible to eat breakfast before they leave for work in the morning.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "청소년 건강을 전문으로 하는 매우 존경받는 의사인 그 강연자는 학생들에게 나쁜 수면 습관이 가져오는 심각한 결과에 대해 이야기했다.",
+   "bogi": "a high respected doctor who specializes in adolescent health, / talked to the students / the speaker, / about the serious consequences of poor sleep habits.",
+   "ans": "The speaker, a highly respected doctor who specializes in adolescent health, talked to the students about the serious consequences of poor sleep habits.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The tour guide gave us a lot of useful informations about affordable accommodation in the old part of the city.",
+   "ans": "informations → information"
+  },
+  {
+   "k": "fix",
+   "q": "Only a little of the applicants for the scholarship had studied abroad, so the interviewers asked most of them about their experiences at local universities.",
+   "ans": "a little → a few"
+  },
+  {
+   "k": "fix",
+   "q": "Because the elderly patients could not walk to the cafeteria by them, the nurses at the rehabilitation center brought their meals to their rooms.",
+   "ans": "them → themselves"
+  },
+  {
+   "k": "fix",
+   "q": "Although the museum has reopened after years of renovation, they still does not allow visitors to take photographs inside the main hall.",
+   "ans": "they → it"
+  },
+  {
+   "k": "fix",
+   "q": "The working conditions in modern factories, which must comply with strict labor legislation, are much safer than that in the factories of the nineteenth century.",
+   "ans": "that → those"
+  },
+  {
+   "k": "fix",
+   "q": "My grandmother gave me an old silver watch, and I have worn one every day since then.",
+   "ans": "one → it"
+  },
+  {
+   "k": "fix",
+   "q": "The hikers felt so tiredly after the long climb that they fell asleep immediately.",
+   "ans": "tiredly → tired"
+  },
+  {
+   "k": "fix",
+   "q": "The new teacher explained the difficult grammar rules so clear that even the weakest students in the class could follow the lesson.",
+   "ans": "clear → clearly"
+  },
+  {
+   "k": "fix",
+   "q": "It has rained so heavy lately that the river near the village has risen to a dangerous level.",
+   "ans": "heavy → heavily"
+  },
+  {
+   "k": "fix",
+   "q": "At the press conference, the mayor made it clearly that the city would not raise taxes on small businesses struggling to recover from the recession.",
+   "ans": "clearly → clear"
   }
  ],
  "translation": [
@@ -1279,6 +2201,11 @@
   },
   {
    "k": "tr",
+   "q": "Ridge was a high school student who wanted to major in music in college.",
+   "ans": "Ridge는 대학에서 음악을 전공하고 싶어 하는 고등학생이었다."
+  },
+  {
+   "k": "tr",
    "q": "For weeks, on his balcony, every night he listened to a man playing the guitar in the apartment across the courtyard.",
    "ans": "몇 주 동안, 자신의 발코니에서, 매일 밤 그는 마당 건너편 아파트에서 한 남자가 기타를 연주하는 것을 들었다."
   },
@@ -1286,6 +2213,11 @@
    "k": "tr",
    "q": "Although the songs the man played were all new to Ridge, he somehow managed to attach his own made-up lyrics to them.",
    "ans": "그 남자가 연주한 곡들은 Ridge에게 모두 생소했지만, 그는 어떻게든 그것들에 자신이 직접 만든 가사를 붙여 냈다."
+  },
+  {
+   "k": "tr",
+   "q": "One night, Ridge slid open the balcony door and stepped outside.",
+   "ans": "어느 날 밤, Ridge는 발코니 문을 밀어 열고 밖으로 나갔다."
   },
   {
    "k": "tr",
@@ -1324,13 +2256,28 @@
   },
   {
    "k": "tr",
+   "q": "Then he flipped the paper over and wrote, “I have a question.”",
+   "ans": "그러고 나서 그는 종이를 뒤집어 “질문이 하나 있어요.”라고 썼다."
+  },
+  {
+   "k": "tr",
    "q": "Curious about the man’s question, and wondering why he had asked for a text instead of a call, Ridge pulled out his phone and entered the number.",
    "ans": "그 남자의 질문에 호기심을 느끼고, 왜 그가 전화 대신 문자를 요청했는지 궁금해져서, Ridge는 휴대폰을 꺼내 번호를 입력했다."
   },
   {
    "k": "tr",
+   "q": "He typed, “What’s your question?”",
+   "ans": "그는 “질문이 뭐예요?”라고 입력했다."
+  },
+  {
+   "k": "tr",
    "q": "The man texted, “I want to know how you’re singing lyrics to my songs when I haven’t even added lyrics to them yet.”",
    "ans": "“아직 가사를 붙이지도 않았는데 당신이 어떻게 내 노래에 맞춰 가사를 노래하고 있는지 알고 싶어요.”라고 그 남자가 문자를 보냈다."
+  },
+  {
+   "k": "tr",
+   "q": "Ridge was greatly surprised.",
+   "ans": "Ridge는 몹시 놀랐다."
   }
  ]
 }

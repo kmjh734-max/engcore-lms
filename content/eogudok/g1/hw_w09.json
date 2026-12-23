@@ -369,6 +369,196 @@
    "hint": "s",
    "ans": "swiftly",
    "ko": "화재 경보가 울리자 학생들이 아주 빠르게 건물을 빠져나와서 2분도 안 되어 건물이 완전히 비었다."
+  },
+  {
+   "k": "context",
+   "q": "Moving into a college dormitory gave her a sense of ____, as she learned to cook and do laundry by herself.",
+   "hint": "i",
+   "ans": "independence",
+   "ko": "대학 기숙사로 들어가면서 그녀는 혼자 요리와 빨래를 하는 법을 배워 독립심을 느끼게 되었다."
+  },
+  {
+   "k": "context",
+   "q": "Many families leave the crowded city center for the ____, where houses are larger and parks are more common.",
+   "hint": "s",
+   "ans": "suburbs",
+   "ko": "많은 가정이 집이 더 넓고 공원이 더 흔한 교외로 가기 위해 붐비는 도심을 떠난다."
+  },
+  {
+   "k": "context",
+   "q": "Long before GPS, sailors used the stars to ____ across the ocean at night.",
+   "hint": "n",
+   "ans": "navigate",
+   "ko": "GPS가 생기기 훨씬 전에, 선원들은 밤에 별을 이용해 바다를 가로질러 길을 찾았다."
+  },
+  {
+   "k": "context",
+   "q": "Before the bridge opened, engineers tested its ____ strength by measuring how much weight its steel frame and columns could carry.",
+   "hint": "s",
+   "ans": "structural",
+   "ko": "다리가 개통되기 전에, 기술자들은 강철 뼈대와 기둥이 얼마나 많은 무게를 견딜 수 있는지 측정하여 그 구조적 강도를 시험했다."
+  },
+  {
+   "k": "context",
+   "q": "Before a new medicine can be sold, it must pass several ____ trials with thousands of patients.",
+   "hint": "c",
+   "ans": "clinical",
+   "ko": "새 약은 판매되기 전에 수천 명의 환자를 대상으로 한 여러 번의 임상 시험을 통과해야 한다."
+  },
+  {
+   "k": "context",
+   "q": "The driver was found ____ in his car after the accident and did not wake up until the next morning in the hospital.",
+   "hint": "u",
+   "ans": "unconscious",
+   "ko": "그 운전자는 사고 후 차 안에서 의식을 잃은 채 발견되었고, 다음 날 아침이 되어서야 병원에서 깨어났다."
+  },
+  {
+   "k": "context",
+   "q": "Traveling abroad can give you a fresh ____ on your own culture and way of life.",
+   "hint": "p",
+   "ans": "perspective",
+   "ko": "해외여행은 여러분 자신의 문화와 생활 방식에 대한 새로운 관점을 줄 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The island was first ____ by farmers who arrived by boat about three thousand years ago.",
+   "hint": "p",
+   "ans": "populated",
+   "ko": "그 섬에는 약 3천 년 전 배를 타고 온 농부들이 처음으로 거주했다."
+  },
+  {
+   "k": "context",
+   "q": "Pain acts as a defense ____ that warns the body of a possible injury before it becomes serious.",
+   "hint": "m",
+   "ans": "mechanism",
+   "ko": "통증은 부상이 심각해지기 전에 몸에 그 가능성을 경고해 주는 방어 기제 역할을 한다."
+  },
+  {
+   "k": "context",
+   "q": "A loud siren ____ the residents to the approaching storm, so they had enough time to leave their homes safely.",
+   "hint": "a",
+   "ans": "alerted",
+   "ko": "요란한 사이렌이 주민들에게 다가오는 폭풍을 알려서, 그들은 안전하게 집을 떠날 시간이 충분했다."
+  },
+  {
+   "k": "context",
+   "q": "Smoke alarms ____ smoke in the air and make a loud noise to wake up the people sleeping in the house.",
+   "hint": "d",
+   "ans": "detect",
+   "ko": "화재경보기는 공기 중의 연기를 탐지하고 큰 소리를 내어 집에서 자고 있는 사람들을 깨운다."
+  },
+  {
+   "k": "context",
+   "q": "Many animals share food only with their close ____, such as their parents, brothers, and sisters.",
+   "hint": "k",
+   "ans": "kin",
+   "ko": "많은 동물은 부모, 형제자매 같은 가까운 친족하고만 먹이를 나눈다."
+  },
+  {
+   "k": "context",
+   "q": "The villagers were ____ to the strangers at first, refusing to talk to them or sell them any food.",
+   "hint": "h",
+   "ans": "hostile",
+   "ko": "마을 사람들은 처음에 낯선 사람들에게 적대적이어서, 그들과 말도 하지 않고 음식도 전혀 팔지 않았다."
+  },
+  {
+   "k": "context",
+   "q": "Bees are ____ to farmers because they help many crops produce fruit and seeds.",
+   "hint": "b",
+   "ans": "beneficial",
+   "ko": "벌은 많은 작물이 열매와 씨앗을 맺도록 돕기 때문에 농부들에게 이롭다."
+  },
+  {
+   "k": "context",
+   "q": "If your cough ____ for more than two weeks, you should see a doctor as soon as possible.",
+   "hint": "p",
+   "ans": "persists",
+   "ko": "기침이 2주 넘게 계속되면 가능한 한 빨리 의사의 진찰을 받아야 한다."
+  },
+  {
+   "k": "context",
+   "q": "You don’t have to tell me the exact number of guests; an ____ figure such as ‘about fifty’ is good enough.",
+   "hint": "a",
+   "ans": "approximate",
+   "ko": "손님의 정확한 수를 말해 줄 필요는 없어. ‘50명쯤’ 같은 대략적인 수치면 충분해."
+  },
+  {
+   "k": "context",
+   "q": "The new robot can cut metal with amazing ____, never making an error of more than 0.01 millimeters.",
+   "hint": "p",
+   "ans": "precision",
+   "ko": "그 새 로봇은 놀라운 정확성으로 금속을 자를 수 있어서, 0.01밀리미터 넘게 어긋나는 일이 결코 없다."
+  },
+  {
+   "k": "context",
+   "q": "The new law bans ____ against workers because of their age, gender, or religion.",
+   "hint": "d",
+   "ans": "discrimination",
+   "ko": "새 법은 나이, 성별, 종교를 이유로 노동자를 차별하는 것을 금지한다."
+  },
+  {
+   "k": "context",
+   "q": "Even while we are asleep, the brain stays partly ____ of the sounds around us, which is why a baby’s cry can wake a parent instantly.",
+   "hint": "c",
+   "ans": "conscious",
+   "ko": "우리가 잠들어 있는 동안에도 뇌는 주변 소리를 부분적으로 의식하고 있는데, 그래서 아기의 울음소리가 부모를 즉시 깨울 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Parents should check that the video games their children play are age-____ and do not contain violent scenes.",
+   "hint": "a",
+   "ans": "appropriate",
+   "ko": "부모는 자녀가 하는 비디오 게임이 나이에 맞는지, 그리고 폭력적인 장면이 들어 있지 않은지 확인해야 한다."
+  },
+  {
+   "k": "spell",
+   "q": "회복력 있는 (‘회복 탄력성’의 형용사형)",
+   "ans": "resilient"
+  },
+  {
+   "k": "spell",
+   "q": "항해, 길 찾기 (‘헤쳐 나가다, 길을 찾다’의 명사형)",
+   "ans": "navigation"
+  },
+  {
+   "k": "spell",
+   "q": "인구 (‘(사람들로) 채우다, 거주하다’의 명사형)",
+   "ans": "population"
+  },
+  {
+   "k": "spell",
+   "q": "부적절한 (‘적절한’의 반대말)",
+   "ans": "inappropriate"
+  },
+  {
+   "k": "spell",
+   "q": "비이성적인 (‘이성적인’의 반대말)",
+   "ans": "irrational"
+  },
+  {
+   "k": "spell",
+   "q": "정당화 (‘정당화하다’의 명사형)",
+   "ans": "justification"
+  },
+  {
+   "k": "spell",
+   "q": "탐지, 발견 (‘탐지하다’의 명사형)",
+   "ans": "detection"
+  },
+  {
+   "k": "spell",
+   "q": "적대감 (‘적대적인’의 명사형)",
+   "ans": "hostility"
+  },
+  {
+   "k": "spell",
+   "q": "끈질긴, 지속적인 (‘지속되다’의 형용사형)",
+   "ans": "persistent"
+  },
+  {
+   "k": "spell",
+   "q": "기원, 유래 (‘비롯되다, 유래하다’의 명사형)",
+   "ans": "origin"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "Children need places <u>①where</u> they can play freely without adults intervening all the time. However, many cities have few parks <u>②where</u> are safe enough for children. Parents <u>③whose</u> children cannot walk to school alone must spend more time driving them. Darby Saxbe, <u>④who</u> is a clinical psychologist, says that we should change the way <u>⑤in which</u> our cities and suburbs are designed.",
    "ans": "②"
+  },
+  {
+   "k": "pick",
+   "q": "The nurse [ which / who ] took care of my grandmother at the hospital was extremely patient and kind to every patient on the ward, even during the flu outbreak.",
+   "ans": "who"
+  },
+  {
+   "k": "pick",
+   "q": "The documentary [ who / which ] we watched in science class explained how volcanoes form deep beneath the ocean floor and how scientists predict eruptions with great accuracy.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "Scientists are studying a rare desert plant [ that / who ] can survive for months without a single drop of water, hoping it can help farmers in dry regions.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The students who [ volunteers / volunteer ] at the animal shelter every weekend receive a certificate at the end of the year.",
+   "ans": "volunteer"
+  },
+  {
+   "k": "pick",
+   "q": "The old map that [ hangs / hang ] on the wall of our classroom shows the world as people imagined it five hundred years ago.",
+   "ans": "hangs"
+  },
+  {
+   "k": "pick",
+   "q": "She is one of the doctors who [ has / have ] worked in remote villages with poor sanitation for more than a decade, treating patients for free.",
+   "ans": "have"
+  },
+  {
+   "k": "pick",
+   "q": "The novel [ I borrowed it / I borrowed ] from the library last week turned out to be the most exciting book of the year.",
+   "ans": "I borrowed"
+  },
+  {
+   "k": "pick",
+   "q": "The present [ my aunt sent me / my aunt sent me it ] for my birthday arrived two days late because of the heavy snowstorm.",
+   "ans": "my aunt sent me"
+  },
+  {
+   "k": "pick",
+   "q": "Most of the participants [ we interviewed / we interviewed them ] for the school newspaper said they wanted a longer lunch break.",
+   "ans": "we interviewed"
+  },
+  {
+   "k": "pick",
+   "q": "I have a classmate [ who / whose ] grandfather was a famous explorer in the Arctic, and she often tells us his adventurous stories.",
+   "ans": "whose"
+  },
+  {
+   "k": "pick",
+   "q": "The village [ whose / which ] houses were destroyed by the landslide received immense help from volunteers all over the country.",
+   "ans": "whose"
+  },
+  {
+   "k": "pick",
+   "q": "Authors [ whose / whom ] books become bestsellers are often invited to give lectures at prestigious universities.",
+   "ans": "whose"
+  },
+  {
+   "k": "pick",
+   "q": "[ What / That ] impressed me most about the city was the remarkable cleanliness of its streets, parks, and subway stations, even during rush hour.",
+   "ans": "What"
+  },
+  {
+   "k": "pick",
+   "q": "The gift [ what / that ] my best friend gave me for graduation was a handmade photo album full of our memories from middle school.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "I could not understand [ that / what ] the tour guide was saying because of the overwhelming noise from the crowd.",
+   "ans": "what"
+  },
+  {
+   "k": "pick",
+   "q": "This is the hospital [ which / where ] I was born seventeen years ago on a snowy December night, according to my parents.",
+   "ans": "where"
+  },
+  {
+   "k": "pick",
+   "q": "The small island [ where / which ] we explored by bicycle last summer has a lighthouse that is more than two hundred years old.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "Nobody knows the reason [ why / which ] the famous singer suddenly canceled her world tour last month, disappointing millions of fans.",
+   "ans": "why"
+  },
+  {
+   "k": "pick",
+   "q": "The company [ for which / for that ] my father has worked for twenty years is moving its headquarters to Busan.",
+   "ans": "for which"
+  },
+  {
+   "k": "pick",
+   "q": "The teacher [ from who / from whom ] I learned to play the guitar as a child now lives in a small village on Jeju Island and runs a music school.",
+   "ans": "from whom"
+  },
+  {
+   "k": "pick",
+   "q": "The desk [ at which / at that ] the young scientist made her first discovery is now kept in the university’s main library.",
+   "ans": "at which"
+  },
+  {
+   "k": "pick",
+   "q": "The bus broke down on the highway, [ that / which ] made us arrive at the concert hall an hour late.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "The concert will be held in Daegu, [ which / where ] I lived with my grandparents until I was ten years old.",
+   "ans": "where"
+  },
+  {
+   "k": "pick",
+   "q": "The Amazon River, [ which / that ] flows through several countries in South America, carries more water than any other river in the world.",
+   "ans": "which"
+  },
+  {
+   "k": "pick",
+   "q": "This is the only restaurant in town [ what / that ] serves traditional dishes from the northern provinces, so it is always crowded.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The old man gave away everything [ that / what ] he had earned during his long career to a charity for homeless children.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The cave [ in that / in which ] the ancient paintings were discovered is now closed to the public to protect them from damage.",
+   "ans": "in which"
+  },
+  {
+   "k": "pick",
+   "q": "[ Whatever / Whoever ] you decide to do after graduation, your parents will always support you and respect your choice.",
+   "ans": "Whatever"
+  },
+  {
+   "k": "pick",
+   "q": "[ Whoever / Whatever ] breaks the rules of the game will have to sit out the next round and apologize to the other players.",
+   "ans": "Whoever"
+  },
+  {
+   "k": "pick",
+   "q": "You can sit [ wherever / whatever ] you like, because there are no assigned seats at this outdoor concert.",
+   "ans": "wherever"
+  },
+  {
+   "k": "ox",
+   "q": "The firefighter <u>which</u> rescued the little girl from the burning house received a medal for bravery from the mayor at a special ceremony.",
+   "ans": "X → who"
+  },
+  {
+   "k": "ox",
+   "q": "The bicycle <u>which</u> my uncle gave me for my birthday is still too big for me to ride safely, so I am waiting until I grow a little taller.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The houses that <u>stands</u> along the river were badly damaged by last summer’s flood and still need major repairs.",
+   "ans": "X → stand"
+  },
+  {
+   "k": "ox",
+   "q": "A student who <u>reads</u> a lot usually has a larger vocabulary than one who rarely opens a book.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The pictures <u>I took them</u> at the school festival were printed in the school newspaper and displayed in the main hallway.",
+   "ans": "X → I took"
+  },
+  {
+   "k": "ox",
+   "q": "The restaurant <u>we visited</u> on our first night in Busan served the best seafood I have ever eaten.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "I know an elderly man <u>who</u> son plays for the national soccer team and has scored many goals.",
+   "ans": "X → whose"
+  },
+  {
+   "k": "ox",
+   "q": "The singer <u>whose</u> voice we heard on the radio this morning is only fifteen years old but has already won a prestigious award.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>That</u> worries me most about the trip is the long flight across the Pacific Ocean, because I easily get sick on airplanes.",
+   "ans": "X → What"
+  },
+  {
+   "k": "ox",
+   "q": "The advice <u>that</u> my grandmother gave me has given me the strength to get through many difficult times in my life.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "This is the stadium <u>which</u> our school team played its first national final ten years ago.",
+   "ans": "X → where (at which)"
+  },
+  {
+   "k": "ox",
+   "q": "I will never forget the day <u>when</u> I first saw the ocean with my own eyes and felt its cold water on my feet.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The knife <u>with that</u> the chef cut the vegetables was so sharp that it could slice a tomato as thin as paper.",
+   "ans": "X → with which"
+  },
+  {
+   "k": "ox",
+   "q": "The box <u>in which</u> my mother keeps her old letters from her childhood friends is made of beautiful dark wood.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "I lost my wallet on the crowded bus this morning, <u>that</u> made the rest of my day very stressful.",
+   "ans": "X → which"
+  },
+  {
+   "k": "ox",
+   "q": "We stayed at a small hotel near the beach, <u>which</u> had a spacious balcony with a wonderful view of the sunset.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Is there anything <u>what</u> I can do to help you prepare for the farewell party for our homeroom teacher tonight?",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "It was the most exciting game <u>that</u> I have ever watched in a baseball stadium, because our team won in the final inning.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Whatever</u> comes to the meeting late will have to stand at the back of the room until the presentation is over.",
+   "ans": "X → Whoever"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Whatever</u> you choose for dinner tonight is fine with me, because I skipped lunch and I am extremely hungry now.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "The museum <u>①which</u> our class visited on Friday displays tools used by farmers a thousand years ago. The guide <u>②who</u> showed us around had studied history at university for many years. She took us to a dark room <u>③where</u> ancient farming tools were kept in glass cases. Visitors <u>④who</u> tickets are bought online can skip the long line at the entrance. <u>⑤What</u> impressed me most was a stone knife that still looked sharp after a thousand years.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "My cousin, <u>①that</u> has lived in Canada since she was a baby, visited us during the winter vacation for the first time. She brought us several gifts <u>②that</u> she had bought at a traditional market in Toronto before her flight. We took her to the old palace <u>③where</u> many popular historical dramas have been filmed over the years. She said <u>④that</u> the palace was much more magnificent than she had imagined from the photos. Everything <u>⑤that</u> she saw in Seoul seemed new and exciting to her.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Spinach is a vegetable <u>①that</u> many children refuse to eat, no matter how hard their parents try to persuade them. Many parents still believe <u>②that</u> spinach contains a huge amount of iron and makes children strong. However, this is a myth <u>③what</u> started with a simple calculation error made by a scientist in 1890. The scientist <u>④whose</u> mistake created the myth had analyzed dried spinach instead of fresh leaves. <u>⑤What</u> he did not realize was that dried spinach contains about ten times more iron than fresh spinach.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Goldenrods are plants <u>①that</u> can send chemical signals to other plants nearby when insects attack them. Goldenrods <u>②that</u> live in safe and peaceful areas usually send their messages only to their close relatives. However, those in dangerous areas, <u>③where</u> insects attack much more often, send messages to all their neighbors. This is the way <u>④in which</u> they protect the whole group, including themselves, in difficult times. Plants <u>⑤whom</u> receive the warning can produce chemicals that defend them before the insects arrive.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "During the holidays, my family traveled to the fishing port <u>①where</u> my grandmother ran a small restaurant for forty years. The building <u>②which</u> she cooked for fishermen every morning has recently been turned into a small museum. The museum guide, <u>③who</u> is one of my grandmother’s oldest friends, showed us around with a warm smile. She showed us the tiny kitchen <u>④in which</u> my grandmother used to prepare fish soup before dawn. <u>⑤What</u> I remember most from the visit is the old wooden table by the window.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Our brain constantly checks how the people around us respond to <u>①what</u> we say and do. When someone <u>②whose</u> opinion we value seems unhappy with us, we quickly notice the change. This is the moment <u>③when</u> we start to think seriously about the quality of the relationship. Those who <u>④feels</u> left out by their friends often try to change their behavior to fix the relationship. The need <u>⑤that</u> drives this process is our wish to keep our place in the group.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The scientist <u>①which</u> studied animals’ number sense for many years tested both rats and monkeys in her laboratory. She gave the animals tasks <u>②that</u> required them to compare small groups of dots on a screen. The results, <u>③which</u> surprised many people, showed that every species made similar kinds of errors. The animals <u>④whose</u> answers were checked most closely failed more often with bigger numbers. This is the reason <u>⑤why</u> scientists call their number system rough rather than exact.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Many parents today drive their children to every activity <u>①that</u> fills their busy weekly schedule. The streets <u>②which</u> lead to schools are often too busy and dangerous for young children to walk alone. As a result, parents, <u>③that</u> are worried about their children’s safety, rarely let them go out without an adult. A psychologist <u>④whose</u> article appeared in a major newspaper argues that we need to redesign our cities. <u>⑤What</u> children really need is a city designed with their freedom in mind.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The small café <u>①where</u> I study every weekend is run by an elderly couple who are always cheerful. The coffee <u>②that</u> they make is considered the best in our whole neighborhood by many customers. The husband, <u>③who</u> used to be a math teacher, sometimes helps me with my difficult homework problems. The wife bakes delicious cookies <u>④which</u> are usually sold out before noon on Saturdays. I will really miss the café when my family moves to Daejeon, <u>⑤that</u> will happen early next spring.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Whoever</u> visits our school this Friday will be able to see the annual science fair in the gym. The students <u>②who</u> project won first prize will present it to the audience in the main hall. The model city <u>③that</u> they built shows how solar panels on every roof can power a whole town. The hall <u>④where</u> the fair is held can hold about five hundred people at once. <u>⑤Whatever</u> questions you have, the students will be happy to answer them in detail.",
+   "ans": "②"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "강 근처에 사는 사람들은 많은 비가 내린 뒤 홍수 경보가 울리면 즉시 집을 떠나야 한다.",
    "bogi": "must leave their homes immediately when the flood alarm rings after heavy precipitation / people / who live near the river",
    "ans": "People who live near the river must leave their homes immediately when the flood alarm rings after heavy precipitation.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "What the students enjoyed most about the field trip was the chance to talk with real scientists.",
+   "ans": "[What the students enjoyed most / about the field trip] was / the chance / to talk with real scientists. / 학생들이 현장 학습에서 가장 즐긴 것은 진짜 과학자들과 이야기할 기회였다."
+  },
+  {
+   "k": "chunk",
+   "q": "What makes this small bakery special is that the owner bakes every loaf of bread by hand before sunrise.",
+   "ans": "[What makes this small bakery special] is / that the owner bakes every loaf of bread / by hand / before sunrise. / 이 작은 빵집을 특별하게 만드는 것은 주인이 해 뜨기 전에 빵 한 덩이 한 덩이를 손으로 굽는다는 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "My grandfather planted an apple tree in the yard, which now produces more fruit than our family can eat.",
+   "ans": "[My grandfather] planted an apple tree / in the yard, / which now produces more fruit / than our family can eat. / 할아버지는 마당에 사과나무를 심으셨는데, 그 나무는 이제 우리 가족이 다 먹을 수 없을 만큼 많은 열매를 맺는다."
+  },
+  {
+   "k": "chunk",
+   "q": "The team practiced every day during the vacation, which helped them win the regional tournament in March.",
+   "ans": "[The team] practiced every day / during the vacation, / which helped them / win the regional tournament / in March. / 그 팀은 방학 동안 매일 연습했는데, 그것이 3월 지역 대회에서 우승하는 데 도움이 되었다."
+  },
+  {
+   "k": "chunk",
+   "q": "The town built a new skate park where teenagers can spend their free time safely after school.",
+   "ans": "[The town] built a new skate park / where teenagers can spend their free time / safely / after school. / 그 마을은 십 대들이 방과 후에 자유 시간을 안전하게 보낼 수 있는 새 스케이트 공원을 지었다."
+  },
+  {
+   "k": "chunk",
+   "q": "I would like to visit the island where my parents spent their honeymoon twenty years ago.",
+   "ans": "[I] would like to visit the island / where my parents spent their honeymoon / twenty years ago. / 나는 부모님이 20년 전 신혼여행을 보낸 그 섬에 가 보고 싶다."
+  },
+  {
+   "k": "chunk",
+   "q": "The way people greet each other varies greatly from one culture to another.",
+   "ans": "[The way people greet each other] varies greatly / from one culture to another. / 사람들이 서로 인사하는 방식은 문화마다 크게 다르다."
+  },
+  {
+   "k": "chunk",
+   "q": "I really like the way our science teacher explains difficult ideas with simple examples from daily life.",
+   "ans": "[I] really like / the way our science teacher explains difficult ideas / with simple examples / from daily life. / 나는 우리 과학 선생님이 일상생활의 간단한 예로 어려운 개념을 설명하는 방식이 정말 좋다."
+  },
+  {
+   "k": "chunk",
+   "q": "Students who exercise for thirty minutes a day tend to sleep better and concentrate longer in class.",
+   "ans": "[Students / who exercise for thirty minutes a day] tend to sleep better / and concentrate longer / in class. / 하루에 30분씩 운동하는 학생들은 더 잘 자고 수업 시간에 더 오래 집중하는 경향이 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "The plants that grow near the busy highway are much smaller than those in the quiet park.",
+   "ans": "[The plants / that grow near the busy highway] are much smaller / than those / in the quiet park. / 번잡한 고속도로 근처에서 자라는 식물들은 조용한 공원에 있는 식물들보다 훨씬 작다."
+  },
+  {
+   "k": "chunk",
+   "q": "The volunteers who cleaned the beach last weekend collected more than two hundred kilograms of plastic.",
+   "ans": "[The volunteers / who cleaned the beach last weekend] collected / more than two hundred kilograms / of plastic. / 지난 주말 해변을 청소한 자원봉사자들은 200킬로그램이 넘는 플라스틱을 모았다."
+  },
+  {
+   "k": "chunk",
+   "q": "We stayed in a small village in the mountains, where there was no internet connection at all.",
+   "ans": "[We] stayed in a small village / in the mountains, / where there was no internet connection / at all. / 우리는 산속의 작은 마을에 머물렀는데, 그곳에는 인터넷 연결이 전혀 되지 않았다."
+  },
+  {
+   "k": "arrange",
+   "ko": "외국에 살면서 내가 가장 어렵다고 느낀 것은 매일 스스로 밥을 해 먹는 일이었다.",
+   "bogi": "was cooking for myself every day / what I found most difficult / about living abroad",
+   "ans": "What I found most difficult about living abroad was cooking for myself every day.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 어린 선수에게 결승전 전에 가장 필요한 것은 비싼 신발이 아니라 자기 자신에 대한 자신감이다.",
+   "bogi": "is not expensive shoes / what the young player needs most before the final / but confidence in herself",
+   "ans": "What the young player needs most before the final is not expensive shoes but confidence in herself.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 가수는 새 앨범을 냈는데, 그 앨범은 단 일주일 만에 백만 장이 팔렸다.",
+   "bogi": "which sold a million copies in just one week / a new album, / the singer released",
+   "ans": "The singer released a new album, which sold a million copies in just one week.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내 남동생은 온 가족을 위해 저녁을 요리했는데, 그것은 우리 모두를 놀라게 했다.",
+   "bogi": "which surprised all of us / my little brother cooked / dinner for the whole family,",
+   "ans": "My little brother cooked dinner for the whole family, which surprised all of us.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "이곳은 내가 매일 아침 등교 전에 친구들을 만나는 버스 정류장이다.",
+   "bogi": "where I meet my friends / this is the bus stop / every morning before school",
+   "ans": "This is the bus stop where I meet my friends every morning before school.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 도시에는 시민과 관광객이 간단한 앱으로 무료로 자전거를 빌릴 수 있는 곳이 많다.",
+   "bogi": "can rent bicycles for free with a simple app / the city has many places / where citizens and tourists",
+   "ans": "The city has many places where citizens and tourists can rent bicycles for free with a simple app.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 노인이 이야기를 들려주는 방식은 방 안의 모든 아이를 웃게 했다.",
+   "bogi": "made every child in the room laugh / the way the old man / told stories",
+   "ans": "The way the old man told stories made every child in the room laugh.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 할머니가 매년 겨울 김치를 담그시는 방식을 배우고 싶다.",
+   "bogi": "makes kimchi every winter / I want to learn / the way my grandmother",
+   "ans": "I want to learn the way my grandmother makes kimchi every winter.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "전국 과학 대회에서 우승한 학생들은 내년 여름 2주 동안 해외 연수를 가게 될 것이다.",
+   "bogi": "will go on a two-week study trip abroad next summer / the students / who won the national science contest",
+   "ans": "The students who won the national science contest will go on a two-week study trip abroad next summer.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "작년에 우리 학교 근처에 지어진 수영장은 주말에 모든 학생에게 무료이다.",
+   "bogi": "is free for all students on weekends / the swimming pool / that was built near our school last year",
+   "ans": "The swimming pool that was built near our school last year is free for all students on weekends.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "아침에 식사를 거르는 사람들은 점심과 저녁을 훨씬 더 많이 먹는 경향이 있다.",
+   "bogi": "tend to eat much more / people who skip breakfast in the morning / at lunch and dinner",
+   "ans": "People who skip breakfast in the morning tend to eat much more at lunch and dinner.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 호텔에는 손님들이 도시의 소음에서 멀리 떨어져 책을 읽고 쉴 수 있는 조용한 정원이 있다.",
+   "bogi": "where guests can read and relax far from the noise of the city / the hotel has / a quiet garden",
+   "ans": "The hotel has a quiet garden where guests can read and relax far from the noise of the city.",
    "change": false
   }
  ],
@@ -1029,6 +1663,174 @@
     "The Strange Eating Habits of Rats"
    ],
    "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Parenting experts say children need to learn independence and resilience. But cities and suburbs don’t offer safe walk and bike routes to school, malls kick teenagers out on the weekends, and free time disappears under a spreadsheet of activities. All of those “musts” take more of the parents’ time or money to navigate, because the child can’t do it on their own. As Darby Saxbe, a clinical psychologist, recently wrote in the New York Times, “underparenting requires structural change.” Unlike most political experts, she’s not just talking about economic policies like family leave and government-supported childcare. She’s talking about actual physical structures, and the cultural change required to populate them. We need to “build back our tolerance for children in public spaces,” she writes, “and create safe environments where lightly supervised kids can move around freely.”\n* tolerance: 관용 ** supervised: 감독받는",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "육아 전문가들은 아이들에게 순종을 먼저 가르치라고 한다.",
+    "아이들의 자유 시간은 예전보다 크게 늘어났다.",
+    "Saxbe는 아이들을 늘 엄격하게 감독해야 한다고 말한다.",
+    "아이가 혼자 못 해서 부모의 시간이나 돈이 더 든다.",
+    "대부분의 정치 전문가들은 물리적 구조의 변화를 강조한다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Parenting experts say children need to learn independence and resilience. But cities and suburbs don’t offer safe walk and bike routes to school, malls kick teenagers out on the weekends, and free time disappears under a spreadsheet of activities. All of those “musts” take more of the parents’ time or money to navigate, because the child can’t do it on their own. As Darby Saxbe, a clinical psychologist, recently wrote in the New York Times, “underparenting requires structural change.” Unlike most political experts, she’s not just talking about economic policies like family leave and government-supported childcare. She’s talking about actual physical structures, and the cultural change required to populate them. We need to “build back our tolerance for children in public spaces,” she writes, “and create safe environments where lightly supervised kids can move around freely.”\n* tolerance: 관용 ** supervised: 감독받는",
+   "q": "다음 글에서 아이들의 독립을 어렵게 하는 것으로 언급되지 않은 것은?",
+   "choices": [
+    "학교에서 내주는 숙제의 양이 지나치게 많다.",
+    "학교까지 걷거나 자전거로 갈 안전한 길이 없다.",
+    "쇼핑몰이 주말에 십 대들을 내보낸다.",
+    "자유 시간이 빽빽한 활동 일정 속에 사라진다.",
+    "공공장소의 아이들에 대한 관용이 줄었다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "We go out in the world every day and make decisions about what is safe or not and what is appropriate or not. It is what psychologist Joseph LeDoux has suggested is an unconscious “danger detector” that determines whether or not something or someone is safe before we can even begin to consciously make a determination. When the object, animal, or person is assessed to be dangerous, a fear response, which has been called “fight or flight,” occurs. On a conscious level we may correct a mistake in this “danger detector” when we notice it, but often, of course, we simply begin to generate reasons for why it was accurate in the first place. We are generally convinced that our decisions are “rational,” but in reality, most human decisions are made emotionally, and then we collect or generate the facts to justify these decisions. When we see something or someone who “feels” dangerous, we have already launched into action internally before we have even started “thinking.”",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "우리는 매일 무엇이 안전하고 적절한지를 두고 결정한다.",
+    "대상이 위험하다고 평가되면 공포 반응이 일어난다.",
+    "우리는 위험 감지기의 실수를 결코 알아차리지 못한다.",
+    "공포 반응은 ‘싸움 또는 도주’라고 불려 왔다.",
+    "우리는 대개 자신의 결정이 이성적이라고 굳게 믿는다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "We go out in the world every day and make decisions about what is safe or not and what is appropriate or not. It is what psychologist Joseph LeDoux has suggested is an unconscious “danger detector” that determines whether or not something or someone is safe before we can even begin to consciously make a determination. When the object, animal, or person is assessed to be dangerous, a fear response, which has been called “fight or flight,” occurs. On a conscious level we may correct a mistake in this “danger detector” when we notice it, but often, of course, we simply begin to generate reasons for why it was accurate in the first place. We are generally convinced that our decisions are “rational,” but in reality, most human decisions are made emotionally, and then we collect or generate the facts to justify these decisions. When we see something or someone who “feels” dangerous, we have already launched into action internally before we have even started “thinking.”",
+   "q": "다음 글에서 LeDoux가 말한 ‘danger detector’에 관한 설명으로 가장 적절한 것은?",
+   "choices": [
+    "의식적으로 판단을 내린 뒤에야 비로소 작동한다.",
+    "위험했던 대상만 골라 오래 기억해 두는 장치이다.",
+    "스스로 실수를 찾아 늘 바로잡는 장치이다.",
+    "공포 반응을 억눌러 우리를 침착하게 만든다.",
+    "의식적 판단보다 먼저 안전 여부를 정한다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "From an evolutionary perspective, self-esteem has developed as a monitoring mechanism for the quality of our relationships. The system monitors other people’s reactions to our behaviors and sends an alarm that alerts us to any possible changes in our inclusion status. The monitoring system generally operates nonconsciously until it detects that our relational value is falling or low. When the alarm bell rings, the threat to our social bonds is pushed into conscious awareness and we evaluate the situation. Am I being accepted or am I being pushed out? Do I need to adjust my behaviors to fix the relationship? With such a high value for survival closely tied with relationships, it makes sense that the way we mobilize our internal resources around relationships would be highly networked in our brain and body. It also makes sense that we would develop specific mechanisms to attend to minimizing rejection and enhancing acceptance. The continuous scanning is normal, a part of being human. We all have an interpersonal process of searching for cues from the environment to assess our value in the social structure.",
+   "q": "다음 글에서 경보가 울린 뒤 우리가 스스로에게 던지는 물음으로 언급된 것은?",
+   "choices": [
+    "나는 다른 사람들보다 더 뛰어난가?",
+    "나는 받아들여지고 있는가, 밀려나고 있는가?",
+    "나는 왜 남들과 있기보다 혼자 있는 것을 좋아하는가?",
+    "다른 사람들은 왜 나를 부러워하는가?",
+    "나는 앞으로 어떤 직업을 가져야 하는가?"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "From an evolutionary perspective, self-esteem has developed as a monitoring mechanism for the quality of our relationships. The system monitors other people’s reactions to our behaviors and sends an alarm that alerts us to any possible changes in our inclusion status. The monitoring system generally operates nonconsciously until it detects that our relational value is falling or low. When the alarm bell rings, the threat to our social bonds is pushed into conscious awareness and we evaluate the situation. Am I being accepted or am I being pushed out? Do I need to adjust my behaviors to fix the relationship? With such a high value for survival closely tied with relationships, it makes sense that the way we mobilize our internal resources around relationships would be highly networked in our brain and body. It also makes sense that we would develop specific mechanisms to attend to minimizing rejection and enhancing acceptance. The continuous scanning is normal, a part of being human. We all have an interpersonal process of searching for cues from the environment to assess our value in the social structure.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "감시 시스템은 우리의 관계 가치가 높을 때 경보를 울린다.",
+    "경보가 울리면 우리는 사회적 유대에 대한 위협을 무시한다.",
+    "관계를 위해 내부 자원을 동원하는 방식은 뇌와 거의 연결되지 않는다.",
+    "감시 시스템은 우리 행동에 대한 다른 사람들의 반응을 살핀다.",
+    "사회적 단서를 찾는 과정은 일부 사람에게만 나타난다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Researchers recently found that goldenrods that live in peaceful areas without much threat from predators will issue chemical alarm calls that are incredibly specific—comprehensible only to their close kin—on the rare occasion they are attacked. But goldenrods in more hostile territory signal to their neighbors using chemical phrases easily understood by all the goldenrod in the area, not just their biological kin. Instead of using coded whisper networks, these goldenrod broadcast the threat over loudspeaker, so to speak. It is the first time research has confirmed that these chemical communications are beneficial not only to the plant receiving them but also to the sender. When times are truly tough, you do not want to be left standing in a field alone. There will be no one to mate with, no one to help bring in pollinators.\n* goldenrod: 미역취(식물) ** pollinator: 꽃가루 매개자",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "평화로운 지역의 미역취는 모든 이웃이 알아듣는 신호를 보낸다.",
+    "평화로운 지역의 미역취는 공격을 받는 일이 드물다.",
+    "화학적 의사소통은 신호를 받는 식물에게 이롭다.",
+    "화학적 의사소통은 신호를 보내는 식물 자신에게도 이롭다.",
+    "미역취는 화학 물질을 이용해 주변 식물들과 신호를 주고받는다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Researchers recently found that goldenrods that live in peaceful areas without much threat from predators will issue chemical alarm calls that are incredibly specific—comprehensible only to their close kin—on the rare occasion they are attacked. But goldenrods in more hostile territory signal to their neighbors using chemical phrases easily understood by all the goldenrod in the area, not just their biological kin. Instead of using coded whisper networks, these goldenrod broadcast the threat over loudspeaker, so to speak. It is the first time research has confirmed that these chemical communications are beneficial not only to the plant receiving them but also to the sender. When times are truly tough, you do not want to be left standing in a field alone. There will be no one to mate with, no one to help bring in pollinators.\n* goldenrod: 미역취(식물) ** pollinator: 꽃가루 매개자",
+   "q": "다음 글에서 혼자 남은 미역취가 겪게 될 어려움으로 언급된 것은?",
+   "choices": [
+    "햇빛을 충분히 받지 못하게 되어 시든다.",
+    "뿌리를 땅속 깊이 내리지 못한다.",
+    "물을 찾기가 훨씬 어려워진다.",
+    "포식자에게 더 자주 공격받는다.",
+    "꽃가루 매개자를 불러들이기 어렵다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Myths aren’t only stories. For example, a well-known myth that persists today is the supposed high iron content in spinach. This is a legend that dates back to 1890 and originates from a simple miscalculation by physiologist Gustav von Bunge. He accurately determined that 100 grams of spinach contained 35 milligrams of iron but he was analyzing dried spinach, which held ten times more iron than the same amount of fresh leafy greens. Although the error was swiftly corrected, the correction was just as swiftly forgotten. The myth had taken hold. Popeye, who gained superhuman strength from the leafy greens and defended himself with iron fists, contributed to its endurance and even today, some nearly 150 years later, parents the world over use this tale to try to persuade their children into eating the healthy vegetable.",
+   "q": "글의 내용으로 보아, 신선한 시금치 100그램에 든 철분의 양으로 가장 적절한 것은?",
+   "choices": [
+    "35밀리그램",
+    "약 17밀리그램",
+    "약 3.5밀리그램",
+    "약 0.35밀리그램",
+    "350밀리그램"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Myths aren’t only stories. For example, a well-known myth that persists today is the supposed high iron content in spinach. This is a legend that dates back to 1890 and originates from a simple miscalculation by physiologist Gustav von Bunge. He accurately determined that 100 grams of spinach contained 35 milligrams of iron but he was analyzing dried spinach, which held ten times more iron than the same amount of fresh leafy greens. Although the error was swiftly corrected, the correction was just as swiftly forgotten. The myth had taken hold. Popeye, who gained superhuman strength from the leafy greens and defended himself with iron fists, contributed to its endurance and even today, some nearly 150 years later, parents the world over use this tale to try to persuade their children into eating the healthy vegetable.",
+   "q": "다음 글에서 Popeye가 언급된 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "시금치에 철분이 적다는 사실을 처음 알렸기 때문에",
+    "시금치에 관한 통념이 오래 이어지게 했기 때문에",
+    "Bunge의 계산 실수를 처음 찾아냈기 때문에",
+    "말린 시금치의 맛을 널리 알렸기 때문에",
+    "아이들이 채소를 싫어하게 만들었기 때문에"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "The technical term often used to describe animals’ judgement of numbers is the approximate number system. What it does not provide is precision. It shows — and this is the same in every species tested — a characteristic pattern of errors, with discrimination becoming less accurate as the quantities get bigger. Rhesus monkeys can tell one from two, two from three, three from four, four from five ... but start to fail from five upwards. Rats that learned to press a lever a given number of times, from four up to twenty-four, became markedly less and less precise in their responses as the number increased: by the top end of the range they would merely produce a spread of numbers around the target. It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "q": "다음 글의 markedly와 의미가 가장 가까운 것은?",
+   "choices": [
+    "slightly",
+    "unexpectedly",
+    "equally",
+    "noticeably",
+    "secretly"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "The technical term often used to describe animals’ judgement of numbers is the approximate number system. What it does not provide is precision. It shows — and this is the same in every species tested — a characteristic pattern of errors, with discrimination becoming less accurate as the quantities get bigger. Rhesus monkeys can tell one from two, two from three, three from four, four from five ... but start to fail from five upwards. Rats that learned to press a lever a given number of times, from four up to twenty-four, became markedly less and less precise in their responses as the number increased: by the top end of the range they would merely produce a spread of numbers around the target. It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "붉은털원숭이는 다섯 이상의 수도 정확히 구별한다.",
+    "동물의 수 판단 체계는 정확성을 제공하지 않는다.",
+    "쥐는 정해진 횟수만큼 레버를 누르도록 학습했다.",
+    "‘어림수 체계’는 동물의 수 판단을 가리키는 말이다.",
+    "이런 오류 양상은 실험한 모든 종에서 같게 나타났다."
+   ],
+   "ans": "①"
   }
  ],
  "writing": [
@@ -1179,9 +1981,162 @@
    "k": "fix",
    "q": "Whatever arrives at the party first will receive a small gift and a handwritten card from the host.",
    "ans": "Whatever → Whoever"
+  },
+  {
+   "k": "arrange",
+   "ko": "Darby Saxbe는 아이들이 자유롭게 돌아다닐 수 있는 안전한 환경을 만들어야 한다고 말하는 임상 심리학자이다.",
+   "bogi": "who says we should create safe environments / Darby Saxbe is a clinical psychologist / where children can move freely",
+   "ans": "Darby Saxbe is a clinical psychologist who says we should create safe environments where children can move freely.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "무리 지어 사는 동물들은 적이 가까이 오면 서로에게 경고할 수 있다.",
+   "bogi": "comes near / in large groups can warn one another when an enemy / animals that live",
+   "ans": "Animals that live in large groups can warn one another when an enemy comes near.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 지난주에 읽은 책은 많은 부모들이 아직도 믿는 시금치에 관한 오래된 통념을 다루었다.",
+   "bogi": "an old myth about spinach / the book I read last week / that many parents still believe / dealt with",
+   "ans": "The book I read last week dealt with an old myth about spinach that many parents still believe.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "보고서로 1등 상을 받은 그 학생은 그 지역의 농부 50명 이상을 인터뷰했었다.",
+   "bogi": "had interviewed more than fifty farmers in the region / the student / whose report won first prize",
+   "ans": "The student whose report won first prize had interviewed more than fifty farmers in the region.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리가 흔히 논리적인 결정이라고 부르는 것은 대개 신중한 생각보다는 우리의 감정에 바탕을 두고 있다.",
+   "bogi": "is often based on our emotions / what we usually call / a logical decision / rather than on careful thinking",
+   "ans": "What we usually call a logical decision is often based on our emotions rather than on careful thinking.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "도시는 아이들이 부모 없이 걷거나 자전거를 타고 학교에 갈 수 있는 안전한 길을 제공해야 한다.",
+   "bogi": "where children can walk or ride their bikes / cities should offer safe routes / to school without their parents",
+   "ans": "Cities should offer safe routes where children can walk or ride their bikes to school without their parents.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "내가 가장 의지하는 친구는 초등학교 때부터 알고 지낸 사람이다.",
+   "bogi": "is someone I have known / the friend on whom I depend most / since elementary school",
+   "ans": "The friend on whom I depend most is someone I have known since elementary school.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "Popeye는 시금치로 힘을 얻었는데, 그것이 그 통념을 오랫동안 살아남게 했다.",
+   "bogi": "survive for a long time / Popeye gained his strength from spinach, / which helped the myth",
+   "ans": "Popeye gained his strength from spinach, which helped the myth survive for a long time.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 소녀는 쿠키를 팔아 번 돈을 모두 동물 보호소에 기부했다.",
+   "bogi": "all the money that she had earned from selling cookies / to an animal shelter / the girl / donate",
+   "ans": "The girl donated all the money that she had earned from selling cookies to an animal shelter.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "전국 에세이 대회에 참가하고 싶은 사람은 누구든 금요일까지 교무실에 신청서를 내야 한다.",
+   "bogi": "must submit an application to the school office by Friday / whoever wants / to enter the national essay contest",
+   "ans": "Whoever wants to enter the national essay contest must submit an application to the school office by Friday.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "휴대폰을 얼마나 오래 쓰는지 추적하는 그 앱은 두 시간이 지나면 경고를 보낸다.",
+   "bogi": "how long you use your phone / the app that / track / sends a warning after two hours",
+   "ans": "The app that tracks how long you use your phone sends a warning after two hours.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "수가 커질수록 동물들이 더 많은 실수를 하는 이유는 과학자들에게 아직 완전히 분명하지 않다.",
+   "bogi": "is not yet completely clear to scientists / the reason why animals make more mistakes / as numbers get bigger",
+   "ans": "The reason why animals make more mistakes as numbers get bigger is not yet completely clear to scientists.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "부모님이 두 분 다 의사인 내 친구는 미술을 더 좋아해서 의대에 가고 싶어 하지 않는다.",
+   "bogi": "does not want to go to medical school, because she prefers art / my friend / whose parents are both doctors",
+   "ans": "My friend whose parents are both doctors does not want to go to medical school, because she prefers art.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "회의가 열린 방은 너무 작아서 모두가 앉을 수 없었다.",
+   "bogi": "was too small for everyone to sit down / the room / in which the meeting was held",
+   "ans": "The room in which the meeting was held was too small for everyone to sit down.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "The boy which won the speech contest practiced in front of the mirror every night for a month.",
+   "ans": "which → who"
+  },
+  {
+   "k": "fix",
+   "q": "The trees that grows along the river turn bright red and yellow every autumn, attracting many photographers.",
+   "ans": "grows → grow"
+  },
+  {
+   "k": "fix",
+   "q": "The movie we watched it last night was based on a true story about a brave doctor who saved hundreds of lives.",
+   "ans": "watched it → watched"
+  },
+  {
+   "k": "fix",
+   "q": "Yesterday I met a woman who daughter is one of the most famous figure skaters in Korea.",
+   "ans": "who → whose"
+  },
+  {
+   "k": "fix",
+   "q": "The thing what surprised me most during the tour was the immense size of the ancient temple.",
+   "ans": "what → that (which)"
+  },
+  {
+   "k": "fix",
+   "q": "This is the park which I used to play with my friends every day after school when I was little.",
+   "ans": "which → where (in which)"
+  },
+  {
+   "k": "fix",
+   "q": "The hotel at that we stayed during our trip had a magnificent garden and a large pool.",
+   "ans": "that → which"
+  },
+  {
+   "k": "fix",
+   "q": "My sister broke her leg while skiing in the mountains, that meant she could not attend school for two consecutive weeks.",
+   "ans": "that → which"
+  },
+  {
+   "k": "fix",
+   "q": "This is the most difficult question what I have ever seen on a math test, so I skipped it at first.",
+   "ans": "what → that"
+  },
+  {
+   "k": "fix",
+   "q": "Whatever wants to borrow these books can take them from the shelf by the door and return them next week.",
+   "ans": "Whatever → Whoever"
   }
  ],
  "translation": [
+  {
+   "k": "tr",
+   "q": "Parenting experts say children need to learn independence and resilience.",
+   "ans": "육아 전문가들은 아이들이 독립심과 회복 탄력성을 배워야 한다고 말한다."
+  },
   {
    "k": "tr",
    "q": "But cities and suburbs don’t offer safe walk and bike routes to school, malls kick teenagers out on the weekends, and free time disappears under a spreadsheet of activities.",
@@ -1196,6 +2151,11 @@
    "k": "tr",
    "q": "As Darby Saxbe, a clinical psychologist, recently wrote in the New York Times, “underparenting requires structural change.”",
    "ans": "임상 심리학자 Darby Saxbe가 최근 New York Times에 썼듯이, ‘덜 간섭하는 육아에는 구조적 변화가 필요하다.’"
+  },
+  {
+   "k": "tr",
+   "q": "Unlike most political experts, she’s not just talking about economic policies like family leave and government-supported childcare.",
+   "ans": "대부분의 정치 전문가들과 달리, 그녀는 육아 휴가나 정부 지원 보육 같은 경제 정책에 대해서만 이야기하는 것이 아니다."
   },
   {
    "k": "tr",
@@ -1216,6 +2176,11 @@
    "k": "tr",
    "q": "It is what psychologist Joseph LeDoux has suggested is an unconscious “danger detector” that determines whether or not something or someone is safe before we can even begin to consciously make a determination.",
    "ans": "그것은 심리학자 Joseph LeDoux가 말한, 우리가 의식적으로 판단을 내리기 시작하기도 전에 어떤 것이나 어떤 사람이 안전한지 아닌지를 결정하는 무의식적인 ‘위험 감지기’이다."
+  },
+  {
+   "k": "tr",
+   "q": "When the object, animal, or person is assessed to be dangerous, a fear response, which has been called “fight or flight,” occurs.",
+   "ans": "그 사물이나 동물, 사람이 위험하다고 평가되면, ‘투쟁 혹은 도피’라고 불려 온 공포 반응이 일어난다."
   },
   {
    "k": "tr",
@@ -1244,13 +2209,38 @@
   },
   {
    "k": "tr",
+   "q": "The monitoring system generally operates nonconsciously until it detects that our relational value is falling or low.",
+   "ans": "그 감시 시스템은 우리의 관계적 가치가 떨어지고 있거나 낮다는 것을 감지할 때까지 대개 무의식적으로 작동한다."
+  },
+  {
+   "k": "tr",
    "q": "When the alarm bell rings, the threat to our social bonds is pushed into conscious awareness and we evaluate the situation.",
    "ans": "경보가 울리면, 우리의 사회적 유대에 대한 위협이 의식으로 밀려 올라오고 우리는 그 상황을 평가한다."
   },
   {
    "k": "tr",
+   "q": "Am I being accepted or am I being pushed out?",
+   "ans": "나는 받아들여지고 있는가, 아니면 밀려나고 있는가?"
+  },
+  {
+   "k": "tr",
+   "q": "Do I need to adjust my behaviors to fix the relationship?",
+   "ans": "관계를 바로잡기 위해 내 행동을 조정해야 하는가?"
+  },
+  {
+   "k": "tr",
    "q": "With such a high value for survival closely tied with relationships, it makes sense that the way we mobilize our internal resources around relationships would be highly networked in our brain and body.",
    "ans": "생존을 위한 높은 가치가 관계와 이렇게 밀접하게 묶여 있으므로, 우리가 관계를 중심으로 내부 자원을 동원하는 방식이 뇌와 신체 안에서 고도로 연결되어 있으리라는 것은 타당하다."
+  },
+  {
+   "k": "tr",
+   "q": "It also makes sense that we would develop specific mechanisms to attend to minimizing rejection and enhancing acceptance.",
+   "ans": "우리가 거절을 최소화하고 수용을 높이는 데 주의를 기울이는 특정한 기제를 발달시키리라는 것 또한 타당하다."
+  },
+  {
+   "k": "tr",
+   "q": "The continuous scanning is normal, a part of being human.",
+   "ans": "끊임없는 점검은 정상적인 것으로, 인간다움의 일부이다."
   },
   {
    "k": "tr",
@@ -1261,6 +2251,11 @@
    "k": "tr",
    "q": "Researchers recently found that goldenrods that live in peaceful areas without much threat from predators will issue chemical alarm calls that are incredibly specific—comprehensible only to their close kin—on the rare occasion they are attacked.",
    "ans": "연구자들은 포식자의 위협이 많지 않은 평화로운 지역에 사는 미역취가, 공격을 받는 드문 경우에, 가까운 친족만 이해할 수 있는 매우 특정한 화학적 경보 신호를 내보낸다는 것을 최근 발견했다."
+  },
+  {
+   "k": "tr",
+   "q": "But goldenrods in more hostile territory signal to their neighbors using chemical phrases easily understood by all the goldenrod in the area, not just their biological kin.",
+   "ans": "하지만 더 적대적인 지역에 있는 미역취는 생물학적 친족뿐만 아니라 그 지역의 모든 미역취가 쉽게 이해하는 화학적 표현을 사용해 이웃에게 신호를 보낸다."
   },
   {
    "k": "tr",
@@ -1310,7 +2305,12 @@
   {
    "k": "tr",
    "q": "The technical term often used to describe animals’ judgement of numbers is the approximate number system.",
-   "ans": "동물들의 수 판단을 설명하는 데 자주 사용되는 전문 용어는 ‘어림 수 짐작 능력’이다."
+   "ans": "동물들의 수 판단을 설명하는 데 자주 쓰이는 전문 용어는 ‘어림수 체계’이다."
+  },
+  {
+   "k": "tr",
+   "q": "What it does not provide is precision.",
+   "ans": "그것이 제공하지 않는 것은 정확성이다."
   },
   {
    "k": "tr",
@@ -1330,7 +2330,7 @@
   {
    "k": "tr",
    "q": "It is a common observation that when testing the accuracy of animals’ number sense, the size of the numbers matters.",
-   "ans": "동물의 수 감각의 정확성을 측정할 때 숫자의 크기가 중요하다는 것은 흔히 관찰되는 사실이다."
+   "ans": "동물의 수 감각이 얼마나 정확한지 검사할 때 숫자의 크기가 중요하다는 것은 흔히 관찰되는 사실이다."
   }
  ]
 }

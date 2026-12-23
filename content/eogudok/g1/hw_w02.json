@@ -369,6 +369,196 @@
    "hint": "r",
    "ans": "released",
    "ko": "그 과학자들은 다친 새의 날개를 치료했고, 2주 뒤에 그 새를 다시 야생으로 풀어 주었다."
+  },
+  {
+   "k": "context",
+   "q": "After the accident, the boy’s aunt became his legal ____ and took care of him until he finished school.",
+   "hint": "g",
+   "ans": "guardian",
+   "ko": "사고 뒤 그 소년의 이모가 법적 보호자가 되어 그가 학교를 마칠 때까지 돌보았다."
+  },
+  {
+   "k": "context",
+   "q": "The police asked local residents for their full ____ in the search, and hundreds of volunteers joined them by morning.",
+   "hint": "c",
+   "ans": "cooperation",
+   "ko": "경찰은 수색에 지역 주민들의 전폭적인 협조를 부탁했고, 아침이 되자 수백 명의 자원봉사자가 함께했다."
+  },
+  {
+   "k": "context",
+   "q": "If you have any questions ____ the new class schedule, please contact the main office before Friday.",
+   "hint": "r",
+   "ans": "regarding",
+   "ko": "새 수업 시간표에 관해 궁금한 점이 있으면 금요일 전에 교무실로 연락하세요."
+  },
+  {
+   "k": "context",
+   "q": "The novel was ____ written in French and later translated into more than thirty languages.",
+   "hint": "o",
+   "ans": "originally",
+   "ko": "그 소설은 원래 프랑스어로 쓰였고 나중에 서른 개가 넘는 언어로 번역되었다."
+  },
+  {
+   "k": "context",
+   "q": "The weather ____ says that heavy snow will begin tomorrow afternoon, so the game may be canceled.",
+   "hint": "f",
+   "ans": "forecast",
+   "ko": "일기 예보에 따르면 내일 오후부터 폭설이 시작될 것이라서 경기가 취소될지도 모른다."
+  },
+  {
+   "k": "context",
+   "q": "Please take the needs of elderly passengers into ____ when you plan the new municipal bus routes.",
+   "hint": "c",
+   "ans": "consideration",
+   "ko": "도시의 새 버스 노선을 짤 때 노인 승객들의 필요를 고려해 주세요."
+  },
+  {
+   "k": "context",
+   "q": "Children often learn science better through ____ activities, such as building simple machines, than through long lectures.",
+   "hint": "h",
+   "ans": "hands-on",
+   "ko": "아이들은 흔히 긴 강의보다 간단한 기계 만들기 같은 직접 해 보는 활동을 통해 과학을 더 잘 배운다."
+  },
+  {
+   "k": "context",
+   "q": "Winter tires have a better ____ on icy roads, so they help drivers stop more safely in the snow.",
+   "hint": "g",
+   "ans": "grip",
+   "ko": "겨울용 타이어는 빙판길을 더 잘 붙잡아서 운전자가 눈길에서 더 안전하게 멈추도록 돕는다."
+  },
+  {
+   "k": "context",
+   "q": "The pain in my injured knee began to ____ a few minutes after I took the medicine.",
+   "hint": "e",
+   "ans": "ease",
+   "ko": "약을 먹고 몇 분 뒤 다친 무릎의 통증이 누그러지기 시작했다."
+  },
+  {
+   "k": "context",
+   "q": "The children skated happily on the ____ lake behind the village until the sun went down.",
+   "hint": "f",
+   "ans": "frozen",
+   "ko": "아이들은 해가 질 때까지 마을 뒤의 얼어붙은 호수에서 즐겁게 스케이트를 탔다."
+  },
+  {
+   "k": "context",
+   "q": "My grandmother’s ____ examined her heart carefully and prescribed new medicine for her high blood pressure.",
+   "hint": "p",
+   "ans": "physician",
+   "ko": "우리 할머니의 담당 의사는 할머니의 심장을 꼼꼼히 진찰하고 고혈압 약을 새로 처방했다."
+  },
+  {
+   "k": "context",
+   "q": "Income ____, the gap between the rich and the poor, has grown in many countries over the past thirty years.",
+   "hint": "i",
+   "ans": "inequality",
+   "ko": "부자와 가난한 사람 사이의 격차인 소득 불평등은 지난 30년 동안 많은 나라에서 커졌다."
+  },
+  {
+   "k": "context",
+   "q": "When you ____ a company, you start it together with one or more partners instead of by yourself.",
+   "hint": "c",
+   "ans": "co-found",
+   "ko": "회사를 공동 설립한다는 것은 혼자서가 아니라 한 명 이상의 동업자와 함께 회사를 시작한다는 것이다."
+  },
+  {
+   "k": "context",
+   "q": "To support ____ learning, the city library offers free classes for every age group, from coding for children to painting for retirees.",
+   "hint": "l",
+   "ans": "lifelong",
+   "ko": "평생 학습을 돕기 위해, 시립 도서관은 어린이 코딩부터 은퇴자 그림 수업까지 모든 연령대를 위한 무료 강좌를 연다."
+  },
+  {
+   "k": "context",
+   "q": "Every essay in the contest was judged by the same three ____: originality, logical structure, and accuracy of grammar.",
+   "hint": "c",
+   "ans": "criteria",
+   "ko": "그 대회의 모든 에세이는 독창성, 논리적 구성, 문법의 정확성이라는 똑같은 세 가지 기준으로 심사되었다."
+  },
+  {
+   "k": "context",
+   "q": "Good writers value ____ above everything else: if readers have to read a sentence twice to understand it, the sentence must be rewritten.",
+   "hint": "c",
+   "ans": "clarity",
+   "ko": "좋은 작가는 무엇보다 명료함을 중시한다. 독자가 한 문장을 이해하려고 두 번 읽어야 한다면 그 문장은 다시 써야 한다."
+  },
+  {
+   "k": "context",
+   "q": "Astronomers use powerful telescopes to study distant galaxies and learn more about the origin of the ____.",
+   "hint": "c",
+   "ans": "cosmos",
+   "ko": "천문학자들은 강력한 망원경으로 먼 은하를 연구해 우주의 기원에 대해 더 많이 알아낸다."
+  },
+  {
+   "k": "context",
+   "q": "During the lunch break, the children ran out to the school ____ to play on the swings and slides.",
+   "hint": "p",
+   "ans": "playground",
+   "ko": "점심시간에 아이들은 그네와 미끄럼틀을 타러 학교 놀이터로 뛰어나갔다."
+  },
+  {
+   "k": "context",
+   "q": "The famous ____ spent three years traveling across the Arctic on foot and by dog sled.",
+   "hint": "e",
+   "ans": "explorer",
+   "ko": "그 유명한 탐험가는 걸어서, 그리고 개썰매를 타고 3년 동안 북극을 가로질러 여행했다."
+  },
+  {
+   "k": "context",
+   "q": "The space agency plans to ____ a new satellite next year to monitor the effects of climate change.",
+   "hint": "l",
+   "ans": "launch",
+   "ko": "그 우주 기관은 기후 변화의 영향을 관찰하기 위해 내년에 새 인공위성을 발사할 계획이다."
+  },
+  {
+   "k": "spell",
+   "q": "협력하다 (‘협조, 협력’의 동사형)",
+   "ans": "cooperate"
+  },
+  {
+   "k": "spell",
+   "q": "감사, 감상 (‘감사하다’의 명사형)",
+   "ans": "appreciation"
+  },
+  {
+   "k": "spell",
+   "q": "잠재적인; 잠재력 (‘잠재적으로’의 형용사·명사형)",
+   "ans": "potential"
+  },
+  {
+   "k": "spell",
+   "q": "꾸준히 (‘안정된, 꾸준한’의 부사형)",
+   "ans": "steadily"
+  },
+  {
+   "k": "spell",
+   "q": "유창함 (‘유창한’의 명사형)",
+   "ans": "fluency"
+  },
+  {
+   "k": "spell",
+   "q": "힘, 강점 (‘강화하다’의 명사형)",
+   "ans": "strength"
+  },
+  {
+   "k": "spell",
+   "q": "제출하다 (‘제출, 제출물’의 동사형)",
+   "ans": "submit"
+  },
+  {
+   "k": "spell",
+   "q": "평등 (‘불평등’의 반의어)",
+   "ans": "equality"
+  },
+  {
+   "k": "spell",
+   "q": "날씨 등을 미리 내다보는 것, 예측",
+   "ans": "forecast"
+  },
+  {
+   "k": "spell",
+   "q": "아이를 법적으로 책임지고 돌보는 사람",
+   "ans": "guardian"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "A dog that <u>①was found</u> on a frozen road last winter has a new home now. It <u>②was taken</u> to an animal hospital by a kind driver who happened to pass by, and <u>③was looked after</u> by the staff there for several weeks. Later, it <u>④adopted</u> by a family living near the hospital, and it now <u>⑤seems</u> very happy.",
    "ans": "④"
+  },
+  {
+   "k": "pick",
+   "q": "The ancient pottery that [ discovered / was discovered ] near the river last year is now displayed in the national museum, along with other artifacts from the same period.",
+   "ans": "was discovered"
+  },
+  {
+   "k": "pick",
+   "q": "The volunteers [ distributed / were distributed ] blankets and hot soup to the residents who had been evacuated from the flooded village.",
+   "ans": "distributed"
+  },
+  {
+   "k": "pick",
+   "q": "Most of the fruit sold at the local market [ produces / is produced ] on small farms without the use of chemical pesticides.",
+   "ans": "is produced"
+  },
+  {
+   "k": "pick",
+   "q": "Every application for the scholarship [ is examined / examines ] thoroughly by a committee of teachers before the final decision is made.",
+   "ans": "is examined"
+  },
+  {
+   "k": "pick",
+   "q": "The new safety rules for the science lab [ wrote / were written ] by the teachers after a minor accident last semester.",
+   "ans": "were written"
+  },
+  {
+   "k": "pick",
+   "q": "Important decisions about the school budget [ make / are made ] by the principal after a transparent discussion with parents and teachers at the end of each year.",
+   "ans": "are made"
+  },
+  {
+   "k": "pick",
+   "q": "A free ticket to the final concert was offered [ to / for ] every student who had volunteered at the festival.",
+   "ans": "to"
+  },
+  {
+   "k": "pick",
+   "q": "A comfortable room with a view of the sea was found [ to / for ] the elderly guests by the hotel manager.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "More than two hundred trees [ will plant / will be planted ] along the new road by volunteers from the local community next spring.",
+   "ans": "will be planted"
+  },
+  {
+   "k": "pick",
+   "q": "The old factory near the river was left [ empty / emptily ] for more than ten years before the city turned it into a public library.",
+   "ans": "empty"
+  },
+  {
+   "k": "pick",
+   "q": "All passengers on the flight were told [ to remain / remaining ] in their seats until the plane came to a complete stop, as a basic safety precaution.",
+   "ans": "to remain"
+  },
+  {
+   "k": "pick",
+   "q": "Applicants are not allowed [ using / to use ] their phones during the entrance exam, and anyone caught doing so will be disqualified immediately.",
+   "ans": "to use"
+  },
+  {
+   "k": "pick",
+   "q": "The children were made [ to apologize / apologize ] to the neighbor whose window they had broken while playing baseball.",
+   "ans": "to apologize"
+  },
+  {
+   "k": "pick",
+   "q": "A strange light was seen [ moving / moved ] slowly across the night sky by dozens of people in the village.",
+   "ans": "moving"
+  },
+  {
+   "k": "pick",
+   "q": "The suspect was heard [ shout / to shout ] at the store clerk just before the alarm went off.",
+   "ans": "to shout"
+  },
+  {
+   "k": "pick",
+   "q": "The old bridge over the river [ is being rebuilt / is rebuilding ] by engineers, so drivers must take a different route for the next three months.",
+   "ans": "is being rebuilt"
+  },
+  {
+   "k": "pick",
+   "q": "Many endangered species [ have been protected / have protected ] in this national park since strict regulations on hunting and fishing were introduced in 2010.",
+   "ans": "have been protected"
+  },
+  {
+   "k": "pick",
+   "q": "The mandatory safety guidelines [ must follow / must be followed ] by every worker who enters the construction site.",
+   "ans": "must be followed"
+  },
+  {
+   "k": "pick",
+   "q": "The plan to build a shopping mall in the park [ was turned down / was turned ] by the city council after strong protests from residents who loved the park.",
+   "ans": "was turned down"
+  },
+  {
+   "k": "pick",
+   "q": "The elderly patients in the ward [ are taken care / are taken care of ] by experienced nurses who work in three shifts and supervise them closely around the clock.",
+   "ans": "are taken care of"
+  },
+  {
+   "k": "pick",
+   "q": "The boy’s unusual idea [ was laughed at / was laughed ] by his classmates at first, but it later won first prize at a national science contest held in Seoul.",
+   "ans": "was laughed at"
+  },
+  {
+   "k": "pick",
+   "q": "The accident [ happened / was happened ] on a foggy morning when a truck failed to stop at a red light.",
+   "ans": "happened"
+  },
+  {
+   "k": "pick",
+   "q": "Serious disagreements [ were arisen / arose ] among the members of the committee over how to spend the substantial budget for the new library.",
+   "ans": "arose"
+  },
+  {
+   "k": "pick",
+   "q": "This old coat [ is belonged / belongs ] to my grandfather, who wore it every winter for more than thirty years.",
+   "ans": "belongs"
+  },
+  {
+   "k": "pick",
+   "q": "The results of the experiment were so [ confusing / confused ] that the researchers decided to repeat it to verify the data.",
+   "ans": "confusing"
+  },
+  {
+   "k": "pick",
+   "q": "The passengers waiting at the airport felt [ frustrating / frustrated ] when their flight was delayed for the third time.",
+   "ans": "frustrated"
+  },
+  {
+   "k": "pick",
+   "q": "Most visitors were [ disappointing / disappointed ] to find that the famous painting had been moved to another museum for restoration.",
+   "ans": "disappointed"
+  },
+  {
+   "k": "pick",
+   "q": "It [ is believed / believes ] that the ancient city was destroyed by a huge earthquake about two thousand years ago, and its ruins were discovered only in 1950.",
+   "ans": "is believed"
+  },
+  {
+   "k": "pick",
+   "q": "The famous detective novel is said [ to have been written / to write ] in just three weeks by an author who desperately needed money to pay the rent.",
+   "ans": "to have been written"
+  },
+  {
+   "k": "pick",
+   "q": "Drinking enough water throughout the day is known [ improving / to improve ] concentration and reduce headaches in students.",
+   "ans": "to improve"
+  },
+  {
+   "k": "ox",
+   "q": "The new stadium <u>completed</u> just before the opening ceremony of the international games, which attracted athletes from over a hundred countries.",
+   "ans": "X → was completed"
+  },
+  {
+   "k": "ox",
+   "q": "The museum <u>attracts</u> more than two million visitors a year, most of whom come to see its remarkable collection of ancient coins from Greece and Rome.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The confidential documents <u>were stored</u> in a locked room, and only the principal had access to them.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Hundreds of photos <u>took</u> by the students during the field trip were posted on the school website.",
+   "ans": "X → taken"
+  },
+  {
+   "k": "ox",
+   "q": "A letter of thanks was sent <u>for</u> the firefighters by the children whose building had been saved from the fire.",
+   "ans": "X → to"
+  },
+  {
+   "k": "ox",
+   "q": "A special lunch was cooked <u>for</u> the foreign participants in the exchange program by the members of the cooking club.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The missing hikers were found <u>safe</u> in a small cave by the rescue team early the next morning, after an intensive search that lasted all night.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Visitors to the gallery are asked <u>not touching</u> the paintings, which are extremely fragile and very old.",
+   "ans": "X → not to touch"
+  },
+  {
+   "k": "ox",
+   "q": "The students were made <u>to stay</u> after school to clean the classroom they had left in a mess.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The thief <u>saw</u> climbing over the wall of the museum by a security guard on duty that night.",
+   "ans": "X → was seen"
+  },
+  {
+   "k": "ox",
+   "q": "A new hospital <u>is being built</u> on the hill near the station as part of a project to improve the city’s medical infrastructure.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The broken elevator in our apartment building <u>has not repaired</u> yet, so residents have to use the stairs.",
+   "ans": "X → has not been repaired"
+  },
+  {
+   "k": "ox",
+   "q": "The fire in the factory was put <u>out</u> by firefighters within an hour, and nobody was seriously injured, according to a preliminary report from the police.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The students who were talking during the test <u>were spoken</u> by the teacher after class.",
+   "ans": "X → were spoken to"
+  },
+  {
+   "k": "ox",
+   "q": "Dinosaurs <u>disappeared</u> from the Earth about sixty-six million years ago, probably after a huge asteroid hit the planet.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Every water molecule <u>is consisted of</u> two hydrogen atoms and one oxygen atom.",
+   "ans": "X → consists of"
+  },
+  {
+   "k": "ox",
+   "q": "The tour guide’s explanation of the castle’s history was so <u>interesting</u> that nobody wanted the tour to end.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The audience was <u>shocking</u> by the sudden and unexpected ending of the movie they had waited years to see.",
+   "ans": "X → shocked"
+  },
+  {
+   "k": "ox",
+   "q": "It <u>is said</u> that the old well in the center of the village has never run dry.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The painting in the main hall is believed <u>to paint</u> by a famous artist three centuries ago.",
+   "ans": "X → to have been painted"
+  },
+  {
+   "k": "mcq",
+   "q": "The ancient temple on the mountain <u>①was built</u> more than a thousand years ago. Every year, thousands of tourists <u>②are visited</u> it to see its famous wooden statues. The statues <u>③are said</u> to have been carved by a single monk, and some of them <u>④have been restored</u> recently. Visitors <u>⑤are asked</u> not to take photos inside the main hall.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The school festival <u>①was held</u> last Saturday. More than a thousand people <u>②attended</u> it, and the food prepared by the students <u>③was sold</u> out within two hours. The money raised <u>④will be donated</u> to a children’s hospital, and the volunteers who helped <u>⑤will give</u> certificates by the principal next week.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "A serious accident <u>①was occurred</u> on the highway early this morning. A truck carrying hazardous chemicals <u>②overturned</u> in the heavy rain, and the road <u>③has been closed</u> since then. Residents living nearby <u>④were told</u> to stay indoors, and the cause of the accident <u>⑤is being investigated</u> by the police.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "When the results of the contest <u>①were announced</u>, the students <u>②looked</u> very nervous. Their project <u>③had chosen</u> as the winner by the judges, and everyone in the hall <u>④was surprised</u>. The prize <u>⑤was handed</u> to the team leader in front of the whole school.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandmother’s old house <u>①is located</u> in a quiet village. It <u>②was built</u> by my great-grandfather about eighty years ago, and the garden <u>③is still taken care of</u> by my grandmother. Last summer, a family of birds <u>④was appeared</u> in the garden, and we <u>⑤were delighted</u> to watch them every morning.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The new rules about phone use <u>①explained</u> to the students yesterday. According to the rules, phones must <u>②be turned off</u> during class. Any phone that <u>③is used</u> without permission <u>④will be kept</u> in the office until the end of the day. Many students <u>⑤were disappointed</u> by the news.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Many people <u>①believe</u> that the Great Pyramid <u>②was built</u> by slaves. However, recent discoveries <u>③are suggested</u> that it was built by paid workers. These workers <u>④were provided</u> with food and accommodation, and the injured among them <u>⑤were treated</u> by doctors.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The students in the drama club <u>①were made</u> to practice every day for a month. Their play <u>②was performed</u> at the city theater last week, and it <u>③was praised</u> by many critics. One of the actors <u>④was seen</u> crying with joy after the show, and the club <u>⑤has invited</u> to perform at a national festival next year.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Plastic waste is a serious problem in the ocean. Every year, millions of tons of plastic <u>①are thrown</u> away, and much of it <u>②is ended up</u> in the sea. Sea animals <u>③are often found</u> with plastic in their stomachs, and the problem <u>④is expected</u> to get worse. Scientists say that new legislation <u>⑤should be introduced</u> to reduce plastic use.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The lecture on the history of space travel was <u>①fascinating</u>. It explained how the first rockets <u>②were designed</u> and how astronauts <u>③are trained</u> for months before a mission. I <u>④was surprising</u> to learn that some astronauts spend more than a year in space. It <u>⑤is said</u> that more people will travel to the moon soon.",
+   "ans": "④"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "오래된 다리 근처의 강에서 수영하고 있는 아이들은 도시에서 온 내 사촌들이다.",
    "bogi": "are my cousins from the city / the children / swimming in the river near the old bridge",
    "ans": "The children swimming in the river near the old bridge are my cousins from the city.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "Thousands of fans are expected to gather in front of the stadium hours before the final match begins.",
+   "ans": "[Thousands of fans] are expected / to gather / in front of the stadium / hours before the final match begins. / 결승전이 시작되기 몇 시간 전부터 수천 명의 팬들이 경기장 앞에 모일 것으로 예상된다."
+  },
+  {
+   "k": "chunk",
+   "q": "The new subway line connecting the airport to the city center is expected to open by the end of next year despite construction delays.",
+   "ans": "[The new subway line / connecting the airport to the city center] / is expected to open / by the end of next year / despite construction delays. / 공항과 도심을 잇는 새 지하철 노선은 공사 지연에도 불구하고 내년 말까지 개통될 것으로 예상된다."
+  },
+  {
+   "k": "chunk",
+   "q": "Volunteering at an animal shelter on weekends gives students a chance to learn responsibility and patience.",
+   "ans": "[Volunteering at an animal shelter / on weekends] / gives students a chance / to learn responsibility and patience. / 주말에 동물 보호소에서 자원봉사를 하는 것은 학생들에게 책임감과 인내심을 배울 기회를 준다."
+  },
+  {
+   "k": "chunk",
+   "q": "Writing down three things you are grateful for every night may reduce stress and improve the quality of your sleep.",
+   "ans": "[Writing down three things / you are grateful for / every night] / may reduce stress / and improve the quality of your sleep. / 매일 밤 감사한 일 세 가지를 적는 것은 스트레스를 줄이고 수면의 질을 높여 줄 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "The elderly couple walked slowly along the beach, their dog running happily ahead of them.",
+   "ans": "[The elderly couple] walked slowly / along the beach, / their dog running happily / ahead of them. / 그 노부부는 해변을 따라 천천히 걸었고, 그들의 개는 앞에서 신나게 달리고 있었다."
+  },
+  {
+   "k": "chunk",
+   "q": "The students waited in silence for the results, their eyes fixed on the screen at the front of the hall.",
+   "ans": "[The students] waited in silence / for the results, / their eyes fixed / on the screen / at the front of the hall. / 학생들은 강당 앞쪽의 화면에 눈을 고정한 채 말없이 결과를 기다렸다."
+  },
+  {
+   "k": "chunk",
+   "q": "The bus broke down in the middle of the highway, which made all the passengers late for their appointments.",
+   "ans": "[The bus] broke down / in the middle of the highway, / which made all the passengers late / for their appointments. / 버스가 고속도로 한가운데에서 고장 났는데, 이 때문에 모든 승객이 약속에 늦었다."
+  },
+  {
+   "k": "chunk",
+   "q": "Our team practiced together every morning before school, which greatly strengthened the trust among the players.",
+   "ans": "[Our team] practiced together / every morning before school, / which greatly strengthened / the trust among the players. / 우리 팀은 매일 아침 수업 전에 함께 연습했는데, 이것은 선수들 사이의 신뢰를 크게 강화했다."
+  },
+  {
+   "k": "chunk",
+   "q": "The vegetables grown in the school garden are used in the cafeteria to prepare healthy lunches for students.",
+   "ans": "[The vegetables / grown in the school garden] / are used in the cafeteria / to prepare healthy lunches / for students. / 학교 텃밭에서 기른 채소는 학생들을 위한 건강한 점심을 준비하는 데 급식실에서 쓰인다."
+  },
+  {
+   "k": "chunk",
+   "q": "The money raised through the charity concert will be used to build a library and improve sanitation in a small village in Africa.",
+   "ans": "[The money / raised through the charity concert] / will be used / to build a library / and improve sanitation / in a small village in Africa. / 자선 콘서트로 모은 돈은 아프리카의 한 작은 마을에 도서관을 짓고 위생 시설을 개선하는 데 쓰일 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "Products made from recycled plastic are becoming more popular among young consumers who care about the environment.",
+   "ans": "[Products / made from recycled plastic] / are becoming more popular / among young consumers / who care about the environment. / 재활용 플라스틱으로 만든 제품은 환경에 관심이 있는 젊은 소비자들 사이에서 점점 더 인기를 얻고 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "The firefighters finally came out of the burning building, their faces covered with black smoke and sweat.",
+   "ans": "[The firefighters] finally came out / of the burning building, / their faces covered / with black smoke and sweat. / 소방관들은 마침내 불타는 건물에서 나왔는데, 그들의 얼굴은 검은 연기와 땀으로 뒤덮여 있었다."
+  },
+  {
+   "k": "arrange",
+   "ko": "산간 지역에 폭설이 내릴 것으로 예상되므로, 운전자들은 꼭 필요한 이동이 아니면 오늘 밤 도로 이용을 피하라는 권고를 받는다.",
+   "bogi": "to fall in the mountain areas, / unless their trip is absolutely necessary / so drivers are advised to avoid the roads tonight / heavy snow / is expected",
+   "ans": "Heavy snow is expected to fall in the mountain areas, so drivers are advised to avoid the roads tonight unless their trip is absolutely necessary.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "섬과 본토를 잇는 새 다리가 내년 초에 완공되면 그 섬을 찾는 관광객 수가 두 배로 늘 것으로 예상된다.",
+   "bogi": "to double after the new bridge connecting it to the mainland is completed early next year / the number of tourists visiting the island / is expected",
+   "ans": "The number of tourists visiting the island is expected to double after the new bridge connecting it to the mainland is completed early next year.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "공부하는 사이사이에 짧게 쉬는 것은 뇌가 새로운 정보를 더 효과적으로 저장하도록 돕는다.",
+   "bogi": "store new information more effectively / helps your brain / taking short breaks between study sessions",
+   "ans": "Taking short breaks between study sessions helps your brain store new information more effectively.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "집에서 간단한 식사를 요리하는 법을 배우는 것은 혼자 사는 학생들에게 가장 쓸모 있는 기술 중 하나이다.",
+   "bogi": "for students living alone / learning to cook simple meals at home / is one of the most useful skills",
+   "ans": "Learning to cook simple meals at home is one of the most useful skills for students living alone.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 젊은 피아니스트들은 청중에게 인사했는데, 어려운 연주 탓에 손이 아직도 떨리고 있었다.",
+   "bogi": "still shaking from the difficult performance / their hands / the young pianists bowed to the audience,",
+   "ans": "The young pianists bowed to the audience, their hands still shaking from the difficult performance.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "아이들은 모닥불 둘레에 앉아 있었는데, 그들의 얼굴은 따뜻한 불빛 속에서 빛나고 있었다.",
+   "bogi": "glowing in the warm light of the flames / the children / their faces / sat around the campfire,",
+   "ans": "The children sat around the campfire, their faces glowing in the warm light of the flames.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "콘서트가 마지막 순간에 취소되었는데, 이는 멀리서 찾아온 수천 명의 팬을 실망시켰다.",
+   "bogi": "who had traveled from far away / the concert was canceled at the last minute, / which disappointed thousands of fans",
+   "ans": "The concert was canceled at the last minute, which disappointed thousands of fans who had traveled from far away.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "우리 형은 어려운 운전면허 시험에 첫 번째 시도에서 합격했는데, 이는 우리 가족 모두를 놀라게 했다.",
+   "bogi": "on his first try, / which surprised everyone in our family / my brother passed the difficult driving test",
+   "ans": "My brother passed the difficult driving test on his first try, which surprised everyone in our family.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "한 달 넘게 학교 앞에 버려져 있던 자전거들은 지역 자선 단체에 기부될 것이다.",
+   "bogi": "will be given to a local charity / the bicycles / left in front of the school for more than a month",
+   "ans": "The bicycles left in front of the school for more than a month will be given to a local charity.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "강연 뒤에 청중이 던진 질문들은 그들이 그 주제에 얼마나 관심이 있는지를 보여 주었다.",
+   "bogi": "showed how interested they were in the topic / the questions / asked by the audience after the lecture",
+   "ans": "The questions asked by the audience after the lecture showed how interested they were in the topic.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "매일 식당에서 버려지는 음식은 우리 도시의 굶주린 사람 수천 명을 먹일 수 있을 것이다.",
+   "bogi": "thousands of hungry people in our city / could feed / food wasted in restaurants every day",
+   "ans": "Food wasted in restaurants every day could feed thousands of hungry people in our city.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "작년에 박물관에서 도난당한 그림들은 유럽 어딘가에 숨겨져 있는 것으로 여겨진다.",
+   "bogi": "to be hidden somewhere in Europe / the paintings / are believed / stolen from the museum last year",
+   "ans": "The paintings stolen from the museum last year are believed to be hidden somewhere in Europe.",
    "change": false
   }
  ],
@@ -1029,6 +1663,146 @@
     "dangerous … one"
    ],
    "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Dear Parents and Guardians, We appreciate your support and cooperation in our school programs. We would like to share important information regarding this Friday’s school field trip. Our school had originally planned an outdoor field trip to Dreamland Amusement Park. However, according to the latest weather forecast, extremely low temperatures are expected throughout Friday. Spending long hours outdoors under these conditions may be potentially unsafe for students. After careful consideration, we have decided to change the location. Instead of the amusement park, students will visit the City Science Museum, where they will participate in guided exhibitions and hands-on learning activities. We kindly ask for your understanding. Sincerely, Michael Thompson Vice Principal",
+   "q": "다음 글의 After careful consideration에서 consideration과 뜻이 가장 가까운 것은?",
+   "choices": [
+    "thought",
+    "payment",
+    "hurry",
+    "silence",
+    "celebration"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Dear Parents and Guardians, We appreciate your support and cooperation in our school programs. We would like to share important information regarding this Friday’s school field trip. Our school had originally planned an outdoor field trip to Dreamland Amusement Park. However, according to the latest weather forecast, extremely low temperatures are expected throughout Friday. Spending long hours outdoors under these conditions may be potentially unsafe for students. After careful consideration, we have decided to change the location. Instead of the amusement park, students will visit the City Science Museum, where they will participate in guided exhibitions and hands-on learning activities. We kindly ask for your understanding. Sincerely, Michael Thompson Vice Principal",
+   "q": "다음 글의 potentially unsafe에서 potentially와 뜻이 가장 가까운 것은?",
+   "choices": [
+    "certainly",
+    "rarely",
+    "completely",
+    "possibly",
+    "usually"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Maggie stood up, her hands gripping the seat in front of her. She had never sung alone before, and as she opened her mouth to begin, her voice started shaking. A few children turned around to look at her, and her heart began to race. She focused hard on the lyrics, trying not to forget the words. Then she noticed movement beside her. Durwood quietly stood up and began to sing along. His voice was steady and calm, carrying the song forward. Maggie let out a breath she hadn’t realized she was holding. The tightness in her shoulders slowly faded. With Durwood singing beside her, the tension in her chest eased. She continued the song, no longer frozen, and they finished it together.",
+   "q": "다음 글에서 Maggie의 긴장한 모습을 나타내는 표현이 아닌 것은?",
+   "choices": [
+    "her hands gripping the seat",
+    "her voice started shaking",
+    "her heart began to race",
+    "the tightness in her shoulders",
+    "they finished it together"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Maggie stood up, her hands gripping the seat in front of her. She had never sung alone before, and as she opened her mouth to begin, her voice started shaking. A few children turned around to look at her, and her heart began to race. She focused hard on the lyrics, trying not to forget the words. Then she noticed movement beside her. Durwood quietly stood up and began to sing along. His voice was steady and calm, carrying the song forward. Maggie let out a breath she hadn’t realized she was holding. The tightness in her shoulders slowly faded. With Durwood singing beside her, the tension in her chest eased. She continued the song, no longer frozen, and they finished it together.",
+   "q": "다음 글의 no longer frozen에서 frozen의 뜻으로 가장 적절한 것은?",
+   "choices": [
+    "날씨 때문에 몹시 추운",
+    "긴장으로 굳어 버린",
+    "얼음으로 뒤덮인",
+    "화가 잔뜩 난",
+    "지루해서 졸린"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Paul Farmer was an American medical anthropologist and physician. He was born in 1959 in Massachusetts and grew up with an early awareness of social inequality. During his time at Duke University, he lived in Paris for half a year and became fluent in French, which benefited him in his future work in Haiti. After graduating from Duke University, he began volunteer work at a hospital in Cangé, Haiti. He later returned to the United States and earned both a master’s degree and a PhD in medical anthropology at Harvard University. In 1987, he co-founded Partners In Health, an organization that works in countries like Haiti, Rwanda, and Peru to provide medical treatment and strengthen public health systems. Throughout his life, he wrote more than ten books and over a hundred academic papers. He received many major awards during his career, and after his death, he was also honored with the WHO Director-General’s Global Health Leaders Award for his lifelong work to improve health for the poor.\n* anthropologist: 인류학자",
+   "q": "다음 글에 따르면, Paul Farmer가 파리에서 익힌 프랑스어가 도움이 된 것은?",
+   "choices": [
+    "Harvard 대학교에서 박사 학위를 받는 일",
+    "백 편이 넘는 학술 논문을 쓰는 일",
+    "아이티에서 훗날 하게 될 일",
+    "르완다와 페루에 병원을 세우는 일",
+    "세계보건기구의 상을 받는 일"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Paul Farmer was an American medical anthropologist and physician. He was born in 1959 in Massachusetts and grew up with an early awareness of social inequality. During his time at Duke University, he lived in Paris for half a year and became fluent in French, which benefited him in his future work in Haiti. After graduating from Duke University, he began volunteer work at a hospital in Cangé, Haiti. He later returned to the United States and earned both a master’s degree and a PhD in medical anthropology at Harvard University. In 1987, he co-founded Partners In Health, an organization that works in countries like Haiti, Rwanda, and Peru to provide medical treatment and strengthen public health systems. Throughout his life, he wrote more than ten books and over a hundred academic papers. He received many major awards during his career, and after his death, he was also honored with the WHO Director-General’s Global Health Leaders Award for his lifelong work to improve health for the poor.\n* anthropologist: 인류학자",
+   "q": "다음 글에서 Partners In Health에 관해 언급된 것은?",
+   "choices": [
+    "세워진 해와 활동하는 나라들",
+    "그 단체에서 일하는 직원의 수",
+    "그 단체의 본부가 있는 도시",
+    "그 단체가 한 해 동안 쓰는 예산",
+    "그 단체가 지금까지 세운 병원의 수"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Blue Voice Award The Blue Voice Award is an international student competition inviting young creators to express their ideas through creative work. Guidelines • Participation is for high school students from all countries. • The theme of this competition is ‘Ocean Protection.’ Submissions • Deadline: September 10, 2026 • Format: Any including videos, posters, paintings, etc. • Upload your work to our website. Awards • Selected works will be showcased online and featured in international exhibitions. • Selected participants will receive a Blue Voice badge. Evaluation Criteria • Clarity • Creativity • Environmental Understanding ※ Feel free to visit our website, www.bluevoiceaward.org.",
+   "q": "다음 안내문을 보고 대회에 낼 수 있는 작품으로 가장 적절한 것은?",
+   "choices": [
+    "숲 보호를 주제로 한 고등학생의 포스터를 9월 1일에 웹사이트에 올린 것",
+    "바다 쓰레기를 다룬 고등학생의 영상을 9월 5일에 웹사이트에 올린 것",
+    "해양 보호를 다룬 대학생의 그림을 9월 3일에 웹사이트에 올린 것",
+    "해양 보호를 다룬 고등학생의 사진을 9월 20일에 웹사이트에 올린 것",
+    "해양 보호를 다룬 고등학생의 그림을 9월 8일에 학교 우편으로 보낸 것"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Blue Voice Award The Blue Voice Award is an international student competition inviting young creators to express their ideas through creative work. Guidelines • Participation is for high school students from all countries. • The theme of this competition is ‘Ocean Protection.’ Submissions • Deadline: September 10, 2026 • Format: Any including videos, posters, paintings, etc. • Upload your work to our website. Awards • Selected works will be showcased online and featured in international exhibitions. • Selected participants will receive a Blue Voice badge. Evaluation Criteria • Clarity • Creativity • Environmental Understanding ※ Feel free to visit our website, www.bluevoiceaward.org.",
+   "q": "다음 안내문에서 평가 기준으로 제시된 것은?",
+   "choices": [
+    "작품의 크기가 얼마나 큰가",
+    "작품을 몇 번 제출했는가",
+    "작품을 만드는 데 얼마나 걸렸는가",
+    "참가자가 몇 학년인가",
+    "작품이 얼마나 명료한가"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "2026 Beyond the Stars Camp Welcome to 2026 Beyond the Stars Camp, where the cosmos becomes your playground. Get ready to release your inner space explorer! Who: Ages 7-12 When & Where • October 27-31, from 1:00 p.m. to 6:00 p.m. • Grand Moon Space Center This camp includes: • Video calls with real astronauts • Sending a postcard to space • Building and launching rockets Notice • Participants can attend only one day of the camp. • Participants will take home a certificate signed by astronauts. • Free shuttle bus service is provided twice a day. ※ For more information, please visit our website at www.beyondthestarscamp.space.",
+   "q": "다음 안내문의 목적으로 가장 적절한 것은?",
+   "choices": [
+    "새로 문을 연 우주 센터를 소개하려고",
+    "우주비행사 강연 일정을 공지하려고",
+    "로켓 발사 대회 참가자를 모집하려고",
+    "어린이 우주 캠프 참가를 안내하려고",
+    "셔틀버스 운행 시간 변경을 알리려고"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "2026 Beyond the Stars Camp Welcome to 2026 Beyond the Stars Camp, where the cosmos becomes your playground. Get ready to release your inner space explorer! Who: Ages 7-12 When & Where • October 27-31, from 1:00 p.m. to 6:00 p.m. • Grand Moon Space Center This camp includes: • Video calls with real astronauts • Sending a postcard to space • Building and launching rockets Notice • Participants can attend only one day of the camp. • Participants will take home a certificate signed by astronauts. • Free shuttle bus service is provided twice a day. ※ For more information, please visit our website at www.beyondthestarscamp.space.",
+   "q": "다음 안내문을 보고 알맞게 행동한 것은?",
+   "choices": [
+    "13세인 형이 10세 동생과 함께 캠프에 참가했다.",
+    "10월 29일 오전 10시에 캠프에 도착했다.",
+    "10세 동생이 10월 28일 오후 2시에 참가했다.",
+    "셔틀버스를 타려고 요금을 미리 냈다.",
+    "11월 1일에 캠프에 참가하려고 갔다."
+   ],
+   "ans": "③"
   }
  ],
  "writing": [
@@ -1179,6 +1953,154 @@
    "k": "fix",
    "q": "The committee is consisted of three teachers and five parents who are chosen by the students every year.",
    "ans": "is consisted of → consists of"
+  },
+  {
+   "k": "arrange",
+   "ko": "언덕 위의 그 오래된 성은 작년에 서울의 한 회사에 의해 호텔로 바뀌었다.",
+   "bogi": "by a company from Seoul last year / the old castle on the hill / be turned into a hotel",
+   "ans": "The old castle on the hill was turned into a hotel by a company from Seoul last year.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "마라톤의 모든 참가자는 결승선에서 물 한 병과 메달을 받았다.",
+   "bogi": "was given / every participant in the marathon / a bottle of water and a medal at the finish line",
+   "ans": "Every participant in the marathon was given a bottle of water and a medal at the finish line.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "구조대원 중 한 명이 다친 등산객에게 따뜻한 담요를 가져다주었다. (담요를 주어로)",
+   "bogi": "to the injured hiker by one of the rescue workers / a warm blanket / was brought",
+   "ans": "A warm blanket was brought to the injured hiker by one of the rescue workers.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생회 위원들은 매일 학교 급식실에서 버려지는 음식의 양을 줄일 실용적인 방법을 제안해 달라는 요청을 받았다.",
+   "bogi": "were asked / to reduce the amount of food wasted in the school cafeteria every day / the members of the student council / to suggest practical ways",
+   "ans": "The members of the student council were asked to suggest practical ways to reduce the amount of food wasted in the school cafeteria every day.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "엔진 문제 때문에 승객들은 버스에서 내려야 했다. (승객들을 주어로, 사역동사 수동태)",
+   "bogi": "to get off the bus because of a problem with the engine / the passengers / be made",
+   "ans": "The passengers were made to get off the bus because of a problem with the engine.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "폭풍이 시작되기 직전에 한 남자가 강을 따라 개를 산책시키는 모습이 보였다.",
+   "bogi": "was seen / a man / walking his dog along the river just before the storm began",
+   "ans": "A man was seen walking his dog along the river just before the storm began.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "공항으로 가는 큰길은 어젯밤 폭설이 내린 이후로 계속 폐쇄되어 있다.",
+   "bogi": "the main road / have been closed since the heavy snow fell last night / to the airport",
+   "ans": "The main road to the airport has been closed since the heavy snow fell last night.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "다친 선수들은 지금 탈의실에서 팀 의사에게 치료를 받고 있다.",
+   "bogi": "are being treated / by the team doctor in the locker room right now / the injured players",
+   "ans": "The injured players are being treated by the team doctor in the locker room right now.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "어린아이들이 물가에서 놀 때에는 주의 깊게 보살펴야 한다.",
+   "bogi": "must be looked after / carefully when they play near the water / small children",
+   "ans": "Small children must be looked after carefully when they play near the water.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 낡은 나무배는 작은 항구를 떠나고 몇 분 뒤 안개 속으로 사라졌다.",
+   "bogi": "disappear / in the fog a few minutes after it left the small harbor / the old wooden boat",
+   "ans": "The old wooden boat disappeared in the fog a few minutes after it left the small harbor.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "관광객들은 그 성의 옛 성벽이 천 년이 지난 뒤에도 여전히 서 있는 것을 보고 깜짝 놀랐다.",
+   "bogi": "were amazed / that the ancient walls of the castle were still standing after a thousand years / the tourists / to see",
+   "ans": "The tourists were amazed to see that the ancient walls of the castle were still standing after a thousand years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 영화의 마지막 장면은 너무 감동적이어서 극장에 있던 많은 사람이 울었다.",
+   "bogi": "that many people in the theater cried / move / the final scene of the movie / was so",
+   "ans": "The final scene of the movie was so moving that many people in the theater cried.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오래된 다리는 500여 년 전에 못 하나 없이 지어졌다고 한다.",
+   "bogi": "that the old bridge was built / without a single nail more than five hundred years ago / it is said",
+   "ans": "It is said that the old bridge was built without a single nail more than five hundred years ago.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 유명한 시는 전쟁 중에 한 젊은 병사가 쓴 것으로 여겨진다.",
+   "bogi": "by a young soldier during the war / to have been / is believed / write / the famous poem",
+   "ans": "The famous poem is believed to have been written by a young soldier during the war.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The winner of the singing contest will announce at the end of the show tonight, so please remain in your seats until then.",
+   "ans": "will announce → will be announced"
+  },
+  {
+   "k": "fix",
+   "q": "The children heard singing loudly in the music room by the teachers in the next classroom.",
+   "ans": "heard → were heard"
+  },
+  {
+   "k": "fix",
+   "q": "A strange smell was appeared in the kitchen after the old refrigerator broke down last weekend.",
+   "ans": "was appeared → appeared"
+  },
+  {
+   "k": "fix",
+   "q": "A thick winter coat was chosen to the youngest child by the volunteers at the shelter.",
+   "ans": "to → for"
+  },
+  {
+   "k": "fix",
+   "q": "Most of the students felt boring during the long and tedious lecture, so several of them fell asleep in their seats.",
+   "ans": "boring → bored"
+  },
+  {
+   "k": "fix",
+   "q": "The school’s old gym is repairing this month, so all PE classes will be held on the playground.",
+   "ans": "is repairing → is being repaired"
+  },
+  {
+   "k": "fix",
+   "q": "The poor dog was taken care by a kind family until its owner was finally found three weeks later.",
+   "ans": "taken care → taken care of"
+  },
+  {
+   "k": "fix",
+   "q": "The tallest building in the city is said to complete in 1975 by a team of engineers who used unprecedented construction methods.",
+   "ans": "to complete → to have been completed"
+  },
+  {
+   "k": "fix",
+   "q": "Many young people are interesting in learning how to cook healthy meals at home instead of eating fast food, which can easily lead to obesity.",
+   "ans": "interesting → interested"
+  },
+  {
+   "k": "fix",
+   "q": "Every student who finished the summer program received a letter of praise writing by the principal.",
+   "ans": "writing → written"
   }
  ],
  "translation": [
@@ -1219,6 +2141,11 @@
   },
   {
    "k": "tr",
+   "q": "We kindly ask for your understanding.",
+   "ans": "여러분의 양해를 정중히 부탁드립니다."
+  },
+  {
+   "k": "tr",
    "q": "Maggie stood up, her hands gripping the seat in front of her.",
    "ans": "Maggie는 자리에서 일어났는데, 그녀의 손은 앞 좌석을 꽉 붙잡고 있었다."
   },
@@ -1236,6 +2163,11 @@
    "k": "tr",
    "q": "She focused hard on the lyrics, trying not to forget the words.",
    "ans": "그녀는 가사를 잊지 않으려 애쓰며 가사에 열심히 집중했다."
+  },
+  {
+   "k": "tr",
+   "q": "Then she noticed movement beside her.",
+   "ans": "그때 그녀는 옆에서 무언가 움직이는 것을 알아차렸다."
   },
   {
    "k": "tr",
@@ -1299,6 +2231,11 @@
   },
   {
    "k": "tr",
+   "q": "Throughout his life, he wrote more than ten books and over a hundred academic papers.",
+   "ans": "평생 동안 그는 10권이 넘는 책과 100편이 넘는 학술 논문을 썼다."
+  },
+  {
+   "k": "tr",
    "q": "He received many major awards during his career, and after his death, he was also honored with the WHO Director-General’s Global Health Leaders Award for his lifelong work to improve health for the poor.",
    "ans": "그는 경력 동안 많은 주요 상을 받았고, 사망 후에는 가난한 사람들의 건강을 증진하기 위한 평생의 노력으로 WHO 사무총장 글로벌 보건 지도자상도 받았다."
   },
@@ -1314,8 +2251,23 @@
   },
   {
    "k": "tr",
+   "q": "The theme of this competition is ‘Ocean Protection.’",
+   "ans": "이 대회의 주제는 ‘해양 보호’입니다."
+  },
+  {
+   "k": "tr",
+   "q": "Upload your work to our website.",
+   "ans": "여러분의 작품을 저희 웹사이트에 올리세요."
+  },
+  {
+   "k": "tr",
    "q": "Selected works will be showcased online and featured in international exhibitions.",
    "ans": "선정된 작품은 온라인에 전시되고 국제 전시회에서 특별히 소개될 것입니다."
+  },
+  {
+   "k": "tr",
+   "q": "Selected participants will receive a Blue Voice badge.",
+   "ans": "선정된 참가자는 Blue Voice 배지를 받게 됩니다."
   },
   {
    "k": "tr",
@@ -1329,8 +2281,18 @@
   },
   {
    "k": "tr",
+   "q": "Participants can attend only one day of the camp.",
+   "ans": "참가자는 캠프 기간 중 하루만 참가할 수 있습니다."
+  },
+  {
+   "k": "tr",
    "q": "Participants will take home a certificate signed by astronauts.",
    "ans": "참가자는 우주비행사들이 서명한 수료증을 집으로 가져가게 됩니다."
+  },
+  {
+   "k": "tr",
+   "q": "Free shuttle bus service is provided twice a day.",
+   "ans": "무료 셔틀버스가 하루에 두 번 운행됩니다."
   }
  ]
 }

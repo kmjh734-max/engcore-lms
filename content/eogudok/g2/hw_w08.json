@@ -369,6 +369,196 @@
    "hint": "t",
    "ans": "trivial",
    "ko": "사소한 세부 사항을 두고 다투느라 힘을 낭비하지 말고, 정말 중요한 문제에 집중하라."
+  },
+  {
+   "k": "context",
+   "q": "Don’t ____ that the store will be open on the national holiday; call first and check its opening hours.",
+   "hint": "a",
+   "ans": "assume",
+   "ko": "국경일에 그 가게가 문을 열 거라고 추정하지 말고, 먼저 전화해서 영업시간을 확인하라."
+  },
+  {
+   "k": "context",
+   "q": "The judge was removed from the case because of his obvious ____ against one of the two companies involved in the dispute.",
+   "hint": "b",
+   "ans": "bias",
+   "ko": "그 판사는 분쟁에 얽힌 두 회사 가운데 한 곳에 대한 뻔한 편향 때문에 그 사건에서 빠지게 되었다."
+  },
+  {
+   "k": "context",
+   "q": "For a school research paper, students should use only ____ sources, such as academic journals and government reports, rather than anonymous blogs.",
+   "hint": "c",
+   "ans": "credible",
+   "ko": "학교 연구 보고서를 쓸 때 학생들은 익명의 블로그가 아니라 학술지나 정부 보고서 같은 믿을 만한 자료만 써야 한다."
+  },
+  {
+   "k": "context",
+   "q": "Some people eat much less when they feel stressed; ____, others eat far more than usual and gain weight.",
+   "hint": "c",
+   "ans": "conversely",
+   "ko": "어떤 사람들은 스트레스를 받으면 훨씬 적게 먹는다. 반대로, 다른 사람들은 평소보다 훨씬 많이 먹고 살이 찐다."
+  },
+  {
+   "k": "context",
+   "q": "When you write a report, it is important to draw a clear ____ between facts and your personal opinions.",
+   "hint": "d",
+   "ans": "distinction",
+   "ko": "보고서를 쓸 때는 사실과 개인적인 의견 사이에 분명한 구별을 짓는 것이 중요하다."
+  },
+  {
+   "k": "context",
+   "q": "English has become the ____ language of international business and science, so many students start learning it at an early age.",
+   "hint": "d",
+   "ans": "dominant",
+   "ko": "영어는 국제 비즈니스와 과학의 지배적인 언어가 되어서, 많은 학생이 어린 나이에 영어를 배우기 시작한다."
+  },
+  {
+   "k": "context",
+   "q": "At first the villagers treated the newcomers as strangers, but they slowly came to ____ them as members of the community.",
+   "hint": "e",
+   "ans": "embrace",
+   "ko": "처음에 마을 사람들은 새로 온 사람들을 낯선 이로 대했지만, 차츰 그들을 공동체의 일원으로 받아들이게 되었다."
+  },
+  {
+   "k": "context",
+   "q": "Reading novels may increase ____, because readers constantly imagine how other people think and feel.",
+   "hint": "e",
+   "ans": "empathy",
+   "ko": "소설을 읽는 것은 공감을 높일 수 있는데, 독자들은 다른 사람들이 어떻게 생각하고 느끼는지를 끊임없이 상상하기 때문이다."
+  },
+  {
+   "k": "context",
+   "q": "Students who suffer ____ from their group of friends often lose interest in school and stop taking part in class activities.",
+   "hint": "e",
+   "ans": "exclusion",
+   "ko": "친구 무리에서 배제를 겪는 학생들은 흔히 학교에 대한 흥미를 잃고 수업 활동에 참여하지 않게 된다."
+  },
+  {
+   "k": "context",
+   "q": "Long ____ to strong sunlight can seriously damage your skin and eyes, so wear a hat and sunglasses at the beach.",
+   "hint": "e",
+   "ans": "exposure",
+   "ko": "강한 햇빛에 오래 노출되면 피부와 눈이 심하게 손상될 수 있으니, 해변에서는 모자와 선글라스를 쓰라."
+  },
+  {
+   "k": "context",
+   "q": "The bank refused to pay the check because there were ____ funds in the account.",
+   "hint": "i",
+   "ans": "insufficient",
+   "ko": "계좌에 잔액이 부족해서 은행은 그 수표의 지급을 거절했다."
+  },
+  {
+   "k": "context",
+   "q": "Regular exercise and a balanced diet greatly reduce the ____ of developing heart disease later in life.",
+   "hint": "l",
+   "ans": "likelihood",
+   "ko": "규칙적인 운동과 균형 잡힌 식사는 나중에 심장병에 걸릴 가능성을 크게 줄여 준다."
+  },
+  {
+   "k": "context",
+   "q": "In many countries, experiments ____ on live animals to test cosmetics such as lipstick and shampoo are now banned by law.",
+   "hint": "c",
+   "ans": "conducted",
+   "ko": "많은 나라에서 립스틱이나 샴푸 같은 화장품을 시험하려고 살아 있는 동물에게 실시하는 실험은 이제 법으로 금지되어 있다."
+  },
+  {
+   "k": "context",
+   "q": "During both world wars, Switzerland remained ____ and refused to support either side in the fighting.",
+   "hint": "n",
+   "ans": "neutral",
+   "ko": "두 차례의 세계 대전 동안 스위스는 중립을 지켰고 싸움에서 어느 쪽도 지지하지 않았다."
+  },
+  {
+   "k": "context",
+   "q": "Ice floats on water because it is less ____ than liquid water, which is why lakes freeze from the top down in winter.",
+   "hint": "d",
+   "ans": "dense",
+   "ko": "얼음은 액체 상태의 물보다 밀도가 낮아서 물에 뜨는데, 그래서 겨울에 호수는 위에서부터 언다."
+  },
+  {
+   "k": "context",
+   "q": "The northern lights are a natural ____ that many tourists travel thousands of kilometers to see in the winter sky.",
+   "hint": "p",
+   "ans": "phenomenon",
+   "ko": "오로라는 많은 관광객이 겨울 하늘에서 보려고 수천 킬로미터를 여행하는 자연 현상이다."
+  },
+  {
+   "k": "context",
+   "q": "The speed of light in a vacuum is ____: it never changes, no matter how fast the observer is moving.",
+   "hint": "c",
+   "ans": "constant",
+   "ko": "진공 속 빛의 속도는 일정하다. 관찰자가 얼마나 빨리 움직이든 결코 변하지 않는다."
+  },
+  {
+   "k": "context",
+   "q": "Old photographic film is ruined if you ____ it to light before it has been developed.",
+   "hint": "e",
+   "ans": "expose",
+   "ko": "옛날 사진 필름은 현상하기 전에 빛에 노출하면 못 쓰게 된다."
+  },
+  {
+   "k": "context",
+   "q": "Weather experts warn that the typhoon will ____ as it moves north over the warm ocean water.",
+   "hint": "i",
+   "ans": "intensify",
+   "ko": "기상 전문가들은 그 태풍이 따뜻한 바다 위로 북상하면서 더 강해질 것이라고 경고한다."
+  },
+  {
+   "k": "context",
+   "q": "The whole plan was built on the false ____ that oil prices would stay low forever.",
+   "hint": "a",
+   "ans": "assumption",
+   "ko": "그 계획 전체는 석유 가격이 영원히 낮게 유지될 것이라는 잘못된 가정 위에 세워졌다."
+  },
+  {
+   "k": "spell",
+   "q": "공격(성) (「공격적인」의 명사)",
+   "ans": "aggression"
+  },
+  {
+   "k": "spell",
+   "q": "불안해하는 (「불안」의 형용사)",
+   "ans": "anxious"
+  },
+  {
+   "k": "spell",
+   "q": "가정, 추정 (「추정하다」의 명사)",
+   "ans": "assumption"
+  },
+  {
+   "k": "spell",
+   "q": "신뢰성 (「믿을 만한」의 명사)",
+   "ans": "credibility"
+  },
+  {
+   "k": "spell",
+   "q": "빽빽한, 밀집한 (「밀도」의 형용사)",
+   "ans": "dense"
+  },
+  {
+   "k": "spell",
+   "q": "지배하다 (「지배적인」의 동사)",
+   "ans": "dominate"
+  },
+  {
+   "k": "spell",
+   "q": "공감하다 (「공감」의 동사)",
+   "ans": "empathize"
+  },
+  {
+   "k": "spell",
+   "q": "제외하다 (「배제」의 동사)",
+   "ans": "exclude"
+  },
+  {
+   "k": "spell",
+   "q": "노출시키다 (「노출」의 동사)",
+   "ans": "expose"
+  },
+  {
+   "k": "spell",
+   "q": "강렬한 (「심해지다, 강해지다」의 형용사)",
+   "ans": "intense"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "Children who play pretend games with their friends learn to communicate in remarkably creative ways. They can either stay in character <u>①or</u> step out of it briefly to explain the rules of the game. Playing with friends is often more educational than <u>②watching</u> cartoons alone, because it requires constant cooperation and negotiation. Researchers believe <u>③what</u> such games develop empathy <u>④as well as</u> language skills, so parents should encourage them <u>⑤rather than</u> limit them.",
    "ans": "③"
+  },
+  {
+   "k": "pick",
+   "q": "The hikers packed their tents, checked the weather forecast one last time, and [ set / setting ] off for the summit long before the sun came up over the valley.",
+   "ans": "set"
+  },
+  {
+   "k": "pick",
+   "q": "The chef selects the freshest fish at the market every morning, cleans it carefully in the kitchen, and [ serving / serves ] it raw to the guests who sit at the counter.",
+   "ans": "serves"
+  },
+  {
+   "k": "pick",
+   "q": "The goal of the summer camp is to teach children basic survival skills and [ build / building ] their confidence in the wilderness, far away from their phones and computers.",
+   "ans": "build"
+  },
+  {
+   "k": "pick",
+   "q": "Many retired teachers enjoy reading historical novels and [ to write / writing ] short essays about their experiences in the classroom for the local newspaper.",
+   "ans": "writing"
+  },
+  {
+   "k": "pick",
+   "q": "Both the head chef and his assistant [ were / was ] praised by the food critic for the creative dishes that they had prepared for the opening night.",
+   "ans": "were"
+  },
+  {
+   "k": "pick",
+   "q": "Neither the passengers nor the pilot [ were / was ] aware that a small bird had struck the left engine shortly after the plane took off from the airport.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Either the twins or their older sister [ is / are ] going to pick up their grandparents at the airport this evening, since their parents are working late.",
+   "ans": "is"
+  },
+  {
+   "k": "pick",
+   "q": "The new policy aims not only to reduce traffic in the city center but also [ improving / to improve ] the quality of the air that local residents breathe every day.",
+   "ans": "to improve"
+  },
+  {
+   "k": "pick",
+   "q": "For most beginners, practicing a musical instrument for a few minutes every day is more effective than [ to practice / practicing ] for several hours once a week.",
+   "ans": "practicing"
+  },
+  {
+   "k": "pick",
+   "q": "The climate of the southern islands is much warmer than [ that / those ] of the northern mountain regions, where heavy snow inevitably covers the ground for nearly five months every year.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The houses built in the new town are far larger than [ that / those ] in the old city center, but they are considerably farther from public transportation and most municipal services.",
+   "ans": "those"
+  },
+  {
+   "k": "pick",
+   "q": "The morning flight to Jeju was canceled [ because of / because ] the strong winds that had been blowing across the southern coast since midnight, leaving hundreds of passengers stranded in the terminal.",
+   "ans": "because of"
+  },
+  {
+   "k": "pick",
+   "q": "[ Although / Despite ] the restaurant had raised its prices twice in a single year, hungry customers kept lining up outside its door every evening, which greatly surprised its competitors.",
+   "ans": "Although"
+  },
+  {
+   "k": "pick",
+   "q": "The new smartphone, as well as the two cheaper models released with it, [ was / were ] criticized by reviewers for its disappointingly short battery life.",
+   "ans": "was"
+  },
+  {
+   "k": "pick",
+   "q": "Several workers were seriously injured [ while / during ] the construction of the new stadium, so the city ordered a full safety inspection of the site.",
+   "ans": "during"
+  },
+  {
+   "k": "pick",
+   "q": "Many drivers listen to podcasts or audiobooks [ while / during ] they are stuck in heavy traffic on their long commute to work every morning.",
+   "ans": "while"
+  },
+  {
+   "k": "pick",
+   "q": "Recent studies have shown [ that / what ] children who read for pleasure develop richer vocabularies than those who read only for school assignments.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The idea [ that / which ] all students learn in exactly the same way has been rejected by most education researchers, who emphasize the enormous variety of individual learning styles.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "Many tourists were shocked by the fact [ what / that ] the ancient temple had been built entirely without metal tools more than a thousand years ago.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The success of the outdoor festival will largely depend on [ whether / if ] the weather stays dry over the long holiday weekend, since most events will take place in open fields.",
+   "ans": "whether"
+  },
+  {
+   "k": "pick",
+   "q": "[ If / Whether ] the new medicine is completely safe for young children has not yet been confirmed by independent researchers in any country.",
+   "ans": "Whether"
+  },
+  {
+   "k": "pick",
+   "q": "The coach has not decided [ if / whether ] or not the injured striker will play in Sunday’s final against the defending champions, who have not lost a game in three consecutive seasons.",
+   "ans": "whether"
+  },
+  {
+   "k": "pick",
+   "q": "[ What / That ] the residents wanted most from the city was not a new stadium but a larger public library with longer opening hours.",
+   "ans": "What"
+  },
+  {
+   "k": "pick",
+   "q": "The official investigation revealed [ what / that ] the fire had started in the kitchen of a small restaurant on the ground floor of the building.",
+   "ans": "that"
+  },
+  {
+   "k": "pick",
+   "q": "The museum guide explained [ that / what ] the strange symbols on the ancient stone had meant to the people who carved them thousands of years ago.",
+   "ans": "what"
+  },
+  {
+   "k": "pick",
+   "q": "The final exam was [ such / so ] difficult that only three students in the whole class managed to answer every question before the bell rang.",
+   "ans": "so"
+  },
+  {
+   "k": "pick",
+   "q": "It was [ such / so ] a beautiful sunset that everyone on the beach stopped talking and took out their phones to capture the moment.",
+   "ans": "such"
+  },
+  {
+   "k": "pick",
+   "q": "The school extended its library hours [ so that / so as ] students without quiet places at home could study there until late at night.",
+   "ans": "so that"
+  },
+  {
+   "k": "pick",
+   "q": "Not only [ the new app saves / does the new app save ] users a lot of time, but it also helps them track how much money they spend each month.",
+   "ans": "does the new app save"
+  },
+  {
+   "k": "pick",
+   "q": "The tourists rented bicycles at the hotel, rode along the coastal road all morning, and [ having / had ] lunch at a small seafood restaurant by the harbor.",
+   "ans": "had"
+  },
+  {
+   "k": "ox",
+   "q": "The volunteers cleaned the classrooms, painted the walls, and <u>repaired</u> the broken desks before the new semester began in March.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The doctor examined the patient carefully, ordered several blood tests, and <u>prescribing</u> a strong medicine for the infection that had spread to his lungs.",
+   "ans": "X → prescribed"
+  },
+  {
+   "k": "ox",
+   "q": "The purpose of the meeting is to share ideas about the school festival and <u>decide</u> who will be responsible for each event and how the limited budget should be allocated.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Most of my friends enjoy watching action movies and <u>to play</u> online games together on weekends when they have no homework to finish.",
+   "ans": "X → playing"
+  },
+  {
+   "k": "ox",
+   "q": "Neither the teacher nor the students <u>was</u> able to explain why the chemistry experiment had failed so badly in front of the visitors.",
+   "ans": "X → were"
+  },
+  {
+   "k": "ox",
+   "q": "The engineers inspected the pipes that had been installed under the old school building and <u>replaced</u> the ones that were leaking.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The workshop not only teaches basic coding skills but also <u>helping</u> students create their own simple games and apps, which they present to their parents at the end.",
+   "ans": "X → helps"
+  },
+  {
+   "k": "ox",
+   "q": "For many tourists, getting around the city by subway is much cheaper than <u>taking</u> a taxi, especially during the busy rush hour.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The price of fresh fruit this winter is much higher than <u>those</u> of last winter because of the long drought in the southern provinces.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Because of</u> the bus driver had suddenly fallen ill, the school trip to the science museum was postponed until next month.",
+   "ans": "X → Because"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Although</u> the hotel was located far from the city center, it was always full of tourists during the cherry blossom season.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>During</u> we were waiting for the train, a street musician began to play a beautiful old song on his violin near the platform.",
+   "ans": "X → While"
+  },
+  {
+   "k": "ox",
+   "q": "The report suggests <u>that</u> teenagers who eat breakfast regularly concentrate better in morning classes than those who skip it, although the difference is relatively modest.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Nobody could believe the news <u>which</u> the small local team had beaten the national champions by three goals in the semifinal.",
+   "ans": "X → that"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Whether</u> the new library will open on time depends on how quickly the workers can finish the roof before the rainy season.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>That</u> the children enjoyed most during the field trip was feeding the goats at the small farm near the lake.",
+   "ans": "X → What"
+  },
+  {
+   "k": "ox",
+   "q": "The local guide showed us <u>what</u> the villagers had built to protect their houses from the floods that came every summer.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The science museum was <u>so</u> a popular place that we had to wait in line for over an hour to get in.",
+   "ans": "X → such"
+  },
+  {
+   "k": "ox",
+   "q": "The teacher spoke slowly and clearly <u>so that</u> even the youngest students in the class could follow the long and complicated story.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Not only <u>does the bakery sell</u> fresh bread every morning, but it also offers free cooking classes for children on weekends.",
+   "ans": "O"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Despite</u> the city had spent millions on new bicycle lanes, few residents used them during the first winter. Many people said <u>②that</u> the lanes were too narrow and too close to fast-moving cars. The city therefore widened the lanes, added traffic lights, and <u>③installed</u> barriers to separate bicycles from cars. Cycling to work soon became more popular than <u>④driving</u>, and the number of cyclists doubled within two years. Not only <u>⑤did the air become</u> cleaner, but traffic jams also decreased.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Scientists have long wondered <u>①whether</u> animals can feel emotions such as joy and grief. Elephants, for example, gather around a dead family member, touch its body gently, and <u>②stay</u> beside it for hours. Some researchers argue <u>③that</u> such behavior shows real grief, while others think it is simply curiosity. <u>④That</u> puzzles researchers most is that animals cannot tell us how they feel. Still, the evidence is <u>⑤so</u> strong that many scientists now accept that elephants mourn their dead.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The head coach, as well as the players, <u>①was</u> surprised by the size of the crowd at the first home game of the season. <u>②During</u> the team was warming up, thousands of fans were still waiting outside the stadium. The organizers had not expected <u>③that</u> so many people would come, so they opened two extra gates. The game was <u>④such</u> an exciting one that nobody left before the final whistle, and the fans sang and <u>⑤danced</u> in the streets afterwards.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Many parents worry <u>①that</u> their children spend far too much time on smartphones. Some experts recommend setting clear family rules, such as turning off phones at dinner and <u>②keeping</u> them out of bedrooms at night. Others believe <u>③that</u> banning phones completely is less effective than <u>④teaching</u> children how to use them wisely. <u>⑤If</u> such rules actually improve children’s sleep is a question that researchers are still trying to answer.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The new museum in our city is designed not only to display ancient artifacts <u>①but also</u> to teach visitors how people lived thousands of years ago. Visitors can touch copies of old tools, try on traditional clothes, and <u>②watch</u> short films about daily life in ancient villages. <u>③Because of</u> the museum offers free admission on weekends, it has already attracted more than fifty thousand visitors since it opened last month. <u>④What</u> most visitors like best is the interactive room, <u>⑤where</u> children can build their own clay houses.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Living in a big city has both advantages and disadvantages. On the one hand, residents can enjoy concerts, visit museums, and <u>①find</u> a wide variety of jobs. On the other hand, the cost of housing in the city is much higher than <u>②that</u> in the countryside. Many young people also complain <u>③that</u> they rarely see the stars at night or <u>④hearing</u> birds singing in the morning. <u>⑤Although</u> these problems are serious, most people still prefer city life because it offers more opportunities.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The researchers asked the volunteers to listen to music that they loved and <u>①rating</u> how happy they felt after each song. They found <u>②that</u> the volunteers’ heart rates rose when the music reached its most exciting part. Interestingly, listening to sad music was sometimes as relaxing as <u>③listening</u> to calm music. <u>④Whether</u> this effect lasts for hours or only a few minutes is still unclear, <u>⑤so</u> the team plans to conduct a longer study next year.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "The fact <u>①that</u> bees are disappearing worries farmers all over the world. Bees pollinate many of the crops that we eat, <u>②so</u> fewer bees mean smaller harvests. Scientists have studied <u>③that</u> is killing the bees, and they have found several causes, including pesticides and disease. Not only <u>④do pesticides harm</u> the bees directly, but they also weaken their ability to find food. Many cities are now planting flowers on rooftops <u>⑤so that</u> bees can find food more easily.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Both the mayor and the city council <u>①have</u> promised to build more affordable housing for young families. Rents in the capital are now much higher than <u>②those</u> in other large cities, and many young workers spend half their income on housing. The council plans to turn empty offices into apartments and <u>③offer</u> low-interest loans to first-time buyers. <u>④Although</u> the plan is expensive, most residents support it. Some critics, however, doubt <u>⑤that</u> the plan will work or not.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The old lighthouse on the island was <u>①so</u> badly damaged by the storm that it had to be closed for repairs. Engineers removed the broken glass, replaced the rusty stairs, and <u>②painting</u> the tower white again. <u>③While</u> the work was going on, a temporary light guided the ships past the rocks. The repair took longer than expected <u>④because</u> all the materials had to be brought by boat. <u>⑤What</u> surprised the islanders most was how bright the new light was.",
+   "ans": "②"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "그 새 도로가 도심의 교통 체증을 줄일지는 많은 전문가들에게 아직 분명하지 않다.",
    "bogi": "is still unclear to many experts / will reduce traffic congestion in the city center / whether the new road",
    "ans": "Whether the new road will reduce traffic congestion in the city center is still unclear to many experts.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "There are several ways that participants in a make-believe can communicate things about the fictional world to other participants.",
+   "ans": "There are several ways / that [participants in a make-believe] can communicate things / about the fictional world / to other participants. / 가상 역할 놀이의 참가자들이 가상 세계에 관한 것들을 다른 참가자들에게 전달할 수 있는 몇 가지 방법이 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Since pressure is controlled by the weight of overlying material, pressures increase rapidly with depth.",
+   "ans": "Since pressure is controlled / by the weight of overlying material, / [pressures] increase rapidly / with depth. / 압력은 위에 놓인 물질의 무게에 의해 조절되므로, 압력은 깊이에 따라 빠르게 증가한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Making a real difference with social problems is hard enough; to succeed, it has to follow from an authentic, company-wide commitment to the purpose.",
+   "ans": "[Making a real difference / with social problems] is hard enough; / to succeed, / [it] has to follow from / an authentic, company-wide commitment / to the purpose. / 사회 문제에 진정한 변화를 가져오는 것은 그것만으로도 충분히 어렵다. 성공하려면 그것은 그 목적에 대한 진정한, 회사 전체의 헌신에서 비롯되어야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Therefore, when we think of melting or boiling or the creation of plasma, we intuitively assume it reflects an increase in temperature.",
+   "ans": "Therefore, / when we think of melting or boiling / or the creation of plasma, / [we] intuitively assume / it reflects an increase in temperature. / 그러므로 우리는 녹는 것이나 끓는 것, 또는 플라스마가 생기는 것을 생각할 때, 그것이 온도의 상승을 반영한다고 직관적으로 추정한다."
+  },
+  {
+   "k": "chunk",
+   "q": "For this reason a planet’s pressure ranges are enormous — from essentially zero pressure in space to pressures of millions of atmospheres in planetary interiors.",
+   "ans": "For this reason / [a planet’s pressure ranges] are enormous / — from essentially zero pressure in space / to pressures of millions of atmospheres / in planetary interiors. / 이런 이유로 행성의 압력 범위는 엄청난데, 우주 공간의 사실상 0인 압력에서부터 행성 내부의 수백만 기압에 이른다."
+  },
+  {
+   "k": "chunk",
+   "q": "While measuring and documenting the impact of video game violence, scientists have formulated credible explanations of how video gaming could affect empathy.",
+   "ans": "While measuring and documenting / the impact of video game violence, / [scientists] have formulated credible explanations / of how video gaming could affect empathy. / 비디오 게임 폭력의 영향을 측정하고 기록하면서, 과학자들은 비디오 게임이 공감에 어떻게 영향을 미칠 수 있는지에 대한 믿을 만한 설명을 만들어 냈다."
+  },
+  {
+   "k": "chunk",
+   "q": "With repeated exposure to violent events ― such as what might happen when a person plays violent video games ― this normal reaction might become blunted, a phenomenon known as desensitization.",
+   "ans": "With repeated exposure to violent events / ― such as what might happen / when a person plays violent video games ― / [this normal reaction] might become blunted, / a phenomenon / known as desensitization. / 폭력적인 사건에 반복해서 노출되면, 예를 들어 사람이 폭력적인 비디오 게임을 할 때 일어날 수 있는 일처럼, 이러한 정상적인 반응이 둔해질 수 있는데, 이것은 둔감화라고 알려진 현상이다."
+  },
+  {
+   "k": "chunk",
+   "q": "The next step in this problematic process would be having diminished emotional responses to violence, which could also interfere with the ability to recognize and/or to sympathize with others, leading to reduced empathy.",
+   "ans": "[The next step / in this problematic process] would be / having diminished emotional responses / to violence, / which could also interfere with the ability / to recognize and/or to sympathize with others, / leading to reduced empathy. / 이 문제 있는 과정의 다음 단계는 폭력에 대한 감정 반응이 줄어드는 것일 텐데, 이것은 다른 사람을 알아보거나 그들에게 공감하는 능력도 방해하여 공감의 감소로 이어질 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Usually, high density is needed for the phenomenon of crowding, which makes people experience sensory overload, a lack of control, and rising stress and anxiety.",
+   "ans": "Usually, / [high density] is needed / for the phenomenon of crowding, / which makes people experience / sensory overload, / a lack of control, / and rising stress and anxiety. / 대개 혼잡이라는 현상에는 높은 밀도가 필요한데, 혼잡은 사람들이 감각 과부하, 통제력 부족, 그리고 높아지는 스트레스와 불안을 경험하게 만든다."
+  },
+  {
+   "k": "chunk",
+   "q": "Conversely, creating positive social spaces such as parks and pedestrian areas in high-density urban environments may help to lift the general mood and defuse tension.",
+   "ans": "Conversely, / [creating positive social spaces / such as parks and pedestrian areas / in high-density urban environments] may help / to lift the general mood / and defuse tension. / 반대로, 밀도가 높은 도시 환경에 공원과 보행자 구역 같은 긍정적인 사회적 공간을 만드는 것은 전반적인 기분을 끌어올리고 긴장을 완화하는 데 도움이 될 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases.",
+   "ans": "[The likelihood / that individuals / who try to adapt to positive social behaviors / will experience organizational exclusion] decreases. / 긍정적인 사회적 행동에 적응하려고 노력하는 개인들이 조직 배제를 경험할 가능성은 줄어든다."
+  },
+  {
+   "k": "chunk",
+   "q": "When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way.",
+   "ans": "When this situation is not avoided, / [exclusion] increases even more / and strongly affects / the performance of the employee / in a negative way. / 이러한 상황을 피하지 못하면, 배제는 훨씬 더 늘어나고 직원의 성과에 부정적인 방식으로 강하게 영향을 미친다."
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 의사는 이제 열을 즉시 멈춰야 할 위험한 병이라기보다 몸의 자연스러운 방어 수단으로 여긴다.",
+   "bogi": "rather than a dangerous illness to be stopped immediately / many doctors now view / as a natural defense of the body / fever",
+   "ans": "Many doctors now view fever as a natural defense of the body rather than a dangerous illness to be stopped immediately.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "일부 경제학자들은 늘어나는 소규모 온라인 상점의 수를 경제적 약점이라기보다 창의성의 신호로 여긴다.",
+   "bogi": "as a sign of creativity / some economists regard / rather than economic weakness / the rising number of small online shops",
+   "ans": "Some economists regard the rising number of small online shops as a sign of creativity rather than economic weakness.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "위원회는 그 제안을 불가능하다기보다 너무 비싸다고 보았기 때문에, 설계자들에게 비용을 줄여 달라고 요청했다.",
+   "bogi": "as too expensive rather than impossible, / the committee saw the proposal / ask the designers to reduce the cost / so it",
+   "ans": "The committee saw the proposal as too expensive rather than impossible, so it asked the designers to reduce the cost.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "바다에서 불어오는 차가운 바람은 마라톤의 마지막 10킬로미터 동안 주자들이 속도를 늦추게 만들었다.",
+   "bogi": "slow down during the last ten kilometers of the marathon / the cold wind / make the runners / blowing from the sea",
+   "ans": "The cold wind blowing from the sea made the runners slow down during the last ten kilometers of the marathon.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "선생님의 따뜻한 격려의 말은 그 수줍은 학생이 그 학기에 처음으로 손을 들게 만들었다.",
+   "bogi": "raise her hand for the first time that semester / made the shy student / the teacher’s warm words of encouragement",
+   "ans": "The teacher’s warm words of encouragement made the shy student raise her hand for the first time that semester.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "옛 모델에 비해, 새 전기 버스는 소음을 훨씬 적게 내고 에너지를 약 절반만 쓴다.",
+   "bogi": "produces far less noise / compared to the old model, / and uses about half as much energy / the new electric bus",
+   "ans": "Compared to the old model, the new electric bus produces far less noise and uses about half as much energy.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "올여름의 강수량은 지난 10년간의 강수량에 비해 유난히 적었다.",
+   "bogi": "compared to / was unusually low / that of the past ten years / the rainfall this summer",
+   "ans": "The rainfall this summer was unusually low compared to that of the past ten years.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 고대 도시는 여러 세기에 걸쳐 강이 서서히 말라 버려서 버려졌을 수도 있다.",
+   "bogi": "because its rivers slowly dried up over several centuries / it is possible / was abandoned / that the ancient city",
+   "ans": "It is possible that the ancient city was abandoned because its rivers slowly dried up over several centuries.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 숲에서 가장 오래된 나무들 가운데 일부는 2천 년이 넘었을 수도 있다.",
+   "bogi": "are more than two thousand years old / it is possible / that some of the oldest trees in the forest",
+   "ans": "It is possible that some of the oldest trees in the forest are more than two thousand years old.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "로봇이 대부분의 일자리를 빼앗을 것이라는 두려움은 많은 젊은이를 자신의 미래에 대해 불안하게 만들었다.",
+   "bogi": "has made many young people / the fear that robots / anxious about their future / will take away most jobs",
+   "ans": "The fear that robots will take away most jobs has made many young people anxious about their future.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오래된 극장이 헐릴 것이라는 소식은 그곳에서 영화를 보며 자란 많은 주민을 실망시켰다.",
+   "bogi": "disappointed many residents / the news that the old theater / who had grown up watching movies there / would be torn down",
+   "ans": "The news that the old theater would be torn down disappointed many residents who had grown up watching movies there.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "아침 식사가 하루 중 가장 중요한 식사라는 생각은 모든 과학자에게 지지받는 것은 아니다.",
+   "bogi": "not supported by every scientist / the idea that breakfast / is the most important meal of the day / is",
+   "ans": "The idea that breakfast is the most important meal of the day is not supported by every scientist.",
    "change": false
   }
  ],
@@ -1029,6 +1663,216 @@
     "배제가 계속되면 직원의 성과에 나쁜 영향을 준다."
    ],
    "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "There are several ways that participants in a make-believe can communicate things about the fictional world to other participants. Sometimes these messages are emitted naturally as a result of full participation in the fictional world — i.e., something said or done by a player while in character communicates some things that are fictional of that world. For example, a child pretending to be Peter Pan might gasp and draw a plastic knife. This might be sufficient to communicate that fictionally one of Peter’s enemies, such as Captain Hook, is approaching. These in-character behaviors can be insufficient, however, to maintain the necessary amount of common ground about what is fictional in the world of the make-believe. At these times participants often come at least partly out of character to give other participants the information they need. For example, it would be important to avoid confusion about who is playing which character: “No, you’re Captain Hook, and I’m Peter Pan!”\n* make-believe: 가상 역할 놀이 ** gasp: 숨을 헐떡이다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Stepping Out of Character to Keep Games Clear",
+    "Why Children Love Playing Peter Pan and Hook",
+    "The Hidden Dangers of Plastic Toy Weapons",
+    "How Adults Can Join in Their Children’s Games",
+    "Make-Believe: A Waste of Time for Busy Children"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "There are several ways that participants in a make-believe can communicate things about the fictional world to other participants. Sometimes these messages are emitted naturally as a result of full participation in the fictional world — i.e., something said or done by a player while in character communicates some things that are fictional of that world. For example, a child pretending to be Peter Pan might gasp and draw a plastic knife. This might be sufficient to communicate that fictionally one of Peter’s enemies, such as Captain Hook, is approaching. These in-character behaviors can be insufficient, however, to maintain the necessary amount of common ground about what is fictional in the world of the make-believe. At these times participants often come at least partly out of character to give other participants the information they need. For example, it would be important to avoid confusion about who is playing which character: “No, you’re Captain Hook, and I’m Peter Pan!”\n* make-believe: 가상 역할 놀이 ** gasp: 숨을 헐떡이다",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "아이들은 역할 놀이에서 늘 같은 역할만 맡으려 한다.",
+    "역할 놀이의 규칙은 놀이가 시작되기 전에 모두 정해진다.",
+    "역할 놀이 참가자는 필요하면 역할 밖에서 정보를 나눈다.",
+    "역할 놀이에서는 말보다 몸짓이 언제나 더 효과적이다.",
+    "어른이 함께해야 아이들의 역할 놀이가 잘 이루어진다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Our intuition about states of matter comes from our experience on Earth’s surface, where the pressure is uniformly low and variations in temperature cause changes in the state of matter from solid to liquid to gas. Therefore, when we think of melting or boiling or the creation of plasma, we intuitively assume it reflects an increase in temperature. This bias comes from the fact that we live in a very constant pressure environment. Even small changes in pressure, such as those we experience when under water or on high mountaintops, can have very large effects on our metabolism. But the pressure changes we experience are trivial compared to the pressure range of the overall planetary environment. Since pressure is controlled by the weight of overlying material, pressures increase rapidly with depth. Imagine the pressures generated by the weight of rock a mile thick! For this reason a planet’s pressure ranges are enormous — from essentially zero pressure in space to pressures of millions of atmospheres in planetary interiors.\n* intuition: 직관 ** metabolism: 신진대사",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "why water boils at lower temperatures on mountains",
+    "the effects of high altitude on human metabolism",
+    "how plasma is created inside distant stars",
+    "the history of research on the states of matter",
+    "how a constant-pressure life biases our intuition"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Our intuition about states of matter comes from our experience on Earth’s surface, where the pressure is uniformly low and variations in temperature cause changes in the state of matter from solid to liquid to gas. Therefore, when we think of melting or boiling or the creation of plasma, we intuitively assume it reflects an increase in temperature. This bias comes from the fact that we live in a very constant pressure environment. Even small changes in pressure, such as those we experience when under water or on high mountaintops, can have very large effects on our metabolism. But the pressure changes we experience are trivial compared to the pressure range of the overall planetary environment. Since pressure is controlled by the weight of overlying material, pressures increase rapidly with depth. Imagine the pressures generated by the weight of rock a mile thick! For this reason a planet’s pressure ranges are enormous — from essentially zero pressure in space to pressures of millions of atmospheres in planetary interiors.\n* intuition: 직관 ** metabolism: 신진대사",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nBecause we live in an environment where pressure stays (A) ______, we tend to (B) ______ the role that pressure plays in changing the state of matter.",
+   "choices": [
+    "low … exaggerate",
+    "constant … overlook",
+    "high … understand",
+    "constant … measure",
+    "variable … underestimate"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Video gaming is one of the most studied technologies with regard to empathy. Because there have been longstanding concerns about the impact of violent video games on youth, much research has been conducted over the last couple of decades on the topic. While measuring and documenting the impact of video game violence, scientists have formulated credible explanations of how video gaming could affect empathy. Part of a normal, healthy reaction to witnessing violent events is to feel negative emotions, and to experience physiological arousal that is connected to fear or disgust. With repeated exposure to violent events ― such as what might happen when a person plays violent video games ― this normal reaction might become blunted, a phenomenon known as desensitization. The next step in this problematic process would be having diminished emotional responses to violence, which could also interfere with the ability to recognize and/or to sympathize with others, leading to reduced empathy. A significant body of work shows an association between extensive violent video gaming and reduced empathy in people.\n* arousal: 각성",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Can Video Games Make Players Smarter?",
+    "Why Teenagers Prefer Online Games to Sports",
+    "The Rise of the Global Video Game Industry",
+    "Desensitized by Violent Games, Less Caring",
+    "How to Design Fun Games for Young Children"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Video gaming is one of the most studied technologies with regard to empathy. Because there have been longstanding concerns about the impact of violent video games on youth, much research has been conducted over the last couple of decades on the topic. While measuring and documenting the impact of video game violence, scientists have formulated credible explanations of how video gaming could affect empathy. Part of a normal, healthy reaction to witnessing violent events is to feel negative emotions, and to experience physiological arousal that is connected to fear or disgust. With repeated exposure to violent events ― such as what might happen when a person plays violent video games ― this normal reaction might become blunted, a phenomenon known as desensitization. The next step in this problematic process would be having diminished emotional responses to violence, which could also interfere with the ability to recognize and/or to sympathize with others, leading to reduced empathy. A significant body of work shows an association between extensive violent video gaming and reduced empathy in people.\n* arousal: 각성",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "비디오 게임은 공감과 관련해 가장 많이 연구된 기술 가운데 하나이다.",
+    "폭력적인 게임을 오래 할수록 다른 사람들의 감정에 더 쉽게 공감하게 된다.",
+    "폭력을 목격할 때 부정적인 감정을 느끼는 것은 비정상적인 반응이다.",
+    "폭력에 반복해서 노출되면 정상적인 반응이 오히려 더 강해진다.",
+    "둔감화는 다른 사람을 알아보고 공감하는 능력을 높여 준다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Realising the benefits of differentiation, some brands broadcast their social purpose before they do much actual good. Their marketers are using social purpose to boost the brand’s reputation, rather than embracing the purpose itself. Making a real difference with social problems is hard enough; to succeed, it has to follow from an authentic, company-wide commitment to the purpose. Otherwise the mission is just window-dressing, or what we call “purpose-washing” ― similar to green-washing, where purpose-driven activities serve mainly for publicity purposes. We end up with what Anand Giridhardas describes in Winners Take All: “social purpose that just furthers the charade of elites disrupting the old order without giving much back”. Purpose-washing brands gain one of the benefits of social purpose, differentiation, but only for a short while. They lose out on positioning for future markets, and they might even make employees feel worse about working for them.\n* charade: 뻔한 속임수",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the role of elites in modern advertising",
+    "how employees can improve a brand’s image",
+    "why purpose-washing fails brands in the long run",
+    "the rising popularity of eco-friendly products",
+    "ways to measure a company’s social contributions"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Realising the benefits of differentiation, some brands broadcast their social purpose before they do much actual good. Their marketers are using social purpose to boost the brand’s reputation, rather than embracing the purpose itself. Making a real difference with social problems is hard enough; to succeed, it has to follow from an authentic, company-wide commitment to the purpose. Otherwise the mission is just window-dressing, or what we call “purpose-washing” ― similar to green-washing, where purpose-driven activities serve mainly for publicity purposes. We end up with what Anand Giridhardas describes in Winners Take All: “social purpose that just furthers the charade of elites disrupting the old order without giving much back”. Purpose-washing brands gain one of the benefits of social purpose, differentiation, but only for a short while. They lose out on positioning for future markets, and they might even make employees feel worse about working for them.\n* charade: 뻔한 속임수",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "일부 브랜드는 실제로 선을 많이 행하기 전에 사회적 목적을 알린다.",
+    "마케터들은 브랜드의 평판을 높이려고 사회적 목적을 이용한다.",
+    "사회 문제에 진정한 변화를 가져오려면 회사 전체의 헌신이 필요하다.",
+    "목적 세탁을 하는 브랜드는 잠시 동안 차별화의 이점을 얻는다.",
+    "목적 세탁은 직원들이 자기 회사에 더 큰 자부심을 느끼게 한다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Realising the benefits of differentiation, some brands broadcast their social purpose before they do much actual good. Their marketers are using social purpose to boost the brand’s reputation, rather than embracing the purpose itself. Making a real difference with social problems is hard enough; to succeed, it has to follow from an authentic, company-wide commitment to the purpose. Otherwise the mission is just window-dressing, or what we call “purpose-washing” ― similar to green-washing, where purpose-driven activities serve mainly for publicity purposes. We end up with what Anand Giridhardas describes in Winners Take All: “social purpose that just furthers the charade of elites disrupting the old order without giving much back”. Purpose-washing brands gain one of the benefits of social purpose, differentiation, but only for a short while. They lose out on positioning for future markets, and they might even make employees feel worse about working for them.\n* charade: 뻔한 속임수",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nBrands that use social purpose only for (A) ______, without a real commitment to it, gain a (B) ______ advantage but lose out in the long run.",
+   "choices": [
+    "charity … permanent",
+    "publicity … temporary",
+    "research … temporary",
+    "publicity … lasting",
+    "education … permanent"
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Environmental psychologists make a distinction between the physical measurement of density (how many people are in a particular space) and crowding (the psychological feeling of not having enough space). Usually, high density is needed for the phenomenon of crowding, which makes people experience sensory overload, a lack of control, and rising stress and anxiety. However, some psychologists see crowding as neutral rather than invariably negative, and believe that people’s moods and behaviors intensify as density increases. So if an individual is looking forward to a concert, say, the feeling of crowding enhances their enjoyment of the performance. But if they are dreading an event, crowding will make the person’s experience of it even worse. Put into a community setting, crowding may accentuate the dominant behavior — an aggressive group may turn violent as density rises. Conversely, creating positive social spaces such as parks and pedestrian areas in high-density urban environments may help to lift the general mood and defuse tension.\n* accentuate: 두드러지게 하다 ** defuse: 완화하다",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Big Cities Should Ban Large Outdoor Concerts",
+    "Population Density: A Simple Way to Measure Cities",
+    "The Psychology of Living Alone in the Countryside",
+    "Crowding: A Magnifier of Our Moods and Our Actions",
+    "Parks and Pedestrians: A History of Urban Design"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Environmental psychologists make a distinction between the physical measurement of density (how many people are in a particular space) and crowding (the psychological feeling of not having enough space). Usually, high density is needed for the phenomenon of crowding, which makes people experience sensory overload, a lack of control, and rising stress and anxiety. However, some psychologists see crowding as neutral rather than invariably negative, and believe that people’s moods and behaviors intensify as density increases. So if an individual is looking forward to a concert, say, the feeling of crowding enhances their enjoyment of the performance. But if they are dreading an event, crowding will make the person’s experience of it even worse. Put into a community setting, crowding may accentuate the dominant behavior — an aggressive group may turn violent as density rises. Conversely, creating positive social spaces such as parks and pedestrian areas in high-density urban environments may help to lift the general mood and defuse tension.\n* accentuate: 두드러지게 하다 ** defuse: 완화하다",
+   "q": "다음 글에 따르면, 어떤 행사를 몹시 두려워하는 사람이 사람들로 붐비는 그 행사장에 있을 때 일어날 일로 가장 적절한 것은?",
+   "choices": [
+    "그 행사를 겪는 경험이 한층 더 나쁘게 느껴진다.",
+    "붐비는 분위기 덕분에 두려움이 곧 사라진다.",
+    "주변 사람들 때문에 행사에 더 몰입하게 된다.",
+    "사람이 많을수록 상황을 더 잘 통제한다고 느낀다.",
+    "혼잡을 전혀 느끼지 않고 담담하게 반응한다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Environmental psychologists make a distinction between the physical measurement of density (how many people are in a particular space) and crowding (the psychological feeling of not having enough space). Usually, high density is needed for the phenomenon of crowding, which makes people experience sensory overload, a lack of control, and rising stress and anxiety. However, some psychologists see crowding as neutral rather than invariably negative, and believe that people’s moods and behaviors intensify as density increases. So if an individual is looking forward to a concert, say, the feeling of crowding enhances their enjoyment of the performance. But if they are dreading an event, crowding will make the person’s experience of it even worse. Put into a community setting, crowding may accentuate the dominant behavior — an aggressive group may turn violent as density rises. Conversely, creating positive social spaces such as parks and pedestrian areas in high-density urban environments may help to lift the general mood and defuse tension.\n* accentuate: 두드러지게 하다 ** defuse: 완화하다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "환경심리학자들은 밀도와 혼잡을 서로 구별한다.",
+    "혼잡은 감각 과부하와 통제력 부족을 느끼게 할 수 있다.",
+    "모든 심리학자는 혼잡을 언제나 부정적인 것으로 본다.",
+    "공격적인 집단은 밀도가 높아지면 폭력적으로 변할 수 있다.",
+    "도시의 공원과 보행자 구역은 긴장을 누그러뜨리는 데 도움이 된다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Exclusion is a state that is ignored by the organization psychologists. Therefore, it is possible that precautions regarding organizational exclusion are not taken. Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. Positive social behaviors develop belonging and self-respect. The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. However, individuals may be faced with more exclusion when they cannot adapt to a group. When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "How to Make Friends Quickly at a New School",
+    "Why Psychologists Study Only Happy Workers",
+    "Working Alone: The Key to Higher Productivity",
+    "The Best Ways to Choose a Good Company to Join",
+    "Organizational Exclusion: A Risk to Prevent"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Exclusion is a state that is ignored by the organization psychologists. Therefore, it is possible that precautions regarding organizational exclusion are not taken. Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. Positive social behaviors develop belonging and self-respect. The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. However, individuals may be faced with more exclusion when they cannot adapt to a group. When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "배제된 직원은 회사의 사회 활동에 더 적극적으로 참여한다.",
+    "배제를 피하지 못하면 배제가 더 늘고 성과가 나빠진다.",
+    "긍정적인 사회적 행동은 직원의 소속감을 오히려 약하게 만든다.",
+    "배제된 개인은 조직에 더 많이 기여하려고 애쓴다.",
+    "조직 배제는 업무에서 그리 중요한 문제가 아니다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "Exclusion is a state that is ignored by the organization psychologists. Therefore, it is possible that precautions regarding organizational exclusion are not taken. Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. Positive social behaviors develop belonging and self-respect. The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. However, individuals may be faced with more exclusion when they cannot adapt to a group. When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. Precautions need to be taken regarding organizational exclusion, which is very important for business.",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nWhen individuals fail to (A) ______ to a group, they face more exclusion, which (B) ______ their contribution and performance, so precautions are needed.",
+   "choices": [
+    "listen … improves",
+    "adapt … improves",
+    "belong … doubles",
+    "adapt … reduces",
+    "speak … reduces"
+   ],
+   "ans": "④"
   }
  ],
  "writing": [
@@ -1179,6 +2023,154 @@
    "k": "fix",
    "q": "Not only the company lowered its prices, but it also offered free delivery to customers in rural areas where few retailers operate.",
    "ans": "the company lowered → did the company lower"
+  },
+  {
+   "k": "arrange",
+   "ko": "자원봉사자들은 봄 축제가 시작되기 전에 강을 따라 나무를 심고, 작은 다리를 놓고, 산책로를 청소했다.",
+   "bogi": "and clean the walking paths before the spring festival began / the volunteers planted trees along the river, / build small bridges,",
+   "ans": "The volunteers planted trees along the river, built small bridges, and cleaned the walking paths before the spring festival began.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 노인은 요양원으로 옮기는 것보다 자기 집에서 사는 것을 더 좋아한다.",
+   "bogi": "to / many elderly people prefer / move into nursing homes / living in their own homes",
+   "ans": "Many elderly people prefer living in their own homes to moving into nursing homes.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "이 수업의 목적은 학생들이 비판적으로 생각하고 자기 의견을 분명하게 표현하도록 돕는 것이다.",
+   "bogi": "and express their opinions clearly / the purpose of this class / think critically / is to help students",
+   "ans": "The purpose of this class is to help students think critically and express their opinions clearly.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생들도 선생님도 그날 아침 스쿨버스가 왜 오지 않았는지 알지 못했다.",
+   "bogi": "nor their teacher / why the school bus had not arrived that morning / neither the students / know",
+   "ans": "Neither the students nor their teacher knew why the school bus had not arrived that morning.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "다른 선수들뿐만 아니라 주장도 경기의 최종 점수에 실망했다.",
+   "bogi": "was disappointed / the captain, / as well as the other players, / with the final score of the match",
+   "ans": "The captain, as well as the other players, was disappointed with the final score of the match.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "표가 비쌌지만, 공연장은 전국 각지에서 온 팬들로 가득했다.",
+   "bogi": "the concert hall was full of fans / although / from all over the country / the tickets were expensive,",
+   "ans": "Although the tickets were expensive, the concert hall was full of fans from all over the country.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "몇 달 동안 연습했음에도 불구하고, 그 젊은 피아니스트는 마지막 공연에서 실수를 몇 번 했다.",
+   "bogi": "made several mistakes during the final performance / despite / the young pianist / have practiced for months,",
+   "ans": "Despite having practiced for months, the young pianist made several mistakes during the final performance.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 새 공원이 여름 방학 전에 완공될지는 아직 분명하지 않다.",
+   "bogi": "will be finished before the summer vacation / it is still unclear / whether the new park",
+   "ans": "It is still unclear whether the new park will be finished before the summer vacation.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "환자들에게 가장 필요했던 것은 비싼 약이 아니라 자기 말을 들어 주는 의사였다.",
+   "bogi": "was not expensive medicine / what the patients needed most / who listened to them / but a doctor",
+   "ans": "What the patients needed most was not expensive medicine but a doctor who listened to them.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "돈으로 행복을 살 수 있다는 믿음은 예전보다 더 적은 수의 젊은이들에게 받아들여지고 있다.",
+   "bogi": "is shared by fewer young people than before / the belief / that money can buy happiness",
+   "ans": "The belief that money can buy happiness is shared by fewer young people than before.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "새 요리사가 만든 수프는 너무 짜서 식탁에 앉은 누구도 그것을 다 먹을 수 없었다.",
+   "bogi": "that nobody at the table could finish it / the soup that the new cook made / so salty / was",
+   "ans": "The soup that the new cook made was so salty that nobody at the table could finish it.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "시는 학생들이 안전하게 자전거를 타고 학교에 갈 수 있도록 자전거 도로를 더 만들었다.",
+   "bogi": "could ride to school safely / the city built / so that students / more bike lanes",
+   "ans": "The city built more bike lanes so that students could ride to school safely.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 사람에게 집에서 요리하는 것은 매일 밤 외식하는 것보다 더 싸고 건강에 좋다.",
+   "bogi": "than / eat out every night / for many people, cooking at home / is cheaper and healthier",
+   "ans": "For many people, cooking at home is cheaper and healthier than eating out every night.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "산호초를 연구한 과학자들은 수온을 재고 색깔의 변화를 기록했다.",
+   "bogi": "measured the water temperature / and record the changes in color / the scientists who studied the coral reefs",
+   "ans": "The scientists who studied the coral reefs measured the water temperature and recorded the changes in color.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The students read the article, discussed its main ideas in small groups, and writing a short summary of it for homework.",
+   "ans": "writing → wrote"
+  },
+  {
+   "k": "fix",
+   "q": "The aim of the new program is to reduce food waste and encouraging restaurants to donate their leftovers to homeless shelters.",
+   "ans": "encouraging → (to) encourage"
+  },
+  {
+   "k": "fix",
+   "q": "Both the driver and the passenger in the front seat was injured when the car slid on the ice and hit the wall.",
+   "ans": "was → were"
+  },
+  {
+   "k": "fix",
+   "q": "The new app not only translates spoken words into twenty languages but also correcting the user’s pronunciation in real time.",
+   "ans": "correcting → corrects"
+  },
+  {
+   "k": "fix",
+   "q": "The weather in Busan this winter was much milder than those in Seoul, so many tourists headed south for their holidays.",
+   "ans": "those → that"
+  },
+  {
+   "k": "fix",
+   "q": "Despite the hotel was fully booked, the manager found a small room for the elderly couple who had arrived late at night.",
+   "ans": "Despite → Although (Though)"
+  },
+  {
+   "k": "fix",
+   "q": "Please keep your phone switched off while the performance, because even a small light can distract the actors on stage.",
+   "ans": "while → during"
+  },
+  {
+   "k": "fix",
+   "q": "The idea what students learn better in the morning is supported by several recent studies on teenagers’ sleep patterns.",
+   "ans": "what → that"
+  },
+  {
+   "k": "fix",
+   "q": "If the ancient coins found in the field are real is still uncertain, according to the experts who examined them last week.",
+   "ans": "If → Whether"
+  },
+  {
+   "k": "fix",
+   "q": "It was so a hot day that the children spent the whole afternoon swimming in the river near the village, ignoring their parents’ repeated warnings about the strong current.",
+   "ans": "so → such"
   }
  ],
  "translation": [
@@ -1214,6 +2206,11 @@
   },
   {
    "k": "tr",
+   "q": "For example, it would be important to avoid confusion about who is playing which character: “No, you’re Captain Hook, and I’m Peter Pan!”",
+   "ans": "예를 들어, 누가 어떤 역할을 맡고 있는지에 대한 혼동을 피하는 것이 중요할 것이다. “아니, 네가 후크 선장이고 내가 피터 팬이야!”"
+  },
+  {
+   "k": "tr",
    "q": "Our intuition about states of matter comes from our experience on Earth’s surface, where the pressure is uniformly low and variations in temperature cause changes in the state of matter from solid to liquid to gas.",
    "ans": "물질의 상태에 대한 우리의 직관은 지구 표면에서의 경험에서 오는데, 그곳에서는 압력이 고르게 낮고 온도의 변화가 고체에서 액체로, 다시 기체로 물질의 상태 변화를 일으킨다."
   },
@@ -1241,6 +2238,11 @@
    "k": "tr",
    "q": "Since pressure is controlled by the weight of overlying material, pressures increase rapidly with depth.",
    "ans": "압력은 위에 놓인 물질의 무게에 의해 좌우되기 때문에, 압력은 깊이에 따라 빠르게 커진다."
+  },
+  {
+   "k": "tr",
+   "q": "Imagine the pressures generated by the weight of rock a mile thick!",
+   "ans": "두께가 1마일인 암석의 무게로 생기는 압력을 상상해 보라!"
   },
   {
    "k": "tr",
@@ -1304,6 +2306,11 @@
   },
   {
    "k": "tr",
+   "q": "Purpose-washing brands gain one of the benefits of social purpose, differentiation, but only for a short while.",
+   "ans": "목적 세탁을 하는 브랜드는 사회적 목적의 이점 가운데 하나인 차별화를 얻지만, 그것은 잠깐 동안일 뿐이다."
+  },
+  {
+   "k": "tr",
    "q": "They lose out on positioning for future markets, and they might even make employees feel worse about working for them.",
    "ans": "그들은 미래 시장을 위한 포지셔닝에서 손해를 보며, 심지어 직원들이 자신들을 위해 일하는 것에 대해 더 나쁘게 느끼게 만들지도 모른다."
   },
@@ -1314,8 +2321,23 @@
   },
   {
    "k": "tr",
+   "q": "Usually, high density is needed for the phenomenon of crowding, which makes people experience sensory overload, a lack of control, and rising stress and anxiety.",
+   "ans": "대개 혼잡이라는 현상에는 높은 밀도가 필요한데, 혼잡은 사람들이 감각 과부하, 통제력 부족, 그리고 높아지는 스트레스와 불안을 경험하게 만든다."
+  },
+  {
+   "k": "tr",
    "q": "However, some psychologists see crowding as neutral rather than invariably negative, and believe that people’s moods and behaviors intensify as density increases.",
    "ans": "하지만 몇몇 심리학자들은 혼잡을 변함없이 부정적인 것이라기보다 중립적인 것으로 보고, 밀도가 높아짐에 따라 사람들의 기분과 행동이 강해진다고 믿는다."
+  },
+  {
+   "k": "tr",
+   "q": "So if an individual is looking forward to a concert, say, the feeling of crowding enhances their enjoyment of the performance.",
+   "ans": "그래서 예컨대 한 개인이 콘서트를 고대하고 있다면, 붐비는 느낌은 그 공연에 대한 그 사람의 즐거움을 높여 준다."
+  },
+  {
+   "k": "tr",
+   "q": "But if they are dreading an event, crowding will make the person’s experience of it even worse.",
+   "ans": "그러나 그들이 어떤 행사를 몹시 두려워하고 있다면, 혼잡은 그 행사에 대한 그 사람의 경험을 훨씬 더 나쁘게 만들 것이다."
   },
   {
    "k": "tr",
@@ -1324,13 +2346,33 @@
   },
   {
    "k": "tr",
+   "q": "Conversely, creating positive social spaces such as parks and pedestrian areas in high-density urban environments may help to lift the general mood and defuse tension.",
+   "ans": "반대로, 밀도가 높은 도시 환경에 공원과 보행자 구역 같은 긍정적인 사회적 공간을 만드는 것은 전반적인 기분을 끌어올리고 긴장을 완화하는 데 도움이 될 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Exclusion is a state that is ignored by the organization psychologists.",
+   "ans": "배제는 조직 심리학자들에게 간과되는 상태이다."
+  },
+  {
+   "k": "tr",
    "q": "Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened.",
    "ans": "개인들은 위협받는 자신의 기본 욕구를 강화하려고 노력함으로써 조직 배제에 반응한다."
   },
   {
    "k": "tr",
+   "q": "The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases.",
+   "ans": "긍정적인 사회적 행동에 적응하려고 노력하는 개인들이 조직 배제를 경험할 가능성은 줄어든다."
+  },
+  {
+   "k": "tr",
    "q": "When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease.",
    "ans": "배제된 개인들이 의사소통과 사회 활동에서 멀어지면, 그들이 속한 조직에 대한 그들의 기여는 줄어들 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way.",
+   "ans": "이러한 상황을 피하지 못하면, 배제는 훨씬 더 늘어나고 직원의 성과에 부정적인 방식으로 강하게 영향을 미친다."
   }
  ]
 }

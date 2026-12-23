@@ -369,6 +369,196 @@
    "hint": "i",
    "ans": "insights",
    "ko": "그 책은 십 대들이 학교에서 어떻게 친구를 사귀고 갈등에 대처하는지에 대한 유용한 통찰을 준다."
+  },
+  {
+   "k": "context",
+   "q": "Young children are often so ____ that they can turn a simple cardboard box into a spaceship, a castle, or a pirate ship in their minds.",
+   "hint": "i",
+   "ans": "imaginative",
+   "ko": "어린아이들은 흔히 상상력이 아주 풍부해서 머릿속에서 평범한 종이 상자를 우주선이나 성, 해적선으로 바꿀 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "Please ____ me to call my grandmother tonight, or I will probably forget about her birthday again.",
+   "hint": "r",
+   "ans": "remind",
+   "ko": "오늘 밤 할머니께 전화하라고 내게 상기시켜 줘. 그러지 않으면 아마 할머니 생신을 또 잊어버릴 거야."
+  },
+  {
+   "k": "context",
+   "q": "After weeks of ____, the student finally chose the art club over the science club.",
+   "hint": "i",
+   "ans": "indecision",
+   "ko": "몇 주 동안 망설인 끝에 그 학생은 마침내 과학 동아리 대신 미술 동아리를 골랐다."
+  },
+  {
+   "k": "context",
+   "q": "Because of my ____ with the city, I was able to guide my cousins through its narrow streets without a map.",
+   "hint": "f",
+   "ans": "familiarity",
+   "ko": "그 도시에 친숙했기 때문에 나는 지도 없이 사촌들을 좁은 골목길로 안내할 수 있었다."
+  },
+  {
+   "k": "context",
+   "q": "Her ____ of three foreign languages helped her get a job at an international trading company.",
+   "hint": "m",
+   "ans": "mastery",
+   "ko": "세 가지 외국어에 숙달한 덕분에 그녀는 국제 무역 회사에 취직할 수 있었다."
+  },
+  {
+   "k": "context",
+   "q": "After moving out of her parents’ home, she learned to live ____ and manage her own money.",
+   "hint": "i",
+   "ans": "independently",
+   "ko": "부모님 집에서 나온 뒤 그녀는 혼자 힘으로 살며 자기 돈을 관리하는 법을 배웠다."
+  },
+  {
+   "k": "context",
+   "q": "The interview tested each applicant’s ____ in three areas — writing reports, speaking with customers, and solving problems — before the company made its final choice.",
+   "hint": "c",
+   "ans": "competence",
+   "ko": "회사가 최종 선택을 하기 전에, 그 면접은 보고서 쓰기, 고객과 대화하기, 문제 해결하기의 세 영역에서 지원자 각자의 능력을 평가했다."
+  },
+  {
+   "k": "context",
+   "q": "Babies can ____ the difference between their mother’s voice and a stranger’s within days of birth.",
+   "hint": "p",
+   "ans": "perceive",
+   "ko": "아기들은 태어난 지 며칠 만에 엄마의 목소리와 낯선 사람의 목소리의 차이를 인식할 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ simple puzzle took the whole family more than three hours to solve.",
+   "hint": "s",
+   "ans": "seemingly",
+   "ko": "겉보기에 간단한 그 퍼즐을 푸는 데 온 가족이 세 시간 넘게 걸렸다."
+  },
+  {
+   "k": "context",
+   "q": "The lake water looked clean, but it was full of ____ organisms that could make people sick.",
+   "hint": "m",
+   "ans": "microscopic",
+   "ko": "호숫물은 깨끗해 보였지만, 사람을 병들게 할 수 있는 아주 작은 생물로 가득했다."
+  },
+  {
+   "k": "context",
+   "q": "The builders used steel bars to ____ the concrete walls so that the school could survive a strong earthquake.",
+   "hint": "r",
+   "ans": "reinforce",
+   "ko": "건설업자들은 학교가 강한 지진을 견딜 수 있도록 철근으로 콘크리트 벽을 보강했다."
+  },
+  {
+   "k": "context",
+   "q": "The market sells a wide ____ of fresh fruit, from local apples to tropical mangoes.",
+   "hint": "v",
+   "ans": "variety",
+   "ko": "그 시장은 지역 사과부터 열대 망고까지 매우 다양한 신선한 과일을 판다."
+  },
+  {
+   "k": "context",
+   "q": "The teacher asked us to ____ the class into four groups of six students each.",
+   "hint": "d",
+   "ans": "divide",
+   "ko": "선생님은 우리에게 반을 여섯 명씩 네 모둠으로 나누라고 하셨다."
+  },
+  {
+   "k": "context",
+   "q": "For many people, the smell of fresh bread has a strong ____ with happy childhood memories.",
+   "hint": "a",
+   "ans": "association",
+   "ko": "많은 사람들에게 갓 구운 빵 냄새는 행복한 어린 시절의 기억과 강하게 연관되어 있다."
+  },
+  {
+   "k": "context",
+   "q": "The author made several ____ to the final chapter after reading the editor’s comments, and the book finally came out last spring.",
+   "hint": "r",
+   "ans": "revisions",
+   "ko": "그 작가는 편집자의 의견을 읽은 뒤 마지막 장을 여러 군데 수정했고, 그 책은 마침내 지난봄에 나왔다."
+  },
+  {
+   "k": "context",
+   "q": "The twins look so ____ that even their teachers sometimes call them by the wrong names.",
+   "hint": "i",
+   "ans": "identical",
+   "ko": "그 쌍둥이는 너무 똑같이 생겨서 선생님들조차 가끔 이름을 잘못 부른다."
+  },
+  {
+   "k": "context",
+   "q": "Scientists argued for years about how to ____ the word ‘planet,’ and in 2006 Pluto lost its place as the ninth planet.",
+   "hint": "d",
+   "ans": "define",
+   "ko": "과학자들은 ‘행성’이라는 낱말을 어떻게 정의할지를 두고 몇 년 동안 논쟁했고, 2006년에 명왕성은 아홉 번째 행성의 자리를 잃었다."
+  },
+  {
+   "k": "context",
+   "q": "The two hospital buildings are ____ by an underground tunnel, so patients never have to go outside, even in heavy snow.",
+   "hint": "i",
+   "ans": "interconnected",
+   "ko": "그 두 병원 건물은 지하 통로로 서로 연결되어 있어서, 환자들은 폭설 속에서도 밖으로 나갈 필요가 전혀 없다."
+  },
+  {
+   "k": "context",
+   "q": "The same dream can be given a completely different ____ depending on who explains its meaning.",
+   "hint": "i",
+   "ans": "interpretation",
+   "ko": "같은 꿈이라도 누가 그 의미를 풀이하느냐에 따라 완전히 다른 해석이 주어질 수 있다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ of the old factory into a modern art museum took five years and brought thousands of visitors to the quiet neighborhood.",
+   "hint": "t",
+   "ans": "transformation",
+   "ko": "낡은 공장을 현대 미술관으로 바꾸는 일은 5년이 걸렸고, 조용한 동네에 수천 명의 방문객을 불러왔다."
+  },
+  {
+   "k": "spell",
+   "q": "상상력 (‘상상력이 풍부한’의 명사형)",
+   "ans": "imagination"
+  },
+  {
+   "k": "spell",
+   "q": "친숙한, 익숙한 (‘친숙함’의 형용사형)",
+   "ans": "familiar"
+  },
+  {
+   "k": "spell",
+   "q": "의지하다, 믿다 (‘믿을 만한’의 동사형)",
+   "ans": "rely"
+  },
+  {
+   "k": "spell",
+   "q": "추정하다 (‘아마’와 어원이 같은 동사)",
+   "ans": "presume"
+  },
+  {
+   "k": "spell",
+   "q": "강화, 보강 (‘강화하다’의 명사형)",
+   "ans": "reinforcement"
+  },
+  {
+   "k": "spell",
+   "q": "검사, 검토 (‘점검하다, 검토하다’의 명사형)",
+   "ans": "examination"
+  },
+  {
+   "k": "spell",
+   "q": "숙달하다 (‘숙달’의 동사형)",
+   "ans": "master"
+  },
+  {
+   "k": "spell",
+   "q": "유능한, 능력 있는 (‘능력’의 형용사형)",
+   "ans": "competent"
+  },
+  {
+   "k": "spell",
+   "q": "불안한, 걱정하는 (‘불안’의 형용사형)",
+   "ans": "anxious"
+  },
+  {
+   "k": "spell",
+   "q": "인식, 지각 (‘인식하다, 지각하다’의 명사형)",
+   "ans": "perception"
   }
  ],
  "grammar": [
@@ -671,6 +861,306 @@
    "k": "mcq",
    "q": "<u>①To protect</u> the environment, our school implemented a recycling program in all classrooms last spring. Every student is expected <u>②to sort</u> their trash into four different bins before going home. At first, many students forgot <u>③to do</u> it, but now most of them are used to <u>④separate</u> plastic from paper without being reminded. The principal was proud <u>⑤to see</u> such a remarkable change in only a few months.",
    "ans": "④"
+  },
+  {
+   "k": "pick",
+   "q": "It is important [ to change / changing ] your online passwords regularly to protect your personal information from hackers and thieves.",
+   "ans": "to change"
+  },
+  {
+   "k": "pick",
+   "q": "My goal for this semester is [ read / to read ] at least one English novel every month without depending on a dictionary or a translation app.",
+   "ans": "to read"
+  },
+  {
+   "k": "pick",
+   "q": "[ To master / Master ] a new language in just three months seems almost impossible to most adult learners with full-time jobs.",
+   "ans": "To master"
+  },
+  {
+   "k": "pick",
+   "q": "Young children need caring adults [ to depend / to depend on ] whenever they feel scared, lonely, or confused in a new place.",
+   "ans": "to depend on"
+  },
+  {
+   "k": "pick",
+   "q": "There is no time [ to waste / wasting ] because the last train to Busan leaves in less than ten minutes and the station is still two kilometers away.",
+   "ans": "to waste"
+  },
+  {
+   "k": "pick",
+   "q": "My grandfather always has many interesting stories [ to tell / telling ] about his childhood in a small mountain village.",
+   "ans": "to tell"
+  },
+  {
+   "k": "pick",
+   "q": "The young pianist practiced for six hours a day [ achieving / to achieve ] her dream of performing at the most famous concert hall in New York.",
+   "ans": "to achieve"
+  },
+  {
+   "k": "pick",
+   "q": "The boy must be very honest [ to return / returning ] the wallet full of cash to the police station instead of keeping it.",
+   "ans": "to return"
+  },
+  {
+   "k": "pick",
+   "q": "Many enthusiastic fans were disappointed [ learning / to learn ] that the outdoor concert had been canceled because of the approaching typhoon.",
+   "ans": "to learn"
+  },
+  {
+   "k": "pick",
+   "q": "[ Wait / Waiting ] for the bus in the freezing wind every morning is the hardest part of the long winter for me.",
+   "ans": "Waiting"
+  },
+  {
+   "k": "pick",
+   "q": "My little brother is afraid of [ sleeping / to sleep ] alone in the dark, so he always keeps a small lamp on at night.",
+   "ans": "sleeping"
+  },
+  {
+   "k": "pick",
+   "q": "Instead of [ taking / take ] a taxi, we decided to walk to the station because it was such a beautiful spring evening.",
+   "ans": "taking"
+  },
+  {
+   "k": "pick",
+   "q": "The factory workers refused [ working / to work ] on Sunday despite the manager’s request, because they had already worked overtime every day that week.",
+   "ans": "to work"
+  },
+  {
+   "k": "pick",
+   "q": "We expect [ to move into / moving into ] our new apartment by the end of next month if the renovation goes as planned.",
+   "ans": "to move into"
+  },
+  {
+   "k": "pick",
+   "q": "My cousin has promised [ showing / to show ] me how to edit videos on my laptop before the school film festival.",
+   "ans": "to show"
+  },
+  {
+   "k": "pick",
+   "q": "Would you mind [ moving / to move ] your bag from the seat so that this elderly passenger can sit down?",
+   "ans": "moving"
+  },
+  {
+   "k": "pick",
+   "q": "The members of the choir practiced [ to sing / singing ] the difficult song again and again before the school festival.",
+   "ans": "singing"
+  },
+  {
+   "k": "pick",
+   "q": "The suspect denied [ entering / to enter ] the jewelry store on the night of the robbery, but the footage from a security camera clearly showed otherwise.",
+   "ans": "entering"
+  },
+  {
+   "k": "pick",
+   "q": "Please remember [ to water / watering ] the plants in the living room while I am away on my business trip next week.",
+   "ans": "to water"
+  },
+  {
+   "k": "pick",
+   "q": "The hikers were so thirsty that they stopped [ drinking / to drink ] some water from a clear mountain stream beside the trail.",
+   "ans": "to drink"
+  },
+  {
+   "k": "pick",
+   "q": "I regret [ to spend / spending ] so much money on clothes last month, because now I can’t afford a ticket for the concert.",
+   "ans": "spending"
+  },
+  {
+   "k": "pick",
+   "q": "After living in Seoul for ten years, my uncle is now used to [ driving / drive ] in heavy traffic every morning.",
+   "ans": "driving"
+  },
+  {
+   "k": "pick",
+   "q": "Planting more trees along the river contributes to [ reduce / reducing ] the risk of serious floods during the rainy season, according to agricultural experts.",
+   "ans": "reducing"
+  },
+  {
+   "k": "pick",
+   "q": "The school is committed to [ providing / provide ] every student with a safe and comfortable place to learn, regardless of their family background.",
+   "ans": "providing"
+  },
+  {
+   "k": "pick",
+   "q": "It was rude [ of / for ] the boy to interrupt his teacher in the middle of the lesson and laugh at a classmate’s question.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "It is mandatory [ of / for ] every driver to check the tires carefully before a long trip on icy winter roads, especially in the mountains.",
+   "ans": "for"
+  },
+  {
+   "k": "pick",
+   "q": "It was generous [ for / of ] our neighbors to share the fresh vegetables from their garden with everyone in the building.",
+   "ans": "of"
+  },
+  {
+   "k": "pick",
+   "q": "The box of old books was too heavy for me [ lifting / to lift ] alone, so I asked two of my friends for help.",
+   "ans": "to lift"
+  },
+  {
+   "k": "pick",
+   "q": "My little sister is now old enough [ to walk / walking ] to school by herself, but she still likes walking with me.",
+   "ans": "to walk"
+  },
+  {
+   "k": "pick",
+   "q": "Our class spent the whole afternoon [ to make / making ] colorful posters for the student council election, which will be held next Friday in the auditorium.",
+   "ans": "making"
+  },
+  {
+   "k": "ox",
+   "q": "<u>To travel</u> around the world on a small budget requires careful planning, a lot of patience, and the courage to deal with unexpected problems.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The small town has no money <u>spend</u> on a new library, so the residents are collecting donations themselves.",
+   "ans": "X → to spend"
+  },
+  {
+   "k": "ox",
+   "q": "The children in the village had no clean water <u>to drink</u> until volunteers built a new well near the school.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "At the end of the semester, the students were given a long list of books <u>reading</u> during the summer vacation.",
+   "ans": "X → to read"
+  },
+  {
+   "k": "ox",
+   "q": "The students were shocked <u>finding</u> out that their favorite teacher was leaving the school at the end of the year.",
+   "ans": "X → to find"
+  },
+  {
+   "k": "ox",
+   "q": "My brother woke up before dawn <u>to watch</u> the sunrise from the top of the hill behind our house.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Taking</u> photos of the paintings in this gallery is strictly forbidden to protect them from damage.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "My cousin is thinking about <u>to study</u> fashion design in Italy after graduating from high school.",
+   "ans": "X → studying"
+  },
+  {
+   "k": "ox",
+   "q": "After years of conflict, the two countries finally agreed <u>to stop</u> fighting and started peace talks in a neutral city, which surprised many experts.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Most of the students in the art club hope <u>passing</u> the entrance exam for the art high school next year.",
+   "ans": "X → to pass"
+  },
+  {
+   "k": "ox",
+   "q": "After a thorough checkup, the doctor suggested <u>to drink</u> more water and less coffee during the hot and humid summer months.",
+   "ans": "X → drinking"
+  },
+  {
+   "k": "ox",
+   "q": "My father finally quit <u>eating</u> late-night snacks after he gained five kilograms last winter.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "I will never forget <u>hiking</u> up the mountain with my classmates on our very first school trip.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Remember <u>bringing</u> your student ID card tomorrow, or you won’t be allowed to enter the exam room.",
+   "ans": "X → to bring"
+  },
+  {
+   "k": "ox",
+   "q": "The farmer is used to <u>getting</u> up before sunrise because the livestock on the farm must be fed early every morning.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The basketball team is looking forward to <u>compete</u> against the best schools in the national tournament.",
+   "ans": "X → competing"
+  },
+  {
+   "k": "ox",
+   "q": "It was very brave <u>of</u> the firefighter to run into the burning building to save the crying child who was trapped on the third floor.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "It is difficult <u>of</u> students to concentrate in a classroom that is too noisy or has poor ventilation during hot summer afternoons.",
+   "ans": "X → for"
+  },
+  {
+   "k": "ox",
+   "q": "This old documentary about the history of our city is worth <u>watching</u> again with your whole family.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Many students have difficulty <u>to wake</u> up early on Monday mornings after a long and lazy weekend.",
+   "ans": "X → waking"
+  },
+  {
+   "k": "mcq",
+   "q": "Many teenagers find it difficult <u>①to save</u> money from their weekly allowance, especially when their friends often go shopping together. One simple method is <u>②write</u> down everything you spend in a small notebook for a whole month. At the end of the month, you will be surprised <u>③to see</u> how much you spend on small things like snacks and drinks. After that, try <u>④to set</u> a weekly budget, and avoid <u>⑤buying</u> things that you do not really need.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "My grandfather enjoys <u>①telling</u> us stories about his childhood in a small fishing village. He remembers <u>②helping</u> his father repair the nets on the beach every evening after school. He also had many friends <u>③to play with</u>, so he never felt lonely there. It was not easy for his family <u>④to make</u> a living, but he says he would not mind <u>⑤to live</u> that simple life again.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The members of the school band decided <u>①holding</u> a small concert to raise money for a local animal shelter. They spent two weeks <u>②practicing</u> after school, and some parents offered <u>③to help</u> with the posters and tickets. On the night of the concert, the students were thrilled <u>④to see</u> that every seat was taken. It was kind of the audience <u>⑤to donate</u> so generously to the shelter.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "When it comes to <u>①learning</u> a musical instrument, regular practice matters more than natural talent. Many beginners give up <u>②practicing</u> after a few weeks because they cannot see any quick progress. However, it is important <u>③remember</u> that every professional musician was once a struggling beginner too. If you keep <u>④playing</u> for just twenty minutes a day, you will be surprised <u>⑤to hear</u> how much better you sound in a few months.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "Our class wanted <u>①to do</u> something special for the elderly people living in our neighborhood. We decided <u>②to visit</u> a nursing home near the school once a month during the semester. At first, some of us were nervous about <u>③talking</u> with strangers, but the residents were so friendly that we soon forgot our worries. Now we are all looking forward to <u>④see</u> them again, and many of us have started <u>⑤learning</u> old songs to sing for them.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Wear</u> a helmet is the simplest way to protect yourself when you ride a bike or an electric scooter. However, many young riders avoid <u>②wearing</u> one because they think it looks uncomfortable. Doctors say that it is foolish of riders <u>③to ignore</u> this simple rule, because head injuries can be extremely serious. The city is now planning <u>④to give</u> out free helmets at subway stations, hoping <u>⑤to reduce</u> the number of accidents.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "Last summer, I stopped <u>①using</u> my phone for one hour before going to bed. Instead, I tried <u>②reading</u> a paper book, just to see what would happen to my sleep. At first, it was hard for me <u>③to focus</u> on the pages, but after a week I began <u>④to fall</u> asleep much faster than before. Now I can’t imagine <u>⑤to go</u> back to my old habit of watching videos in bed until midnight.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "Scientists have found that <u>①spending</u> time in nature is good for our mental health. People who walk in a forest for just twenty minutes are more likely <u>②to feel</u> calm and relaxed afterward. In one study, participants were asked <u>③rating</u> their stress levels before and after a short walk in a city park. Most of them reported feeling much better, and some even said that the walk was worth <u>④repeating</u> every day. Experts therefore encourage city residents <u>⑤to visit</u> nearby parks more often, even during their busy working weeks.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "My best friend and I agreed <u>①to meet</u> at the library every Saturday to study for the final exams together. Last week, however, my friend forgot <u>②meeting</u> me and went to the movies with a cousin instead. I waited for almost an hour before I gave up <u>③waiting</u> and went back home. The next day, my friend apologized and promised <u>④to set</u> an alarm so as never to forget <u>⑤to come</u> again.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "The new school rule, introduced after a long debate, requires every student <u>①to turn</u> off their phone during classes. Many students complained at first because they were used to <u>②checking</u> their messages between lessons. However, the teachers explained that the rule was made <u>③to help</u> students concentrate better in class. After a month, most students admitted that they had stopped <u>④to worry</u> about their phones and enjoyed <u>⑤talking</u> with their friends during breaks.",
+   "ans": "④"
   }
  ],
  "pattern": [
@@ -816,6 +1306,150 @@
    "ko": "모르는 단어를 문맥에서 추측해 보아라, 그러면 너는 사전 없이도 글을 더 빨리 읽게 될 것이다.",
    "bogi": "and you will read faster even without a dictionary / try to guess unknown words / from the context,",
    "ans": "Try to guess unknown words from the context, and you will read faster even without a dictionary.",
+   "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "This reminds us of how women look in their closets packed full of clothes and think, I have nothing to wear.",
+   "ans": "[This] reminds us / of how women look in their closets / packed full of clothes / and think, / I have nothing to wear. / 이것은 여성들이 옷으로 꽉 찬 옷장을 들여다보며 ‘입을 게 하나도 없어’라고 생각하는 모습을 떠올리게 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "You want your kids to feel inspired and imaginative in the room — not overcome with indecision.",
+   "ans": "[You] want your kids / to feel inspired and imaginative / in the room — / not overcome with indecision. / 여러분은 아이들이 그 방에서 망설임에 사로잡히지 않고 영감을 받고 상상력이 풍부하다고 느끼기를 바란다."
+  },
+  {
+   "k": "chunk",
+   "q": "Crucially, even when we’re seemingly not doing anything of note, events are taking place outside your immediate surroundings that will change your life in the future, though you won’t realize it yet.",
+   "ans": "Crucially, / even when we’re seemingly not doing anything of note, / [events] are taking place / outside your immediate surroundings / that will change your life in the future, / though you won’t realize it yet. / 결정적으로, 우리가 겉보기에 주목할 만한 일을 아무것도 하지 않고 있을 때조차, 당신의 바로 주변 밖에서는 앞으로 당신의 삶을 바꿀 사건들이 일어나고 있다. 비록 당신은 아직 그것을 깨닫지 못하겠지만."
+  },
+  {
+   "k": "chunk",
+   "q": "It introduces powerful methods like teaching imaginary students, peer-teaching in study groups, employing the Feynman Technique, and writing explanations for others.",
+   "ans": "[It] introduces powerful methods / like teaching imaginary students, / peer-teaching in study groups, / employing the Feynman Technique, / and writing explanations for others. / 그것은 가상의 학생 가르치기, 학습 집단에서의 또래 가르치기, Feynman 기법 이용하기, 다른 사람을 위해 설명 쓰기 같은 강력한 방법들을 도입한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Our world is not just interconnected, but ever-changing, even if we can’t sense it.",
+   "ans": "[Our world] is not just interconnected, / but ever-changing, / even if we can’t sense it. / 우리의 세계는 서로 연결되어 있을 뿐만 아니라, 비록 우리가 감지하지 못하더라도 끊임없이 변하고 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "When several college students told us they did school work in different places rather than in some favorite nook, that habit reflected the research on learning.",
+   "ans": "When several college students told us / they did school work in different places / rather than in some favorite nook, / [that habit] reflected / the research on learning. / 몇몇 대학생들이 자신들은 어떤 좋아하는 구석진 곳이 아니라 여러 장소에서 학교 공부를 했다고 우리에게 말했을 때, 그 습관은 학습에 관한 연구를 반영하고 있었다."
+  },
+  {
+   "k": "chunk",
+   "q": "For example: If someone criticizes you, you may feel angry not due to the words themselves but because you perceive the comment as unfair or threatening.",
+   "ans": "For example: / If someone criticizes you, / [you] may feel angry / not due to the words themselves / but because you perceive the comment / as unfair or threatening. / 예를 들어, 누군가 당신을 비판하면, 당신은 그 말 자체 때문이 아니라 그 말을 불공정하거나 위협적이라고 인식하기 때문에 화가 날 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Variety creates rich association, even when those connections form in the background, totally outside of what we are consciously thinking.",
+   "ans": "[Variety] creates rich association, / even when those connections form / in the background, / totally outside of / what we are consciously thinking. / 다양성은 풍부한 연상을 만들어 내는데, 그 연결이 우리가 의식적으로 생각하는 것과 완전히 별개로 배경에서 형성될 때조차 그렇다."
+  },
+  {
+   "k": "chunk",
+   "q": "A village develops a particular recipe for an apple pie — one that nobody outside the village likes, but who cares?",
+   "ans": "[A village] develops a particular recipe / for an apple pie — / one that nobody outside the village likes, / but who cares? / 한 마을이 사과파이의 특정한 조리법을 개발한다. 그것은 마을 밖의 누구도 좋아하지 않는 것이지만, 누가 신경 쓰겠는가?"
+  },
+  {
+   "k": "chunk",
+   "q": "Nothing turns me off something quicker than the wrong people liking it, by which I mean people almost identical to me in every respect, in a way that doesn’t flatter me.",
+   "ans": "[Nothing] turns me off something quicker / than the wrong people liking it, / by which I mean / people almost identical to me / in every respect, / in a way that doesn’t flatter me. / 엉뚱한 사람들이 어떤 것을 좋아하는 것만큼 내가 그것에 빨리 흥미를 잃게 만드는 것은 없는데, 여기서 엉뚱한 사람들이란 나를 돋보이게 하지 않는 방식으로 모든 면에서 나와 거의 똑같은 사람들을 뜻한다."
+  },
+  {
+   "k": "chunk",
+   "q": "Here’s how it works: something happens, you interpret what it means, and that interpretation triggers an emotional response.",
+   "ans": "Here’s how it works: / [something] happens, / [you] interpret what it means, / and [that interpretation] triggers / an emotional response. / 그것은 이렇게 작동한다. 무언가가 일어나면, 당신은 그것이 무엇을 의미하는지 해석하고, 그 해석이 감정 반응을 일으킨다."
+  },
+  {
+   "k": "chunk",
+   "q": "This doesn’t mean suppressing how you feel; it means examining the story you tell yourself and choosing one that serves you better.",
+   "ans": "[This] doesn’t mean / suppressing how you feel; / [it] means examining the story / you tell yourself / and choosing one / that serves you better. / 이것은 감정을 억누르라는 뜻이 아니라, 당신이 스스로에게 하는 이야기를 점검하고 당신에게 더 도움이 되는 이야기를 고르라는 뜻이다."
+  },
+  {
+   "k": "arrange",
+   "ko": "불친절한 말 한마디가 아이로 하여금 자신의 능력을 의심하게 만들 수 있다.",
+   "bogi": "to doubt their own abilities / can lead a child / a single unkind remark",
+   "ans": "A single unkind remark can lead a child to doubt their own abilities.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "값싼 항공권 덕분에 더 많은 젊은이들이 혼자 해외여행을 하게 되었다.",
+   "bogi": "to travel abroad on their own / cheap airline tickets / have led more young people",
+   "ans": "Cheap airline tickets have led more young people to travel abroad on their own.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "매일 밤 일기를 쓰는 것은 어린아이들이 자신의 감정을 더 분명하고 차분하게 표현하도록 도울 수 있다.",
+   "bogi": "express their feelings more clearly and calmly / keeping a diary every night / can help / young children",
+   "ans": "Keeping a diary every night can help young children express their feelings more clearly and calmly.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "친절한 이웃 한 분이 우리 가족이 몇 주 만에 새 동네에 익숙해지도록 도와주었다.",
+   "bogi": "get used to the new neighborhood within a few weeks / a kind neighbor / helped our family",
+   "ans": "A kind neighbor helped our family get used to the new neighborhood within a few weeks.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "밤늦게 간식을 먹는 사람들은 다음 날 아침을 거를 가능성이 더 높다.",
+   "bogi": "to skip breakfast the next morning / are more likely / people who eat snacks late at night",
+   "ans": "People who eat snacks late at night are more likely to skip breakfast the next morning.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "어린 나이에 악기를 배우는 아이들은 수학을 잘할 가능성이 더 높다.",
+   "bogi": "to do well in math / children who learn a musical instrument at an early age / are more likely",
+   "ans": "Children who learn a musical instrument at an early age are more likely to do well in math.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 팀은 운 때문이 아니라 누구보다 더 열심히 연습했기 때문에 우승했다.",
+   "bogi": "but because they practiced harder than anyone else / not because of luck / the team won the championship",
+   "ans": "The team won the championship not because of luck but because they practiced harder than anyone else.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 그 영화를 유명한 배우들 때문이 아니라 감동적인 이야기 때문에 좋아한다.",
+   "bogi": "but because of its touching story / I love the movie / not because of its famous actors",
+   "ans": "I love the movie not because of its famous actors but because of its touching story.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 학생들이 수업이 어려워서가 아니라 잠을 충분히 자지 못해서 수업 중에 졸린다.",
+   "bogi": "but because they do not get enough sleep / many students feel sleepy in class / not due to difficult lessons",
+   "ans": "Many students feel sleepy in class not due to difficult lessons but because they do not get enough sleep.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "하루에 물을 여덟 잔 마셔라, 그러면 몇 주 뒤에는 너의 피부가 훨씬 더 건강해 보일 것이다.",
+   "bogi": "of water a day, / and your skin will look much healthier in a few weeks / drink eight glasses",
+   "ans": "Drink eight glasses of water a day, and your skin will look much healthier in a few weeks.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "친구들이 말을 마칠 때까지 들어 줘라, 그러면 그들은 너를 더 믿게 될 것이다.",
+   "bogi": "and they will trust you more / listen to / your friends until they finish speaking,",
+   "ans": "Listen to your friends until they finish speaking, and they will trust you more.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "답하기 전에 각 질문을 두 번 읽어라, 그러면 부주의한 실수를 더 적게 할 것이다.",
+   "bogi": "and you will make fewer careless mistakes / read each question / twice before you answer it,",
+   "ans": "Read each question twice before you answer it, and you will make fewer careless mistakes.",
    "change": false
   }
  ],
@@ -1029,6 +1663,216 @@
     "share … bodies"
    ],
    "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Just like how other rooms in your home can cause anxiety when filled with too much stuff, the same is true for kids. If the play space houses every single toy that has ever been purchased for them since birth, they may not be able to express their feelings, but they can feel overwhelmed by so much stuff. This reminds us of how women look in their closets packed full of clothes and think, I have nothing to wear. Revision helps everyone see what they have and use what they own. When there’s too much to see, too much to step over, and too much input, kids have a hard time making a choice. Streamlining a play space is so important. You want your kids to feel inspired and imaginative in the room — not overcome with indecision.\n* overwhelmed: 압도된 ** streamline: 간소화하다",
+   "q": "글에서 필자가 옷장의 예를 든 목적으로 가장 적절한 것은?",
+   "choices": [
+    "여성들이 옷을 너무 많이 산다고 비판하려고",
+    "옷장을 정리하는 방법을 하나하나 구체적으로 소개하려고",
+    "물건이 많아도 쓸 게 없다고 느끼는 예를 들려고",
+    "아이들의 옷을 고르는 요령을 알려 주려고",
+    "놀이방과 옷장의 크기를 서로 비교하려고"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "Just like how other rooms in your home can cause anxiety when filled with too much stuff, the same is true for kids. If the play space houses every single toy that has ever been purchased for them since birth, they may not be able to express their feelings, but they can feel overwhelmed by so much stuff. This reminds us of how women look in their closets packed full of clothes and think, I have nothing to wear. Revision helps everyone see what they have and use what they own. When there’s too much to see, too much to step over, and too much input, kids have a hard time making a choice. Streamlining a play space is so important. You want your kids to feel inspired and imaginative in the room — not overcome with indecision.\n* overwhelmed: 압도된 ** streamline: 간소화하다",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nWhen a play space has too many toys, kids have (A) ______ making choices, so (B) ______ the space is important.",
+   "choices": [
+    "difficulty … simplifying",
+    "difficulty … decorating",
+    "fun … simplifying",
+    "no trouble … expanding",
+    "little trouble … enlarging"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Students often mistake familiarity with true mastery, creating a dangerous “illusion of competence” where recognizing information feels like genuine knowledge, but they struggle when asked to recall or apply it independently. This cognitive bias, strengthened by passive study methods, leads learners to overestimate their understanding. Teaching materials (even informally or imaginatively) actively counters this illusion by requiring deep processing, active recall, structured organization, and revealing gaps in knowledge. It introduces powerful methods like teaching imaginary students, peer-teaching in study groups, employing the Feynman Technique, and writing explanations for others. Ultimately, adopting the teacher mindset transforms surface familiarity into real mastery, exposing and filling gaps in knowledge and ensuring solid, reliable understanding.\n* illusion: 착각 ** cognitive: 인지의 *** passive: 수동적인",
+   "q": "글에서 가르치기를 활용한 방법의 예로 언급되지 않은 것은?",
+   "choices": [
+    "가상의 학생을 가르쳐 보기",
+    "학습 집단에서 서로 가르치기",
+    "Feynman 기법을 활용하기",
+    "교과서를 여러 번 다시 읽기",
+    "다른 사람을 위해 설명 써 보기"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Students often mistake familiarity with true mastery, creating a dangerous “illusion of competence” where recognizing information feels like genuine knowledge, but they struggle when asked to recall or apply it independently. This cognitive bias, strengthened by passive study methods, leads learners to overestimate their understanding. Teaching materials (even informally or imaginatively) actively counters this illusion by requiring deep processing, active recall, structured organization, and revealing gaps in knowledge. It introduces powerful methods like teaching imaginary students, peer-teaching in study groups, employing the Feynman Technique, and writing explanations for others. Ultimately, adopting the teacher mindset transforms surface familiarity into real mastery, exposing and filling gaps in knowledge and ensuring solid, reliable understanding.\n* illusion: 착각 ** cognitive: 인지의 *** passive: 수동적인",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "학생들은 친숙함을 진정한 숙달로 착각하곤 한다.",
+    "가르치기는 깊은 처리 없이도 지식을 빠르게 쌓게 해 준다.",
+    "가르치기는 능동적인 회상과 체계적인 정리를 요구한다.",
+    "능력의 착각은 일종의 인지적 편향이다.",
+    "교사의 사고방식은 탄탄하고 믿을 만한 이해를 보장해 준다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Students often mistake familiarity with true mastery, creating a dangerous “illusion of competence” where recognizing information feels like genuine knowledge, but they struggle when asked to recall or apply it independently. This cognitive bias, strengthened by passive study methods, leads learners to overestimate their understanding. Teaching materials (even informally or imaginatively) actively counters this illusion by requiring deep processing, active recall, structured organization, and revealing gaps in knowledge. It introduces powerful methods like teaching imaginary students, peer-teaching in study groups, employing the Feynman Technique, and writing explanations for others. Ultimately, adopting the teacher mindset transforms surface familiarity into real mastery, exposing and filling gaps in knowledge and ensuring solid, reliable understanding.\n* illusion: 착각 ** cognitive: 인지의 *** passive: 수동적인",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nPassive study creates a false sense of (A) ______, but teaching others turns surface familiarity into real (B) ______.",
+   "choices": [
+    "anxiety … confusion",
+    "competence … boredom",
+    "failure … mastery",
+    "curiosity … confusion",
+    "competence … mastery"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Our world is not just interconnected, but ever-changing, even if we can’t sense it. While you’re reading this, you’re changing. You’re aging (a minute amount, thankfully), but the neural networks in your brain are also imperceptibly changing as you perceive each word. Crucially, even when we’re seemingly not doing anything of note, events are taking place outside your immediate surroundings that will change your life in the future, though you won’t realize it yet. Heraclitus, the ancient Greek philosopher, rightly pointed out, “No man ever steps in the same river twice. For it’s not the same river and he’s not the same man.” To that, Cratylus, a student of Heraclitus, added that we are not mere passive observers. When you step in a river, you change it. Nothing is static. Even microscopic changes add up over time.\n* neural: 신경(계)의 ** imperceptibly: 감지할 수 없게 *** static: 정적(靜的)인",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "Cratylus는 우리가 단순한 관찰자라고 했다.",
+    "우리는 이 글을 읽는 동안에도 아주 조금씩 나이를 먹는다.",
+    "뇌의 신경망은 감지할 수 없게 변한다.",
+    "Heraclitus는 고대 그리스의 철학자이다.",
+    "Cratylus는 Heraclitus의 제자였다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Our world is not just interconnected, but ever-changing, even if we can’t sense it. While you’re reading this, you’re changing. You’re aging (a minute amount, thankfully), but the neural networks in your brain are also imperceptibly changing as you perceive each word. Crucially, even when we’re seemingly not doing anything of note, events are taking place outside your immediate surroundings that will change your life in the future, though you won’t realize it yet. Heraclitus, the ancient Greek philosopher, rightly pointed out, “No man ever steps in the same river twice. For it’s not the same river and he’s not the same man.” To that, Cratylus, a student of Heraclitus, added that we are not mere passive observers. When you step in a river, you change it. Nothing is static. Even microscopic changes add up over time.\n* neural: 신경(계)의 ** imperceptibly: 감지할 수 없게 *** static: 정적(靜的)인",
+   "q": "글에서 필자가 Heraclitus의 말을 인용한 목적으로 가장 적절한 것은?",
+   "choices": [
+    "고대 철학이 현대 과학보다 더 정확하다는 것을 보이려고",
+    "강물이 시간이 지나며 땅의 모양을 바꾼다고 설명하려고",
+    "세상과 사람이 모두 끊임없이 변한다는 점을 뒷받침하려고",
+    "강가에서는 늘 조심해야 한다고 독자에게 경고하려고",
+    "철학자들 사이에 오래 이어진 논쟁을 소개하려고"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Do you always study in the same spot? Don’t. If you study in different places, that helps create variety, and that rich experience can reinforce what you are learning. When several college students told us they did school work in different places rather than in some favorite nook, that habit reflected the research on learning. Numerous experiments have found that if learners simply study in at least two different places, they are more likely to recall the material. In one of the first such trials, two different groups studied a list of words. Some students returned to the same room twice while their counterparts spent the same amount of time divided between two locations. When asked to recall as many words on the list as possible, those who had moved around did far better. Variety creates rich association, even when those connections form in the background, totally outside of what we are consciously thinking.\n* nook: 구석진 곳 ** counterpart: 상대",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "The Perfect Quiet Nook for Study",
+    "Why College Students Study Too Little",
+    "Memorizing Word Lists in One Room",
+    "Group Study Makes Learning More Fun",
+    "Change Your Spot to Remember More"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Do you always study in the same spot? Don’t. If you study in different places, that helps create variety, and that rich experience can reinforce what you are learning. When several college students told us they did school work in different places rather than in some favorite nook, that habit reflected the research on learning. Numerous experiments have found that if learners simply study in at least two different places, they are more likely to recall the material. In one of the first such trials, two different groups studied a list of words. Some students returned to the same room twice while their counterparts spent the same amount of time divided between two locations. When asked to recall as many words on the list as possible, those who had moved around did far better. Variety creates rich association, even when those connections form in the background, totally outside of what we are consciously thinking.\n* nook: 구석진 곳 ** counterpart: 상대",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "수많은 실험에서 한 장소에서만 공부한 학생들이 더 잘 기억했다.",
+    "장소를 옮겨 다닌 학생들이 단어를 훨씬 더 많이 기억해 냈다.",
+    "두 장소에서 공부한 집단은 더 짧은 시간 동안 공부했다.",
+    "필자에게 여러 장소에서 공부한다고 말한 사람들은 고등학생이었다.",
+    "실험에서 두 집단은 각각 세 곳 이상의 장소에서 공부했다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "Do you always study in the same spot? Don’t. If you study in different places, that helps create variety, and that rich experience can reinforce what you are learning. When several college students told us they did school work in different places rather than in some favorite nook, that habit reflected the research on learning. Numerous experiments have found that if learners simply study in at least two different places, they are more likely to recall the material. In one of the first such trials, two different groups studied a list of words. Some students returned to the same room twice while their counterparts spent the same amount of time divided between two locations. When asked to recall as many words on the list as possible, those who had moved around did far better. Variety creates rich association, even when those connections form in the background, totally outside of what we are consciously thinking.\n* nook: 구석진 곳 ** counterpart: 상대",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nStudying in (A) ______ places creates rich associations, which make it easier to (B) ______ what we have learned.",
+   "choices": [
+    "quiet … forget",
+    "different … ignore",
+    "favorite … recall",
+    "different … recall",
+    "familiar … forget"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Our tastes are social. Even when you first drank milk, there was the milk, yes, but there was also the person behind the milk who will have presumably either made or messed up your relationship with food for the couple of decades after that. We learn to eat from our families and friends, at school and in work. A village develops a particular recipe for an apple pie — one that nobody outside the village likes, but who cares? We want these things not just because of what they are, but who we are. Tastes spread like this, person to person, like viruses, almost irrespective of the qualities of the food involved. We observe other people in their food lives, often judgmentally. Nothing turns me off something quicker than the wrong people liking it, by which I mean people almost identical to me in every respect, in a way that doesn’t flatter me. I avoided the viral chopped salad moment of 2024 by the skin of my teeth.\n* flatter: 돋보이게 하다 ** viral: 바이러스처럼 퍼지는",
+   "q": "글에서 필자가 마을의 사과파이를 예로 든 목적으로 가장 적절한 것은?",
+   "choices": [
+    "마을마다 사과파이 맛이 크게 다르다는 것을 알리려고",
+    "좋은 조리법이 널리 퍼지는 과정을 설명하려고",
+    "사과파이를 맛있게 굽는 비결을 소개하려고",
+    "마을 밖 사람들의 입맛이 더 까다롭다고 비판하려고",
+    "우리가 누구인지가 입맛을 정한다는 것을 보이려고"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Our tastes are social. Even when you first drank milk, there was the milk, yes, but there was also the person behind the milk who will have presumably either made or messed up your relationship with food for the couple of decades after that. We learn to eat from our families and friends, at school and in work. A village develops a particular recipe for an apple pie — one that nobody outside the village likes, but who cares? We want these things not just because of what they are, but who we are. Tastes spread like this, person to person, like viruses, almost irrespective of the qualities of the food involved. We observe other people in their food lives, often judgmentally. Nothing turns me off something quicker than the wrong people liking it, by which I mean people almost identical to me in every respect, in a way that doesn’t flatter me. I avoided the viral chopped salad moment of 2024 by the skin of my teeth.\n* flatter: 돋보이게 하다 ** viral: 바이러스처럼 퍼지는",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "우리의 입맛은 사회적인 것이다.",
+    "입맛은 바이러스처럼 사람에서 사람으로 퍼진다.",
+    "우리는 남의 식생활에 거의 관심을 두지 않는다.",
+    "처음 우유를 마실 때에도 그 뒤에는 사람이 있었다.",
+    "우리는 학교와 직장에서도 먹는 법을 배운다."
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "One of the most fascinating and empowering insights in Stoic philosophy is that our emotions are not random; they arise from our judgments. This may sound surprising, especially if you’ve ever felt overwhelmed by anger, fear, or sadness. But the Stoics taught that emotions aren’t just automatic reactions. They’re shaped by how we interpret events. Here’s how it works: something happens, you interpret what it means, and that interpretation triggers an emotional response. For example: If someone criticizes you, you may feel angry not due to the words themselves but because you perceive the comment as unfair or threatening. If you lose a job, you might feel devastated not simply because of the job loss but because you believe it defines your worth or future. Change the judgment, and you change the emotion. This doesn’t mean suppressing how you feel; it means examining the story you tell yourself and choosing one that serves you better.\n* devastate: 망연자실하게 하다 ** suppress: 억누르다",
+   "q": "글에 따르면, 감정이 생기는 과정을 차례대로 바르게 나타낸 것은?",
+   "choices": [
+    "사건 → 해석 → 감정 반응",
+    "감정 반응 → 사건 → 해석",
+    "해석 → 사건 → 감정 반응",
+    "사건 → 감정 반응 → 해석",
+    "감정 반응 → 해석 → 사건"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "One of the most fascinating and empowering insights in Stoic philosophy is that our emotions are not random; they arise from our judgments. This may sound surprising, especially if you’ve ever felt overwhelmed by anger, fear, or sadness. But the Stoics taught that emotions aren’t just automatic reactions. They’re shaped by how we interpret events. Here’s how it works: something happens, you interpret what it means, and that interpretation triggers an emotional response. For example: If someone criticizes you, you may feel angry not due to the words themselves but because you perceive the comment as unfair or threatening. If you lose a job, you might feel devastated not simply because of the job loss but because you believe it defines your worth or future. Change the judgment, and you change the emotion. This doesn’t mean suppressing how you feel; it means examining the story you tell yourself and choosing one that serves you better.\n* devastate: 망연자실하게 하다 ** suppress: 억누르다",
+   "q": "다음 글의 내용과 일치하지 않는 것은?",
+   "choices": [
+    "분노나 두려움에 압도된 적이 있다면 이 생각이 놀랍게 들릴 수 있다.",
+    "스토아학파는 감정이 단순한 자동 반응이 아니라고 가르쳤다.",
+    "비판받을 때 화가 나는 것은 그 말을 불공정하다고 여기기 때문일 수 있다.",
+    "필자는 감정을 억누르는 것이 가장 좋은 방법이라고 말한다.",
+    "일자리를 잃으면 망연자실함을 느낄 수 있다."
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "One of the most fascinating and empowering insights in Stoic philosophy is that our emotions are not random; they arise from our judgments. This may sound surprising, especially if you’ve ever felt overwhelmed by anger, fear, or sadness. But the Stoics taught that emotions aren’t just automatic reactions. They’re shaped by how we interpret events. Here’s how it works: something happens, you interpret what it means, and that interpretation triggers an emotional response. For example: If someone criticizes you, you may feel angry not due to the words themselves but because you perceive the comment as unfair or threatening. If you lose a job, you might feel devastated not simply because of the job loss but because you believe it defines your worth or future. Change the judgment, and you change the emotion. This doesn’t mean suppressing how you feel; it means examining the story you tell yourself and choosing one that serves you better.\n* devastate: 망연자실하게 하다 ** suppress: 억누르다",
+   "q": "글의 마지막 문장 ‘choosing one that serves you better’에서 one이 가리키는 것으로 가장 적절한 것은?",
+   "choices": [
+    "당신이 느끼는 슬픔과 분노",
+    "자신에게 하는 이야기",
+    "당신을 비판한 사람",
+    "당신이 잃어버린 일자리",
+    "스토아학파의 오랜 철학"
+   ],
+   "ans": "②"
   }
  ],
  "writing": [
@@ -1179,6 +2023,154 @@
    "k": "fix",
    "q": "Many people gather at the river every spring take pictures of the cherry blossoms along the bank.",
    "ans": "take → to take (taking)"
+  },
+  {
+   "k": "arrange",
+   "ko": "나는 그 작은 섬 근처에서 처음으로 돌고래를 본 것을 결코 잊지 못할 것이다.",
+   "bogi": "for the first time near the small island / see dolphins / I will never forget",
+   "ans": "I will never forget seeing dolphins for the first time near the small island.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "어린아이들이 그렇게 긴 영화를 끝까지 앉아서 보는 것은 쉽지 않다.",
+   "bogi": "to sit through such a long movie / for young children / it is not easy",
+   "ans": "It is not easy for young children to sit through such a long movie.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "학생들은 헌책을 팔아 홍수 피해자들을 위한 돈을 모으기로 결정했다.",
+   "bogi": "decide / the students / to raise money for the flood victims by sell their old books",
+   "ans": "The students decided to raise money for the flood victims by selling their old books.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 문제는 너무 어려워서 우리 반 누구도 선생님의 도움 없이는 풀 수 없었다.",
+   "bogi": "too difficult / the problem was / for anyone in our class to solve without the teacher’s help",
+   "ans": "The problem was too difficult for anyone in our class to solve without the teacher’s help.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "새 휴대폰을 사는 대신, 우리 형은 쓰던 휴대폰을 1년 더 계속 쓰기로 했다.",
+   "bogi": "to keep / my brother decided / use his old one for another year / instead of buy a new phone,",
+   "ans": "Instead of buying a new phone, my brother decided to keep using his old one for another year.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "저녁 식사 후 공원을 산책하는 것은 내가 긴 학교생활의 스트레스를 잊는 데 도움이 된다.",
+   "bogi": "forget the stress of a long school day / taking a walk in the park after dinner / helps me",
+   "ans": "Taking a walk in the park after dinner helps me forget the stress of a long school day.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 운전자는 국립공원으로 가는 길을 묻기 위해 주유소에 멈췄다.",
+   "bogi": "at a gas station to ask / for directions to the national park / the driver stopped",
+   "ans": "The driver stopped at a gas station to ask for directions to the national park.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "유감스럽게도 폭풍 때문에 콘서트가 취소되었다는 것을 알려 드립니다.",
+   "bogi": "that the concert has been canceled because of the storm / I regret / to tell you",
+   "ans": "I regret to tell you that the concert has been canceled because of the storm.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "부모님은 내가 여름 방학 동안 혼자 외국으로 여행하는 것에 반대하셨다.",
+   "bogi": "to my / my parents objected / travel alone to a foreign country during the summer vacation",
+   "ans": "My parents objected to my traveling alone to a foreign country during the summer vacation.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "시내의 새 과학관은 가족과 함께 한 번 이상 가 볼 만한 가치가 분명히 있다.",
+   "bogi": "is definitely worth / visit more than once with your family / the new science museum downtown",
+   "ans": "The new science museum downtown is definitely worth visiting more than once with your family.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "우리는 그 오래된 탑 꼭대기까지 좁은 계단을 오르는 데 거의 한 시간을 썼다.",
+   "bogi": "to the top of the old tower / we spent almost an hour / climb the narrow stairs",
+   "ans": "We spent almost an hour climbing the narrow stairs to the top of the old tower.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "그 유명한 배우는 온라인에 퍼진 소문에 관한 기자들의 어떤 질문에도 답하기를 거부했다.",
+   "bogi": "any questions from the reporters about the rumors that had spread online / the famous actor / refused to answer",
+   "ans": "The famous actor refused to answer any questions from the reporters about the rumors that had spread online.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "지구를 보호하기 위해, 우리는 매일 플라스틱 사용을 줄이려고 노력해야 한다.",
+   "bogi": "we should try / our use of plastic every day / to protect the earth, / to reduce",
+   "ans": "To protect the earth, we should try to reduce our use of plastic every day.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 학생은 시험 전날 밤 공부할 조용한 장소가 필요했다.",
+   "bogi": "to study on the night before the exam / a quiet place / the student needed",
+   "ans": "The student needed a quiet place to study on the night before the exam.",
+   "change": false
+  },
+  {
+   "k": "fix",
+   "q": "To read all the books on the summer reading list are a big challenge for most of the students in my class.",
+   "ans": "are → is"
+  },
+  {
+   "k": "fix",
+   "q": "The park needs more benches for elderly visitors to sit when they get tired during their morning walks.",
+   "ans": "to sit → to sit on"
+  },
+  {
+   "k": "fix",
+   "q": "My sister was very happy receive a long letter from her old friend who now lives in Australia.",
+   "ans": "receive → to receive"
+  },
+  {
+   "k": "fix",
+   "q": "Thank you for give me such a wonderful birthday present and a card full of warm words.",
+   "ans": "give → giving"
+  },
+  {
+   "k": "fix",
+   "q": "The municipal council plans building a new sports center next to the old train station to promote the health of local residents.",
+   "ans": "building → to build"
+  },
+  {
+   "k": "fix",
+   "q": "My family is considering to adopt a dog from the animal shelter in our neighborhood this spring.",
+   "ans": "to adopt → adopting"
+  },
+  {
+   "k": "fix",
+   "q": "I clearly remember to lock the front door this morning, but when I came back home, it was wide open.",
+   "ans": "to lock → locking"
+  },
+  {
+   "k": "fix",
+   "q": "When it comes to cook, my older brother is much better than anyone else in our family.",
+   "ans": "cook → cooking"
+  },
+  {
+   "k": "fix",
+   "q": "It was very kind for the bus driver to wait for the old man who was running toward the bus stop.",
+   "ans": "for → of"
+  },
+  {
+   "k": "fix",
+   "q": "My father spends an hour to read the newspaper every morning before he leaves for work.",
+   "ans": "to read → reading"
   }
  ],
  "translation": [
@@ -1199,8 +2191,18 @@
   },
   {
    "k": "tr",
+   "q": "Revision helps everyone see what they have and use what they own.",
+   "ans": "정리는 모든 사람이 자신이 가진 것을 보고 소유한 것을 쓰도록 돕는다."
+  },
+  {
+   "k": "tr",
    "q": "When there’s too much to see, too much to step over, and too much input, kids have a hard time making a choice.",
    "ans": "볼 것이 너무 많고, 넘어 다녀야 할 것이 너무 많고, 들어오는 자극이 너무 많으면, 아이들은 선택을 하는 데 어려움을 겪는다."
+  },
+  {
+   "k": "tr",
+   "q": "Streamlining a play space is so important.",
+   "ans": "놀이 공간을 간소화하는 것은 매우 중요하다."
   },
   {
    "k": "tr",
@@ -1259,6 +2261,16 @@
   },
   {
    "k": "tr",
+   "q": "Even microscopic changes add up over time.",
+   "ans": "아주 작은 변화조차 시간이 지나면 쌓인다."
+  },
+  {
+   "k": "tr",
+   "q": "If you study in different places, that helps create variety, and that rich experience can reinforce what you are learning.",
+   "ans": "여러 장소에서 공부하면, 그것은 다양성을 만들어 내는 데 도움이 되고, 그 풍부한 경험은 당신이 배우고 있는 것을 강화할 수 있다."
+  },
+  {
+   "k": "tr",
    "q": "When several college students told us they did school work in different places rather than in some favorite nook, that habit reflected the research on learning.",
    "ans": "몇몇 대학생들이 자신들은 어떤 좋아하는 구석진 곳이 아니라 여러 장소에서 학교 공부를 했다고 우리에게 말했을 때, 그 습관은 학습에 관한 연구를 반영하고 있었다."
   },
@@ -1266,6 +2278,11 @@
    "k": "tr",
    "q": "Numerous experiments have found that if learners simply study in at least two different places, they are more likely to recall the material.",
    "ans": "수많은 실험에서 학습자들이 그저 최소한 두 곳의 다른 장소에서 공부하기만 해도 학습 자료를 기억해 낼 가능성이 더 높다는 것이 밝혀졌다."
+  },
+  {
+   "k": "tr",
+   "q": "In one of the first such trials, two different groups studied a list of words.",
+   "ans": "그러한 최초의 실험 중 하나에서, 서로 다른 두 집단이 단어 목록을 공부했다."
   },
   {
    "k": "tr",
@@ -1299,8 +2316,18 @@
   },
   {
    "k": "tr",
+   "q": "We want these things not just because of what they are, but who we are.",
+   "ans": "우리는 이것들을 그것이 무엇인지 때문만이 아니라 우리가 누구인지 때문에 원한다."
+  },
+  {
+   "k": "tr",
    "q": "Tastes spread like this, person to person, like viruses, almost irrespective of the qualities of the food involved.",
    "ans": "입맛은 이런 식으로, 사람에서 사람으로, 바이러스처럼, 관련된 음식의 품질과는 거의 무관하게 퍼진다."
+  },
+  {
+   "k": "tr",
+   "q": "We observe other people in their food lives, often judgmentally.",
+   "ans": "우리는 다른 사람들의 식생활을 흔히 판단하는 눈으로 지켜본다."
   },
   {
    "k": "tr",
@@ -1311,6 +2338,11 @@
    "k": "tr",
    "q": "One of the most fascinating and empowering insights in Stoic philosophy is that our emotions are not random; they arise from our judgments.",
    "ans": "스토아 철학에서 가장 매혹적이고 힘을 주는 통찰 중 하나는 우리의 감정이 무작위적이지 않다는 것, 즉 감정은 우리의 판단에서 생겨난다는 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "This may sound surprising, especially if you’ve ever felt overwhelmed by anger, fear, or sadness.",
+   "ans": "이것은, 특히 분노나 두려움, 슬픔에 압도된 적이 있다면, 놀랍게 들릴 수 있다."
   },
   {
    "k": "tr",
@@ -1326,6 +2358,16 @@
    "k": "tr",
    "q": "For example: If someone criticizes you, you may feel angry not due to the words themselves but because you perceive the comment as unfair or threatening.",
    "ans": "예를 들어, 누군가 당신을 비판하면, 당신은 그 말 자체 때문이 아니라 그 말을 불공정하거나 위협적이라고 인식하기 때문에 화가 날 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "If you lose a job, you might feel devastated not simply because of the job loss but because you believe it defines your worth or future.",
+   "ans": "일자리를 잃으면, 당신은 단지 실직 때문이 아니라 그것이 당신의 가치나 미래를 규정한다고 믿기 때문에 망연자실할 수 있다."
+  },
+  {
+   "k": "tr",
+   "q": "Change the judgment, and you change the emotion.",
+   "ans": "판단을 바꿔라, 그러면 감정이 바뀐다."
   },
   {
    "k": "tr",

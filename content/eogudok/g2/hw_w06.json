@@ -369,6 +369,196 @@
    "hint": "a",
    "ans": "anticipate",
    "ko": "주최 측은 그렇게 많은 사람이 올 줄 예상하지 못해서, 많은 방문객이 얼어붙을 듯한 비를 맞으며 한 시간 넘게 홀 밖에서 기다려야 했다."
+  },
+  {
+   "k": "context",
+   "q": "Because the survey included only fifty people, the researchers could not ____ claim that the results applied to the whole population.",
+   "hint": "v",
+   "ans": "validly",
+   "ko": "그 조사는 50명만 포함했기 때문에, 연구자들은 그 결과가 전체 인구에 적용된다고 타당하게 주장할 수 없었다."
+  },
+  {
+   "k": "context",
+   "q": "Many critics agree that the film is far ____ to the original novel, which is unusual for a movie based on a famous book.",
+   "hint": "s",
+   "ans": "superior",
+   "ko": "많은 비평가는 그 영화가 원작 소설보다 훨씬 낫다는 데 동의하는데, 유명한 책을 바탕으로 한 영화로서는 드문 일이다."
+  },
+  {
+   "k": "context",
+   "q": "Very few people ____ the patience and skill required to restore ancient manuscripts by hand, so such experts are in high demand.",
+   "hint": "p",
+   "ans": "possess",
+   "ko": "고대 필사본을 손으로 복원하는 데 필요한 인내심과 기술을 지닌 사람은 아주 드물어서, 그런 전문가는 수요가 많다."
+  },
+  {
+   "k": "context",
+   "q": "The new stadium has a seating ____ of sixty thousand, making it the largest sports venue in the country and a likely host for the next Olympic Games.",
+   "hint": "c",
+   "ans": "capacity",
+   "ko": "새 경기장은 6만 석 규모의 수용 능력을 갖추어, 그 나라에서 가장 큰 경기장이자 다음 올림픽의 유력한 개최지가 되었다."
+  },
+  {
+   "k": "context",
+   "q": "Voters were angry that the new government had failed to ____ a single promise it made during the election campaign.",
+   "hint": "f",
+   "ans": "fulfill",
+   "ko": "유권자들은 새 정부가 선거 운동 중에 한 약속을 하나도 지키지 못한 것에 화가 났다."
+  },
+  {
+   "k": "context",
+   "q": "Nutritionists say that people should get their vitamins from food and use a ____ only when their diet cannot provide enough of a particular vitamin.",
+   "hint": "s",
+   "ans": "supplement",
+   "ko": "영양사들은 사람들이 비타민을 음식에서 얻고, 식단으로 특정 비타민을 충분히 얻을 수 없을 때만 보충제를 써야 한다고 말한다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ of heat waves in southern Europe has increased sharply over the past three decades, with dangerous summers now occurring almost every year.",
+   "hint": "f",
+   "ans": "frequency",
+   "ko": "지난 30년 동안 남유럽에서 폭염의 빈도가 급격히 늘어, 이제는 위험한 여름이 거의 해마다 찾아온다."
+  },
+  {
+   "k": "context",
+   "q": "From the muddy boots by the door, the detective drew the ____ that someone had recently come into the house from the garden.",
+   "hint": "i",
+   "ans": "inference",
+   "ko": "문 옆의 진흙 묻은 장화를 보고, 형사는 누군가 최근에 정원에서 집 안으로 들어왔다는 추론을 끌어냈다."
+  },
+  {
+   "k": "context",
+   "q": "Doctors advise migraine patients to take the medicine within an hour of the ____ of symptoms, before the pain becomes severe.",
+   "hint": "o",
+   "ans": "onset",
+   "ko": "의사들은 편두통 환자들에게 증상이 시작된 지 한 시간 안에, 통증이 심해지기 전에 약을 먹으라고 권한다."
+  },
+  {
+   "k": "context",
+   "q": "After hours of heated argument, common sense finally ____, and the two sides agreed to a compromise.",
+   "hint": "p",
+   "ans": "prevailed",
+   "ko": "몇 시간의 격론 끝에 마침내 상식이 이겨, 양측은 타협에 합의했다."
+  },
+  {
+   "k": "context",
+   "q": "Computers that have not installed the latest security updates are especially ____ to attacks by hackers.",
+   "hint": "v",
+   "ans": "vulnerable",
+   "ko": "최신 보안 업데이트를 설치하지 않은 컴퓨터는 해커의 공격에 특히 취약하다."
+  },
+  {
+   "k": "context",
+   "q": "Incheon’s official name is Incheon ____ City, a title that is given only to the largest cities in Korea.",
+   "hint": "M",
+   "ans": "Metropolitan",
+   "ko": "인천의 공식 이름은 인천광역시로, 이 명칭은 한국에서 가장 큰 도시들에만 주어진다."
+  },
+  {
+   "k": "context",
+   "q": "The secret ____ in her famous kimchi is a small amount of grated pear, which makes it slightly sweet and refreshing.",
+   "hint": "i",
+   "ans": "ingredient",
+   "ko": "그녀의 유명한 김치에 들어가는 비밀 재료는 약간의 간 배로, 김치를 살짝 달고 상큼하게 만든다."
+  },
+  {
+   "k": "context",
+   "q": "After graduating, she found a job in ____, selling clothes and shoes to customers at a large department store downtown.",
+   "hint": "r",
+   "ans": "retail",
+   "ko": "졸업한 뒤 그녀는 소매업에 일자리를 얻어, 시내의 큰 백화점에서 손님들에게 옷과 신발을 팔았다."
+  },
+  {
+   "k": "context",
+   "q": "Thanks to better sanitation and vaccines, infant ____ in the country has fallen by more than ninety percent since 1960.",
+   "hint": "m",
+   "ans": "mortality",
+   "ko": "더 나은 위생 시설과 백신 덕분에, 그 나라의 영아 사망률은 1960년 이후 90퍼센트 넘게 떨어졌다."
+  },
+  {
+   "k": "context",
+   "q": "In their rush to finish the project on time, the engineers ____ a small crack in the foundation, which later caused serious problems.",
+   "hint": "o",
+   "ans": "overlooked",
+   "ko": "프로젝트를 제때 끝내려고 서두르다가, 기술자들은 기초의 작은 금을 간과했고, 그것이 나중에 심각한 문제를 일으켰다."
+  },
+  {
+   "k": "context",
+   "q": "The painting has been in the ____ of the same family for nearly three hundred years and has never been shown in public.",
+   "hint": "p",
+   "ans": "possession",
+   "ko": "그 그림은 거의 300년 동안 같은 집안이 소유해 왔으며 한 번도 대중에게 공개된 적이 없다."
+  },
+  {
+   "k": "context",
+   "q": "The ____ of the new tax law for ordinary families are still unclear, so many people are waiting for experts to explain them.",
+   "hint": "i",
+   "ans": "implications",
+   "ko": "새 세법이 일반 가정에 미칠 영향은 아직 분명하지 않아서, 많은 사람이 전문가들이 그것을 설명해 주기를 기다리고 있다."
+  },
+  {
+   "k": "context",
+   "q": "The best doctors combine scientific knowledge with ____, the ability to feel the suffering of their patients and the desire to relieve it.",
+   "hint": "c",
+   "ans": "compassion",
+   "ko": "가장 훌륭한 의사는 과학 지식에 연민, 즉 환자의 고통을 함께 느끼는 능력과 그것을 덜어 주려는 마음을 겸비한다."
+  },
+  {
+   "k": "context",
+   "q": "Thousands of fans waited outside the stadium for hours in ____ of the band’s arrival, singing their songs in the rain.",
+   "hint": "a",
+   "ans": "anticipation",
+   "ko": "수천 명의 팬이 그 밴드가 도착하기를 기대하며 빗속에서 그들의 노래를 부르면서 경기장 밖에서 몇 시간 동안 기다렸다."
+  },
+  {
+   "k": "spell",
+   "q": "우월성, 우위 (명사, 「우월한, 더 나은」의 명사형)",
+   "ans": "superiority"
+  },
+  {
+   "k": "spell",
+   "q": "소유, 소유물 (명사, 「소유하다, 지니다」의 명사형)",
+   "ans": "possession"
+  },
+  {
+   "k": "spell",
+   "q": "잦은, 빈번한 (형용사, 「빈도」의 형용사형)",
+   "ans": "frequent"
+  },
+  {
+   "k": "spell",
+   "q": "추론하다 (동사, 「추론」의 동사형)",
+   "ans": "infer"
+  },
+  {
+   "k": "spell",
+   "q": "암시하다, 함축하다 (동사, 「영향, 함의」의 동사형)",
+   "ans": "imply"
+  },
+  {
+   "k": "spell",
+   "q": "동정심 많은, 인정 많은 (형용사, 「연민」의 형용사형)",
+   "ans": "compassionate"
+  },
+  {
+   "k": "spell",
+   "q": "보상(금) (명사, 「보상하다」의 명사형)",
+   "ans": "compensation"
+  },
+  {
+   "k": "spell",
+   "q": "예상, 기대 (명사, 「예상하다」의 명사형)",
+   "ans": "anticipation"
+  },
+  {
+   "k": "spell",
+   "q": "취약한, 연약한 (형용사, 「취약성, 연약함」의 형용사형)",
+   "ans": "vulnerable"
+  },
+  {
+   "k": "spell",
+   "q": "부족한, 결핍된 (형용사, 「결함, 부족」의 형용사형)",
+   "ans": "deficient"
   }
  ],
  "grammar": [
@@ -594,8 +784,8 @@
   },
   {
    "k": "ox",
-   "q": "Exhausted after the night shift, he fell asleep on the sofa with the television <u>turning</u> on.",
-   "ans": "X → turned"
+   "q": "Exhausted after the night shift, he fell asleep on the sofa with the television <u>turned</u> on.",
+   "ans": "O"
   },
   {
    "k": "ox",
@@ -670,6 +860,306 @@
   {
    "k": "mcq",
    "q": "The fire <u>①started</u> in a small restaurant on the first floor late on Friday night. <u>②Alarmed</u> by the thick smoke, the residents of the building rushed outside in their pajamas. The firefighters <u>③arrived</u> at the scene found that the flames had already spread to the third floor. <u>④Working</u> for more than five hours, they finally put out the fire early the next morning. Fortunately, no one was seriously injured, although several people were taken to the hospital, <u>⑤suffering</u> from smoke inhalation.",
+   "ans": "③"
+  },
+  {
+   "k": "pick",
+   "q": "The [ fallen / falling ] leaves that had piled up on the mountain trail since early autumn made it slippery and hazardous for the hikers descending after a prolonged period of heavy rain.",
+   "ans": "fallen"
+  },
+  {
+   "k": "pick",
+   "q": "The [ boiling / boiled ] water in the pot overflowed onto the stove while the cook was answering an urgent phone call in the next room.",
+   "ans": "boiling"
+  },
+  {
+   "k": "pick",
+   "q": "The volunteers [ distributed / distributing ] food and blankets to the flood victims in the devastated region worked for twenty consecutive hours without a single break.",
+   "ans": "distributing"
+  },
+  {
+   "k": "pick",
+   "q": "Several of the paintings [ displaying / displayed ] in the main hall of the gallery were created by artists who were completely unknown during their lifetimes but are now internationally renowned.",
+   "ans": "displayed"
+  },
+  {
+   "k": "pick",
+   "q": "The number of tourists [ visited / visiting ] the island has doubled since the new bridge opened, causing serious congestion on the island’s narrow roads every summer.",
+   "ans": "visiting"
+  },
+  {
+   "k": "pick",
+   "q": "The final episode of the drama was so [ disappointed / disappointing ] that thousands of viewers posted angry comments on the broadcaster’s website.",
+   "ans": "disappointing"
+  },
+  {
+   "k": "pick",
+   "q": "[ Frustrated / Frustrating ] by the endless delays and the lack of transparent information, several passengers demanded a full refund from the airline at the information desk.",
+   "ans": "Frustrated"
+  },
+  {
+   "k": "pick",
+   "q": "The children were so [ fascinating / fascinated ] by the dinosaur skeletons in the museum that they did not want to leave at closing time.",
+   "ans": "fascinated"
+  },
+  {
+   "k": "pick",
+   "q": "Walking past the abandoned house late at night, I heard someone [ playing / played ] the piano in a room with no lights on, and I ran home terrified.",
+   "ans": "playing"
+  },
+  {
+   "k": "pick",
+   "q": "The hospital had all of its old prescription records [ scanning / scanned ] and stored on secure computers to protect the privacy of its patients.",
+   "ans": "scanned"
+  },
+  {
+   "k": "pick",
+   "q": "The heavy traffic kept the ambulance [ stuck / sticking ] on the bridge for almost twenty minutes, so the patient arrived at the hospital dangerously late.",
+   "ans": "stuck"
+  },
+  {
+   "k": "pick",
+   "q": "[ Arrived / Arriving ] at the station ten minutes late, the travelers discovered that the last train to the coast had already left and that no taxis were available.",
+   "ans": "Arriving"
+  },
+  {
+   "k": "pick",
+   "q": "[ Having / Had ] a severe headache and a high fever, the student asked the teacher for permission to leave the exam room early.",
+   "ans": "Having"
+  },
+  {
+   "k": "pick",
+   "q": "The orchestra performed for two hours without an intermission, [ receiving / received ] a standing ovation from the audience at the end of the concert.",
+   "ans": "receiving"
+  },
+  {
+   "k": "pick",
+   "q": "[ Using / Used ] the latest satellite data, the scientists were able to predict the path of the typhoon with remarkable accuracy.",
+   "ans": "Using"
+  },
+  {
+   "k": "pick",
+   "q": "[ Writing / Written ] in a mixture of Latin and old French, the medieval manuscript took a team of scholars nearly ten years to translate.",
+   "ans": "Written"
+  },
+  {
+   "k": "pick",
+   "q": "[ Having lost / Losing ] his wallet on the subway the day before, the young man had to borrow money from a colleague to buy lunch.",
+   "ans": "Having lost"
+  },
+  {
+   "k": "pick",
+   "q": "[ Wanting not / Not wanting ] to wake the sleeping baby, the parents whispered to each other and walked around the apartment on tiptoe.",
+   "ans": "Not wanting"
+  },
+  {
+   "k": "pick",
+   "q": "[ Having been warned / Having warned ] about the hazardous currents by the lifeguards, the swimmers stayed close to the shore for the rest of the afternoon.",
+   "ans": "Having been warned"
+  },
+  {
+   "k": "pick",
+   "q": "[ There being / Being ] no taxis available after midnight, the tourists had to walk back to their hotel through the empty streets.",
+   "ans": "There being"
+  },
+  {
+   "k": "pick",
+   "q": "The driver waited outside the school gate with the engine [ run / running ], ready to leave as soon as the children came out.",
+   "ans": "running"
+  },
+  {
+   "k": "pick",
+   "q": "The old woman dozed in her armchair by the window, with a cup of tea slowly [ cooled / cooling ] on the small table beside her.",
+   "ans": "cooling"
+  },
+  {
+   "k": "pick",
+   "q": "When [ asked / asking ] about the rumors at the press conference, the actor smiled and said that he had no plans to retire anytime soon.",
+   "ans": "asked"
+  },
+  {
+   "k": "pick",
+   "q": "Before [ signed / signing ] any rental contract, read every page carefully and ask a lawyer about anything you do not fully understand.",
+   "ans": "signing"
+  },
+  {
+   "k": "pick",
+   "q": "If [ stored / storing ] in a cool, dry place away from sunlight, the medicine will remain effective for up to three years, according to the pharmaceutical company.",
+   "ans": "stored"
+  },
+  {
+   "k": "pick",
+   "q": "[ Judging / Judged ] from the dark clouds gathering over the hills, it is likely to rain heavily before the end of the afternoon.",
+   "ans": "Judging"
+  },
+  {
+   "k": "pick",
+   "q": "[ Comparing / Compared ] with the old diesel model, the new electric bus produces far less noise, uses substantially less energy, and needs to be charged only once a day.",
+   "ans": "Compared"
+  },
+  {
+   "k": "pick",
+   "q": "[ Generally spoken / Generally speaking ], students who read for pleasure develop a substantially richer vocabulary than those who read only to prepare for exams.",
+   "ans": "Generally speaking"
+  },
+  {
+   "k": "pick",
+   "q": "The documents found in the attic of the abandoned house [ revealing / revealed ] that the family had hidden refugees there during the war.",
+   "ans": "revealed"
+  },
+  {
+   "k": "pick",
+   "q": "Any student wishing to change courses after the first week of the semester [ must submit / submitting ] a written request and pay any additional tuition at the academic office.",
+   "ans": "must submit"
+  },
+  {
+   "k": "ox",
+   "q": "The <u>exciting</u> fans rushed onto the field as soon as the referee blew the final whistle, celebrating the team’s first championship in forty years.",
+   "ans": "X → excited"
+  },
+  {
+   "k": "ox",
+   "q": "The <u>damaged</u> houses along the coast will be renovated with funds provided by the central government and several international charities.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The man <u>stood</u> at the bus stop in the pouring rain was holding an umbrella over the elderly woman beside him.",
+   "ans": "X → standing"
+  },
+  {
+   "k": "ox",
+   "q": "The medical team <u>sent</u> to the earthquake zone included surgeons and nurses from twelve different countries, all of whom worked without pay to treat and evacuate the injured.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "Most of the audience found the director’s three-hour speech <u>bored</u>, and many of them checked their phones while it was going on.",
+   "ans": "X → boring"
+  },
+  {
+   "k": "ox",
+   "q": "The researchers were <u>surprised</u> to find that the ancient seeds could still grow after two thousand years in the desert, which challenged earlier beliefs about the longevity of seeds.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The constant noise from the construction site next door kept the baby <u>cried</u> for most of the night, so the exhausted parents filed a complaint with the municipal office.",
+   "ans": "X → crying"
+  },
+  {
+   "k": "ox",
+   "q": "Before the wedding, the bride had her dress <u>altered</u> by a tailor because it was slightly too long.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Felt</u> tired after the rigorous hike, the students went to bed right after dinner without even taking a shower.",
+   "ans": "X → Feeling"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Living</u> right next to the airport, the family has learned to sleep through the noise of planes taking off late at night.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Locating</u> on a small island in the Pacific, the research station can be reached only by boat or helicopter, and supplies are delivered just once a month.",
+   "ans": "X → Located"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Encouraged</u> by her teacher, the shy student entered the national speech contest and, to everyone’s surprise, won second prize with a speech about her grandmother.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Not having eaten</u> anything since breakfast, the hikers were extremely hungry by the time they reached the village at sunset.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Having been finished</u> the marathon, the exhausted runners lay down on the grass and drank as much water as they could.",
+   "ans": "X → Having finished"
+  },
+  {
+   "k": "ox",
+   "q": "The game <u>having been</u> canceled because of the storm, the fans received full refunds within a week, along with free tickets for the next match.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The boy sat on the park bench with his legs <u>crossing</u> and a comic book open in his hands.",
+   "ans": "X → crossed"
+  },
+  {
+   "k": "ox",
+   "q": "<u>While driving</u> through the mountains at dawn, we saw a family of deer crossing the road in front of our car.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Giving</u> the high cost of living and rising inflation in the capital, it is not surprising that many young workers are moving to smaller cities.",
+   "ans": "X → Given"
+  },
+  {
+   "k": "ox",
+   "q": "<u>Considering</u> how little time and money they had, the students did a remarkable job on their science project, which won first prize at the regional fair.",
+   "ans": "O"
+  },
+  {
+   "k": "ox",
+   "q": "The new rules announced by the school last week <u>banning</u> the use of smartphones in classrooms, during exams, and even in the cafeteria at lunchtime.",
+   "ans": "X → ban"
+  },
+  {
+   "k": "mcq",
+   "q": "The festival <u>①held</u> in the old town every October attracts thousands of visitors from abroad. Streets <u>②decorated</u> with lanterns glow beautifully at night, and local musicians perform traditional songs in the squares. <u>③Encouraged</u> by its success, the city plans to extend the festival to two weeks next year. Many shop owners, however, complain that the noise and crowds make those weeks <u>④exhausting</u> for residents. Some residents have even asked the city to keep the main streets <u>⑤closing</u> to visitors after ten at night.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "The bridge <u>①connecting</u> the island to the mainland was finally completed last month. <u>②Building</u> by a team of engineers from five countries, it is now the longest bridge in Asia. Drivers <u>③crossing</u> it can now reach the international airport in only twenty minutes, instead of spending over an hour on the old ferry. Residents, <u>④pleased</u> with the shorter travel time, held a party to celebrate the opening, with fireworks <u>⑤lighting</u> up the sky above the sea.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Having worked</u> as a nurse for thirty years, my aunt knows how to stay calm in an emergency. Last year, she saw an old man <u>②lying</u> on the sidewalk outside a supermarket. <u>③Kneeling</u> beside him on the cold pavement, she checked his breathing and pulse and called an ambulance without a moment’s hesitation. The man, <u>④taking</u> to the hospital within ten minutes, made a full recovery. His family, deeply <u>⑤moved</u> by her kindness, later visited her at home with flowers and a long handwritten letter of thanks.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Interesting</u> in the history of their city, the students visited the national museum on Saturday. The guide <u>②leading</u> the tour explained how the city had changed over five hundred years. The students found the old maps <u>③displayed</u> in the main hall especially fascinating. <u>④Asked</u> what they had learned, most of them said that they had never realized how small the city once was. <u>⑤Judging</u> from their excited reactions and the long reports they wrote afterwards, the trip was a great success.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "A study <u>①conducted</u> by researchers in Busan found that many high school students check their phones more than a hundred times a day. Parents, <u>②worried</u> about the effects on their children’s health, are looking for solutions. Some schools have started to keep students’ phones <u>③locking</u> in boxes during class. <u>④Compared</u> with students at other schools, students at these schools report better concentration and less anxiety. <u>⑤Generally speaking</u>, teachers strongly support the rule, although some students find it annoying and want it to be relaxed during lunch breaks.",
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "q": "The storm <u>①approaching</u> the coast is expected to bring heavy rain and strong winds tonight. <u>②Warned</u> by the weather service, many residents have already left their homes for safer areas. Those <u>③remaining</u> in the town have covered their windows with wooden boards and stored ample supplies of food and water. <u>④Having experienced</u> a similar storm five years ago, the older residents know how dangerous it can be. The authorities have asked everyone to stay indoors with their emergency bags <u>⑤packing</u> and ready by the door.",
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Shocking</u> by the rising number of accidents near schools, the city has decided to lower the speed limit in all school zones. Drivers <u>②caught</u> speeding in these areas will have to pay a heavy fine. Surveillance cameras <u>③installed</u> at major crossings will record the speed and license plate of every passing car. <u>④Considering</u> the danger to young children, most parents strongly support the new rule, and some have even asked for stricter penalties. Some drivers, however, find the lower limit <u>⑤frustrating</u> during the morning rush hour.",
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "q": "<u>①Not knowing</u> anyone in the new city, the exchange student felt lonely during her first month at university. One day, she saw a poster <u>②advertising</u> a hiking club for international students. <u>③Excited</u> by the idea of exploring the mountains around the city, she joined the club the very next day. On her first hike, she found the other members very <u>④welcomed</u>, and she soon made many new friends. <u>⑤Looking</u> back now, she says that joining the club was the best decision she made that year.",
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "q": "The library has a large collection of diaries <u>①kept</u> by sailors in the nineteenth century. Many of the diaries, <u>②discovering</u> in an old warehouse in 1990, describe long voyages around Africa. <u>③Moved</u> by their stories, a writer turned some of them into a popular novel. Visitors <u>④reading</u> the diaries in the exhibition are often surprised by how hard life at sea was. <u>⑤Given</u> their historical value, the diaries are now stored in a special room with controlled temperature.",
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "q": "Last summer, my family stayed in a small village <u>①surrounded</u> by rice fields. Every morning, we woke up to the sound of birds <u>②singing</u> outside our window. The village’s main street, <u>③lining</u> with old wooden houses, attracts many visitors from the city. <u>④Walking</u> along the narrow paths, we met farmers who invited us to share their lunch. <u>⑤Tired</u> but happy, we promised ourselves that we would return the next year.",
    "ans": "③"
   }
  ],
@@ -817,6 +1307,150 @@
    "bogi": "not as a duty / but as a way to reduce the stress of the day / exercise / many people now see",
    "ans": "Many people now see exercise not as a duty but as a way to reduce the stress of the day.",
    "change": false
+  },
+  {
+   "k": "chunk",
+   "q": "Only moral agents can be judged to be morally better or worse than others, and the others in question must be moral agents themselves.",
+   "ans": "[Only moral agents] can be judged / to be morally better or worse / than others, / and [the others in question] / must be moral agents themselves. / 오직 도덕적 행위자만이 다른 존재들보다 도덕적으로 더 낫거나 더 나쁘다고 판단될 수 있으며, 그 비교 대상이 되는 다른 존재들도 그 자체로 도덕적 행위자여야 한다."
+  },
+  {
+   "k": "chunk",
+   "q": "This would not be the case, however, if humans were being judged superior to animals and plants, since the latter are not moral agents.",
+   "ans": "[This] would not be the case, / however, / if humans were being judged / superior to animals and plants, / since the latter are not moral agents. / 그러나 인간이 동물과 식물보다 우월하다고 판단되고 있다면 이것은 사실이 아닐 텐데, 후자는 도덕적 행위자가 아니기 때문이다."
+  },
+  {
+   "k": "chunk",
+   "q": "However, the technical issues flagged in AI’s poor handling of higher duration and frequency silences, no less than the machine inference that silence can be filled with relevant sounds in some conversational situations, are both significant.",
+   "ans": "However, / [the technical issues / flagged in AI’s poor handling / of higher duration and frequency silences], / no less than the machine inference / that silence can be filled with relevant sounds / in some conversational situations, / are both significant. / 그러나 더 길고 잦은 침묵을 AI가 서툴게 처리하는 데서 드러난 기술적 문제는, 어떤 대화 상황에서는 침묵을 관련된 소리로 채울 수 있다는 기계의 추론 못지않게, 둘 다 중요하다."
+  },
+  {
+   "k": "chunk",
+   "q": "In this context at least, the AI may be starting to recognise silence not as an absence but as meaningful data.",
+   "ans": "In this context at least, / [the AI] may be starting / to recognise silence / not as an absence / but as meaningful data. / 적어도 이러한 맥락에서는, AI가 침묵을 없는 상태가 아니라 의미 있는 데이터로 인식하기 시작하고 있는지도 모른다."
+  },
+  {
+   "k": "chunk",
+   "q": "Psychotherapist Fran Weller describes grief work as “an act of devotion, rooted in love and compassion” that requires “an ongoing practice of deepening, attending and listening.”",
+   "ans": "[Psychotherapist Fran Weller] describes grief work / as “an act of devotion, / rooted in love and compassion” / that requires / “an ongoing practice / of deepening, attending and listening.” / 심리 치료사 Fran Weller는 애도 작업을 “사랑과 연민에 뿌리를 둔 헌신의 행위”로서 “깊어지고, 주의를 기울이고, 귀 기울이는 지속적인 실천”이 필요한 것이라고 묘사한다."
+  },
+  {
+   "k": "chunk",
+   "q": "But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal.",
+   "ans": "But [the short-term, obvious implications / of greater convenience] / made it easy / to overlook the long-term implications / of no longer having one person / fix food for the family / to eat together / at an evening meal. / 그러나 더 큰 편리함이라는 단기적이고 분명한 영향은, 가족이 저녁 식사에서 함께 먹도록 더 이상 한 사람이 음식을 준비하지 않게 되는 것의 장기적인 영향을 간과하기 쉽게 만들었다."
+  },
+  {
+   "k": "chunk",
+   "q": "The vaccines distributed to remote villages last winter were stored in solar-powered refrigerators donated by an international charity.",
+   "ans": "[The vaccines / distributed to remote villages / last winter] / were stored / in solar-powered refrigerators / donated by an international charity. / 지난겨울 외딴 마을들에 배포된 백신은 한 국제 자선 단체가 기부한 태양광 냉장고에 보관되었다."
+  },
+  {
+   "k": "chunk",
+   "q": "The new library being built near the station will include a rooftop garden and a reading room that is open twenty-four hours a day.",
+   "ans": "[The new library / being built near the station] / will include / a rooftop garden / and a reading room / that is open twenty-four hours a day. / 역 근처에 지어지고 있는 새 도서관에는 옥상 정원과 하루 24시간 여는 열람실이 들어설 것이다."
+  },
+  {
+   "k": "chunk",
+   "q": "The rising cost of tuition has made it nearly impossible for students from low-income families to attend private universities without scholarships.",
+   "ans": "[The rising cost of tuition] / has made it nearly impossible / for students from low-income families / to attend private universities / without scholarships. / 오르는 등록금 때문에 저소득 가정의 학생들은 장학금 없이 사립 대학에 다니는 것이 거의 불가능해졌다."
+  },
+  {
+   "k": "chunk",
+   "q": "The stone bridge over the river can be said to be the oldest structure in the city that is still used for its original purpose.",
+   "ans": "[The stone bridge over the river] / can be said / to be the oldest structure in the city / that is still used / for its original purpose. / 그 강 위의 돌다리는 지금도 원래 용도로 쓰이는 그 도시에서 가장 오래된 건축물이라고 할 수 있다."
+  },
+  {
+   "k": "chunk",
+   "q": "Many companies now regard older employees not as a burden but as a valuable source of experience and practical knowledge.",
+   "ans": "[Many companies] now regard older employees / not as a burden / but as a valuable source / of experience and practical knowledge. / 많은 회사가 이제 나이 든 직원을 짐이 아니라 경험과 실용적 지식의 소중한 원천으로 여긴다."
+  },
+  {
+   "k": "chunk",
+   "q": "Most of the plastic collected along the coast by volunteers last summer turned out to have come from fishing boats operating far offshore.",
+   "ans": "[Most of the plastic / collected along the coast / by volunteers last summer] / turned out / to have come from fishing boats / operating far offshore. / 지난여름 자원봉사자들이 해안을 따라 수거한 플라스틱 대부분은 먼바다에서 조업하는 어선에서 나온 것으로 밝혀졌다."
+  },
+  {
+   "k": "arrange",
+   "ko": "지난달 경매에서 팔린 그 그림은 그 화가가 파리로 이주하기 전에 그린, 가장 초기 작품 중 하나로 여겨진다.",
+   "bogi": "is believed to be / painted before he moved to Paris / one of the artist’s earliest works, / the painting sold at auction last month",
+   "ans": "The painting sold at auction last month is believed to be one of the artist’s earliest works, painted before he moved to Paris.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "기후 변화에 관한 회의에 초대된 과학자들은 서른 개가 넘는 나라에서 왔다.",
+   "bogi": "came from more than thirty countries / the scientists / invited to the conference on climate change",
+   "ans": "The scientists invited to the conference on climate change came from more than thirty countries.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 공장에서 만들어진 장난감 중 다수가 어린아이들에게 위험한 물질을 함유하고 있어서, 정부는 의무 회수를 명령했다.",
+   "bogi": "contained substances / so the government ordered a mandatory recall / many of the toys / dangerous to young children, / manufactured in the factory",
+   "ans": "Many of the toys manufactured in the factory contained substances dangerous to young children, so the government ordered a mandatory recall.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "지금 수리되고 있는 그 다리는 다음 달 말까지 차량 통행이 금지되므로, 운전자들은 대신 터널을 이용해야 한다.",
+   "bogi": "until the end of next month, / the bridge / so drivers should use the tunnel instead / will be closed to traffic / being repaired now",
+   "ans": "The bridge being repaired now will be closed to traffic until the end of next month, so drivers should use the tunnel instead.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "지금 시의회에서 논의되고 있는 그 제안은 대기 오염을 줄이기 위해 모든 경유 차량의 도심 운행을 금지할 것이다.",
+   "bogi": "to alleviate air pollution / would ban all diesel vehicles from the city center / the proposal / being debated in the city council",
+   "ans": "The proposal being debated in the city council would ban all diesel vehicles from the city center to alleviate air pollution.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "강한 바람 때문에 구조 헬리콥터가 다음 날 아침까지 산에 착륙할 수 없었다.",
+   "bogi": "for the rescue helicopter / to land on the mountain until the next morning / strong winds made it impossible",
+   "ans": "Strong winds made it impossible for the rescue helicopter to land on the mountain until the next morning.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "치솟는 연료비 때문에 작은 항공사들이 이익을 내기가 어려워져, 그중 몇 곳은 국제선 노선을 취소해야 했다.",
+   "bogi": "for small airlines / forcing several of them to cancel their international routes / to make a profit, / soaring fuel costs / have made it difficult",
+   "ans": "Soaring fuel costs have made it difficult for small airlines to make a profit, forcing several of them to cancel their international routes.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 오래된 성당은 전쟁 중에 심하게 훼손되었지만 그 나라에서 가장 아름다운 건물로 여겨질 수 있다.",
+   "bogi": "the most beautiful building in the country, / the old cathedral / although it was severely damaged during the war / can be considered to be",
+   "ans": "The old cathedral can be considered to be the most beautiful building in the country, although it was severely damaged during the war.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 전 대통령은 그 나라 역사상 가장 정직한 지도자 중 한 명이었다고 말해진다.",
+   "bogi": "one of the most honest leaders in the nation’s history / the former president / is said to have been",
+   "ans": "The former president is said to have been one of the most honest leaders in the nation’s history.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 코치는 실수를 실패가 아니라 배움의 일부로 보기 때문에, 연습 중에 선수들에게 절대 소리치지 않는다.",
+   "bogi": "not as failures / so he never shouts at his players during practice / but as a part of learning, / the coach sees / mistakes",
+   "ans": "The coach sees mistakes not as failures but as a part of learning, so he never shouts at his players during practice.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "많은 젊은이가 이제 해외여행을 사치가 아니라 교육의 필수적인 부분으로 여긴다.",
+   "bogi": "but as an essential part of their education / many young people now regard / not as a luxury / traveling abroad",
+   "ans": "Many young people now regard traveling abroad not as a luxury but as an essential part of their education.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "가뭄 동안 그 낡은 댐을 점검하도록 고용된 기술자들은 댐의 벽에 금이 가고 있다고 경고했다.",
+   "bogi": "warn that its walls were cracking / the engineers / to inspect the old dam during the drought / hire",
+   "ans": "The engineers hired to inspect the old dam during the drought warned that its walls were cracking.",
+   "change": true
   }
  ],
  "reading": [
@@ -1071,6 +1705,174 @@
     "How to Cook a Delicious Meal in Ten Minutes"
    ],
    "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "One cannot validly argue that humans are morally superior beings on the ground that they possess, while others lack, the capacities of a moral agent. The reason is that, as far as moral standards are concerned, only beings that have the capacities of a moral agent can meaningfully be said to be either morally good or morally bad. Only moral agents can be judged to be morally better or worse than others, and the others in question must be moral agents themselves. Judgments of moral superiority are based on the comparative merits or deficiencies of the entities being judged, and these merits and deficiencies are all moral ones, that is, ones determined by moral standards. One entity is correctly judged morally superior to another if it is the case that, when valid moral standards are applied to both entities, the first fulfills them to a greater degree than the second. Both entities, therefore, must fall within the range of application of moral standards. This would not be the case, however, if humans were being judged superior to animals and plants, since the latter are not moral agents.\n* entity: 존재",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Why Animals Deserve Human Rights",
+    "The Moral Weakness of Modern Humans",
+    "Plants and Animals as Moral Teachers",
+    "Moral Superiority Needs Moral Equals",
+    "How Culture Shapes Our Morality"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 1,
+   "passage": "One cannot validly argue that humans are morally superior beings on the ground that they possess, while others lack, the capacities of a moral agent. The reason is that, as far as moral standards are concerned, only beings that have the capacities of a moral agent can meaningfully be said to be either morally good or morally bad. Only moral agents can be judged to be morally better or worse than others, and the others in question must be moral agents themselves. Judgments of moral superiority are based on the comparative merits or deficiencies of the entities being judged, and these merits and deficiencies are all moral ones, that is, ones determined by moral standards. One entity is correctly judged morally superior to another if it is the case that, when valid moral standards are applied to both entities, the first fulfills them to a greater degree than the second. Both entities, therefore, must fall within the range of application of moral standards. This would not be the case, however, if humans were being judged superior to animals and plants, since the latter are not moral agents.\n* entity: 존재",
+   "q": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?\nHumans cannot be judged morally (A) ______ to animals and plants, because moral standards can be (B) ______ only to moral agents.",
+   "choices": [
+    "superior … applied",
+    "equal … denied",
+    "inferior … taught",
+    "similar … explained",
+    "kind … offered"
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Such artificial ‘pause fillers’ as machine-generated supplements for silence may help to produce a more natural-sounding cadence in machine-generated speech patterns and so help to convince the AI’s human interlocutors that they are engaging with another human. AI’s ‘humanity’ of silence emerges in these contexts not least because a short period of silence is likely to be interpreted as a ‘pause for thought’, therefore reinforcing the illusion that the machine is ‘thinking’ before responding, just as a human might. However, the technical issues flagged in AI’s poor handling of higher duration and frequency silences, no less than the machine inference that silence can be filled with relevant sounds in some conversational situations, are both significant. In this context at least, the AI may be starting to recognise silence not as an absence but as meaningful data. Yet the AI’s confusion when presented with substantial silences, and its understanding that short break tags are equivalent to vocal markers such as ‘uh’s’ and ‘ah’s’ indicate the AI’s continuing preferences for sound over silence, for presence over absence.\n* cadence: 억양 ** interlocutor: 대화 상대 *** equivalent: 상응하는",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "why humans fear long silences in conversation",
+    "the history of speech technology since the 1950s",
+    "how AI handles silence and still prefers sound",
+    "ways to make machines speak much faster",
+    "the role of silence in music and poetry"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 2,
+   "passage": "Such artificial ‘pause fillers’ as machine-generated supplements for silence may help to produce a more natural-sounding cadence in machine-generated speech patterns and so help to convince the AI’s human interlocutors that they are engaging with another human. AI’s ‘humanity’ of silence emerges in these contexts not least because a short period of silence is likely to be interpreted as a ‘pause for thought’, therefore reinforcing the illusion that the machine is ‘thinking’ before responding, just as a human might. However, the technical issues flagged in AI’s poor handling of higher duration and frequency silences, no less than the machine inference that silence can be filled with relevant sounds in some conversational situations, are both significant. In this context at least, the AI may be starting to recognise silence not as an absence but as meaningful data. Yet the AI’s confusion when presented with substantial silences, and its understanding that short break tags are equivalent to vocal markers such as ‘uh’s’ and ‘ah’s’ indicate the AI’s continuing preferences for sound over silence, for presence over absence.\n* cadence: 억양 ** interlocutor: 대화 상대 *** equivalent: 상응하는",
+   "q": "글에 따르면, 인공적인 ‘멈춤 채우기(pause fillers)’가 하는 역할로 가장 적절한 것은?",
+   "choices": [
+    "AI가 긴 침묵을 정확히 알아듣게 한다.",
+    "대화 중의 소리를 모두 없애 준다.",
+    "기계가 말하는 속도를 크게 높인다.",
+    "사람의 말실수를 자동으로 고쳐 준다.",
+    "상대가 사람과 대화한다고 믿게 돕는다."
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Evolution will come to a standstill until something in the conditions changes: the onset of an ice age, a change in the average rainfall of the area, a shift in the prevailing wind. Such changes do happen when we are dealing with a timescale as long as the evolutionary one. As a consequence, evolution normally does not come to a halt, but constantly tracks the changing environment. If there is a steady downward drift in the average temperature in the area, a drift that persists over centuries, successive generations of animals will be propelled by a steady selection ‘pressure’ in the direction, say, of growing longer coats of hair. If after a few thousand years of reduced temperature the trend reverses and average temperatures creep up again, the animals will come under the influence of a new selection pressure, and will be pushed towards growing shorter coats again.",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "진화는 빙하기가 오면 영원히 멈춘다.",
+    "진화는 변하는 환경을 끊임없이 따라간다.",
+    "동물의 털 길이는 진화와 무관하다.",
+    "기온 변화는 식물에게만 선택 압력을 준다.",
+    "진화는 수백만 년에 한 번 일어난다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 3,
+   "passage": "Evolution will come to a standstill until something in the conditions changes: the onset of an ice age, a change in the average rainfall of the area, a shift in the prevailing wind. Such changes do happen when we are dealing with a timescale as long as the evolutionary one. As a consequence, evolution normally does not come to a halt, but constantly tracks the changing environment. If there is a steady downward drift in the average temperature in the area, a drift that persists over centuries, successive generations of animals will be propelled by a steady selection ‘pressure’ in the direction, say, of growing longer coats of hair. If after a few thousand years of reduced temperature the trend reverses and average temperatures creep up again, the animals will come under the influence of a new selection pressure, and will be pushed towards growing shorter coats again.",
+   "q": "글에서 진화를 다시 움직이게 하는 조건 변화의 예로 언급되지 않은 것은?",
+   "choices": [
+    "빙하기의 시작",
+    "지역 평균 강수량의 변화",
+    "우세한 바람 방향의 변화",
+    "대규모 화산의 폭발",
+    "평균 기온의 꾸준한 하락"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "The high price of land in metropolitan areas has implications for the efficient employment of resources. For example, in New York City, as in many large cities, sidewalk vending carts sell everything from hot dogs to ice cream. Why are these carts so popular, with over 3,000 in New York City alone? Consider the resources used to supply hot dogs: land, labor, capital, entrepreneurial ability, plus intermediate goods such as hot dogs, buns, and other ingredients. Which of these do you suppose is most expensive in New York City? Retail space along Madison Avenue rents for an average of $550 a year per square foot. Because operating a hot dog cart requires about 4 square yards, it could cost as much as $20,000 a year to rent that much commercial space. Aside from the necessary public permits, however, space on the public sidewalk is free to vendors. Profit-maximizing street vendors substitute public sidewalks for costly commercial space.\n* entrepreneurial: 기업가의",
+   "q": "다음 글의 요지로 가장 적절한 것은?",
+   "choices": [
+    "노점상은 비싼 상가 대신 무료인 보도로 이윤을 낸다.",
+    "뉴욕의 핫도그는 다른 도시보다 훨씬 비싸게 팔린다.",
+    "노점상들은 공공 허가를 받지 않고 장사한다.",
+    "대도시의 땅값은 노점 영업에 아무 영향도 주지 않는다.",
+    "Madison Avenue의 상점들은 노점상 때문에 손님을 잃는다."
+   ],
+   "ans": "①"
+  },
+  {
+   "k": "mcq",
+   "pid": 4,
+   "passage": "The high price of land in metropolitan areas has implications for the efficient employment of resources. For example, in New York City, as in many large cities, sidewalk vending carts sell everything from hot dogs to ice cream. Why are these carts so popular, with over 3,000 in New York City alone? Consider the resources used to supply hot dogs: land, labor, capital, entrepreneurial ability, plus intermediate goods such as hot dogs, buns, and other ingredients. Which of these do you suppose is most expensive in New York City? Retail space along Madison Avenue rents for an average of $550 a year per square foot. Because operating a hot dog cart requires about 4 square yards, it could cost as much as $20,000 a year to rent that much commercial space. Aside from the necessary public permits, however, space on the public sidewalk is free to vendors. Profit-maximizing street vendors substitute public sidewalks for costly commercial space.\n* entrepreneurial: 기업가의",
+   "q": "글에 따르면, 핫도그 카트 한 대만큼의 상업 공간을 빌리는 데 들 수 있는 비용으로 가장 적절한 것은?",
+   "choices": [
+    "1년에 약 550달러",
+    "한 달에 약 2만 달러",
+    "1년에 약 3,000달러",
+    "한 달에 약 550달러",
+    "1년에 최대 2만 달러"
+   ],
+   "ans": "⑤"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective. Grief is a dynamic emotional process essential to consciousness. At a psychological level, it supports us to both face into our own and others’ vulnerability, transience and mortality, and to repair life energy after significant loss. Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life. Psychotherapist Fran Weller describes grief work as “an act of devotion, rooted in love and compassion” that requires “an ongoing practice of deepening, attending and listening.” When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains. In time this may build a desire to make good from the loss by repairing as many damages as we can and/or compensating for them. Grief can make us both very sad and very motivated to act.\n* transience: 덧없음",
+   "q": "다음 글의 제목으로 가장 적절한 것은?",
+   "choices": [
+    "Forget Your Losses Quickly",
+    "Why Therapists Avoid Talking About Death",
+    "Grief: A Source of Healing and Action",
+    "Collective Loss Matters Less Than Personal Loss",
+    "Sadness Always Makes Us Weak and Passive"
+   ],
+   "ans": "③"
+  },
+  {
+   "k": "mcq",
+   "pid": 5,
+   "passage": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective. Grief is a dynamic emotional process essential to consciousness. At a psychological level, it supports us to both face into our own and others’ vulnerability, transience and mortality, and to repair life energy after significant loss. Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life. Psychotherapist Fran Weller describes grief work as “an act of devotion, rooted in love and compassion” that requires “an ongoing practice of deepening, attending and listening.” When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains. In time this may build a desire to make good from the loss by repairing as many damages as we can and/or compensating for them. Grief can make us both very sad and very motivated to act.\n* transience: 덧없음",
+   "q": "다음 글의 내용과 일치하는 것은?",
+   "choices": [
+    "애도는 개인적인 상실에만 해당하는 과정이다.",
+    "애도는 의식에 필수적인 역동적 감정 과정이다.",
+    "Fran Weller는 애도를 슬픔을 빨리 끝내는 기술로 본다.",
+    "애도는 삶을 이어 가기보다 상실을 잊는 데 초점을 둔다.",
+    "심리학 이론들은 애도의 중요성에 대해 의견이 갈린다."
+   ],
+   "ans": "②"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "When we focus on the obvious aspects of media, we miss the changes that accumulate over time but are not apparent day to day. Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects. Take, for example, the microwave oven. It was introduced in the early 1980s and revolutionized food preparation. Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family. Now, it was possible to prepare foods very quickly, and this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women. But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal. As time went on, fewer and fewer families sat down together to eat dinner. Meals that took a long time to prepare became a luxury of the past, except perhaps for special occasions. The effects of the microwave oven on family life were not anticipated and would have been difficult to foresee.",
+   "q": "다음 글의 주제로 가장 적절한 것은?",
+   "choices": [
+    "the invention of the microwave oven in the 1980s",
+    "the benefits of eating dinner with family members",
+    "why women stopped cooking in modern homes",
+    "the hidden long-term effects of a new technology",
+    "ways to prepare healthy meals very quickly"
+   ],
+   "ans": "④"
+  },
+  {
+   "k": "mcq",
+   "pid": 6,
+   "passage": "When we focus on the obvious aspects of media, we miss the changes that accumulate over time but are not apparent day to day. Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects. Take, for example, the microwave oven. It was introduced in the early 1980s and revolutionized food preparation. Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family. Now, it was possible to prepare foods very quickly, and this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women. But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal. As time went on, fewer and fewer families sat down together to eat dinner. Meals that took a long time to prepare became a luxury of the past, except perhaps for special occasions. The effects of the microwave oven on family life were not anticipated and would have been difficult to foresee.",
+   "q": "글에서 fixing의 뜻으로 가장 적절한 것은?",
+   "choices": [
+    "preparing",
+    "repairing",
+    "attaching",
+    "deciding",
+    "cleaning"
+   ],
+   "ans": "①"
   }
  ],
  "writing": [
@@ -1221,6 +2023,154 @@
    "k": "fix",
    "q": "The renowned museum received thousands of letters writing by soldiers during the war, many of which had never been read by anyone except their families.",
    "ans": "writing → written"
+  },
+  {
+   "k": "arrange",
+   "ko": "그 화학 공장 근처에 사는 가족들은 굴뚝에서 나오는 유독한 냄새에 대해 몇 년 동안 불평해 왔다.",
+   "bogi": "about the toxic smell coming from its chimneys / have complained for years / the families living near the chemical plant",
+   "ans": "The families living near the chemical plant have complained for years about the toxic smell coming from its chimneys.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "작년에 박물관에서 도난당한 희귀한 동전들이 한 상인이 팔려고 내놓았던 파리의 작은 가게에서 발견되었다.",
+   "bogi": "were found in a small shop in Paris, / steal from the museum last year / where a dealer had been trying to sell them / the rare coins",
+   "ans": "The rare coins stolen from the museum last year were found in a small shop in Paris, where a dealer had been trying to sell them.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "학생들은 그 강의가 너무 지루해서 뒷줄의 몇 명은 잠이 들었다.",
+   "bogi": "were so bored by the lecture / that several of them fell asleep in the back row / the students",
+   "ans": "The students were so bored by the lecture that several of them fell asleep in the back row.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "대부분의 관객은 그 영화의 결말이 혼란스럽다고 느껴서, 감독이 인터뷰에서 그것을 설명했다.",
+   "bogi": "the ending of the movie / confuse, / most viewers found / so the director explained it in an interview",
+   "ans": "Most viewers found the ending of the movie confusing, so the director explained it in an interview.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "집을 팔기 전에 주인들은 사려는 사람을 더 끌려고 지붕을 수리하고 벽을 칠했다.",
+   "bogi": "the roof repaired / before selling the house, / and the walls painted to attract more buyers / the owners had",
+   "ans": "Before selling the house, the owners had the roof repaired and the walls painted to attract more buyers.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "호텔 발코니에서 우리는 아래 광장이 수백 개의 등불로 장식된 것을 볼 수 있었다.",
+   "bogi": "from the hotel balcony, we could see / decorate with hundreds of lanterns / the square below",
+   "ans": "From the hotel balcony, we could see the square below decorated with hundreds of lanterns.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "긴 비행 뒤에 몸이 아파서, 그 가수는 마지막 순간에 공연을 취소하고 팬들에게 사과했다.",
+   "bogi": "and apologized to her fans / feel sick after the long flight, / the singer canceled the concert at the last minute",
+   "ans": "Feeling sick after the long flight, the singer canceled the concert at the last minute and apologized to her fans.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "국경 근처에 있어서, 그 작은 도시는 수백 년 동안 서로 다른 두 문화의 영향을 받아 왔다.",
+   "bogi": "has been influenced by two different cultures for centuries / the small town / located near the border,",
+   "ans": "Located near the border, the small town has been influenced by two different cultures for centuries.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "여행에 돈을 다 써 버려서, 그 학생은 겨울 방학 동안 아르바이트를 해야 했다.",
+   "bogi": "had to work part-time / have spend all his money on the trip, / during the winter vacation / the student",
+   "ans": "Having spent all his money on the trip, the student had to work part-time during the winter vacation.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "모든 일이 끝나자, 자원봉사자들은 늦은 저녁을 함께 먹으려고 학교 운동장에 모였다.",
+   "bogi": "gathered in the school yard / all the work having been finished, / to share a late dinner / the volunteers",
+   "ans": "All the work having been finished, the volunteers gathered in the school yard to share a late dinner.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "그 노인은 개가 바로 뒤를 따라오는 가운데 해변을 따라 천천히 걸었다.",
+   "bogi": "the old man walked slowly along the beach / follow close behind him / with his dog",
+   "ans": "The old man walked slowly along the beach with his dog following close behind him.",
+   "change": true
+  },
+  {
+   "k": "arrange",
+   "ko": "올바르게 사용되면, 이런 앱은 학생들이 시간을 더 효율적으로 관리하고 시험 준비의 스트레스를 줄이도록 도울 수 있다.",
+   "bogi": "these apps can help students / manage their time more efficiently and reduce the stress of exam preparation / when used correctly,",
+   "ans": "When used correctly, these apps can help students manage their time more efficiently and reduce the stress of exam preparation.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "억양으로 판단하건대, 옆 테이블의 그 여자는 그 나라 남부 지방 출신임이 틀림없다.",
+   "bogi": "must be from the southern part of the country / the woman at the next table / judging from her accent,",
+   "ans": "Judging from her accent, the woman at the next table must be from the southern part of the country.",
+   "change": false
+  },
+  {
+   "k": "arrange",
+   "ko": "지난주 정부가 발표한 보고서는 청년 실업률이 20년 만에 가장 높은 수준에 이르렀다는 것을 보여 준다.",
+   "bogi": "shows that youth unemployment has reached its highest level in twenty years / publish by the government last week / the report",
+   "ans": "The report published by the government last week shows that youth unemployment has reached its highest level in twenty years.",
+   "change": true
+  },
+  {
+   "k": "fix",
+   "q": "The broken window was replaced the next morning, but the stealing jewelry was never found, despite months of intensive investigation by the police.",
+   "ans": "stealing → stolen"
+  },
+  {
+   "k": "fix",
+   "q": "The man carried a heavy suitcase up the stairs is my new neighbor, who moved here from Canada last month.",
+   "ans": "carried → carrying"
+  },
+  {
+   "k": "fix",
+   "q": "The results of the experiment were so surprised that the scientists repeated it three times before publishing them in a prestigious journal.",
+   "ans": "surprised → surprising"
+  },
+  {
+   "k": "fix",
+   "q": "The coach kept the players run around the field in the rain until they were completely exhausted, which many parents later criticized as detrimental to their health.",
+   "ans": "run → running"
+  },
+  {
+   "k": "fix",
+   "q": "Writing in a hurry, the letter was full of spelling mistakes and almost impossible to read, even for the person it was addressed to.",
+   "ans": "Writing → Written"
+  },
+  {
+   "k": "fix",
+   "q": "Having been lived in Japan for ten years, the pharmaceutical engineer speaks Japanese almost like a native speaker and often works as an interpreter for his company.",
+   "ans": "Having been lived → Having lived"
+  },
+  {
+   "k": "fix",
+   "q": "It being no electricity in the village after the prolonged floods, the students studied by candlelight every night, and many of them developed eye problems.",
+   "ans": "It being → There being"
+  },
+  {
+   "k": "fix",
+   "q": "If heating too long in the microwave, the soup will boil over and make a mess of the whole kitchen.",
+   "ans": "heating → heated"
+  },
+  {
+   "k": "fix",
+   "q": "Frankly speak, the plan sounds interesting, but it would cost far more than the school can afford to spend this year.",
+   "ans": "speak → speaking"
+  },
+  {
+   "k": "fix",
+   "q": "The students chosen to represent the school in the national competition practicing every day after class until the competition ended last month.",
+   "ans": "practicing → practiced"
   }
  ],
  "translation": [
@@ -1276,6 +2226,11 @@
   },
   {
    "k": "tr",
+   "q": "In this context at least, the AI may be starting to recognise silence not as an absence but as meaningful data.",
+   "ans": "적어도 이러한 맥락에서는, AI가 침묵을 없는 상태가 아니라 의미 있는 데이터로 인식하기 시작하고 있는지도 모른다."
+  },
+  {
+   "k": "tr",
    "q": "Yet the AI’s confusion when presented with substantial silences, and its understanding that short break tags are equivalent to vocal markers such as ‘uh’s’ and ‘ah’s’ indicate the AI’s continuing preferences for sound over silence, for presence over absence.",
    "ans": "그러나 상당한 침묵이 주어질 때 AI가 보이는 혼란과, 짧은 쉼 표시가 ‘어’, ‘아’ 같은 음성 표지와 같다는 AI의 이해는, AI가 여전히 침묵보다 소리를, 없음보다 있음을 선호한다는 것을 보여 준다."
   },
@@ -1283,6 +2238,11 @@
    "k": "tr",
    "q": "Evolution will come to a standstill until something in the conditions changes: the onset of an ice age, a change in the average rainfall of the area, a shift in the prevailing wind.",
    "ans": "진화는 상황 속의 무언가가 변할 때까지, 즉 빙하기의 시작, 그 지역 평균 강수량의 변화, 우세한 바람의 변화가 있을 때까지 정지할 것이다."
+  },
+  {
+   "k": "tr",
+   "q": "Such changes do happen when we are dealing with a timescale as long as the evolutionary one.",
+   "ans": "그러한 변화는 우리가 진화의 시간 척도만큼 긴 시간 척도를 다룰 때 실제로 일어난다."
   },
   {
    "k": "tr",
@@ -1308,6 +2268,11 @@
    "k": "tr",
    "q": "Psychological theories across the field agree on the importance of grieving our losses, from the highly personal through to the broadly collective.",
    "ans": "이 분야 전반의 심리학 이론들은 매우 개인적인 것부터 폭넓게 집단적인 것에 이르기까지, 우리의 상실을 애도하는 것이 중요하다는 데 의견을 같이한다."
+  },
+  {
+   "k": "tr",
+   "q": "Grief is a dynamic emotional process essential to consciousness.",
+   "ans": "애도는 의식에 필수적인 역동적인 감정 과정이다."
   },
   {
    "k": "tr",
@@ -1351,6 +2316,16 @@
   },
   {
    "k": "tr",
+   "q": "Take, for example, the microwave oven.",
+   "ans": "예를 들어, 전자레인지를 생각해 보라."
+  },
+  {
+   "k": "tr",
+   "q": "It was introduced in the early 1980s and revolutionized food preparation.",
+   "ans": "그것은 1980년대 초에 도입되어 음식 준비에 혁명을 일으켰다."
+  },
+  {
+   "k": "tr",
    "q": "Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family.",
    "ans": "전통적으로 한 사람이 오후의 대부분을 들여 가족을 위한 저녁 식사를 준비했다."
   },
@@ -1358,6 +2333,11 @@
    "k": "tr",
    "q": "Now, it was possible to prepare foods very quickly, and this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women.",
    "ans": "이제 음식을 매우 빨리 준비하는 것이 가능해졌고, 이렇게 준비 시간이 줄어든 것은 가족의 요리 담당자들에게 해방감을 주었는데, 그들 대부분은 여성인 경향이 있었다."
+  },
+  {
+   "k": "tr",
+   "q": "But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal.",
+   "ans": "그러나 더 큰 편리함이라는 단기적이고 분명한 영향은, 가족이 저녁 식사에서 함께 먹도록 더 이상 한 사람이 음식을 준비하지 않게 되는 것의 장기적인 영향을 간과하기 쉽게 만들었다."
   },
   {
    "k": "tr",
