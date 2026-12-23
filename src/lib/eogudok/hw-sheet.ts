@@ -1,26 +1,79 @@
 import type { EgGrade, EgWeek } from "./data";
 import { EG_HW_DESC, EG_HW_LABEL, EG_HW_PARTS, egHwTitle, type EgHw, type EgHwCounts, type EgHwItem, type EgHwPart } from "./hw-parts";
 
-/** 파트(쪽 묶음)마다 마지막 쪽이 조금만 넘치면 조금 줄여 한 쪽을 아낀다(빈 쪽에 한두 문항만 남는 일 막기). */
-const FIT_JS = `(function(){
-var MM=96/25.4,CAP=262*MM;
-function fit(){
-  var ps=document.querySelectorAll('section.page');
-  for(var i=0;i<ps.length;i++){
-    var p=ps[i];p.style.zoom='';
-    var kids=p.children,top=null,bot=0;
-    for(var j=0;j<kids.length;j++){var k=kids[j];if(k.classList.contains('foot'))continue;var r=k.getBoundingClientRect();if(top===null)top=r.top;if(r.bottom>bot)bot=r.bottom;}
-    if(top===null)continue;
-    var h=bot-top,n=h/CAP,f=n-Math.floor(n);
-    if(f<=0||f>0.4)continue;
-    var want=Math.floor(n),z=1;
-    while(z>0.9){z-=0.02;p.style.zoom=String(z);
-      top=null;bot=0;for(j=0;j<kids.length;j++){k=kids[j];if(k.classList.contains('foot'))continue;r=k.getBoundingClientRect();if(top===null)top=r.top;if(r.bottom>bot)bot=r.bottom;}
-      if((bot-top)/CAP<=want)break;}
-    if((bot-top)/CAP>want)p.style.zoom='';
-  }
+/**
+ * A4 쪽 나누기 — 서버는 섹션마다 흐름(#src .sec)만 보내고, 여기서 210×297mm 종이에 문항을 하나씩 담아
+ * 넘치면 다음 장으로 넘긴다(화면에서 보이는 그대로 인쇄). 문항·지문 묶음은 쪼개지 않고, 소제목은 다음 문항과 붙인다.
+ * 섹션 마지막 장이 조금만 차면 그 섹션 글자를 최대 10% 줄여 한 장을 아낀다.
+ */
+const PAGINATE_JS = `(function(){
+var book=document.getElementById('book'),src=document.getElementById('src');
+function over(bd){return bd.scrollHeight>bd.clientHeight+1;}
+function sheet(sec,first){
+  var s=document.createElement('section');s.className='sheet';
+  var hd=document.createElement('div');hd.className='hd';
+  hd.innerHTML=first?sec.querySelector('.first').innerHTML:sec.querySelector('.cont').innerHTML;
+  var bd=document.createElement('div');bd.className='bd';
+  var ft=document.createElement('div');ft.className='ft';ft.innerHTML='<span>정수학원 · 어구독</span><span class="pn"></span>';
+  s.appendChild(hd);s.appendChild(bd);s.appendChild(ft);book.appendChild(s);return s;
 }
-fit();window.addEventListener('load',fit);if(document.fonts)document.fonts.ready.then(fit);
+function lay(sec,z){
+  var out=[],cur=sheet(sec,true),bd=cur.querySelector('.bd');bd.style.zoom=z;out.push(cur);
+  function next(){cur=sheet(sec,false);bd=cur.querySelector('.bd');bd.style.zoom=z;out.push(cur);}
+  function carryHead(){var k=[],l=bd.lastElementChild;while(l&&(l.tagName==='H2'||l.tagName==='H3')){k.unshift(l);l=l.previousElementSibling;}if(k.length&&k.length<bd.children.length){next();k.forEach(function(e){bd.appendChild(e);});}else next();}
+  function put(el){
+    if(el.tagName==='OL'){
+      var ol=el.cloneNode(false);bd.appendChild(ol);
+      Array.prototype.slice.call(el.children).forEach(function(li){
+        var c=li.cloneNode(true);ol.appendChild(c);
+        if(over(bd)&&ol.children.length>0){ol.removeChild(c);
+          if(!ol.children.length){bd.removeChild(ol);carryHead();}else next();
+          ol=el.cloneNode(false);bd.appendChild(ol);ol.appendChild(c);}
+      });
+      return;
+    }
+    if(el.classList.contains('grp')){
+      var g=el.cloneNode(true);bd.appendChild(g);
+      if(!over(bd))return;
+      bd.removeChild(g);carryHead();bd.appendChild(g);
+      if(!over(bd))return;
+      // 한 장보다 긴 지문 묶음: 지문을 먼저 싣고 문항은 넘치는 곳에서 다음 장으로
+      bd.removeChild(g);var g2=el.cloneNode(false);bd.appendChild(g2);
+      Array.prototype.slice.call(el.children).forEach(function(ch){
+        if(ch.tagName!=='OL'){g2.appendChild(ch.cloneNode(true));return;}
+        var ol=ch.cloneNode(false);g2.appendChild(ol);
+        Array.prototype.slice.call(ch.children).forEach(function(li){
+          var c=li.cloneNode(true);ol.appendChild(c);
+          if(over(bd)&&ol.children.length>1){ol.removeChild(c);next();g2=el.cloneNode(false);bd.appendChild(g2);ol=ch.cloneNode(false);g2.appendChild(ol);ol.appendChild(c);}
+        });
+      });
+      return;
+    }
+    var c=el.cloneNode(true);bd.appendChild(c);
+    if(over(bd)&&bd.children.length>1){bd.removeChild(c);carryHead();bd.appendChild(c);}
+  }
+  Array.prototype.slice.call(sec.querySelector('.flow').children).forEach(put);
+  return out;
+}
+function fill(s){var bd=s.querySelector('.bd'),r=bd.getBoundingClientRect(),b=0;for(var i=0;i<bd.children.length;i++){b=Math.max(b,bd.children[i].getBoundingClientRect().bottom);}return (b-r.top)/r.height;}
+function build(){
+  book.innerHTML='';
+  Array.prototype.slice.call(src.children).forEach(function(sec){
+    var best=lay(sec,1);
+    if(best.length>1&&fill(best[best.length-1])<0.35){
+      for(var z=0.96;z>=0.899;z-=0.03){var t=lay(sec,z);
+        if(t.length<best.length){best.forEach(function(s){s.remove();});best=t;break;}
+        t.forEach(function(s){s.remove();});}
+      if(best[0].parentNode!==book)best.forEach(function(s){book.appendChild(s);});
+    }
+    var tag=sec.getAttribute('data-tag');
+    best.forEach(function(s,i){s.querySelector('.pn').textContent=tag+(best.length>1?' · '+(i+1)+' / '+best.length:'');});
+  });
+  document.body.classList.add('ready');
+}
+var done=false;function go(){build();done=true;}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);setTimeout(function(){if(!done)go();},2500);}else window.addEventListener('load',go);
+window.addEventListener('beforeprint',function(){if(!done)go();});
 })();`;
 
 /**
@@ -140,7 +193,7 @@ function itemHtml(it: EgHwItem, no: number): string {
       {
       // 독해 요약문처럼 물음 뒤에 글이 붙어 오면 물음과 상자를 나눈다
       const m = (it.q ?? "").match(/^(.*?[?？])\s+(\S[\s\S]*)$/);
-      const qq = m ? `<div class="qq">${rich(m[1])}</div><div class="bogi">${rich(m[2])}</div>` : it.q ? `<div class="qq">${rich(it.q)}</div>` : "";
+      const qq = m ? `<div class="qq">${rich(m[1])}</div><div class="bogi">${rich(m[2])}</div>` : it.q ? `<div class="qq${it.choices?.length ? "" : " plain"}">${rich(it.q)}</div>` : "";
       return `<li class="s">${n}<div>${qq}${it.choices?.length ? choiceList(it.choices) : ""}</div></li>`;
     }
     case "chunk":
@@ -209,52 +262,72 @@ export function egHwHtml(g: EgGrade, wk: EgWeek, hw: EgHw, counts: Partial<EgHwC
   const head = (sub: string) => `
   <div class="top"><div><div class="brand">어구독 <em>HOMEWORK</em></div><h1>어구독 ${g} · WEEK ${wn} <small>${esc(wk.grammar)} · ${esc(wk.reading)}</small></h1></div>
   <div class="form"><b>${sub}</b><small>${tag}</small></div></div>`;
+  const info = (n: number | null) =>
+    `<table class="info"><tr><td class="k">이름</td>${nameCell}<td class="k">반</td><td style="width:26mm"></td><td class="k">날짜</td><td style="width:26mm"></td>${n === null ? "" : `<td class="k">점수</td><td style="width:24mm;text-align:right">/ ${n}</td>`}</tr></table>`;
+  // 둘째 장부터: 얇은 머리글(흩어져도 누구 것인지 알게 이름 칸)
+  const cont = (sub: string) =>
+    `<div class="top2"><span>어구독 ${g} · WEEK ${wn} · <b>${sub}</b> ${tag}</span><span class="nm">이름 ${name ? `<b>${esc(name)}</b>` : "<u></u>"}</span></div>`;
+  const sec = (sub: string, tagText: string, first: string, flow: string) =>
+    `<div class="sec" data-tag="${esc(tagText)}"><div class="first">${first}</div><div class="cont">${cont(sub)}</div><div class="flow">${flow}</div></div>`;
   const pages = picked
-    .map(({ p, list }) => `<section class="page">${head(egHwTitle(p))}
-<table class="info"><tr><td class="k">이름</td>${nameCell}<td class="k">반</td><td style="width:26mm"></td><td class="k">날짜</td><td style="width:26mm"></td><td class="k">점수</td><td style="width:24mm;text-align:right">/ ${list.length}</td></tr></table>
-<h2><span>${egHwTitle(p)}</span>${EG_HW_LABEL[p]} 숙제 <small>${EG_HW_DESC[p]} · ${list.length}문항</small></h2>
-${partBody(p, list, 0)}
-<div class="foot"><span>정수학원 · 어구독</span><span>어구독 ${g} W${wn} ${egHwTitle(p)} ${tag}</span></div></section>`)
+    .map(({ p, list }) =>
+      sec(
+        egHwTitle(p),
+        `어구독 ${g} W${wn} ${egHwTitle(p)} ${tag}`,
+        head(egHwTitle(p)) + info(list.length),
+        `<h2><span>${egHwTitle(p)}</span>${EG_HW_LABEL[p]} 숙제 <small>${EG_HW_DESC[p]} · ${list.length}문항</small></h2>${partBody(p, list, 0)}`,
+      ),
+    )
     .join("\n");
   const keys = picked
     .map(({ p, list }) => `<h2><span>${egHwTitle(p)}</span>${EG_HW_LABEL[p]} <small>${list.length}문항</small></h2><ol class="key${p === "voca" || p === "grammar" ? " k3" : ""}">${list.map((it, i) => keyHtml(it, i + 1)).join("")}</ol>`)
     .join("");
-  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>어구독 ${g} W${wn} 파트별 ${tag}</title>
+  const keySec = picked.length
+    ? sec("정답", `어구독 ${g} W${wn} ${tag} 정답`, head("정답") + `<p class="note">선생님·조교용 — 학생에게 주지 마세요.</p>`, keys)
+    : "";
+  return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>어구독 ${g} W${wn} 섹션별 ${tag}</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-@page{size:A4;margin:12mm 14mm}*{box-sizing:border-box}body{margin:0;background:#e9e9ee;font-family:Pretendard,sans-serif;color:#1d1f24;word-break:keep-all}
-.page{width:210mm;min-height:297mm;margin:8mm auto;background:#fff;padding:13mm 14mm 14mm;position:relative;display:flow-root}
-@media print{body{background:#fff}.page{margin:0;padding:0;width:auto;min-height:0;break-after:page}.page:last-child{break-after:auto}.bar{display:none}.page .foot{display:none}}
+@page{size:A4;margin:0}*{box-sizing:border-box}html,body{margin:0}body{background:#e9e9ee;font-family:Pretendard,sans-serif;color:#1d1f24;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#src{position:absolute;left:-9999px;top:0;width:182mm;visibility:hidden}
+.sec>.first,.sec>.cont{display:none}
+.sheet{width:210mm;height:297mm;margin:8mm auto;background:#fff;padding:12mm 14mm 0;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.18)}
+.sheet .bd{flex:1;min-height:0;overflow:hidden;display:flow-root}
+.sheet .ft{height:11mm;flex:none;display:flex;justify-content:space-between;align-items:center;border-top:.4pt solid #ddd;font-size:7.5pt;color:#999}
+body:not(.ready) #book::before{content:"A4 쪽 나누는 중…";display:block;text-align:center;padding:40px;color:#777;font-size:14px}
+@media print{body{background:#fff}.sheet{margin:0;box-shadow:none;break-after:page}.sheet:last-child{break-after:auto}.bar{display:none !important}}
 .top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.4pt solid ${c};padding-bottom:3mm}
+.top2{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:.8pt solid ${c};padding-bottom:1.6mm;margin-bottom:2mm;font-size:8.5pt;color:#555}.top2 b{color:${c};font-weight:700}
+.top2 .nm u{display:inline-block;width:30mm;border-bottom:.5pt solid #999;text-decoration:none;margin-left:1mm}.top2 .nm b{color:#1d1f24;margin-left:1mm}
 .brand{font-size:8.5pt;letter-spacing:.2em;color:${c};font-weight:700}.brand em{font-style:normal;font-weight:400}
 h1{margin:1.5mm 0 0;font-size:15pt;font-weight:800}h1 small{font-size:9pt;font-weight:500;color:#555;margin-left:2mm}
 .form{text-align:right;color:${c}}.form b{font-size:20pt;font-weight:300;line-height:1}.form small{display:block;color:#777;font-size:8pt}
-table.info{width:100%;border-collapse:collapse;margin:3mm 0 3mm;font-size:9pt}table.info td{border:.5pt solid #bbb;padding:1.6mm 2.5mm;height:8mm}
+table.info{width:100%;border-collapse:collapse;margin:3mm 0 1mm;font-size:9pt}table.info td{border:.5pt solid #bbb;padding:1.6mm 2.5mm;height:8mm}
 table.info td.k{background:${tint};color:${c};font-weight:700;width:13mm;text-align:center}
-h2{font-size:10.5pt;margin:3mm 0 1.5mm;display:flex;gap:2mm;align-items:center;break-after:avoid}h2 span{background:${c};color:#fff;border-radius:10px;padding:.5mm 2.5mm;font-size:7.5pt;letter-spacing:.1em}
+.note{font-size:8.5pt;color:#777;margin:2mm 0 0}
+h2{font-size:10.5pt;margin:2mm 0 1.5mm;display:flex;gap:2mm;align-items:center}h2 span{background:${c};color:#fff;border-radius:10px;padding:.5mm 2.5mm;font-size:7.5pt;letter-spacing:.1em}
 h2 small{font-weight:500;color:#777;font-size:8.5pt}
-h3{font-size:9pt;color:${c};margin:3mm 0 1mm;font-weight:700;break-after:avoid}
+h3{font-size:9pt;color:${c};margin:3mm 0 1mm;font-weight:700}
 ol{list-style:none;margin:0;padding:0}i{font-style:normal;color:${c};font-weight:700;font-size:8.5pt}
 ol.wl{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm}
-li.w{display:grid;grid-template-columns:7mm auto 1fr;align-items:end;gap:2mm;font-size:10.5pt;padding:1.3mm 0;break-inside:avoid}li.w b{font-weight:600}li.w b.ko{font-weight:500;font-size:9.5pt}
+li.w{display:grid;grid-template-columns:7mm auto 1fr;align-items:end;gap:2mm;font-size:10.5pt;padding:1.3mm 0}li.w b{font-weight:600}li.w b.ko{font-weight:500;font-size:9.5pt}
 .ln{border-bottom:.5pt solid #999;height:5mm}
-li.s{display:grid;grid-template-columns:7mm 1fr;gap:1mm;font-size:10pt;line-height:1.6;padding:1mm 0;border-bottom:.3pt dashed #ddd;break-inside:avoid}
+li.s{display:grid;grid-template-columns:7mm 1fr;gap:1mm;font-size:10pt;line-height:1.6;padding:1mm 0;border-bottom:.3pt dashed #ddd}
 .pk{white-space:nowrap;border:.6pt solid #888;border-radius:2px;margin:0 1mm}.pk b{font-weight:600;padding:0 1.6mm}.pk b+b{border-left:.6pt solid #888}
 .blank{display:inline-block;min-width:26mm;border-bottom:.6pt solid #333;color:#999;font-size:8.5pt;padding:0 1mm}
 .oxln,.fixln{display:block;color:#888;font-size:8.5pt;margin-top:.8mm}
 u{text-underline-offset:2px}
 .ko{font-weight:600}.ko small{font-weight:500;color:#888;font-size:8pt}
 .bogi{border:.5pt solid #bbb;border-radius:2px;padding:1.2mm 2.5mm;margin:1mm 0;font-size:9.5pt;background:${tint}}.ln2{border-bottom:.5pt solid #999;height:7mm}
-.grp{break-inside:avoid;margin-bottom:2mm}.psg{border:.5pt solid #bbb;border-radius:3px;padding:2.5mm 3.5mm;margin:3mm 0 1.5mm;font-size:9.6pt;line-height:1.7;text-align:justify;break-inside:avoid}.psg .src{font-size:8pt;color:${c};font-weight:700;margin-bottom:1mm}
-.qq{font-weight:600}ol.ch5{display:grid;grid-template-columns:1fr;gap:.3mm;margin-top:.8mm;font-size:9.5pt}ol.ch5 b{color:#444;margin-right:1.5mm;font-weight:500}
-.foot{position:absolute;bottom:7mm;left:14mm;right:14mm;display:flex;justify-content:space-between;font-size:7.5pt;color:#999}
-ol.key{font-size:9.3pt;line-height:1.55;margin-bottom:2mm}ol.key li{display:grid;grid-template-columns:7mm 1fr;padding:.8mm 0;border-bottom:.3pt solid #eee;break-inside:avoid}ol.key small{color:#777}
+.grp{margin-bottom:2mm}.psg{border:.5pt solid #bbb;border-radius:3px;padding:2.5mm 3.5mm;margin:3mm 0 1.5mm;font-size:9.6pt;line-height:1.7;text-align:justify}.psg .src{font-size:8pt;color:${c};font-weight:700;margin-bottom:1mm}
+.qq{font-weight:600}.qq.plain{font-weight:400}ol.ch5{display:grid;grid-template-columns:1fr;gap:.3mm;margin-top:.8mm;font-size:9.5pt}ol.ch5 b{color:#444;margin-right:1.5mm;font-weight:500}
+ol.key{font-size:9.3pt;line-height:1.55;margin-bottom:2mm}ol.key li{display:grid;grid-template-columns:7mm 1fr;padding:.8mm 0;border-bottom:.3pt solid #eee}ol.key small{color:#777}
 ol.key.k3{display:grid;grid-template-columns:repeat(3,1fr);column-gap:5mm}
-.bar{position:fixed;top:12px;right:12px}.bar button{background:${c};color:#fff;border:0;border-radius:8px;padding:9px 14px;font:600 13px Pretendard;cursor:pointer}
+.bar{position:fixed;top:12px;right:12px;display:flex;gap:8px;align-items:center}.bar span{font:12px Pretendard;color:#666;background:#fff;border-radius:6px;padding:6px 9px}.bar button{background:${c};color:#fff;border:0;border-radius:8px;padding:9px 14px;font:600 13px Pretendard;cursor:pointer}
 </style></head><body>
-<div class="bar"><button onclick="window.print()">인쇄 · PDF 저장</button></div>
-${pages || `<section class="page">${head("숙제")}<p>고른 파트가 없습니다.</p></section>`}
-${picked.length ? `<section class="page">${head("정답")}<p style="font-size:8.5pt;color:#777;margin:2mm 0">선생님·조교용 — 학생에게 주지 마세요.</p>${keys}<div class="foot"><span>정수학원 · 어구독</span><span>어구독 ${g} W${wn} ${tag} 정답</span></div></section>` : ""}
-<script>${FIT_JS}</script>
+<div class="bar"><span>A4 · 여백 없음(기본값 그대로 인쇄)</span><button onclick="window.print()">인쇄 · PDF 저장</button></div>
+<div id="src">${pages || sec("숙제", "", head("숙제"), "<p>고른 섹션이 없습니다.</p>")}${keySec}</div>
+<div id="book"></div>
+<script>${PAGINATE_JS}</script>
 </body></html>`;
 }
