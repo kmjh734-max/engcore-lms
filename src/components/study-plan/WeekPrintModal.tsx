@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { unitMaterialsAction } from "@/app/admin/study-plans/actions";
+import { answersForPicked } from "@/lib/textbooks/answer-pairs";
 import type { CumulativeMaterial, UnitMaterial, UnitMaterials } from "@/lib/textbooks/materials";
 
 export type WeekPrintCell = { area: string; textbook: string; index: number; label: string; unitIds: string[] };
@@ -91,10 +92,12 @@ export function WeekPrintModal({
   for (const c of cells) {
     const key = `${c.area}-${c.index}`;
     for (const m of cellMaterials(c)) if (isOn(key, m)) picked.push(m);
-    for (const id of c.unitIds) for (const m of units.get(id)?.materials ?? []) if (m.isAnswer && !answerIds.includes(m.id)) answerIds.push(m.id);
+    // 고른 자료의 정답만 붙인다(선생님 2026-12-23)
+    const groups: UnitMaterial[][] = c.unitIds.map((id) => units.get(id)?.materials ?? []);
     const nos = c.unitIds.map((id) => Number(units.get(id)?.code.match(/\d+/)?.[0])).filter(Boolean);
     const books = new Set(c.unitIds.map((id) => units.get(id)?.textbookId).filter(Boolean));
-    for (const m of cum) if (m.isAnswer && books.has(m.textbookId) && nos.includes(m.to) && !answerIds.includes(m.id)) answerIds.push(m.id);
+    for (const b of books) groups.push(cum.filter((m) => m.textbookId === b && nos.includes(m.to)));
+    for (const g of groups) for (const m of answersForPicked(g, (x) => isOn(key, x))) if (!answerIds.includes(m.id)) answerIds.push(m.id);
   }
   // 정답이 학습지 안에 붙은 자료(천일문) — 「정답 묶음」에서 그 쪽만 떼어 뽑는다(2026-12-17)
   const answerOnlyIds = [...answerIds, ...picked.filter((m) => m.label.includes("정답")).map((m) => m.id)].filter((id, i, a) => a.indexOf(id) === i);

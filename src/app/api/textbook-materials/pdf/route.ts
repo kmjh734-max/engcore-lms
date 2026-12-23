@@ -64,12 +64,20 @@ export async function GET(req: Request) {
         return null;
       })
     : null;
+  // 자료마다 홀수 쪽(새 종이 앞면)에서 시작 — 앞 자료가 홀수 쪽으로 끝나면 빈 쪽을 하나 넣는다. 양면으로 뽑아도 자료끼리 안 붙게(선생님 2026-12-23)
+  const startOnOddPage = () => {
+    const n = out.getPageCount();
+    if (n % 2 === 0) return;
+    const { width, height } = out.getPage(n - 1).getSize();
+    out.addPage([width, height]);
+  };
   if (answersOnly) {
     for (const r of ordered) {
       const src = docs.get(String(r.storage_path))!;
       const at = r.is_answer ? 0 : ANSWER_STARTS[String(r.source_path ?? "")];
       if (at === undefined) continue;
       const idx = src.getPageIndices().filter((i) => i >= at);
+      startOnOddPage();
       (await out.copyPages(src, idx)).forEach((p) => out.addPage(p));
     }
     if (out.getPageCount() === 0) return new NextResponse("정답이 없어요.", { status: 404 });
@@ -80,25 +88,18 @@ export async function GET(req: Request) {
       const pages = await out.copyPages(src, src.getPageIndices());
       // 한 파일 안에 정답이 붙은 자료(천일문)는 정답을 홀수 쪽에서 시작 — 양면으로 뽑아도 정답만 떼어 낼 수 있게(선생님 2026-12-16)
       const ansAt = ANSWER_STARTS[String(r.source_path ?? "")];
+      startOnOddPage();
       pages.forEach((p, i) => {
-        if (i === ansAt && i > 0 && out.getPageCount() % 2 === 1) {
-          const { width, height } = p.getSize();
-          out.addPage([width, height]);
-        }
+        if (i === ansAt) startOnOddPage();
         out.addPage(p);
       });
       if (font && !r.is_answer) stampMaterialPages(pages, String(r.source_path ?? ""), student, font);
     }
   }
-  if (answersAfter.length > 0) {
-    if (out.getPageCount() % 2 === 1) {
-      const last = out.getPage(out.getPageCount() - 1).getSize();
-      out.addPage([last.width, last.height]);
-    }
-    for (const r of answersAfter) {
-      const src = docs.get(String(r.storage_path))!;
-      (await out.copyPages(src, src.getPageIndices())).forEach((p) => out.addPage(p));
-    }
+  for (const r of answersAfter) {
+    const src = docs.get(String(r.storage_path))!;
+    startOnOddPage();
+    (await out.copyPages(src, src.getPageIndices())).forEach((p) => out.addPage(p));
   }
   const bytes = await out.save();
   const name = (q.get("name") || ordered.map((r) => r.label).join("+")).slice(0, 80);

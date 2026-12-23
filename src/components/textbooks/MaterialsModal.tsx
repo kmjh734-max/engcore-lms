@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { unitMaterialsAction } from "@/app/admin/study-plans/actions";
+import { answersForPicked } from "@/lib/textbooks/answer-pairs";
 import type { CumulativeMaterial, UnitMaterial, UnitMaterials } from "@/lib/textbooks/materials";
 
 /** 처음 열 때 고르는 자료: 학습지·테스트지·누적 테스트(본교재는 학생이 책을 갖고 있어 끔) */
@@ -34,10 +35,14 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
 
   const all: UnitMaterial[] = data ? [...data.units.flatMap((u) => u.materials), ...data.cumulative] : [];
   const student = all.filter((m) => !m.isAnswer && on.has(m.id));
-  const answers = all.filter((m) => m.isAnswer);
+  // 고른 자료의 정답만 — 고르지 않은 숙제·교재 정답은 붙이지 않는다(선생님 2026-12-23)
+  const isPicked = (m: UnitMaterial) => on.has(m.id);
+  const groups: UnitMaterial[][] = data ? [...data.units.map((u) => u.materials), data.cumulative] : [];
+  const answers = groups.flatMap((g) => answersForPicked(g, isPicked));
   // 정답이 학습지 파일 안에 붙은 자료(천일문 「…+정답」) — 「정답」 단추로 그 쪽만 떼어 뽑는다(2026-12-17)
-  const embedded = all.filter((m) => !m.isAnswer && m.label.includes("정답"));
-  const answerOnlyList = [...answers, ...embedded];
+  const embedded = student.filter((m) => m.label.includes("정답"));
+  // 「정답만」도 고른 것 기준, 아무것도 안 골랐으면 전부
+  const answerOnlyList = student.length ? [...answers, ...embedded] : all.filter((m) => m.isAnswer || m.label.includes("정답"));
   const pages = student.reduce((a, m) => a + (m.pageCount ?? 0), 0) * copies;
   const toggle = (id: string) => setOn((p) => { const n = new Set(p); if (n.has(id)) n.delete(id); else n.add(id); return n; });
 
@@ -105,7 +110,7 @@ export function MaterialsModal({ label, unitIds, onClose, studentName = "" }: { 
             <label className="flex items-center gap-2 text-sm text-slate-600">
               부수
               <input type="number" min={1} max={40} value={copies} onChange={(e) => setCopies(Math.min(40, Math.max(1, Number(e.target.value) || 1)))} className="ui-input h-8 w-16 text-sm" />
-              <span className="text-xs text-slate-400">정답은 학습지 뒤에 홀수 쪽부터 붙어요. 정답만 따로 뽑으려면 「정답」.</span>
+              <span className="text-xs text-slate-400">고른 자료의 정답만 뒤에 홀수 쪽부터 붙어요. 정답만 따로 뽑으려면 「정답만」.</span>
             </label>
           ) : null}
         </div>
