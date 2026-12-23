@@ -140,7 +140,7 @@ export async function updateClass(
     room?: string;
   }
 ): Promise<ClassActionResult> {
-  // 정수학원 선생님은 내 반 정보(이름·요일·시간·강의실)만 고친다 — 담당·쓰는 중 여부는 원장님만(2026-12-16)
+  // 정수학원 선생님은 내 반 정보와 쓰는 중 여부(보관 되살리기)를 고친다 — 담당 강사 바꾸기는 원장님만(2026-12-23)
   const me = await getCurrentProfile();
   const asTeacher =
     me?.role === "teacher" && me.is_active !== false && Boolean(me.academy_id) && (await teacherSeesWholeAcademy(me.academy_id));
@@ -157,7 +157,7 @@ export async function updateClass(
       .eq("teacher_id", me!.id)
       .maybeSingle();
     if (!mine) return { ok: false, message: "담당 반만 고칠 수 있습니다." };
-    input = { ...input, teacherId: undefined, isActive: undefined };
+    input = { ...input, teacherId: undefined };
   }
 
   const payload: Record<string, unknown> = {};
@@ -254,6 +254,25 @@ export async function deleteClass(classId: string): Promise<ClassActionResult> {
   };
 }
 
+/**
+ * 반 완전 삭제를 할 수 있는 사람: 원장님은 학원 반 모두, 정수학원 선생님은 담당 반만(선생님 2026-12-23)
+ */
+async function requirePurgeAccess(classId: string) {
+  const me = await getCurrentProfile();
+  const asTeacher =
+    me?.role === "teacher" && me.is_active !== false && Boolean(me.academy_id) && (await teacherSeesWholeAcademy(me.academy_id));
+  if (!asTeacher) return requireAdmin();
+  const { data: mine } = await createAdminClient()
+    .from("classes")
+    .select("id")
+    .eq("id", classId)
+    .eq("academy_id", me!.academy_id!)
+    .eq("teacher_id", me!.id)
+    .maybeSingle();
+  if (!mine) return { ok: false as const, message: "담당 반만 지울 수 있습니다." };
+  return { ok: true as const, profileId: me!.id, academyId: me!.academy_id! };
+}
+
 /** 반 하나가 지워질 때 함께 사라지는 것들 — 지우기 전에 보여 준다 */
 export async function countClassLinks(classId: string): Promise<{
   ok: boolean;
@@ -263,7 +282,7 @@ export async function countClassLinks(classId: string): Promise<{
   courses?: number;
   assignments?: number;
 }> {
-  const auth = await requireAdmin();
+  const auth = await requirePurgeAccess(classId);
   if (!auth.ok) return { ok: false, message: auth.message };
 
   const admin = createAdminClient();
@@ -310,7 +329,7 @@ export async function purgeClass(
   classId: string,
   typedName: string
 ): Promise<ClassActionResult> {
-  const auth = await requireAdmin();
+  const auth = await requirePurgeAccess(classId);
   if (!auth.ok) return { ok: false, message: auth.message };
 
   const admin = createAdminClient();
@@ -334,6 +353,7 @@ export async function purgeClass(
   if (error) return { ok: false, message: error.message };
 
   revalidateClassPaths();
+  revalidatePath("/teacher/classes");
   return { ok: true, message: `「${existing.name}」 반을 지웠습니다.` };
 }
 

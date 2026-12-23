@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
-import { teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
+import { teacherOwnStudentIds, teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import {
   addStudentToClass,
@@ -116,6 +116,14 @@ export async function teacherAddStudentToClass(
     };
   }
 
+  // 정수학원 선생님은 내 학생(내 반 학생 + 내가 등록한 학생)만 넣는다(선생님 2026-12-23)
+  if (
+    (await teacherSeesWholeAcademy(auth.academyId)) &&
+    !(await teacherOwnStudentIds(auth.profileId, auth.academyId)).has(studentId)
+  ) {
+    return { ok: false, message: "내 반 학생이나 내가 등록한 학생만 넣을 수 있습니다." };
+  }
+
   const result = await addStudentToClass(admin, {
     classId,
     studentId,
@@ -159,7 +167,8 @@ export async function teacherAssignCourseToClass(
     classId,
     courseId,
     assignedBy: auth.profileId,
-    allowAnyCourse: false,
+    // 정수학원 선생님은 원장님처럼 학원 강좌 모두 배정한다(2026-12-23)
+    allowAnyCourse: await teacherSeesWholeAcademy(auth.academyId),
     academyId: auth.academyId ?? undefined,
   });
 

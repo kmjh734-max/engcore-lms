@@ -27,10 +27,10 @@ import { MiniBar, SearchBox } from "@/components/classes/ClassUi";
 import { Icon } from "@/components/layout/NavIcon";
 import { Alert } from "@/components/ui/Alert";
 import { Button } from "@/components/ui/Button";
-import { SearchableSelect } from "@/components/ui/SearchableSelect";
 import type { ClassStudentStat, DayMark, StageMark } from "@/lib/classes/load-class-detail";
 import type { StudentOption } from "@/lib/classes/load-class-page";
 import { relativeStudyDay } from "@/lib/classes/week";
+import { matchesSearch } from "@/lib/ui/filter-by-search";
 
 export type ClassPanelVariant = "admin" | "teacher";
 
@@ -44,41 +44,48 @@ export function AddStudentButton({
   studentOptions,
   memberIds,
   classActive,
+  ownOnly = false,
 }: {
   variant: ClassPanelVariant;
   classId: string;
   studentOptions: StudentOption[];
   memberIds: string[];
   classActive: boolean;
+  /** 내 반 학생과 내가 등록한 학생만 보이는 선생님(정수학원) */
+  ownOnly?: boolean;
 }) {
   const router = useRouter();
   const [open, setOpen] = useState(false);
-  const [studentId, setStudentId] = useState("");
-  const [loading, setLoading] = useState(false);
+  const [query, setQuery] = useState("");
+  /** 지금 넣는 중인 학생 */
+  const [addingId, setAddingId] = useState<string | null>(null);
+  /** 방금 넣은 학생 — 반 명단이 새로 오기 전에도 목록에서 뺀다 */
+  const [addedIds, setAddedIds] = useState<string[]>([]);
   const [message, setMessage] = useState<Message>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
+  const loading = addingId !== null;
 
   const options = useMemo(() => {
-    const members = new Set(memberIds);
-    return studentOptions
-      .filter((s) => !members.has(s.id))
-      .map((s) => ({
-        value: s.id,
-        label: s.username ? `${s.name} (${s.username})` : s.name,
-        searchText: [s.name, s.username, s.email].filter(Boolean).join(" "),
-      }));
-  }, [studentOptions, memberIds]);
+    const hidden = new Set([...memberIds, ...addedIds]);
+    return studentOptions.filter((s) => !hidden.has(s.id));
+  }, [studentOptions, memberIds, addedIds]);
+  const found = useMemo(
+    () => options.filter((s) => matchesSearch(query, s.name, s.username, s.email)),
+    [options, query]
+  );
 
   function close() {
     if (loading) return;
     setOpen(false);
     setMessage(null);
-    setStudentId("");
+    setQuery("");
+    setAddedIds([]);
   }
 
-  async function handleAdd(e: React.FormEvent) {
-    e.preventDefault();
-    if (!studentId) return;
-    setLoading(true);
+  async function handleAdd(student: StudentOption) {
+    if (loading) return;
+    const studentId = student.id;
+    setAddingId(studentId);
     setMessage(null);
     try {
       const result =
@@ -87,13 +94,15 @@ export function AddStudentButton({
           : await teacherAddStudentToClass(classId, studentId);
       setMessage({ type: result.ok ? "success" : "error", text: result.message });
       if (result.ok) {
-        setStudentId("");
+        setAddedIds((prev) => [...prev, studentId]);
+        setQuery("");
+        searchRef.current?.focus();
         router.refresh();
       }
     } catch {
       setMessage({ type: "error", text: "연결이 끊겼어요. 다시 해 주세요." });
     } finally {
-      setLoading(false);
+      setAddingId(null);
     }
   }
 
@@ -109,26 +118,60 @@ export function AddStudentButton({
       </Button>
       {open ? (
         <ClassModal title="학생 추가" onClose={close}>
-          <form onSubmit={handleAdd} className="space-y-4">
+          <div className="space-y-3">
             {options.length === 0 ? (
               <p className="text-sm text-slate-600">
                 더할 수 있는 학생이 없어요.
-                {variant === "teacher" ? " 내가 등록한 학생만 이 반에 넣을 수 있어요." : ""}
+                {ownOnly ? " 내 반 학생과 내가 등록한 학생만 넣을 수 있어요." : ""}
               </p>
             ) : (
               <>
-                <SearchableSelect
-                  label="학생"
-                  value={studentId}
-                  onChange={setStudentId}
-                  options={options}
-                  searchPlaceholder="이름·아이디로 찾기"
-                  emptyOptionLabel="학생 고르기"
-                  required
+                <input
+                  ref={searchRef}
+                  type="search"
+                  autoFocus
+                  autoComplete="off"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  onKeyDown={(e) => {
+                    // 한 명만 남았으면 Enter로 바로 넣는다 (한글 조합 중 Enter는 뺀다)
+                    if (e.key !== "Enter" || e.nativeEvent.isComposing) return;
+                    e.preventDefault();
+                    if (query.trim() && found.length === 1) void handleAdd(found[0]!);
+                  }}
+                  placeholder="이름·아이디로 찾기"
+                  aria-label="학생 찾기"
+                  className="ui-input"
                 />
+                {found.length === 0 ? (
+                  <p className="py-6 text-center text-sm text-slate-500">찾는 학생이 없어요.</p>
+                ) : (
+                  <ul className="max-h-72 divide-y divide-slate-100 overflow-y-auto rounded-md border border-slate-200">
+                    {found.map((s) => (
+                      <li key={s.id}>
+                        <button
+                          type="button"
+                          onClick={() => void handleAdd(s)}
+                          disabled={loading}
+                          className="flex w-full items-center justify-between gap-3 px-3 py-2.5 text-left text-sm hover:bg-slate-50 focus:bg-slate-50 focus:outline-none disabled:opacity-60"
+                        >
+                          <span className="min-w-0 truncate">
+                            <span className="font-semibold text-slate-900">{s.name}</span>
+                            {s.username ? (
+                              <span className="ml-1.5 text-slate-500">{s.username}</span>
+                            ) : null}
+                          </span>
+                          <span className="shrink-0 text-xs font-semibold text-brand-700">
+                            {addingId === s.id ? "추가하는 중…" : "추가"}
+                          </span>
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <p className="text-xs text-slate-500">
-                  이 반에 배정된 강좌와 듣기 과제가 바로 함께 배정돼요.
-                  {variant === "teacher" ? " 내가 등록한 학생만 보여요." : ""}
+                  학생을 누르면 바로 반에 들어가고, 이 반에 배정된 강좌와 듣기 과제도 함께 배정돼요.
+                  {ownOnly ? " 내 반 학생과 내가 등록한 학생만 보여요." : ""}
                 </p>
               </>
             )}
@@ -137,15 +180,12 @@ export function AddStudentButton({
                 {message.text}
               </Alert>
             ) : null}
-            <div className="flex justify-end gap-2">
+            <div className="flex justify-end">
               <Button variant="secondary" onClick={close} disabled={loading}>
                 닫기
               </Button>
-              <Button type="submit" disabled={loading || !studentId}>
-                {loading ? "추가하는 중…" : "추가"}
-              </Button>
             </div>
-          </form>
+          </div>
         </ClassModal>
       ) : null}
     </>
@@ -473,6 +513,8 @@ interface ClassCoursesPanelProps {
   classActive: boolean;
   classCourses: Array<{ id: string; course_id: string; title: string }>;
   courseOptions: Array<{ id: string; title: string; is_published: boolean }>;
+  /** 학원 강좌 모두 배정할 수 있는지(관리자·정수학원 선생님). 아니면 담당 강좌만 */
+  anyCourse: boolean;
 }
 
 export function ClassCoursesPanel({
@@ -481,6 +523,7 @@ export function ClassCoursesPanel({
   classActive,
   classCourses,
   courseOptions,
+  anyCourse,
 }: ClassCoursesPanelProps) {
   const router = useRouter();
   const available = useMemo(() => {
@@ -560,7 +603,7 @@ export function ClassCoursesPanel({
             {available.length === 0 ? (
               <p className="text-sm text-slate-500">
                 {courseOptions.length === 0
-                  ? variant === "teacher"
+                  ? !anyCourse
                     ? "내가 담당하는 강좌가 아직 없어요."
                     : "아직 만든 강좌가 없어요."
                   : "배정할 수 있는 강좌를 모두 배정했어요."}
@@ -590,7 +633,7 @@ export function ClassCoursesPanel({
       )}
       <p className="text-xs text-slate-500">
         강좌를 배정하면 이 반 학생 모두가 수강하게 돼요. 새로 들어오는 학생도요.
-        {variant === "teacher" ? " 내가 담당하는 강좌만 배정할 수 있어요." : ""}
+        {anyCourse ? "" : " 내가 담당하는 강좌만 배정할 수 있어요."}
       </p>
 
       {message ? (
@@ -686,7 +729,7 @@ export function ClassSettingsPanel({
         name,
         description,
         teacherId: isAdmin ? teacherId : undefined,
-        isActive: isAdmin ? isActive : undefined,
+        isActive,
         weekdays,
         startTime,
         endTime,
@@ -850,7 +893,7 @@ export function ClassSettingsPanel({
               onArchive={isAdmin ? deleteClass : teacherDeactivateClass}
               redirectTo={isAdmin ? "/admin/classes" : "/teacher/classes"}
               restoreHint={
-                isAdmin
+                canEdit
                   ? "설정에서 '활성'을 다시 켜면 되살릴 수 있어요."
                   : "다시 쓰려면 관리자에게 요청해 주세요."
               }
@@ -859,13 +902,13 @@ export function ClassSettingsPanel({
         ) : (
           <p className="mt-2 text-sm text-slate-600">
             보관된 반이에요.{" "}
-            {isAdmin
+            {canEdit
               ? "위에서 '활성'을 켜고 저장하면 다시 쓸 수 있어요."
               : "다시 쓰려면 관리자에게 요청해 주세요."}
           </p>
         )}
 
-        {isAdmin ? (
+        {canEdit ? (
           <div className="mt-5 border-t border-rose-100 pt-4">
             <h3 className="text-sm font-bold text-slate-900">반 완전 삭제</h3>
             <div className="mt-2 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
@@ -878,7 +921,7 @@ export function ClassSettingsPanel({
                 className={initialName}
                 countLinks={countClassLinks}
                 purge={purgeClass}
-                redirectTo="/admin/classes"
+                redirectTo={isAdmin ? "/admin/classes" : "/teacher/classes"}
               />
             </div>
           </div>

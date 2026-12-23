@@ -9,6 +9,7 @@ import {
 } from "@/lib/classes/load-class-detail";
 import { unwrapRelation } from "@/lib/progress/enrollment-progress";
 import { fetchAllRows } from "@/lib/supabase/fetch-all-rows";
+import { teacherOwnStudentIds } from "@/lib/auth/teacher-scope";
 
 export type ClassTab = "students" | "courses" | "settings";
 
@@ -113,6 +114,11 @@ export async function loadClassPageData(
       countClassVocabSets(supabase, classId),
     ]);
 
+  // 정수학원 선생님에게는 내 학생(내 반 학생 + 내가 등록한 학생)만 보인다(선생님 2026-12-23)
+  const mine =
+    variant === "teacher" && wholeAcademyId ? await teacherOwnStudentIds(viewerId, wholeAcademyId) : null;
+  const pickable = (studentRows ?? []).filter((s) => !mine || mine.has(s.id));
+
   const members: ClassMember[] = (memberRows ?? []).map((m) => {
     const student = unwrapRelation(
       m.student as
@@ -149,7 +155,7 @@ export async function loadClassPageData(
     teacherName: teacher?.name ?? null,
     members,
     courses,
-    studentOptions: (studentRows ?? []) as StudentOption[],
+    studentOptions: pickable as StudentOption[],
     vocabSetCount,
     todayIso,
     stats: null,
@@ -173,7 +179,9 @@ export async function loadClassPageData(
       .is("deleted_at", null)
       .is("archived_at", null)
       .order("title");
-    if (variant === "teacher") courseQuery = courseQuery.eq("teacher_id", viewerId);
+    // 정수학원 선생님은 원장님처럼 학원 강좌 모두에서 고른다(2026-12-23)
+    if (wholeAcademyId) courseQuery = courseQuery.eq("academy_id", wholeAcademyId);
+    else if (variant === "teacher") courseQuery = courseQuery.eq("teacher_id", viewerId);
     const [{ data: options }, schedules] = await Promise.all([
       courseQuery,
       loadClassListeningSchedules(admin, classId, todayIso),

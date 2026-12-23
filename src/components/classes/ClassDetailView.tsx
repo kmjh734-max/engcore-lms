@@ -107,6 +107,7 @@ export function ClassDetailView({
             studentOptions={data.studentOptions}
             memberIds={data.members.map((m) => m.studentId)}
             classActive={data.isActive}
+            ownOnly={canEditInfo}
           />
         </div>
       </div>
@@ -164,6 +165,7 @@ export function ClassDetailView({
                 classActive={data.isActive}
                 classCourses={data.courses}
                 courseOptions={data.courseOptions ?? []}
+                anyCourse={variant === "admin" || canEditInfo}
               />
             </SectionCard>
 
