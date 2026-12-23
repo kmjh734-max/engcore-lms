@@ -133,6 +133,8 @@ export function DictationSection({
   const [error, setError] = useState<string | null>(null);
   const [playbackRate, setPlaybackRate] = useState(0.8);
   const loadGeneration = useRef(0);
+  /** 빈칸을 이미 띄웠는지 — 띄운 뒤에 늦게 온 응답이 쓰던 답을 지우지 않게 */
+  const shownRef = useRef(false);
   const onPassedRef = useRef(onPassed);
   onPassedRef.current = onPassed;
 
@@ -156,6 +158,7 @@ export function DictationSection({
   ).length;
 
   function applyPayload(payload: DictationStartPayloadClient) {
+    shownRef.current = true;
     setAttemptId(payload.attemptId);
     setPassageLines(payload.passageLines);
     setBlankInputs(payload.blanks);
@@ -172,6 +175,8 @@ export function DictationSection({
           void loadBlanks({ retry: true });
           return;
         }
+        loadGeneration.current += 1; // 가던 요청이 뒤늦게 덮어쓰지 않게
+        setError(null);
         applyPayload(opts.prefetchedPayload);
         return;
       }
@@ -244,7 +249,7 @@ export function DictationSection({
   );
 
   useEffect(() => {
-    if (!enabled) return;
+    if (!enabled || shownRef.current) return;
     void loadBlanks({ prefetchedPayload: prefetched ?? null });
   }, [enabled, questionId, prefetched, loadBlanks]);
 
@@ -318,6 +323,7 @@ export function DictationSection({
     const idx = inputs.indexOf(target as HTMLInputElement);
     const next = inputs[idx + 1];
     if (next) next.focus();
+    else target.blur(); // 마지막 빈칸이면 자판을 닫는다
   }
 
   const inputDisabled =

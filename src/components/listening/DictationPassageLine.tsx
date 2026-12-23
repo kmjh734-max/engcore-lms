@@ -72,13 +72,14 @@ function DictationInlineBlank({
       : "border-rose-500 bg-rose-50 text-rose-700"
     : "border-slate-300 bg-white text-brand-700 focus:border-brand-600 focus:ring-4 focus:ring-brand-50";
 
+  // 터치 기기에서는 글자 16px — 사파리는 16px보다 작은 입력칸을 누르면 화면을 저절로 확대한다
   return (
     <input
       type="text"
       value={value}
       onChange={(e) => onChange(blankId, typedOnly(value, e.target.value))}
       disabled={disabled}
-      className={`mx-0.5 inline-block h-7 rounded border-[1.5px] px-2 align-middle text-sm font-semibold normal-case outline-none transition disabled:cursor-default disabled:opacity-100 ${toneClass}`}
+      className={`mx-0.5 inline-block h-7 rounded border-[1.5px] px-2 align-middle text-sm font-semibold normal-case [@media(pointer:coarse)]:text-base outline-none transition disabled:cursor-default disabled:opacity-100 ${toneClass}`}
       style={{ width: `${widthCh}ch`, minWidth: "4rem" }}
       {...answerInputGuards}
       {...englishKeypadProps}

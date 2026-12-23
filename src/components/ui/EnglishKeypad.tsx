@@ -80,27 +80,86 @@ export function EnglishKeypad() {
   useEffect(() => {
     if (!target) return;
     const mo = new MutationObserver(() => rerender());
-    mo.observe(target, { attributes: true, attributeFilter: ["data-keypad"] });
+    mo.observe(target, { attributes: true, attributeFilter: ["data-keypad", "disabled"] });
     return () => mo.disconnect();
   }, [target]);
 
-  const shown = touch && Boolean(target);
+  // 채점 중이라 잠겼거나 화면에서 사라진 칸에는 자판을 띄워 두지 않는다
+  const shown = touch && target !== null && target.isConnected && !target.disabled;
   // 자판이 떠 있는 동안에는 화면 아래(정답 확인 버튼 등)가 가려지지 않게 여백을 준다
   useEffect(() => {
     if (!shown) return;
     const prev = document.body.style.paddingBottom;
-    document.body.style.paddingBottom = "240px";
-    target?.scrollIntoView({ block: "center", behavior: "smooth" });
+    document.body.style.paddingBottom = "272px";
     return () => {
       document.body.style.paddingBottom = prev;
     };
+  }, [shown]);
+
+  // 답 칸이 자판이나 위쪽 줄에 가려질 때만 움직인다(칸을 옮길 때마다 화면이 출렁이지 않게)
+  useEffect(() => {
+    if (!shown || !target) return;
+    const top = 72;
+    const bottom = window.innerHeight - (keypadRef.current?.offsetHeight ?? 272) - 12;
+    const rect = target.getBoundingClientRect();
+    if (rect.top >= top && rect.bottom <= bottom) return;
+    window.scrollBy({ top: (rect.top + rect.bottom) / 2 - (top + bottom) / 2, behavior: "smooth" });
   }, [shown, target]);
+
+  // 사파리: 빠르게 두 번 누르면 화면이 확대되고, 두 손가락이 겹치면 click이 오지 않아 글자가 빠진다.
+  // 글자 단추는 닿는 순간(pointerdown) 넣고 touchstart의 기본 동작을 막는다.
+  // (React의 onTouchStart는 passive라 막을 수 없어 직접 건다. 「확인」은 소리 재생에 진짜 click이 필요해 뺀다)
+  useEffect(() => {
+    const el = keypadRef.current;
+    if (!shown || !el) return;
+    const stop = (e: TouchEvent) => {
+      if ((e.target as Element | null)?.closest("[data-real-click]")) return;
+      if (e.cancelable) e.preventDefault();
+    };
+    el.addEventListener("touchstart", stop, { passive: false });
+    return () => el.removeEventListener("touchstart", stop);
+  }, [shown]);
+
+  // 사파리는 빈 곳을 눌러도, 답 칸이 화면에서 사라져도 focusout을 안 보낼 때가 있어 자판이 남는다. 직접 닫는다.
+  useEffect(() => {
+    if (!shown || !target) return;
+    const mo = new MutationObserver(() => {
+      if (!target.isConnected) setTarget(null);
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+    // 화면을 밀 때는 pointercancel이 오므로 닫히지 않는다. 듣기 재생 같은 단추를 눌러도 그대로 둔다
+    const onUp = (e: PointerEvent) => {
+      const el = e.target as Element | null;
+      if (!el || keypadRef.current?.contains(el)) return;
+      if (el.closest("button, a, input, textarea, select, label, [role=slider]")) return;
+      target.blur();
+      setTarget(null);
+    };
+    document.addEventListener("pointerup", onUp);
+    return () => {
+      mo.disconnect();
+      document.removeEventListener("pointerup", onUp);
+    };
+  }, [shown, target]);
+
+  // 초점이 남은 채 자판만 닫힌 칸을 다시 누르면(focusin이 안 온다) 자판을 다시 연다
+  useEffect(() => {
+    const reopen = (e: MouseEvent) => {
+      const el = e.target as Element | null;
+      if (isKeypadInput(el) && el === document.activeElement) setTarget(el);
+    };
+    document.addEventListener("click", reopen);
+    return () => document.removeEventListener("click", reopen);
+  }, []);
 
   if (!shown || !target) return null;
 
   const press = (key: string) => {
     const input = target;
-    if (!input.isConnected) return;
+    if (!input.isConnected || input.disabled) {
+      setTarget(null);
+      return;
+    }
     if (key === "enter") {
       input.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
       return;
@@ -118,39 +177,67 @@ export function EnglishKeypad() {
         : cur + (upper ? key.toUpperCase() : key);
     setNativeValue(input, next);
     if (upper && key.length === 1) setUpper(false);
-    input.focus({ preventScroll: true });
+    if (document.activeElement !== input) input.focus({ preventScroll: true });
   };
+
+  const release = (e: React.PointerEvent<HTMLButtonElement>) => {
+    delete e.currentTarget.dataset.down;
+  };
+  /** 닿는 순간 넣는 단추. click은 화면 읽기 도구 등 pointerdown 없이 누른 때만 받는다 */
+  const tap = (act: () => void) => ({
+    onPointerDown: (e: React.PointerEvent<HTMLButtonElement>) => {
+      if (e.button !== 0) return;
+      e.currentTarget.dataset.down = "1";
+      act();
+    },
+    onPointerUp: release,
+    onPointerCancel: release,
+    onClick: (e: React.MouseEvent<HTMLButtonElement>) => {
+      if (e.detail === 0) act();
+    },
+  });
 
   // 누를 때 답 칸에서 초점이 빠지지 않게 한다
   const keep = (e: React.PointerEvent | React.MouseEvent) => e.preventDefault();
 
   const keyCls =
-    "flex h-11 min-w-0 flex-1 items-center justify-center rounded-md bg-white text-[17px] font-semibold text-slate-900 shadow-[0_1px_0_rgba(15,23,42,0.25)] active:bg-slate-200";
+    "flex h-11 min-w-0 flex-1 items-center justify-center rounded-md bg-white text-[17px] font-semibold text-slate-900 shadow-[0_1px_0_rgba(15,23,42,0.25)] active:bg-slate-200 data-[down]:bg-slate-300";
 
   return (
     <div
       ref={keypadRef}
-      className="fixed inset-x-0 bottom-0 z-[60] border-t border-slate-300 bg-slate-200/95 px-1 pb-[max(8px,env(safe-area-inset-bottom))] pt-2 backdrop-blur"
+      className="fixed inset-x-0 bottom-0 z-[60] border-t border-slate-300 touch-manipulation select-none bg-slate-200 px-1 pb-[max(8px,env(safe-area-inset-bottom))] pt-2 [-webkit-touch-callout:none] [-webkit-user-select:none]"
       role="group"
       aria-label={target.dataset.keypad === "ko" ? "한글 자판" : "영어 자판"}
       onPointerDown={keep}
       onMouseDown={keep}
     >
       <div className="mx-auto flex max-w-xl flex-col gap-1.5">
+        <button
+          type="button"
+          data-real-click
+          className="-mt-1 self-end px-3 py-1.5 text-[13px] font-semibold text-slate-600"
+          onClick={() => {
+            target.blur();
+            setTarget(null);
+          }}
+        >
+          자판 닫기
+        </button>
         {(target.dataset.keypad === "ko" ? KO_ROWS : ROWS).map((row, i) => (
           <div key={row} className={`flex gap-1 ${i === 1 ? "px-[5%]" : ""}`}>
             {i === 2 ? (
-              <button type="button" aria-label="대문자" className={`${keyCls} flex-[1.4] text-sm ${upper ? "bg-slate-700 text-white" : ""}`} onClick={() => setUpper((u) => !u)}>
+              <button type="button" aria-label="대문자" className={`${keyCls} flex-[1.4] text-sm ${upper ? "bg-slate-700 text-white" : ""}`} {...tap(() => setUpper((u) => !u))}>
                 ⇧
               </button>
             ) : null}
             {row.split("").map((ch) => (
-              <button key={ch} type="button" className={keyCls} onClick={() => press(ch)}>
+              <button key={ch} type="button" className={keyCls} {...tap(() => press(ch))}>
                 {target.dataset.keypad === "ko" ? (upper ? (KO_SHIFT[ch] ?? ch) : ch) : upper ? ch.toUpperCase() : ch}
               </button>
             ))}
             {i === 2 ? (
-              <button type="button" aria-label="지우기" className={`${keyCls} flex-[1.4] text-sm`} onClick={() => press("back")}>
+              <button type="button" aria-label="지우기" className={`${keyCls} flex-[1.4] text-sm`} {...tap(() => press("back"))}>
                 ⌫
               </button>
             ) : null}
@@ -158,15 +245,16 @@ export function EnglishKeypad() {
         ))}
         <div className="flex gap-1">
           {(target.dataset.keypad === "ko" ? [",", "~"] : ["'", "-"]).map((ch) => (
-            <button key={ch} type="button" className={`${keyCls} flex-[0.8]`} onClick={() => press(ch)}>
+            <button key={ch} type="button" className={`${keyCls} flex-[0.8]`} {...tap(() => press(ch))}>
               {ch}
             </button>
           ))}
-          <button type="button" className={`${keyCls} flex-[4] text-sm text-slate-500`} onClick={() => press(" ")}>
+          <button type="button" className={`${keyCls} flex-[4] text-sm text-slate-500`} {...tap(() => press(" "))}>
             띄어쓰기
           </button>
           <button
             type="button"
+            data-real-click
             className={`${keyCls} flex-[1.8] bg-brand-600 text-sm text-white active:bg-brand-700`}
             onClick={() => press("enter")}
           >

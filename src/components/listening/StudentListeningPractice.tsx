@@ -219,8 +219,12 @@ export function StudentListeningPractice({
     void loadDictationStatus();
   }, [loadDictationStatus]);
 
+  // 처음 열 때 한 번만 — 화면 정보가 다시 내려와도 풀던 문항에서 튕기지 않게
+  const openedAtFirst = useRef(false);
   useEffect(() => {
+    if (openedAtFirst.current) return;
     if (!scheduleMode || questions.length === 0) return;
+    openedAtFirst.current = true;
     const firstOpen = questions.findIndex((item) => {
       const p = scheduleMode.initialProgress?.[item.id];
       if (p?.completed) return false;
