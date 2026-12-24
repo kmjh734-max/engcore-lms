@@ -565,664 +565,4388 @@
   {
    "k": "pick",
    "q": "The documents found in the basement of the old museum, which had been closed for decades, [ reveal / reveals ] how the town survived.",
-   "ans": "reveal"
+   "ans": "reveal",
+   "gl": [
+    [
+     "document",
+     "문서"
+    ],
+    [
+     "basement",
+     "지하실"
+    ],
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "for decades",
+     "수십 년 동안"
+    ],
+    [
+     "survive",
+     "살아남다, 견뎌 내다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The impact of the new regulations on small businesses that rely on foreign workers [ has / have ] been far greater than the government had anticipated when it first announced the plan.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "impact",
+     "영향"
+    ],
+    [
+     "regulation",
+     "규제, 규정"
+    ],
+    [
+     "small business",
+     "작은 업체, 소기업"
+    ],
+    [
+     "rely on",
+     "~에 의존하다"
+    ],
+    [
+     "foreign worker",
+     "외국인 노동자"
+    ],
+    [
+     "anticipate",
+     "예상하다"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The sensors attached to the arms of the robot designed by the engineering team [ detects / detect ] even subtle variations in pressure and temperature.",
-   "ans": "detect"
+   "ans": "detect",
+   "gl": [
+    [
+     "sensor",
+     "감지기, 센서"
+    ],
+    [
+     "attach A to B",
+     "A를 B에 붙이다"
+    ],
+    [
+     "engineering team",
+     "공학 팀"
+    ],
+    [
+     "subtle",
+     "미묘한"
+    ],
+    [
+     "variation",
+     "변화, 차이"
+    ],
+    [
+     "pressure",
+     "압력"
+    ],
+    [
+     "temperature",
+     "온도"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Encouraging students to set their own goals instead of following detailed instructions from their teachers [ increase / increases ] their sense of autonomy.",
-   "ans": "increases"
+   "ans": "increases",
+   "gl": [
+    [
+     "set a goal",
+     "목표를 세우다"
+    ],
+    [
+     "instead of",
+     "~ 대신에"
+    ],
+    [
+     "detailed",
+     "자세한"
+    ],
+    [
+     "instruction",
+     "지시, 설명"
+    ],
+    [
+     "sense",
+     "느낌, 감각"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "What the researchers discovered after studying the sleeping patterns of thousands of teenagers [ was / were ] that most of them were chronically deprived of sleep.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "discover",
+     "발견하다"
+    ],
+    [
+     "sleeping pattern",
+     "수면 패턴"
+    ],
+    [
+     "teenager",
+     "십대"
+    ],
+    [
+     "chronically",
+     "만성적으로"
+    ],
+    [
+     "be deprived of",
+     "~을 빼앗기다, 박탈당하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Whether consumers will actually pay more for products that are made in environmentally sustainable ways [ remain / remains ] an open question for many companies that are struggling to compete with cheaper brands.",
-   "ans": "remains"
+   "ans": "remains",
+   "gl": [
+    [
+     "actually",
+     "실제로"
+    ],
+    [
+     "product",
+     "제품"
+    ],
+    [
+     "environmentally",
+     "환경적으로"
+    ],
+    [
+     "open question",
+     "미해결 문제"
+    ],
+    [
+     "struggle to",
+     "~하려고 애쓰다"
+    ],
+    [
+     "compete with",
+     "~와 경쟁하다"
+    ],
+    [
+     "brand",
+     "상표, 브랜드"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Content creators who [ address / addresses ] social issues such as climate change and inequality in their videos often attract a loyal audience.",
-   "ans": "address"
+   "ans": "address",
+   "gl": [
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "social issue",
+     "사회 문제"
+    ],
+    [
+     "climate change",
+     "기후 변화"
+    ],
+    [
+     "inequality",
+     "불평등"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "loyal",
+     "충성스러운, 꾸준히 따르는"
+    ],
+    [
+     "audience",
+     "시청자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "She is the only one of the young scientists in the lab who [ has / have ] published a paper in an international journal this year.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "lab",
+     "실험실"
+    ],
+    [
+     "publish",
+     "발표하다, 싣다"
+    ],
+    [
+     "paper",
+     "논문"
+    ],
+    [
+     "international journal",
+     "국제 학술지"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Dr. Kim is one of the researchers who [ believes / believe ] that an octopus’s arms can make decisions without any help from its central brain, a view that remains controversial among biologists.",
-   "ans": "believe"
+   "ans": "believe",
+   "gl": [
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "make a decision",
+     "결정을 내리다"
+    ],
+    [
+     "central brain",
+     "중앙 뇌"
+    ],
+    [
+     "view",
+     "견해, 관점"
+    ],
+    [
+     "controversial",
+     "논란이 많은"
+    ],
+    [
+     "biologist",
+     "생물학자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "More than half of the neurons in an octopus’s body [ is / are ] distributed throughout its arms rather than concentrated in its brain.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "neuron",
+     "신경 세포, 뉴런"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "throughout",
+     "~ 곳곳에"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "About two-thirds of the land in the river valley [ is / are ] fertile enough to grow rice without additional chemical fertilizers.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "two-thirds",
+     "3분의 2"
+    ],
+    [
+     "river valley",
+     "강 골짜기"
+    ],
+    [
+     "grow rice",
+     "벼를 기르다"
+    ],
+    [
+     "additional",
+     "추가의"
+    ],
+    [
+     "chemical",
+     "화학의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Most of the advice that experienced teachers give to young parents [ focus / focuses ] on patience rather than on strict rules.",
-   "ans": "focuses"
+   "ans": "focuses",
+   "gl": [
+    [
+     "advice",
+     "조언"
+    ],
+    [
+     "experienced",
+     "경험 많은"
+    ],
+    [
+     "patience",
+     "인내심"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The number of content creators who promote ethical consumerism on their channels [ has / have ] grown substantially over the past five years.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "promote",
+     "장려하다, 홍보하다"
+    ],
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "channel",
+     "채널"
+    ],
+    [
+     "substantially",
+     "상당히, 크게"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A number of philosophers in ancient Greece who enjoyed high privilege in society [ was / were ] later criticized by historians for their self-serving views on slavery and inequality.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "ancient Greece",
+     "고대 그리스"
+    ],
+    [
+     "society",
+     "사회"
+    ],
+    [
+     "criticize",
+     "비판하다"
+    ],
+    [
+     "historian",
+     "역사학자"
+    ],
+    [
+     "slavery",
+     "노예 제도"
+    ],
+    [
+     "inequality",
+     "불평등"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The number of loans that banks refuse to approve during an economic crisis [ rise / rises ] sharply as the risk of not being repaid increases.",
-   "ans": "rises"
+   "ans": "rises",
+   "gl": [
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "refuse to",
+     "~하기를 거부하다"
+    ],
+    [
+     "approve",
+     "승인하다"
+    ],
+    [
+     "economic crisis",
+     "경제 위기"
+    ],
+    [
+     "sharply",
+     "급격히"
+    ],
+    [
+     "risk",
+     "위험"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Each of the eight arms of an octopus [ contains / contain ] networks of nerve cells that can respond to sensory input without the brain.",
-   "ans": "contains"
+   "ans": "contains",
+   "gl": [
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "network",
+     "망, 연결망"
+    ],
+    [
+     "nerve cell",
+     "신경 세포"
+    ],
+    [
+     "respond to",
+     "~에 반응하다"
+    ],
+    [
+     "input",
+     "입력, 자극"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every parent and teacher at the meeting [ was / were ] asked to share ideas about how to give children more autonomy at school.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "meeting",
+     "회의, 모임"
+    ],
+    [
+     "share",
+     "나누다, 공유하다"
+    ],
+    [
+     "how to",
+     "~하는 방법"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every one of the proposals submitted by the students for the new park [ were / was ] evaluated carefully by the city council last week.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "proposal",
+     "제안서, 안"
+    ],
+    [
+     "submit",
+     "제출하다"
+    ],
+    [
+     "evaluate",
+     "평가하다"
+    ],
+    [
+     "carefully",
+     "신중히"
+    ],
+    [
+     "city council",
+     "시 의회"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Neither the lender nor the borrowers [ was / were ] aware of the hidden costs that the lawyers had deliberately included in the long-term loan agreement.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "lender",
+     "빌려주는 사람, 대출 기관"
+    ],
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "aware of",
+     "~을 알고 있는"
+    ],
+    [
+     "hidden cost",
+     "숨은 비용"
+    ],
+    [
+     "lawyer",
+     "변호사"
+    ],
+    [
+     "deliberately",
+     "고의로, 일부러"
+    ],
+    [
+     "loan agreement",
+     "대출 계약"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The philosopher, together with the students who followed him from Athens, [ was / were ] considered worthy of special privileges by the king.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "follow",
+     "따르다"
+    ],
+    [
+     "worthy of",
+     "~을 받을 만한"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Not only the parents but also their daughter [ want / wants ] to move to a quiet town with fertile soil.",
-   "ans": "wants"
+   "ans": "wants",
+   "gl": [
+    [
+     "move to",
+     "~로 이사 가다"
+    ],
+    [
+     "quiet town",
+     "조용한 마을"
+    ],
+    [
+     "soil",
+     "흙, 토양"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Five years [ is / are ] too long a term for a small business to repay a loan with such a high rate of interest.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "small business",
+     "작은 업체, 소기업"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "rate of interest",
+     "이자율"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The privileged in ancient societies [ was / were ] rarely forced to justify their positions to the people who worked for them.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "rarely",
+     "좀처럼 ~ 않다"
+    ],
+    [
+     "be forced to",
+     "~하도록 강요받다"
+    ],
+    [
+     "position",
+     "지위"
+    ],
+    [
+     "ancient society",
+     "고대 사회"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Two million dollars [ was / were ] the amount that the foundation spent on building inclusive playgrounds for children with disabilities.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "amount",
+     "금액, 액수"
+    ],
+    [
+     "foundation",
+     "재단"
+    ],
+    [
+     "playground",
+     "놀이터"
+    ],
+    [
+     "children with disabilities",
+     "장애 아동"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ is / are ] several reasons why lenders charge higher interest on loans whose terms extend far into the unknowable future, when economic conditions may have changed considerably.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "reason",
+     "이유"
+    ],
+    [
+     "lender",
+     "빌려주는 사람, 대출 기관"
+    ],
+    [
+     "charge",
+     "(이자를) 물리다"
+    ],
+    [
+     "interest",
+     "이자"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "economic condition",
+     "경제 상황"
+    ],
+    [
+     "considerably",
+     "상당히"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "On the surface of each sucker [ lie / lies ] thousands of tiny sensory cells that detect chemical signals from the objects the octopus touches.",
-   "ans": "lie"
+   "ans": "lie",
+   "gl": [
+    [
+     "surface",
+     "표면"
+    ],
+    [
+     "sucker",
+     "빨판"
+    ],
+    [
+     "tiny",
+     "아주 작은"
+    ],
+    [
+     "chemical signal",
+     "화학 신호"
+    ],
+    [
+     "object",
+     "물체"
+    ],
+    [
+     "octopus",
+     "문어"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Rarely [ does / do ] parents who are accustomed to controlling every detail of their children’s lives allow them to make their own mistakes and learn from the consequences.",
-   "ans": "do"
+   "ans": "do",
+   "gl": [
+    [
+     "rarely",
+     "좀처럼 ~ 않다"
+    ],
+    [
+     "control",
+     "통제하다"
+    ],
+    [
+     "detail",
+     "세부, 사소한 일"
+    ],
+    [
+     "allow A to V",
+     "A가 ~하게 두다"
+    ],
+    [
+     "make a mistake",
+     "실수하다"
+    ],
+    [
+     "consequence",
+     "결과"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Hidden inside the walls of the old castle [ was / were ] a collection of letters written by soldiers during the long war.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "hidden",
+     "숨겨진"
+    ],
+    [
+     "castle",
+     "성"
+    ],
+    [
+     "collection",
+     "모음, 묶음"
+    ],
+    [
+     "soldier",
+     "군인"
+    ],
+    [
+     "war",
+     "전쟁"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The famous philosopher and teacher, who spent most of his life in Athens, [ was / were ] respected by both rulers and ordinary citizens.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "respect",
+     "존경하다"
+    ],
+    [
+     "ruler",
+     "통치자"
+    ],
+    [
+     "ordinary citizen",
+     "평범한 시민"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Trial and error, rather than detailed instructions from adults, [ help / helps ] children learn how to solve unfamiliar problems on their own and develop genuine confidence.",
-   "ans": "helps"
+   "ans": "helps",
+   "gl": [
+    [
+     "trial and error",
+     "시행착오"
+    ],
+    [
+     "detailed",
+     "자세한"
+    ],
+    [
+     "instruction",
+     "지시, 설명"
+    ],
+    [
+     "solve",
+     "풀다, 해결하다"
+    ],
+    [
+     "unfamiliar",
+     "낯선"
+    ],
+    [
+     "on one's own",
+     "혼자서"
+    ],
+    [
+     "genuine",
+     "진정한"
+    ],
+    [
+     "confidence",
+     "자신감"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The growing awareness of environmental issues among young consumers <u>have</u> compelled many companies to modify how they manufacture their products.",
-   "ans": "X → has"
+   "ans": "X → has",
+   "gl": [
+    [
+     "growing",
+     "커지는"
+    ],
+    [
+     "awareness",
+     "인식"
+    ],
+    [
+     "environmental issue",
+     "환경 문제"
+    ],
+    [
+     "compel A to V",
+     "A가 ~하게 만들다"
+    ],
+    [
+     "modify",
+     "바꾸다, 수정하다"
+    ],
+    [
+     "manufacture",
+     "제조하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Comparing your own progress with that of classmates who started much earlier <u>tends</u> to weaken your motivation and confidence.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "progress",
+     "진전, 발전"
+    ],
+    [
+     "classmate",
+     "반 친구"
+    ],
+    [
+     "weaken",
+     "약하게 하다"
+    ],
+    [
+     "motivation",
+     "동기, 의욕"
+    ],
+    [
+     "confidence",
+     "자신감"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "How octopuses gather chemical information through the suckers lining their arms <u>remain</u> a fascinating subject for marine biologists who investigate the evolution of intelligence in animals.",
-   "ans": "X → remains"
+   "ans": "X → remains",
+   "gl": [
+    [
+     "gather",
+     "모으다"
+    ],
+    [
+     "chemical information",
+     "화학 정보"
+    ],
+    [
+     "sucker",
+     "빨판"
+    ],
+    [
+     "line",
+     "~을 따라 줄지어 붙어 있다"
+    ],
+    [
+     "fascinating",
+     "매혹적인"
+    ],
+    [
+     "marine biologist",
+     "해양 생물학자"
+    ],
+    [
+     "investigate",
+     "연구하다, 조사하다"
+    ],
+    [
+     "evolution",
+     "진화"
+    ],
+    [
+     "intelligence",
+     "지능"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Children who <u>are</u> used to following detailed instructions from their parents often struggle to make decisions on their own as adults.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "detailed",
+     "자세한"
+    ],
+    [
+     "instruction",
+     "지시, 설명"
+    ],
+    [
+     "struggle to",
+     "~하는 데 애먹다"
+    ],
+    [
+     "make a decision",
+     "결정을 내리다"
+    ],
+    [
+     "on one's own",
+     "혼자서"
+    ],
+    [
+     "adult",
+     "성인"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "He is one of the few philosophers in history who <u>has</u> openly tried to justify slavery and other forms of inequality.",
-   "ans": "X → have"
+   "ans": "X → have",
+   "gl": [
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "history",
+     "역사"
+    ],
+    [
+     "openly",
+     "공공연히"
+    ],
+    [
+     "slavery",
+     "노예 제도"
+    ],
+    [
+     "form",
+     "형태"
+    ],
+    [
+     "inequality",
+     "불평등"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Nearly half of the money that the bank lent to small businesses last year <u>have</u> not yet been repaid.",
-   "ans": "X → has"
+   "ans": "X → has",
+   "gl": [
+    [
+     "nearly",
+     "거의"
+    ],
+    [
+     "bank",
+     "은행"
+    ],
+    [
+     "lend",
+     "빌려주다"
+    ],
+    [
+     "small business",
+     "작은 업체, 소기업"
+    ],
+    [
+     "not yet",
+     "아직 ~ 않다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Some of the content creators who promote sustainable products online <u>receive</u> compensation from the companies that manufacture them.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "compensation",
+     "보상, 대가"
+    ],
+    [
+     "manufacture",
+     "제조하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The number of people who borrow money to pay for their education <u>are</u> increasing every year, according to a recent survey conducted by the national education ministry.",
-   "ans": "X → is"
+   "ans": "X → is",
+   "gl": [
+    [
+     "borrow",
+     "빌리다"
+    ],
+    [
+     "education",
+     "교육"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "conduct",
+     "실시하다"
+    ],
+    [
+     "education ministry",
+     "교육부"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A number of parents who attended the lecture on education <u>were</u> surprised by the idea that children should grow at their own pace rather than follow a fixed schedule.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "attend",
+     "참석하다"
+    ],
+    [
+     "lecture",
+     "강연"
+    ],
+    [
+     "at one's own pace",
+     "자기 속도대로"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ],
+    [
+     "fixed schedule",
+     "정해진 일정"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Each of the volunteers who helped plant trees in the fertile valley <u>were</u> given a small gift by the local farmers.",
-   "ans": "X → was"
+   "ans": "X → was",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "valley",
+     "골짜기"
+    ],
+    [
+     "local farmer",
+     "지역 농부"
+    ],
+    [
+     "gift",
+     "선물"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Every principle that guides the decisions of ethical content creators <u>reflects</u> their concern for society and the environment.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "guide",
+     "이끌다"
+    ],
+    [
+     "decision",
+     "결정"
+    ],
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "concern for",
+     "~에 대한 관심, 염려"
+    ],
+    [
+     "environment",
+     "환경"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Either the students or their teacher <u>have</u> to explain to the principal why the experiment produced results that contradicted every previous study.",
-   "ans": "X → has"
+   "ans": "X → has",
+   "gl": [
+    [
+     "principal",
+     "교장"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "produce",
+     "내다, 낳다"
+    ],
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "contradict",
+     "~와 모순되다, 반박하다"
+    ],
+    [
+     "previous",
+     "이전의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The scientist, along with her assistants from the marine research center, <u>was</u> invited to present the findings at the conference.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "assistant",
+     "조수"
+    ],
+    [
+     "marine",
+     "해양의"
+    ],
+    [
+     "research center",
+     "연구소"
+    ],
+    [
+     "present",
+     "발표하다"
+    ],
+    [
+     "finding",
+     "연구 결과"
+    ],
+    [
+     "conference",
+     "학회, 회의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Ten years <u>seem</u> like a very long term for a loan, but many families need that much time to repay it.",
-   "ans": "X → seems"
+   "ans": "X → seems",
+   "gl": [
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "that much time",
+     "그만큼의 시간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The elderly in this coastal village <u>rely</u> on a single physician who visits the area only twice a month.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "coastal",
+     "해안의"
+    ],
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "single",
+     "단 한 명의"
+    ],
+    [
+     "physician",
+     "의사"
+    ],
+    [
+     "twice a month",
+     "한 달에 두 번"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "There <u>is</u> many people in the world who still believe that some groups deserve special privileges from birth, regardless of their abilities or contributions to society.",
-   "ans": "X → are"
+   "ans": "X → are",
+   "gl": [
+    [
+     "group",
+     "집단"
+    ],
+    [
+     "deserve",
+     "받을 자격이 있다"
+    ],
+    [
+     "from birth",
+     "태어날 때부터"
+    ],
+    [
+     "regardless of",
+     "~와 상관없이"
+    ],
+    [
+     "ability",
+     "능력"
+    ],
+    [
+     "contribution",
+     "기여, 공헌"
+    ],
+    [
+     "society",
+     "사회"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Among the most important considerations for parents <u>are</u> the safety of their children and the quality of the teachers at school.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "safety",
+     "안전"
+    ],
+    [
+     "quality",
+     "질, 수준"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Rarely <u>does</u> young children who are given enough autonomy lose their curiosity about the world around them.",
-   "ans": "X → do"
+   "ans": "X → do",
+   "gl": [
+    [
+     "rarely",
+     "좀처럼 ~ 않다"
+    ],
+    [
+     "curiosity",
+     "호기심"
+    ],
+    [
+     "the world around them",
+     "주변 세상"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Equally worthwhile <u>is</u> the effort that teachers make to understand the unique needs of each student in their class.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "equally",
+     "똑같이, 마찬가지로"
+    ],
+    [
+     "effort",
+     "노력"
+    ],
+    [
+     "unique",
+     "저마다 다른, 고유한"
+    ],
+    [
+     "need",
+     "요구, 필요(한 것)"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The poet and the novelist, who first met at a small café in Paris, <u>was</u> later remembered as the founders of a new literary movement.",
-   "ans": "X → were"
+   "ans": "X → were",
+   "gl": [
+    [
+     "poet",
+     "시인"
+    ],
+    [
+     "novelist",
+     "소설가"
+    ],
+    [
+     "remember A as B",
+     "A를 B로 기억하다"
+    ],
+    [
+     "founder",
+     "창시자"
+    ],
+    [
+     "literary movement",
+     "문학 운동"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The decision of many parents to plan every hour of their children’s day <u>①stems</u> from love. However, children who <u>②are</u> always told what to do soon lose their autonomy, and the number of teenagers who cannot make decisions on their own <u>③have</u> increased. Allowing children to make small mistakes <u>④helps</u> them learn, and what they need most <u>⑤is</u> the freedom to choose their own path.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "decision",
+     "결정"
+    ],
+    [
+     "plan",
+     "(일정을) 짜다"
+    ],
+    [
+     "teenager",
+     "십대"
+    ],
+    [
+     "make a decision",
+     "결정을 내리다"
+    ],
+    [
+     "on one's own",
+     "혼자서"
+    ],
+    [
+     "mistake",
+     "실수"
+    ],
+    [
+     "freedom",
+     "자유"
+    ],
+    [
+     "path",
+     "길, 진로"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Among the benefits of a long-term loan <u>①is</u> lower monthly payments and more time to repay the money. However, the risks that the lender <u>②takes</u> grow considerably larger as the term of the loan becomes longer and the future becomes harder to predict. That is why banks that <u>③lend</u> money for twenty years charge higher interest, and each of their customers <u>④has</u> to prove that he or she can pay it back. Twenty years <u>⑤is</u> a long time, after all, and nobody can predict what will happen to the economy.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "benefit",
+     "이점, 혜택"
+    ],
+    [
+     "monthly payment",
+     "월 납입금"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "considerably",
+     "상당히"
+    ],
+    [
+     "predict",
+     "예측하다"
+    ],
+    [
+     "charge",
+     "(이자를) 물리다"
+    ],
+    [
+     "interest",
+     "이자"
+    ],
+    [
+     "customer",
+     "고객"
+    ],
+    [
+     "prove",
+     "증명하다"
+    ],
+    [
+     "pay A back",
+     "A를 갚다"
+    ],
+    [
+     "after all",
+     "어쨌든, 결국"
+    ],
+    [
+     "economy",
+     "경제"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Content creators who <u>①have</u> millions of followers can shape how their followers <u>②think</u> about social issues. Promoting sustainable products <u>③is</u> one way to use this influence, and a number of creators <u>④have</u> already done so. However, the values that a creator supports in public <u>⑤has</u> to be consistent with how he or she lives in private.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "follower",
+     "팔로워, 구독자"
+    ],
+    [
+     "shape",
+     "형성하다, 좌우하다"
+    ],
+    [
+     "social issue",
+     "사회 문제"
+    ],
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "influence",
+     "영향력"
+    ],
+    [
+     "value",
+     "가치"
+    ],
+    [
+     "support",
+     "지지하다"
+    ],
+    [
+     "in public",
+     "공개적으로"
+    ],
+    [
+     "in private",
+     "사생활에서, 남이 안 볼 때"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Research on octopuses <u>①shows</u> that their arms can act without detailed instructions from the brain. More than half of their neurons <u>②is</u> located in the arms, and each arm <u>③contains</u> its own network of nerve cells. The suckers that <u>④line</u> each arm detect chemical signals, so what an octopus touches <u>⑤tells</u> it a great deal about its surroundings.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "detailed",
+     "자세한"
+    ],
+    [
+     "instruction",
+     "지시"
+    ],
+    [
+     "neuron",
+     "신경 세포"
+    ],
+    [
+     "network",
+     "망, 연결망"
+    ],
+    [
+     "nerve cell",
+     "신경 세포"
+    ],
+    [
+     "sucker",
+     "빨판"
+    ],
+    [
+     "chemical signal",
+     "화학 신호"
+    ],
+    [
+     "surroundings",
+     "주변 환경"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Aristotle, together with many other thinkers of his time, <u>①was</u> accustomed to a world of privilege. The philosophers who <u>②enjoyed</u> high positions believed that they deserved the best things in life. To us, such an assertion <u>③seems</u> self-serving, and his ideas about slavery <u>④sounds</u> deeply flawed. Still, the influence of his works on the way modern philosophers think about ethics <u>⑤remains</u> enormous.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "thinker",
+     "사상가"
+    ],
+    [
+     "of his time",
+     "그 시대의"
+    ],
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "high position",
+     "높은 지위"
+    ],
+    [
+     "deserve",
+     "받을 자격이 있다"
+    ],
+    [
+     "slavery",
+     "노예 제도"
+    ],
+    [
+     "deeply",
+     "매우"
+    ],
+    [
+     "influence",
+     "영향"
+    ],
+    [
+     "work",
+     "저작, 작품"
+    ],
+    [
+     "modern",
+     "현대의"
+    ],
+    [
+     "ethics",
+     "윤리학"
+    ],
+    [
+     "enormous",
+     "엄청난"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "There <u>①are</u> many practical ways in which teachers can make a classroom more inclusive for every student. Teachers who <u>②welcome</u> students from different backgrounds create a safe space for everyone. Giving each student a chance to speak in front of the class <u>③build</u> trust, and every student and teacher in such a classroom <u>④feels</u> respected. What matters most <u>⑤is</u> not strict rules but the relationships that students build with one another.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "practical",
+     "실용적인"
+    ],
+    [
+     "background",
+     "배경"
+    ],
+    [
+     "safe space",
+     "안전한 공간"
+    ],
+    [
+     "chance",
+     "기회"
+    ],
+    [
+     "in front of",
+     "~ 앞에서"
+    ],
+    [
+     "trust",
+     "신뢰"
+    ],
+    [
+     "relationship",
+     "관계"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "one another",
+     "서로"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The sense of direction that children develop when they choose their own path <u>①are</u> valuable throughout life. Those who <u>②grow</u> up following others’ instructions, however, often feel lost as adults. Neither their parents nor their teachers <u>③realize</u> the seriousness of the problem until it is too late. Rarely <u>④does</u> a child who has never made a choice suddenly become independent, and the cost of this mistake <u>⑤is</u> high.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "sense of direction",
+     "방향 감각"
+    ],
+    [
+     "develop",
+     "기르다"
+    ],
+    [
+     "path",
+     "길, 진로"
+    ],
+    [
+     "valuable",
+     "소중한"
+    ],
+    [
+     "throughout life",
+     "평생"
+    ],
+    [
+     "instruction",
+     "지시"
+    ],
+    [
+     "lost",
+     "막막한, 길을 잃은"
+    ],
+    [
+     "seriousness",
+     "심각성"
+    ],
+    [
+     "rarely",
+     "좀처럼 ~ 않다"
+    ],
+    [
+     "suddenly",
+     "갑자기"
+    ],
+    [
+     "independent",
+     "독립적인"
+    ],
+    [
+     "cost",
+     "대가"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The interest rate that a bank charges on a loan <u>①reflects</u> two very different kinds of cost. One is the risk that the borrower <u>②fails</u> to repay the money; the other is the cost of waiting before the lender can spend it. The longer the term, the higher the risk that the lender <u>③faces</u>, because the future <u>④is</u> unknowable. This is why a number of banks <u>⑤charges</u> more interest for long-term loans than for short-term ones.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "interest rate",
+     "이자율, 금리"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "the other",
+     "나머지 하나"
+    ],
+    [
+     "lender",
+     "빌려주는 사람"
+    ],
+    [
+     "spend",
+     "(돈을) 쓰다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Deep in the forests of the island <u>①live</u> several species of birds that scientists had never seen before. The discovery of these birds by a team of local volunteers <u>②have</u> surprised the scientific community. Each of the species <u>③has</u> distinctive feathers, and studying them <u>④helps</u> researchers understand how animals adapt to hostile environments. The rest of the island, which is covered with thick forests, <u>⑤remains</u> unexplored even today.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "deep in",
+     "~ 깊은 곳에"
+    ],
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "species",
+     "(생물의) 종"
+    ],
+    [
+     "discovery",
+     "발견"
+    ],
+    [
+     "local volunteer",
+     "지역 자원봉사자"
+    ],
+    [
+     "scientific community",
+     "과학계"
+    ],
+    [
+     "distinctive",
+     "독특한"
+    ],
+    [
+     "feather",
+     "깃털"
+    ],
+    [
+     "adapt to",
+     "~에 적응하다"
+    ],
+    [
+     "hostile",
+     "혹독한, 적대적인"
+    ],
+    [
+     "unexplored",
+     "탐사되지 않은"
+    ],
+    [
+     "the rest of",
+     "~의 나머지"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Social and environmental responsibility <u>①has</u> become a key issue for companies around the world. Consumers who <u>②care</u> about sustainability often choose products made in ethical ways, and the number of such consumers <u>③is</u> growing. Many companies, as well as their leaders, <u>④has</u> started to align their goals with these values and to publish detailed reports on their environmental impact. Addressing these concerns honestly <u>⑤is</u> no longer optional for any company that wants to keep its customers.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "responsibility",
+     "책임"
+    ],
+    [
+     "key issue",
+     "핵심 문제"
+    ],
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "value",
+     "가치"
+    ],
+    [
+     "publish",
+     "발표하다, 펴내다"
+    ],
+    [
+     "detailed report",
+     "상세한 보고서"
+    ],
+    [
+     "impact",
+     "영향"
+    ],
+    [
+     "concern",
+     "우려, 관심사"
+    ],
+    [
+     "honestly",
+     "정직하게"
+    ],
+    [
+     "optional",
+     "선택적인"
+    ],
+    [
+     "customer",
+     "고객"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The vivid colors on the wings of the butterflies that live in this tropical forest [ warn / warns ] predators, a defense that has proven remarkably beneficial over millions of years.",
-   "ans": "warn"
+   "ans": "warn",
+   "gl": [
+    [
+     "vivid",
+     "선명한"
+    ],
+    [
+     "wing",
+     "날개"
+    ],
+    [
+     "butterfly",
+     "나비"
+    ],
+    [
+     "tropical forest",
+     "열대림"
+    ],
+    [
+     "predator",
+     "포식자"
+    ],
+    [
+     "defense",
+     "방어 수단"
+    ],
+    [
+     "prove",
+     "~임이 드러나다"
+    ],
+    [
+     "remarkably",
+     "놀랄 만큼"
+    ],
+    [
+     "beneficial",
+     "이로운"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The pressure that parents place on children to choose a stable career [ limits / limit ] the range of dreams those children dare to pursue and can be detrimental to their motivation.",
-   "ans": "limits"
+   "ans": "limits",
+   "gl": [
+    [
+     "pressure",
+     "압박"
+    ],
+    [
+     "place A on B",
+     "A를 B에 가하다"
+    ],
+    [
+     "stable",
+     "안정된"
+    ],
+    [
+     "career",
+     "직업"
+    ],
+    [
+     "range",
+     "범위"
+    ],
+    [
+     "dare to",
+     "감히 ~하다"
+    ],
+    [
+     "pursue",
+     "추구하다"
+    ],
+    [
+     "detrimental",
+     "해로운"
+    ],
+    [
+     "motivation",
+     "의욕"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The findings published by the research team, which included biologists from three countries, [ was / were ] quickly cited in dozens of later studies on octopus intelligence.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "finding",
+     "연구 결과"
+    ],
+    [
+     "publish",
+     "발표하다"
+    ],
+    [
+     "biologist",
+     "생물학자"
+    ],
+    [
+     "cite",
+     "인용하다"
+    ],
+    [
+     "dozens of",
+     "수십 개의"
+    ],
+    [
+     "intelligence",
+     "지능"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Lending money to relatives without clearly discussing the terms of repayment in advance [ damage / damages ] many close relationships and often creates an awkward dilemma for the whole family.",
-   "ans": "damages"
+   "ans": "damages",
+   "gl": [
+    [
+     "relative",
+     "친척"
+    ],
+    [
+     "clearly",
+     "분명히"
+    ],
+    [
+     "discuss",
+     "논의하다"
+    ],
+    [
+     "in advance",
+     "미리"
+    ],
+    [
+     "relationship",
+     "관계"
+    ],
+    [
+     "awkward",
+     "난처한, 어색한"
+    ],
+    [
+     "dilemma",
+     "딜레마, 난처한 상황"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "How content creators choose the products they promote to millions of followers [ determine / determines ] their credibility with an audience that is becoming increasingly skeptical of advertising.",
-   "ans": "determines"
+   "ans": "determines",
+   "gl": [
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "product",
+     "제품"
+    ],
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "follower",
+     "팔로워, 구독자"
+    ],
+    [
+     "credibility",
+     "신뢰성"
+    ],
+    [
+     "audience",
+     "시청자"
+    ],
+    [
+     "increasingly",
+     "점점 더"
+    ],
+    [
+     "skeptical of",
+     "~을 의심하는"
+    ],
+    [
+     "advertising",
+     "광고"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "To carve a lifelike statue out of a single block of marble [ requires / require ] years of practice and enormous patience, even from artists with exceptional talent.",
-   "ans": "requires"
+   "ans": "requires",
+   "gl": [
+    [
+     "lifelike",
+     "실물 같은"
+    ],
+    [
+     "statue",
+     "조각상"
+    ],
+    [
+     "block",
+     "덩어리"
+    ],
+    [
+     "marble",
+     "대리석"
+    ],
+    [
+     "practice",
+     "연습"
+    ],
+    [
+     "enormous",
+     "엄청난"
+    ],
+    [
+     "patience",
+     "인내심"
+    ],
+    [
+     "exceptional",
+     "뛰어난"
+    ],
+    [
+     "talent",
+     "재능"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Parents who [ allow / allows ] their children to make small mistakes at home often raise adults who recover quickly from failure and approach new challenges with a constructive mindset.",
-   "ans": "allow"
+   "ans": "allow",
+   "gl": [
+    [
+     "make a mistake",
+     "실수하다"
+    ],
+    [
+     "raise",
+     "기르다"
+    ],
+    [
+     "recover from",
+     "~에서 회복하다"
+    ],
+    [
+     "failure",
+     "실패"
+    ],
+    [
+     "approach",
+     "대하다, 다가가다"
+    ],
+    [
+     "challenge",
+     "도전"
+    ],
+    [
+     "constructive",
+     "건설적인"
+    ],
+    [
+     "mindset",
+     "사고방식"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "He is one of the economists who [ argues / argue ] that interest rates reflect not only risk but also people’s changing perception of time.",
-   "ans": "argue"
+   "ans": "argue",
+   "gl": [
+    [
+     "economist",
+     "경제학자"
+    ],
+    [
+     "interest rate",
+     "금리, 이자율"
+    ],
+    [
+     "reflect",
+     "반영하다"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "perception",
+     "인식"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "This octopus is the only one of the animals here that [ has / have ] learned to open a jar without training, a capability that impressed the staff.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "jar",
+     "병, 단지"
+    ],
+    [
+     "training",
+     "훈련"
+    ],
+    [
+     "capability",
+     "능력"
+    ],
+    [
+     "impress",
+     "깊은 인상을 주다"
+    ],
+    [
+     "staff",
+     "직원"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Roughly a third of the plastic that consumers throw away every year [ ends / end ] up in the ocean, where it can contaminate the food chain for decades.",
-   "ans": "ends"
+   "ans": "ends",
+   "gl": [
+    [
+     "plastic",
+     "플라스틱"
+    ],
+    [
+     "throw away",
+     "버리다"
+    ],
+    [
+     "contaminate",
+     "오염시키다"
+    ],
+    [
+     "food chain",
+     "먹이 사슬"
+    ],
+    [
+     "for decades",
+     "수십 년 동안"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Some of the principles that guided ancient Greek philosophers [ seems / seem ] surprisingly modern, while others now strike us as deeply flawed.",
-   "ans": "seem"
+   "ans": "seem",
+   "gl": [
+    [
+     "guide",
+     "이끌다"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "surprisingly",
+     "놀랄 만큼"
+    ],
+    [
+     "modern",
+     "현대적인"
+    ],
+    [
+     "while",
+     "반면"
+    ],
+    [
+     "strike A as B",
+     "A에게 B라는 인상을 주다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Most of the neurons that control an octopus’s arms [ is / are ] located not in the brain but in the arms themselves, a peculiar arrangement among animals.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "neuron",
+     "신경 세포"
+    ],
+    [
+     "control",
+     "조종하다"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "locate",
+     "(어떤 곳에) 두다, 위치시키다"
+    ],
+    [
+     "not A but B",
+     "A가 아니라 B"
+    ],
+    [
+     "peculiar",
+     "특이한"
+    ],
+    [
+     "arrangement",
+     "배치, 구조"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The number of consumers who check whether a product was made sustainably [ have / has ] doubled since the survey began, according to a recent report on ethical consumption.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "check",
+     "확인하다"
+    ],
+    [
+     "product",
+     "제품"
+    ],
+    [
+     "double",
+     "두 배가 되다"
+    ],
+    [
+     "survey",
+     "조사"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "report",
+     "보고서"
+    ],
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "consumption",
+     "소비"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A number of banks that offer long-term loans to young couples [ have / has ] recently raised their interest rates because of rising inflation and economic uncertainty.",
-   "ans": "have"
+   "ans": "have",
+   "gl": [
+    [
+     "offer",
+     "제공하다"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "young couple",
+     "젊은 부부"
+    ],
+    [
+     "recently",
+     "최근에"
+    ],
+    [
+     "raise",
+     "올리다"
+    ],
+    [
+     "interest rate",
+     "금리, 이자율"
+    ],
+    [
+     "inflation",
+     "물가 상승"
+    ],
+    [
+     "economic",
+     "경제의"
+    ],
+    [
+     "uncertainty",
+     "불확실성"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The number of species that scientists have officially described so far [ are / is ] thought to be only a small fraction of all life on Earth.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "species",
+     "(생물의) 종"
+    ],
+    [
+     "officially",
+     "공식적으로"
+    ],
+    [
+     "describe",
+     "기술하다, 기록하다"
+    ],
+    [
+     "so far",
+     "지금까지"
+    ],
+    [
+     "fraction",
+     "일부, 작은 부분"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Each of the suckers that line the arms of the octopus [ detect / detects ] chemical signals on whatever surface it touches, providing information that is invaluable for hunting.",
-   "ans": "detects"
+   "ans": "detects",
+   "gl": [
+    [
+     "sucker",
+     "빨판"
+    ],
+    [
+     "line",
+     "~을 따라 줄지어 붙어 있다"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "chemical signal",
+     "화학 신호"
+    ],
+    [
+     "whatever",
+     "어떤 ~이든"
+    ],
+    [
+     "surface",
+     "표면"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ],
+    [
+     "invaluable",
+     "매우 귀중한"
+    ],
+    [
+     "hunting",
+     "사냥"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every child and every adult in the village [ were / was ] invited to help plant trees on the hills that had been devastated by the flood last summer.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "hill",
+     "언덕"
+    ],
+    [
+     "devastate",
+     "황폐하게 만들다"
+    ],
+    [
+     "flood",
+     "홍수"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every decision that the committee made during the long negotiations with the farmers [ was / were ] later criticized as self-serving by the local newspaper.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "decision",
+     "결정"
+    ],
+    [
+     "committee",
+     "위원회"
+    ],
+    [
+     "negotiation",
+     "협상"
+    ],
+    [
+     "criticize",
+     "비판하다"
+    ],
+    [
+     "local newspaper",
+     "지역 신문"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Either the borrower or the two people who agreed to guarantee the loan [ have / has ] to repay the money if the business fails.",
-   "ans": "have"
+   "ans": "have",
+   "gl": [
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "agree to",
+     "~하기로 동의하다"
+    ],
+    [
+     "guarantee",
+     "보증하다"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "business",
+     "사업"
+    ],
+    [
+     "fail",
+     "망하다, 실패하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The famous economist, along with several of her colleagues at the university, [ have / has ] warned that the cost of borrowing will keep rising unless inflation slows down.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "economist",
+     "경제학자"
+    ],
+    [
+     "colleague",
+     "동료"
+    ],
+    [
+     "warn",
+     "경고하다"
+    ],
+    [
+     "cost of borrowing",
+     "돈 빌리는 비용"
+    ],
+    [
+     "unless",
+     "~하지 않는 한"
+    ],
+    [
+     "inflation",
+     "물가 상승"
+    ],
+    [
+     "slow down",
+     "느려지다, 둔화되다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Both the content creator and the company that sponsors her videos [ are / is ] accountable for making sure that the advertisements do not mislead viewers.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "sponsor",
+     "후원하다"
+    ],
+    [
+     "accountable for",
+     "~에 책임이 있는"
+    ],
+    [
+     "make sure",
+     "반드시 ~하게 하다"
+    ],
+    [
+     "advertisement",
+     "광고"
+    ],
+    [
+     "mislead",
+     "오도하다, 속이다"
+    ],
+    [
+     "viewer",
+     "시청자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Three hundred kilometers [ are / is ] too far for elderly patients in the mountain villages to travel just to see a specialist.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "elderly patient",
+     "노인 환자"
+    ],
+    [
+     "mountain village",
+     "산골 마을"
+    ],
+    [
+     "travel",
+     "이동하다"
+    ],
+    [
+     "specialist",
+     "전문의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The unemployed in this region [ receive / receives ] free intensive training so that they can find jobs in the growing renewable energy industry.",
-   "ans": "receive"
+   "ans": "receive",
+   "gl": [
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "intensive training",
+     "집중 훈련"
+    ],
+    [
+     "renewable energy",
+     "재생 에너지"
+    ],
+    [
+     "industry",
+     "산업"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Fifty dollars a month [ seem / seems ] like a small amount, but for a student with no income, repaying it can be a real burden.",
-   "ans": "seems"
+   "ans": "seems",
+   "gl": [
+    [
+     "amount",
+     "금액"
+    ],
+    [
+     "income",
+     "수입"
+    ],
+    [
+     "burden",
+     "부담"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ is / are ] little evidence that children who are pushed to follow strict schedules become more successful than those who grow at their own pace.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "evidence",
+     "증거"
+    ],
+    [
+     "push A to V",
+     "A가 ~하도록 몰아붙이다"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "schedule",
+     "일정"
+    ],
+    [
+     "successful",
+     "성공한"
+    ],
+    [
+     "at one's own pace",
+     "자기 속도대로"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Beyond the hills to the north of the village [ lies / lie ] a fertile valley where farmers have raised livestock and grown rice for centuries.",
-   "ans": "lies"
+   "ans": "lies",
+   "gl": [
+    [
+     "beyond",
+     "~ 너머에"
+    ],
+    [
+     "hill",
+     "언덕"
+    ],
+    [
+     "to the north of",
+     "~의 북쪽에"
+    ],
+    [
+     "valley",
+     "골짜기"
+    ],
+    [
+     "raise livestock",
+     "가축을 기르다"
+    ],
+    [
+     "for centuries",
+     "수백 년 동안"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "So important [ were / was ] the role of philosophers in ancient Greece that they were considered worthy of the best things in life.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "role",
+     "역할"
+    ],
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "ancient Greece",
+     "고대 그리스"
+    ],
+    [
+     "worthy of",
+     "~을 받을 만한"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Never [ has / have ] the arms of an octopus been observed waiting for instructions from its brain before grasping nearby prey.",
-   "ans": "have"
+   "ans": "have",
+   "gl": [
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ],
+    [
+     "instruction",
+     "지시"
+    ],
+    [
+     "grasp",
+     "움켜잡다"
+    ],
+    [
+     "nearby",
+     "근처의"
+    ],
+    [
+     "prey",
+     "먹이"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The legendary singer and songwriter who wrote the theme song for this year’s festival [ was / were ] born in a small fishing village, where she still spends every summer.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "legendary",
+     "전설적인"
+    ],
+    [
+     "theme song",
+     "주제가"
+    ],
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "fishing village",
+     "어촌"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Bread and butter [ was / were ] the only breakfast that the family could afford during the long and difficult winter of that year.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "afford",
+     "(돈이 있어) ~을 살 수 있다"
+    ],
+    [
+     "difficult",
+     "힘든"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The documents kept in the drawer of the old desk that my grandfather built by hand <u>was</u> finally sorted by my aunt last summer.",
-   "ans": "X → were"
+   "ans": "X → were",
+   "gl": [
+    [
+     "document",
+     "서류"
+    ],
+    [
+     "drawer",
+     "서랍"
+    ],
+    [
+     "by hand",
+     "손으로 직접"
+    ],
+    [
+     "finally",
+     "마침내"
+    ],
+    [
+     "sort",
+     "분류하다, 정리하다"
+    ],
+    [
+     "aunt",
+     "이모, 고모"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The impact of rising interest rates on young families who have just taken out their first mortgages <u>has</u> been more serious than economists predicted.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "impact",
+     "영향"
+    ],
+    [
+     "rising",
+     "오르는"
+    ],
+    [
+     "interest rate",
+     "금리, 이자율"
+    ],
+    [
+     "take out a mortgage",
+     "주택 담보 대출을 받다"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "economist",
+     "경제학자"
+    ],
+    [
+     "predict",
+     "예측하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Whether octopuses actually feel pain when their arms are injured <u>remain</u> a controversial question among marine biologists around the world.",
-   "ans": "X → remains"
+   "ans": "X → remains",
+   "gl": [
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "actually",
+     "실제로"
+    ],
+    [
+     "pain",
+     "통증"
+    ],
+    [
+     "injure",
+     "다치게 하다"
+    ],
+    [
+     "controversial",
+     "논란이 많은"
+    ],
+    [
+     "marine biologist",
+     "해양 생물학자"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "What the most successful content creators share with one another <u>is</u> a strong sense of integrity and responsibility toward their audience.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "successful",
+     "성공한"
+    ],
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "share",
+     "함께 가지다, 공유하다"
+    ],
+    [
+     "one another",
+     "서로"
+    ],
+    [
+     "integrity",
+     "진실성, 정직"
+    ],
+    [
+     "responsibility",
+     "책임"
+    ],
+    [
+     "toward",
+     "~에 대한"
+    ],
+    [
+     "audience",
+     "시청자"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Teachers who <u>encourages</u> students to ask questions in class create an atmosphere in which mistakes are treated as chances to learn.",
-   "ans": "X → encourage"
+   "ans": "X → encourage",
+   "gl": [
+    [
+     "atmosphere",
+     "분위기"
+    ],
+    [
+     "treat A as B",
+     "A를 B로 대하다"
+    ],
+    [
+     "chance",
+     "기회"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "She is the only one of the borrowers at the bank who <u>has</u> repaid the entire loan before the end of the term.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "entire",
+     "전체의"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "before the end of",
+     "~이 끝나기 전에"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Half of the water that flows through the valley in spring <u>come</u> from snow melting on the mountains far to the north.",
-   "ans": "X → comes"
+   "ans": "X → comes",
+   "gl": [
+    [
+     "flow",
+     "흐르다"
+    ],
+    [
+     "valley",
+     "골짜기"
+    ],
+    [
+     "melt",
+     "녹다"
+    ],
+    [
+     "far to the north",
+     "멀리 북쪽에"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Many of the ideas that Aristotle developed in his works on ethics <u>remain</u> influential, even though some of them strike modern readers as flawed.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "develop",
+     "발전시키다"
+    ],
+    [
+     "work",
+     "저작, 작품"
+    ],
+    [
+     "ethics",
+     "윤리학"
+    ],
+    [
+     "influential",
+     "영향력 있는"
+    ],
+    [
+     "even though",
+     "비록 ~이지만"
+    ],
+    [
+     "strike A as B",
+     "A에게 B라는 인상을 주다"
+    ],
+    [
+     "modern reader",
+     "현대 독자"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A number of volunteers from the city <u>has</u> come to the village to help the farmers harvest their crops before the storm.",
-   "ans": "X → have"
+   "ans": "X → have",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "harvest",
+     "수확하다"
+    ],
+    [
+     "crop",
+     "농작물"
+    ],
+    [
+     "storm",
+     "폭풍"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The number of octopuses caught in the area <u>has</u> fallen sharply since the government introduced strict legislation on fishing.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "catch",
+     "잡다"
+    ],
+    [
+     "area",
+     "지역"
+    ],
+    [
+     "sharply",
+     "급격히"
+    ],
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "introduce",
+     "도입하다"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "legislation",
+     "법률"
+    ],
+    [
+     "fishing",
+     "어업, 고기잡이"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Every one of the students who joined the summer program <u>were</u> given a chance to design an experiment of their own.",
-   "ans": "X → was"
+   "ans": "X → was",
+   "gl": [
+    [
+     "join",
+     "참여하다"
+    ],
+    [
+     "summer program",
+     "여름 프로그램"
+    ],
+    [
+     "chance",
+     "기회"
+    ],
+    [
+     "design",
+     "설계하다"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "of one's own",
+     "자기만의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Each child in the class <u>chooses</u> a plant to take care of for the whole semester and records how it grows.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "take care of",
+     "돌보다"
+    ],
+    [
+     "whole",
+     "전체의"
+    ],
+    [
+     "semester",
+     "학기"
+    ],
+    [
+     "record",
+     "기록하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Not only the lender but also the borrowers <u>has</u> to understand the risks that come with a loan whose duration is twenty years.",
-   "ans": "X → have"
+   "ans": "X → have",
+   "gl": [
+    [
+     "lender",
+     "빌려주는 사람"
+    ],
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "come with",
+     "~에 따르다"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "duration",
+     "기간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The museum director, together with a team of experts from abroad, <u>is</u> examining a statue that was carved more than two thousand years ago.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "museum director",
+     "박물관장"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "from abroad",
+     "해외에서 온"
+    ],
+    [
+     "examine",
+     "조사하다"
+    ],
+    [
+     "statue",
+     "조각상"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Two hours <u>are</u> not enough time to explain all the principles of sustainable farming to the villagers who attended the meeting.",
-   "ans": "X → is"
+   "ans": "X → is",
+   "gl": [
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "farming",
+     "농업"
+    ],
+    [
+     "villager",
+     "마을 사람"
+    ],
+    [
+     "attend",
+     "참석하다"
+    ],
+    [
+     "meeting",
+     "회의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The young in this country <u>are</u> becoming more aware of how their shopping habits affect the environment and the workers who make their clothes.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "aware of",
+     "~을 알고 있는"
+    ],
+    [
+     "shopping habit",
+     "쇼핑 습관"
+    ],
+    [
+     "affect",
+     "영향을 미치다"
+    ],
+    [
+     "environment",
+     "환경"
+    ],
+    [
+     "worker",
+     "노동자"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "There <u>seem</u> to be no simple answer to the question of whether children should be allowed to choose their own paths at an early age.",
-   "ans": "X → seems"
+   "ans": "X → seems",
+   "gl": [
+    [
+     "allow A to V",
+     "A가 ~하게 허락하다"
+    ],
+    [
+     "path",
+     "길, 진로"
+    ],
+    [
+     "at an early age",
+     "어린 나이에"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "On the walls of the cave <u>are</u> painted hundreds of animals that ancient hunters observed in the surrounding forests.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "cave",
+     "동굴"
+    ],
+    [
+     "hundreds of",
+     "수백의"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "hunter",
+     "사냥꾼"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ],
+    [
+     "surrounding",
+     "주변의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Little <u>do</u> most consumers know about the working conditions of the people who make the cheap clothes they buy every season.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "little",
+     "거의 ~ 않다"
+    ],
+    [
+     "working conditions",
+     "근로 조건"
+    ],
+    [
+     "cheap",
+     "값싼"
+    ],
+    [
+     "season",
+     "철, 계절"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Trial and error <u>are</u> often the only way for young children to discover their innate talents and what they are truly good at.",
-   "ans": "X → is"
+   "ans": "X → is",
+   "gl": [
+    [
+     "trial and error",
+     "시행착오"
+    ],
+    [
+     "discover",
+     "발견하다"
+    ],
+    [
+     "innate",
+     "타고난"
+    ],
+    [
+     "talent",
+     "재능"
+    ],
+    [
+     "truly",
+     "정말로"
+    ],
+    [
+     "be good at",
+     "~을 잘하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The children of parents who act like gardeners <u>①tend</u> to explore the world on their own and with great curiosity. Giving them sunlight, rain, and fertile soil <u>②are</u> what such parents do best, according to the writer. Each of these children <u>③develops</u> at a different pace, and the number of choices they make by themselves <u>④grows</u> every year. There <u>⑤is</u> no single path that every child must follow in order to lead a meaningful life.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "gardener",
+     "정원사"
+    ],
+    [
+     "explore",
+     "탐험하다"
+    ],
+    [
+     "on one's own",
+     "혼자서"
+    ],
+    [
+     "curiosity",
+     "호기심"
+    ],
+    [
+     "soil",
+     "흙, 토양"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "pace",
+     "속도"
+    ],
+    [
+     "choice",
+     "선택"
+    ],
+    [
+     "single",
+     "단 하나의"
+    ],
+    [
+     "path",
+     "길, 진로"
+    ],
+    [
+     "lead a life",
+     "삶을 살다"
+    ],
+    [
+     "meaningful",
+     "의미 있는"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The interest that a lender charges on a loan <u>①reflects</u> both the risk of default and the value of time. Five years <u>②is</u> a long period, and nobody knows what the economy will look like by then. Borrowers who <u>③want</u> lower rates therefore tend to choose loans of shorter duration. However, neither the bank nor its customers <u>④knows</u> exactly how the future will unfold, so the risk <u>⑤remains</u> on both sides.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "interest",
+     "이자"
+    ],
+    [
+     "lender",
+     "빌려주는 사람"
+    ],
+    [
+     "charge",
+     "(이자를) 물리다"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "default",
+     "채무 불이행"
+    ],
+    [
+     "period",
+     "기간"
+    ],
+    [
+     "economy",
+     "경제"
+    ],
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "therefore",
+     "그러므로"
+    ],
+    [
+     "tend to",
+     "~하는 경향이 있다"
+    ],
+    [
+     "duration",
+     "기간"
+    ],
+    [
+     "unfold",
+     "전개되다"
+    ],
+    [
+     "on both sides",
+     "양쪽 모두에게"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The responsibility that content creators with large audiences <u>①bears</u> is growing rapidly in the digital age. Many viewers who <u>②follow</u> them online imitate their habits, so what creators promote <u>③matters</u> a great deal. A number of creators <u>④have</u> begun to review products for their environmental impact, and each of their reviews <u>⑤includes</u> information about how the product was made.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "responsibility",
+     "책임"
+    ],
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "audience",
+     "시청자"
+    ],
+    [
+     "rapidly",
+     "빠르게"
+    ],
+    [
+     "digital age",
+     "디지털 시대"
+    ],
+    [
+     "viewer",
+     "시청자"
+    ],
+    [
+     "imitate",
+     "흉내 내다"
+    ],
+    [
+     "habit",
+     "습관"
+    ],
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "a great deal",
+     "크게, 많이"
+    ],
+    [
+     "review",
+     "평가하다, 검토하다"
+    ],
+    [
+     "environmental impact",
+     "환경 영향"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The arms of an octopus <u>①contain</u> more than half of the roughly five hundred million neurons in its body. Each arm <u>②responds</u> to touch without waiting for the brain, and the suckers that line it <u>③detects</u> chemical signals. Hidden in these suckers <u>④are</u> thousands of sensory cells, and how they work together <u>⑤is</u> still being studied by marine biologists.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "neuron",
+     "신경 세포"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "touch",
+     "접촉"
+    ],
+    [
+     "sucker",
+     "빨판"
+    ],
+    [
+     "line",
+     "~을 따라 줄지어 붙어 있다"
+    ],
+    [
+     "chemical signal",
+     "화학 신호"
+    ],
+    [
+     "hidden",
+     "숨겨진"
+    ],
+    [
+     "work together",
+     "함께 작동하다"
+    ],
+    [
+     "marine biologist",
+     "해양 생물학자"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Aristotle, as well as many philosophers of his era, <u>①was</u> part of a privileged elite in ancient Greek society. Philosophers who <u>②practiced</u> contemplation were thought to deserve the best things in life. Some of his ideas <u>③sound</u> strange today, and his defense of slavery <u>④strikes</u> most modern readers as self-serving. Nonetheless, the number of students who read his works on ethics <u>⑤remain</u> remarkably large.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "era",
+     "시대"
+    ],
+    [
+     "elite",
+     "엘리트, 상류층"
+    ],
+    [
+     "ancient Greek society",
+     "고대 그리스 사회"
+    ],
+    [
+     "contemplation",
+     "사색, 관조"
+    ],
+    [
+     "deserve",
+     "받을 자격이 있다"
+    ],
+    [
+     "strange",
+     "이상한"
+    ],
+    [
+     "defense",
+     "옹호"
+    ],
+    [
+     "slavery",
+     "노예 제도"
+    ],
+    [
+     "modern reader",
+     "현대 독자"
+    ],
+    [
+     "nonetheless",
+     "그럼에도"
+    ],
+    [
+     "ethics",
+     "윤리학"
+    ],
+    [
+     "remarkably",
+     "놀랄 만큼"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Rarely <u>①does</u> a farmer in this region use chemical fertilizers on the rice fields. The soil in the valleys <u>②is</u> fertile enough, and most of the rice that the villagers grow <u>③is</u> sold at local markets. The elderly in the village, who have farmed the land for decades, <u>④teaches</u> young farmers traditional methods. Trial and error over many generations <u>⑤has</u> shaped these methods into an invaluable body of knowledge.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "rarely",
+     "좀처럼 ~ 않다"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "chemical",
+     "화학의"
+    ],
+    [
+     "rice field",
+     "논"
+    ],
+    [
+     "valley",
+     "골짜기"
+    ],
+    [
+     "villager",
+     "마을 사람"
+    ],
+    [
+     "local market",
+     "지역 시장"
+    ],
+    [
+     "farm",
+     "농사짓다"
+    ],
+    [
+     "traditional",
+     "전통적인"
+    ],
+    [
+     "method",
+     "방법"
+    ],
+    [
+     "trial and error",
+     "시행착오"
+    ],
+    [
+     "generation",
+     "세대"
+    ],
+    [
+     "shape A into B",
+     "A를 B로 다듬다"
+    ],
+    [
+     "invaluable",
+     "매우 귀중한"
+    ],
+    [
+     "a body of knowledge",
+     "지식 체계"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "What children need most from their parents <u>①is</u> trust rather than constant supervision. Parents who arrange every detail of their children’s lives <u>②believes</u> that they are helping, but such control often weakens autonomy. Among the qualities that independent children share <u>③are</u> curiosity and initiative, and either their parents or a teacher <u>④has</u> usually given them room to grow. Learning from small failures <u>⑤is</u> an integral part of that growth, according to many psychologists.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "trust",
+     "신뢰"
+    ],
+    [
+     "constant",
+     "끊임없는"
+    ],
+    [
+     "supervision",
+     "감독"
+    ],
+    [
+     "arrange",
+     "(대신) 짜 주다, 정하다"
+    ],
+    [
+     "detail",
+     "세부 사항"
+    ],
+    [
+     "control",
+     "통제"
+    ],
+    [
+     "weaken",
+     "약하게 하다"
+    ],
+    [
+     "quality",
+     "자질"
+    ],
+    [
+     "independent",
+     "독립적인"
+    ],
+    [
+     "curiosity",
+     "호기심"
+    ],
+    [
+     "initiative",
+     "주도성, 진취성"
+    ],
+    [
+     "give A room to V",
+     "A에게 ~할 여지를 주다"
+    ],
+    [
+     "failure",
+     "실패"
+    ],
+    [
+     "integral",
+     "필수적인"
+    ],
+    [
+     "psychologist",
+     "심리학자"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Ten percent of the money that the bank lends every year <u>①is</u> never repaid. The managers, together with a team of analysts, <u>②study</u> why some borrowers fail to repay. Each of the loans <u>③carries</u> a different level of risk, and the longer the term, the longer the lender <u>④has</u> to wait for the money. For many young couples, twenty thousand dollars <u>⑤are</u> too large an amount to borrow.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "lend",
+     "빌려주다"
+    ],
+    [
+     "manager",
+     "관리자"
+    ],
+    [
+     "analyst",
+     "분석가"
+    ],
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "fail to",
+     "~하지 못하다"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "level",
+     "수준"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "lender",
+     "빌려주는 사람"
+    ],
+    [
+     "young couple",
+     "젊은 부부"
+    ],
+    [
+     "amount",
+     "금액"
+    ],
+    [
+     "borrow",
+     "빌리다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The ethical principles that guide a responsible company <u>①is</u> often described in its annual report. A number of consumers <u>②check</u> these reports before buying, and the number of companies that publish them <u>③has</u> increased. Equally important <u>④are</u> the actions that a company takes when nobody is watching. Saying the right things in public <u>⑤is</u> easy, but acting with integrity in private is much harder.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "guide",
+     "이끌다"
+    ],
+    [
+     "responsible",
+     "책임감 있는"
+    ],
+    [
+     "describe",
+     "설명하다, 기술하다"
+    ],
+    [
+     "annual report",
+     "연례 보고서"
+    ],
+    [
+     "publish",
+     "발표하다"
+    ],
+    [
+     "equally",
+     "똑같이, 마찬가지로"
+    ],
+    [
+     "action",
+     "행동"
+    ],
+    [
+     "in public",
+     "공개적으로"
+    ],
+    [
+     "integrity",
+     "진실성, 정직"
+    ],
+    [
+     "in private",
+     "남이 안 볼 때"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "There <u>①are</u> many reasons why octopuses fascinate scientists who study the evolution of intelligence in animals. Marine biologists who <u>②observe</u> octopuses in the wild report that they can open shells with remarkable skill. Each of their eight arms <u>③are</u> able to act on its own, and the brain, along with the nerve cells in the arms, <u>④controls</u> the whole body. Never <u>⑤has</u> a scientist been able to fully explain how such a sophisticated system works.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "fascinate",
+     "매료시키다"
+    ],
+    [
+     "evolution",
+     "진화"
+    ],
+    [
+     "intelligence",
+     "지능"
+    ],
+    [
+     "marine biologist",
+     "해양 생물학자"
+    ],
+    [
+     "in the wild",
+     "야생에서"
+    ],
+    [
+     "shell",
+     "껍데기, 조개"
+    ],
+    [
+     "remarkable",
+     "놀라운"
+    ],
+    [
+     "skill",
+     "솜씨"
+    ],
+    [
+     "act on its own",
+     "스스로 움직이다"
+    ],
+    [
+     "nerve cell",
+     "신경 세포"
+    ],
+    [
+     "fully",
+     "완전히"
+    ],
+    [
+     "sophisticated",
+     "정교한"
+    ]
+   ]
   }
  ],
  "pattern": [
   {
    "k": "chunk",
    "q": "But if we, like carpenters, always try to “shape” children into our ideal image, they will gradually lose autonomy, becoming accustomed to following others’ instructions.",
-   "ans": "But if we, like carpenters, / always try to “shape” children / into our ideal image, / [they] will gradually lose autonomy, / becoming accustomed to / following others’ instructions. / 하지만 우리가 목수처럼 늘 아이들을 우리의 이상적인 모습으로 ‘만들려고’ 한다면, 그들은 다른 사람의 지시를 따르는 데 익숙해지면서 점차 자율성을 잃을 것이다."
+   "ans": "But if we, like carpenters, / always try to “shape” children / into our ideal image, / [they] will gradually lose autonomy, / becoming accustomed to / following others’ instructions. / 하지만 우리가 목수처럼 늘 아이들을 우리의 이상적인 모습으로 ‘만들려고’ 한다면, 그들은 다른 사람의 지시를 따르는 데 익숙해지면서 점차 자율성을 잃을 것이다.",
+   "gl": [
+    [
+     "carpenter",
+     "목수"
+    ],
+    [
+     "shape A into B",
+     "A를 B의 모양으로 만들다"
+    ],
+    [
+     "ideal image",
+     "이상적인 모습"
+    ],
+    [
+     "gradually",
+     "점점"
+    ],
+    [
+     "instruction",
+     "지시"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Such children quickly lose their sense of direction as they grow, because they are used to being arranged for, rather than actively choosing their path.",
-   "ans": "[Such children] quickly lose their sense of direction / as they grow, / because they are used to being arranged for, / rather than actively choosing their path. / 그러한 아이들은 자라면서 방향 감각을 빠르게 잃는데, 능동적으로 자신의 길을 선택하기보다는 남이 정해 주는 것에 익숙하기 때문이다."
+   "ans": "[Such children] quickly lose their sense of direction / as they grow, / because they are used to being arranged for, / rather than actively choosing their path. / 그러한 아이들은 자라면서 방향 감각을 빠르게 잃는데, 능동적으로 자신의 길을 선택하기보다는 남이 정해 주는 것에 익숙하기 때문이다.",
+   "gl": [
+    [
+     "sense of direction",
+     "방향 감각"
+    ],
+    [
+     "as",
+     "~함에 따라"
+    ],
+    [
+     "be used to -ing",
+     "~하는 데 익숙하다"
+    ],
+    [
+     "arrange for",
+     "(남을 위해) 짜 주다, 마련해 주다"
+    ],
+    [
+     "rather than",
+     "~하기보다는"
+    ],
+    [
+     "actively",
+     "적극적으로"
+    ],
+    [
+     "path",
+     "길, 진로"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The core of education starts with understanding life and helping children find their own “map” to find their direction in a complex world.",
-   "ans": "[The core of education] starts with / understanding life / and helping children find their own “map” / to find their direction / in a complex world. / 교육의 핵심은 삶을 이해하고, 아이들이 복잡한 세상에서 방향을 찾을 수 있도록 자신만의 ‘지도’를 찾게 돕는 것에서 시작된다."
+   "ans": "[The core of education] starts with / understanding life / and helping children find their own “map” / to find their direction / in a complex world. / 교육의 핵심은 삶을 이해하고, 아이들이 복잡한 세상에서 방향을 찾을 수 있도록 자신만의 ‘지도’를 찾게 돕는 것에서 시작된다.",
+   "gl": [
+    [
+     "core",
+     "핵심"
+    ],
+    [
+     "education",
+     "교육"
+    ],
+    [
+     "direction",
+     "방향"
+    ],
+    [
+     "complex",
+     "복잡한"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "This rate tells us that the money lent has a cost that reflects the risk of you not being repaid and the opportunity cost of not spending that money yourself.",
-   "ans": "[This rate] tells us / that the money lent has a cost / that reflects the risk / of you not being repaid / and the opportunity cost / of not spending that money yourself. / 이 이자율은 빌려준 돈에 여러분이 돈을 돌려받지 못할 위험과 그 돈을 직접 쓰지 못하는 기회비용을 반영한 비용이 있다는 것을 알려 준다."
+   "ans": "[This rate] tells us / that the money lent has a cost / that reflects the risk / of you not being repaid / and the opportunity cost / of not spending that money yourself. / 이 이자율은 빌려준 돈에 여러분이 돈을 돌려받지 못할 위험과 그 돈을 직접 쓰지 못하는 기회비용을 반영한 비용이 있다는 것을 알려 준다.",
+   "gl": [
+    [
+     "rate",
+     "이자율"
+    ],
+    [
+     "lend",
+     "빌려주다"
+    ],
+    [
+     "cost",
+     "비용"
+    ],
+    [
+     "reflect",
+     "반영하다"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "opportunity cost",
+     "기회비용"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "As global awareness of social, environmental, and sustainability issues grows, many content creators are being called upon to consider the broader impact of their work.",
-   "ans": "As global awareness / of social, environmental, and sustainability issues / grows, / [many content creators] are being called upon / to consider the broader impact / of their work. / 사회, 환경, 지속 가능성 문제에 대한 전 세계적 인식이 커짐에 따라, 많은 콘텐츠 제작자들은 자기 작업의 더 폭넓은 영향을 고려하도록 요구받고 있다."
+   "ans": "As global awareness / of social, environmental, and sustainability issues / grows, / [many content creators] are being called upon / to consider the broader impact / of their work. / 사회, 환경, 지속 가능성 문제에 대한 전 세계적 인식이 커짐에 따라, 많은 콘텐츠 제작자들은 자기 작업의 더 폭넓은 영향을 고려하도록 요구받고 있다.",
+   "gl": [
+    [
+     "global",
+     "세계적인"
+    ],
+    [
+     "awareness",
+     "인식"
+    ],
+    [
+     "environmental",
+     "환경의"
+    ],
+    [
+     "issue",
+     "문제"
+    ],
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "be called upon to",
+     "~하도록 요구받다"
+    ],
+    [
+     "broad",
+     "폭넓은"
+    ],
+    [
+     "impact",
+     "영향"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Content creators have a platform that can influence their audience’s attitudes and behaviors, and they have a responsibility to use that platform for positive change.",
-   "ans": "[Content creators] have a platform / that can influence / their audience’s attitudes and behaviors, / and they have a responsibility / to use that platform / for positive change. / 콘텐츠 제작자들은 청중의 태도와 행동에 영향을 미칠 수 있는 플랫폼을 가지고 있으며, 그 플랫폼을 긍정적인 변화를 위해 사용할 책임이 있다."
+   "ans": "[Content creators] have a platform / that can influence / their audience’s attitudes and behaviors, / and they have a responsibility / to use that platform / for positive change. / 콘텐츠 제작자들은 청중의 태도와 행동에 영향을 미칠 수 있는 플랫폼을 가지고 있으며, 그 플랫폼을 긍정적인 변화를 위해 사용할 책임이 있다.",
+   "gl": [
+    [
+     "platform",
+     "발판, 플랫폼"
+    ],
+    [
+     "influence",
+     "영향을 미치다"
+    ],
+    [
+     "attitude",
+     "태도"
+    ],
+    [
+     "behavior",
+     "행동"
+    ],
+    [
+     "responsibility",
+     "책임"
+    ],
+    [
+     "positive change",
+     "긍정적 변화"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Ethical content creators not only focus on promoting their products or services but also consider the values and causes they support, ensuring that their content aligns with their social and environmental principles.",
-   "ans": "[Ethical content creators] not only focus on / promoting their products or services / but also consider the values and causes / they support, / ensuring that their content aligns with / their social and environmental principles. / 윤리적인 콘텐츠 제작자들은 자신의 제품이나 서비스를 홍보하는 데만 초점을 맞추는 것이 아니라 자신이 지지하는 가치와 대의도 고려하여, 자신의 콘텐츠가 자신의 사회적·환경적 원칙과 반드시 일치하도록 한다."
+   "ans": "[Ethical content creators] not only focus on / promoting their products or services / but also consider the values and causes / they support, / ensuring that their content aligns with / their social and environmental principles. / 윤리적인 콘텐츠 제작자들은 자신의 제품이나 서비스를 홍보하는 데만 초점을 맞추는 것이 아니라 자신이 지지하는 가치와 대의도 고려하여, 자신의 콘텐츠가 자신의 사회적·환경적 원칙과 반드시 일치하도록 한다.",
+   "gl": [
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "not only A but also B",
+     "A뿐 아니라 B도"
+    ],
+    [
+     "focus on",
+     "~에 집중하다"
+    ],
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "value",
+     "가치"
+    ],
+    [
+     "cause",
+     "대의, 명분"
+    ],
+    [
+     "ensure",
+     "확실히 하다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally.",
-   "ans": "[Each arm] contains networks of nerve cells / capable of controlling complex movements / and responding to sensory input / locally. / 각 다리에는 복잡한 움직임을 제어하고 감각 입력에 그 자리에서 반응할 수 있는 신경 세포망이 들어 있다."
+   "ans": "[Each arm] contains networks of nerve cells / capable of controlling complex movements / and responding to sensory input / locally. / 각 다리에는 복잡한 움직임을 제어하고 감각 입력에 그 자리에서 반응할 수 있는 신경 세포망이 들어 있다.",
+   "gl": [
+    [
+     "network",
+     "망, 연결망"
+    ],
+    [
+     "nerve cell",
+     "신경 세포"
+    ],
+    [
+     "capable of",
+     "~할 수 있는"
+    ],
+    [
+     "complex",
+     "복잡한"
+    ],
+    [
+     "movement",
+     "움직임"
+    ],
+    [
+     "respond to",
+     "~에 반응하다"
+    ],
+    [
+     "input",
+     "자극, 입력"
+    ],
+    [
+     "locally",
+     "그 자리에서, 국부적으로"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch.",
-   "ans": "[Marine biologists / studying octopus behavior] have shown / that this allows the animal / to gather chemical information / through touch. / 문어의 행동을 연구하는 해양 생물학자들은 이것이 그 동물로 하여금 접촉을 통해 화학 정보를 모을 수 있게 해 준다는 것을 보여 주었다."
+   "ans": "[Marine biologists / studying octopus behavior] have shown / that this allows the animal / to gather chemical information / through touch. / 문어의 행동을 연구하는 해양 생물학자들은 이것이 그 동물로 하여금 접촉을 통해 화학 정보를 모을 수 있게 해 준다는 것을 보여 주었다.",
+   "gl": [
+    [
+     "marine biologist",
+     "해양 생물학자"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "behavior",
+     "행동"
+    ],
+    [
+     "allow A to V",
+     "A가 ~할 수 있게 하다"
+    ],
+    [
+     "gather",
+     "모으다"
+    ],
+    [
+     "chemical information",
+     "화학 정보"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life.",
-   "ans": "Because of their practice of contemplation / for the highest human good, / [philosophers] were considered worthy / to have all the best things in life. / 인간의 최고선을 위해 사유를 실천했기 때문에, 철학자들은 삶의 가장 좋은 것들을 모두 가질 자격이 있다고 여겨졌다."
+   "ans": "Because of their practice of contemplation / for the highest human good, / [philosophers] were considered worthy / to have all the best things in life. / 인간의 최고선을 위해 사유를 실천했기 때문에, 철학자들은 삶의 가장 좋은 것들을 모두 가질 자격이 있다고 여겨졌다.",
+   "gl": [
+    [
+     "because of",
+     "~ 때문에"
+    ],
+    [
+     "practice",
+     "수행, 실천"
+    ],
+    [
+     "contemplation",
+     "사색, 관조"
+    ],
+    [
+     "the highest human good",
+     "인간 최고의 선"
+    ],
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "worthy to V",
+     "~할 자격이 있는"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception.",
-   "ans": "[It] serves us / to remember / that every great thinker is of her own time / and speaks to a particular audience, / and certainly Aristotle is no exception. / 모든 위대한 사상가는 자기 시대에 속하며 특정한 청중에게 말한다는 것을 기억하는 것이 우리에게 도움이 되는데, 분명 아리스토텔레스도 예외가 아니다."
+   "ans": "[It] serves us / to remember / that every great thinker is of her own time / and speaks to a particular audience, / and certainly Aristotle is no exception. / 모든 위대한 사상가는 자기 시대에 속하며 특정한 청중에게 말한다는 것을 기억하는 것이 우리에게 도움이 되는데, 분명 아리스토텔레스도 예외가 아니다.",
+   "gl": [
+    [
+     "serve",
+     "도움이 되다"
+    ],
+    [
+     "great thinker",
+     "위대한 사상가"
+    ],
+    [
+     "be of one's own time",
+     "자기 시대에 속하다"
+    ],
+    [
+     "particular",
+     "특정한"
+    ],
+    [
+     "audience",
+     "청중"
+    ],
+    [
+     "certainly",
+     "확실히"
+    ],
+    [
+     "exception",
+     "예외"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
-   "ans": "[How he understood right and good] is best taken / to be an indicator / of how the privileged elite / of ancient Greek society / tended to understand right and good. / 그가 옳음과 선을 이해한 방식은 고대 그리스 사회의 특권층 엘리트가 옳음과 선을 어떻게 이해하는 경향이 있었는지를 보여 주는 지표로 받아들이는 것이 가장 좋다."
+   "ans": "[How he understood right and good] is best taken / to be an indicator / of how the privileged elite / of ancient Greek society / tended to understand right and good. / 그가 옳음과 선을 이해한 방식은 고대 그리스 사회의 특권층 엘리트가 옳음과 선을 어떻게 이해하는 경향이 있었는지를 보여 주는 지표로 받아들이는 것이 가장 좋다.",
+   "gl": [
+    [
+     "right and good",
+     "옳음과 좋음"
+    ],
+    [
+     "be taken to be",
+     "~로 받아들여지다"
+    ],
+    [
+     "indicator",
+     "지표"
+    ],
+    [
+     "elite",
+     "엘리트층"
+    ],
+    [
+     "ancient Greek society",
+     "고대 그리스 사회"
+    ],
+    [
+     "tend to",
+     "~하는 경향이 있다"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1311,62 +5035,362 @@
   {
    "k": "chunk",
    "q": "If we, like gardeners, provide a suitable environment and let children grow at their own pace, they will spontaneously explore the world, developing curiosity, creativity, and independence.",
-   "ans": "If we, like gardeners, / provide a suitable environment / and let children grow / at their own pace, / [they] will spontaneously explore the world, / developing curiosity, creativity, and independence. / 만약 우리가 정원사처럼 적절한 환경을 제공하고 아이들이 자신의 속도로 자라도록 둔다면, 그들은 호기심, 창의성, 독립심을 키우며 자연스럽게 세상을 탐구할 것이다."
+   "ans": "If we, like gardeners, / provide a suitable environment / and let children grow / at their own pace, / [they] will spontaneously explore the world, / developing curiosity, creativity, and independence. / 만약 우리가 정원사처럼 적절한 환경을 제공하고 아이들이 자신의 속도로 자라도록 둔다면, 그들은 호기심, 창의성, 독립심을 키우며 자연스럽게 세상을 탐구할 것이다.",
+   "gl": [
+    [
+     "gardener",
+     "정원사"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ],
+    [
+     "suitable",
+     "알맞은"
+    ],
+    [
+     "environment",
+     "환경"
+    ],
+    [
+     "at one's own pace",
+     "자기 속도대로"
+    ],
+    [
+     "explore",
+     "탐험하다"
+    ],
+    [
+     "curiosity",
+     "호기심"
+    ],
+    [
+     "creativity",
+     "창의성"
+    ],
+    [
+     "independence",
+     "독립심"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons.",
-   "ans": "[Research on cephalopod neurobiology] suggests / that an octopus possesses / roughly five hundred million neurons. / 두족류 신경생물학에 관한 연구는 문어가 대략 5억 개의 뉴런을 가지고 있음을 시사한다."
+   "ans": "[Research on cephalopod neurobiology] suggests / that an octopus possesses / roughly five hundred million neurons. / 두족류 신경생물학에 관한 연구는 문어가 대략 5억 개의 뉴런을 가지고 있음을 시사한다.",
+   "gl": [
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "cephalopod",
+     "두족류"
+    ],
+    [
+     "neurobiology",
+     "신경생물학"
+    ],
+    [
+     "suggest",
+     "시사하다"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "possess",
+     "가지고 있다"
+    ],
+    [
+     "neuron",
+     "신경 세포"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It should not be that of carpenters, trying to carve out a “perfect” piece according to our will.",
-   "ans": "[It] should not be that of carpenters, / trying to carve out a “perfect” piece / according to our will. / 그것은 우리의 뜻에 따라 ‘완벽한’ 작품을 깎아 만들려고 하는 목수의 역할이 되어서는 안 된다."
+   "ans": "[It] should not be that of carpenters, / trying to carve out a “perfect” piece / according to our will. / 그것은 우리의 뜻에 따라 ‘완벽한’ 작품을 깎아 만들려고 하는 목수의 역할이 되어서는 안 된다.",
+   "gl": [
+    [
+     "that of",
+     "~의 그것(역할)"
+    ],
+    [
+     "carpenter",
+     "목수"
+    ],
+    [
+     "piece",
+     "작품"
+    ],
+    [
+     "according to",
+     "~에 따라"
+    ],
+    [
+     "will",
+     "의지, 뜻"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Imagine you are lending to somebody at an interest rate of 10 percent per year for five years.",
-   "ans": "Imagine / you are lending to somebody / at an interest rate of 10 percent per year / for five years. / 여러분이 누군가에게 연 10퍼센트의 이자율로 5년 동안 돈을 빌려준다고 상상해 보라."
+   "ans": "Imagine / you are lending to somebody / at an interest rate of 10 percent per year / for five years. / 여러분이 누군가에게 연 10퍼센트의 이자율로 5년 동안 돈을 빌려준다고 상상해 보라.",
+   "gl": [
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "lend to",
+     "~에게 빌려주다"
+    ],
+    [
+     "interest rate",
+     "이자율"
+    ],
+    [
+     "per year",
+     "1년에"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The longer the term of the loan, the higher the chance you won’t be paid back because it is further into the future—which by definition is unknowable—and the longer you will have to wait before spending the money yourself.",
-   "ans": "The longer the term of the loan, / the higher the chance / you won’t be paid back / because it is further into the future / —which by definition is unknowable— / and the longer you will have to wait / before spending the money yourself. / 대출 기간이 길수록, 그것이 더 먼 미래, 즉 본래 알 수 없는 미래의 일이기 때문에 여러분이 돈을 돌려받지 못할 가능성이 더 높아지고, 그 돈을 직접 쓰기 전에 기다려야 하는 시간도 더 길어진다."
+   "ans": "The longer the term of the loan, / the higher the chance / you won’t be paid back / because it is further into the future / —which by definition is unknowable— / and the longer you will have to wait / before spending the money yourself. / 대출 기간이 길수록, 그것이 더 먼 미래, 즉 본래 알 수 없는 미래의 일이기 때문에 여러분이 돈을 돌려받지 못할 가능성이 더 높아지고, 그 돈을 직접 쓰기 전에 기다려야 하는 시간도 더 길어진다.",
+   "gl": [
+    [
+     "the 비교급, the 비교급",
+     "~할수록 더 …하다"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "chance",
+     "가능성"
+    ],
+    [
+     "pay back",
+     "갚다"
+    ],
+    [
+     "further",
+     "더 먼"
+    ],
+    [
+     "by definition",
+     "정의상, 본래"
+    ],
+    [
+     "spend",
+     "(돈을) 쓰다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "In order to make this worthwhile for the lender, money has to have a price—a cost to the borrower and income to the lender.",
-   "ans": "In order to make this worthwhile / for the lender, / [money] has to have a price / —a cost to the borrower / and income to the lender. / 빌려준 사람에게 이것을 할 만한 일로 만들려면, 돈은 가격, 즉 빌린 사람에게는 비용이자 빌려준 사람에게는 수입인 것을 가져야 한다."
+   "ans": "In order to make this worthwhile / for the lender, / [money] has to have a price / —a cost to the borrower / and income to the lender. / 빌려준 사람에게 이것을 할 만한 일로 만들려면, 돈은 가격, 즉 빌린 사람에게는 비용이자 빌려준 사람에게는 수입인 것을 가져야 한다.",
+   "gl": [
+    [
+     "in order to",
+     "~하기 위해"
+    ],
+    [
+     "lender",
+     "빌려주는 사람"
+    ],
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "income",
+     "수입"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "For example, promoting environmentally sustainable products or supporting causes related to equality and justice can help raise awareness and drive meaningful social impact.",
-   "ans": "For example, / [promoting environmentally sustainable products / or supporting causes / related to equality and justice] / can help raise awareness / and drive meaningful social impact. / 예를 들어, 환경적으로 지속 가능한 제품을 홍보하거나 평등과 정의에 관련된 대의를 지지하는 것은 인식을 높이고 의미 있는 사회적 영향을 이끌어 내는 데 도움이 될 수 있다."
+   "ans": "For example, / [promoting environmentally sustainable products / or supporting causes / related to equality and justice] / can help raise awareness / and drive meaningful social impact. / 예를 들어, 환경적으로 지속 가능한 제품을 홍보하거나 평등과 정의에 관련된 대의를 지지하는 것은 인식을 높이고 의미 있는 사회적 영향을 이끌어 내는 데 도움이 될 수 있다.",
+   "gl": [
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "environmentally",
+     "환경적으로"
+    ],
+    [
+     "product",
+     "제품"
+    ],
+    [
+     "cause",
+     "대의, 명분"
+    ],
+    [
+     "related to",
+     "~와 관련된"
+    ],
+    [
+     "equality",
+     "평등"
+    ],
+    [
+     "raise awareness",
+     "인식을 높이다"
+    ],
+    [
+     "drive",
+     "이끌어 내다"
+    ],
+    [
+     "meaningful",
+     "의미 있는"
+    ],
+    [
+     "impact",
+     "영향"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "What makes this system unusual is where many of those neurons are located.",
-   "ans": "[What makes this system unusual] is / where many of those neurons / are located. / 이 체계를 특이하게 만드는 것은 그 뉴런들 중 다수가 어디에 위치해 있는가이다."
+   "ans": "[What makes this system unusual] is / where many of those neurons / are located. / 이 체계를 특이하게 만드는 것은 그 뉴런들 중 다수가 어디에 위치해 있는가이다.",
+   "gl": [
+    [
+     "unusual",
+     "특이한"
+    ],
+    [
+     "neuron",
+     "신경 세포"
+    ],
+    [
+     "be located",
+     "위치해 있다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly.",
-   "ans": "Instead, / [the arms] function / as highly capable extensions / of the nervous system / that interact with the environment directly. / 대신에, 그 다리들은 환경과 직접 상호 작용하는, 대단히 유능한 신경계의 연장선으로서 작동한다."
+   "ans": "Instead, / [the arms] function / as highly capable extensions / of the nervous system / that interact with the environment directly. / 대신에, 그 다리들은 환경과 직접 상호 작용하는, 대단히 유능한 신경계의 연장선으로서 작동한다.",
+   "gl": [
+    [
+     "instead",
+     "대신에"
+    ],
+    [
+     "highly",
+     "매우"
+    ],
+    [
+     "capable",
+     "능력 있는"
+    ],
+    [
+     "nervous system",
+     "신경계"
+    ],
+    [
+     "interact with",
+     "~와 상호 작용하다"
+    ],
+    [
+     "directly",
+     "직접"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Consistent though he may be, some of Aristotle’s ideas meet us today as strange.",
-   "ans": "Consistent though he may be, / [some of Aristotle’s ideas] meet us today / as strange. / 비록 그가 일관적일지라도, 아리스토텔레스의 생각 중 일부는 오늘날 우리에게 낯설게 다가온다."
+   "ans": "Consistent though he may be, / [some of Aristotle’s ideas] meet us today / as strange. / 비록 그가 일관적일지라도, 아리스토텔레스의 생각 중 일부는 오늘날 우리에게 낯설게 다가온다.",
+   "gl": [
+    [
+     "~ though he may be",
+     "비록 그가 ~하겠지만"
+    ],
+    [
+     "some of",
+     "~ 중 일부"
+    ],
+    [
+     "strange",
+     "이상한"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence.",
-   "ans": "[He] had no difficulty / justifying slavery, / for example, / and in his era, / [philosophers] enjoyed positions / of high privilege and influence. / 예를 들어 그는 노예 제도를 정당화하는 데 아무런 어려움이 없었고, 그의 시대에 철학자들은 높은 특권과 영향력을 지닌 지위를 누렸다."
+   "ans": "[He] had no difficulty / justifying slavery, / for example, / and in his era, / [philosophers] enjoyed positions / of high privilege and influence. / 예를 들어 그는 노예 제도를 정당화하는 데 아무런 어려움이 없었고, 그의 시대에 철학자들은 높은 특권과 영향력을 지닌 지위를 누렸다.",
+   "gl": [
+    [
+     "have no difficulty -ing",
+     "~하는 데 어려움이 없다"
+    ],
+    [
+     "slavery",
+     "노예 제도"
+    ],
+    [
+     "era",
+     "시대"
+    ],
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "position",
+     "지위"
+    ],
+    [
+     "influence",
+     "영향력"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today.",
-   "ans": "[Human flourishing / as he understood it] / probably would not be nearly as inclusive / as we would want it to be / today. / 그가 이해한 인간의 번영은 아마 오늘날 우리가 바라는 만큼 포용적인 것과는 거리가 멀 것이다."
+   "ans": "[Human flourishing / as he understood it] / probably would not be nearly as inclusive / as we would want it to be / today. / 그가 이해한 인간의 번영은 아마 오늘날 우리가 바라는 만큼 포용적인 것과는 거리가 멀 것이다.",
+   "gl": [
+    [
+     "human flourishing",
+     "인간의 번영, 잘 삶"
+    ],
+    [
+     "as he understood it",
+     "그가 이해한 대로의"
+    ],
+    [
+     "probably",
+     "아마"
+    ],
+    [
+     "not nearly as ~ as",
+     "~만큼 전혀 …하지 않은"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1977,52 +6001,284 @@
   {
    "k": "fix",
    "q": "The idea that parents should shape their children into an ideal image are still common in many societies around the world, despite growing evidence that it harms children.",
-   "ans": "are → is"
+   "ans": "are → is",
+   "gl": [
+    [
+     "shape A into B",
+     "A를 B의 모양으로 만들다"
+    ],
+    [
+     "ideal image",
+     "이상적인 모습"
+    ],
+    [
+     "society",
+     "사회"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "growing",
+     "늘어나는"
+    ],
+    [
+     "evidence",
+     "증거"
+    ],
+    [
+     "harm",
+     "해치다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Allowing children to explore the world at their own pace and in their own way develop their curiosity and creativity.",
-   "ans": "develop → develops"
+   "ans": "develop → develops",
+   "gl": [
+    [
+     "explore",
+     "탐험하다"
+    ],
+    [
+     "at one's own pace",
+     "자기 속도대로"
+    ],
+    [
+     "curiosity",
+     "호기심"
+    ],
+    [
+     "creativity",
+     "창의성"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Many of the lenders who charges high interest rates claim that the risk of not being repaid justifies the price.",
-   "ans": "charges → charge"
+   "ans": "charges → charge",
+   "gl": [
+    [
+     "lender",
+     "빌려주는 사람"
+    ],
+    [
+     "interest rate",
+     "금리, 이자율"
+    ],
+    [
+     "claim",
+     "주장하다"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "price",
+     "가격"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The number of content creators who address social issues such as climate change have increased sharply in recent years, partly because audiences increasingly reward such content.",
-   "ans": "have → has"
+   "ans": "have → has",
+   "gl": [
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "social issue",
+     "사회 문제"
+    ],
+    [
+     "climate change",
+     "기후 변화"
+    ],
+    [
+     "sharply",
+     "급격히"
+    ],
+    [
+     "partly",
+     "부분적으로"
+    ],
+    [
+     "audience",
+     "시청자"
+    ],
+    [
+     "increasingly",
+     "점점 더"
+    ],
+    [
+     "reward",
+     "보상하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Each of the eight arms of an octopus are able to taste the chemical signals on the surfaces it touches.",
-   "ans": "are → is"
+   "ans": "are → is",
+   "gl": [
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "taste",
+     "맛보다"
+    ],
+    [
+     "chemical signal",
+     "화학 신호"
+    ],
+    [
+     "surface",
+     "표면"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Neither the teacher nor the students was aware that the experiment had been designed by a famous scientist.",
-   "ans": "was → were"
+   "ans": "was → were",
+   "gl": [
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "design",
+     "설계하다"
+    ],
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "scientist",
+     "과학자"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "There is a number of reasons why some of Aristotle’s ideas seem strange and even flawed to modern readers.",
-   "ans": "is → are"
+   "ans": "is → are",
+   "gl": [
+    [
+     "reason",
+     "이유"
+    ],
+    [
+     "strange",
+     "이상한"
+    ],
+    [
+     "modern reader",
+     "현대 독자"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The privileged in ancient Greek society was considered worthy of enjoying all the best things in life.",
-   "ans": "was → were"
+   "ans": "was → were",
+   "gl": [
+    [
+     "ancient Greek society",
+     "고대 그리스 사회"
+    ],
+    [
+     "worthy of",
+     "~할 자격이 있는"
+    ],
+    [
+     "enjoy",
+     "누리다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Rarely do a great thinker escape the influence of the time and society in which he or she lives.",
-   "ans": "do → does"
+   "ans": "do → does",
+   "gl": [
+    [
+     "rarely",
+     "좀처럼 ~ 않다"
+    ],
+    [
+     "great thinker",
+     "위대한 사상가"
+    ],
+    [
+     "escape",
+     "벗어나다"
+    ],
+    [
+     "influence",
+     "영향"
+    ],
+    [
+     "society",
+     "사회"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Much of the information that marine biologists have gathered about octopuses come from careful observation in the wild rather than from experiments conducted in laboratories.",
-   "ans": "come → comes"
+   "ans": "come → comes",
+   "gl": [
+    [
+     "marine biologist",
+     "해양 생물학자"
+    ],
+    [
+     "gather",
+     "모으다"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "careful",
+     "세심한"
+    ],
+    [
+     "observation",
+     "관찰"
+    ],
+    [
+     "in the wild",
+     "야생에서"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "conduct",
+     "실시하다"
+    ],
+    [
+     "laboratory",
+     "실험실"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -2125,249 +6381,1363 @@
   {
    "k": "fix",
    "q": "The bright feathers of the male birds that live on this remote island attracts females from great distances.",
-   "ans": "attracts → attract"
+   "ans": "attracts → attract",
+   "gl": [
+    [
+     "feather",
+     "깃털"
+    ],
+    [
+     "male",
+     "수컷의"
+    ],
+    [
+     "remote",
+     "외딴"
+    ],
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "female",
+     "암컷"
+    ],
+    [
+     "from great distances",
+     "먼 곳에서"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Learning how to manage money at a young age help children avoid serious debt later in life.",
-   "ans": "help → helps"
+   "ans": "help → helps",
+   "gl": [
+    [
+     "manage",
+     "관리하다"
+    ],
+    [
+     "at a young age",
+     "어린 나이에"
+    ],
+    [
+     "avoid",
+     "피하다"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "debt",
+     "빚"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Researchers who studies the sleeping habits of teenagers have found that most of them go to bed far too late.",
-   "ans": "studies → study"
+   "ans": "studies → study",
+   "gl": [
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "sleeping habit",
+     "수면 습관"
+    ],
+    [
+     "teenager",
+     "십대"
+    ],
+    [
+     "find",
+     "알아내다"
+    ],
+    [
+     "far too late",
+     "너무 늦게"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Two-thirds of the students who signed up for the online course has never finished a single lesson.",
-   "ans": "has → have"
+   "ans": "has → have",
+   "gl": [
+    [
+     "two-thirds",
+     "3분의 2"
+    ],
+    [
+     "sign up for",
+     "~에 등록하다"
+    ],
+    [
+     "online course",
+     "온라인 강좌"
+    ],
+    [
+     "finish",
+     "끝내다"
+    ],
+    [
+     "single",
+     "단 하나의"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "A number of companies that sell clothing online has started to publish reports on how their products are made, partly in response to mounting criticism from consumers.",
-   "ans": "has → have"
+   "ans": "has → have",
+   "gl": [
+    [
+     "clothing",
+     "의류"
+    ],
+    [
+     "publish",
+     "발표하다"
+    ],
+    [
+     "report",
+     "보고서"
+    ],
+    [
+     "partly",
+     "부분적으로"
+    ],
+    [
+     "in response to",
+     "~에 대한 반응으로"
+    ],
+    [
+     "mounting",
+     "늘어나는"
+    ],
+    [
+     "criticism",
+     "비판"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Each of the ancient coins found under the floor of the church were carefully cleaned before being shown to the public.",
-   "ans": "were → was"
+   "ans": "were → was",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "coin",
+     "동전"
+    ],
+    [
+     "church",
+     "교회"
+    ],
+    [
+     "the public",
+     "대중"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The author, as well as the two illustrators who worked on the book, were invited to the award ceremony held in Seoul last week.",
-   "ans": "were → was"
+   "ans": "were → was",
+   "gl": [
+    [
+     "author",
+     "저자"
+    ],
+    [
+     "illustrator",
+     "삽화가"
+    ],
+    [
+     "award ceremony",
+     "시상식"
+    ],
+    [
+     "hold",
+     "열다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Five kilometers are the distance that most of the children in the village walk to school every day.",
-   "ans": "are → is"
+   "ans": "are → is",
+   "gl": [
+    [
+     "distance",
+     "거리"
+    ],
+    [
+     "village",
+     "마을"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "There are a substantial amount of evidence suggesting that children learn best when they are allowed to explore freely.",
-   "ans": "are → is"
+   "ans": "are → is",
+   "gl": [
+    [
+     "substantial",
+     "상당한"
+    ],
+    [
+     "amount",
+     "양"
+    ],
+    [
+     "evidence",
+     "증거"
+    ],
+    [
+     "suggest",
+     "시사하다"
+    ],
+    [
+     "learn best",
+     "가장 잘 배우다"
+    ],
+    [
+     "explore",
+     "탐구하다, 둘러보다"
+    ],
+    [
+     "freely",
+     "자유롭게"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "So surprising was the results of the experiment that the researchers decided to repeat it three more times.",
-   "ans": "was → were"
+   "ans": "was → were",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "decide to",
+     "~하기로 결정하다"
+    ],
+    [
+     "repeat",
+     "반복하다"
+    ]
+   ]
   }
  ],
  "translation": [
   {
    "k": "tr",
    "q": "Life is full of possibilities.",
-   "ans": "삶은 가능성으로 가득 차 있다."
+   "ans": "삶은 가능성으로 가득 차 있다.",
+   "gl": [
+    [
+     "be full of",
+     "~로 가득하다"
+    ],
+    [
+     "possibility",
+     "가능성"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If we, like gardeners, provide a suitable environment and let children grow at their own pace, they will spontaneously explore the world, developing curiosity, creativity, and independence.",
-   "ans": "만약 우리가 정원사처럼 적절한 환경을 제공하고 아이들이 자신의 속도로 자라도록 둔다면, 그들은 호기심, 창의성, 독립심을 키우며 자연스럽게 세상을 탐구할 것이다."
+   "ans": "만약 우리가 정원사처럼 적절한 환경을 제공하고 아이들이 자신의 속도로 자라도록 둔다면, 그들은 호기심, 창의성, 독립심을 키우며 자연스럽게 세상을 탐구할 것이다.",
+   "gl": [
+    [
+     "gardener",
+     "정원사"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ],
+    [
+     "suitable",
+     "알맞은"
+    ],
+    [
+     "environment",
+     "환경"
+    ],
+    [
+     "at one's own pace",
+     "자기 속도대로"
+    ],
+    [
+     "explore",
+     "탐험하다"
+    ],
+    [
+     "curiosity",
+     "호기심"
+    ],
+    [
+     "creativity",
+     "창의성"
+    ],
+    [
+     "independence",
+     "독립심"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Such children love life, dare to challenge, and possess initiative.",
-   "ans": "그러한 아이들은 삶을 사랑하고, 과감히 도전하며, 진취성을 지닌다."
+   "ans": "그러한 아이들은 삶을 사랑하고, 과감히 도전하며, 진취성을 지닌다.",
+   "gl": [
+    [
+     "dare to",
+     "감히 ~하다"
+    ],
+    [
+     "challenge",
+     "도전하다"
+    ],
+    [
+     "initiative",
+     "주도성, 진취성"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "But if we, like carpenters, always try to “shape” children into our ideal image, they will gradually lose autonomy, becoming accustomed to following others’ instructions.",
-   "ans": "하지만 우리가 목수처럼 늘 아이들을 우리의 이상적인 모습으로 ‘만들려고’ 한다면, 그들은 다른 사람의 지시를 따르는 데 익숙해지면서 점차 자율성을 잃을 것이다."
+   "ans": "하지만 우리가 목수처럼 늘 아이들을 우리의 이상적인 모습으로 ‘만들려고’ 한다면, 그들은 다른 사람의 지시를 따르는 데 익숙해지면서 점차 자율성을 잃을 것이다.",
+   "gl": [
+    [
+     "carpenter",
+     "목수"
+    ],
+    [
+     "shape A into B",
+     "A를 B의 모양으로 만들다"
+    ],
+    [
+     "ideal image",
+     "이상적인 모습"
+    ],
+    [
+     "gradually",
+     "점점"
+    ],
+    [
+     "instruction",
+     "지시"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Such children quickly lose their sense of direction as they grow, because they are used to being arranged for, rather than actively choosing their path.",
-   "ans": "그러한 아이들은 자라면서 방향 감각을 빠르게 잃는데, 능동적으로 자신의 길을 선택하기보다는 남이 정해 주는 것에 익숙하기 때문이다."
+   "ans": "그러한 아이들은 자라면서 방향 감각을 빠르게 잃는데, 능동적으로 자신의 길을 선택하기보다는 남이 정해 주는 것에 익숙하기 때문이다.",
+   "gl": [
+    [
+     "sense of direction",
+     "방향 감각"
+    ],
+    [
+     "as",
+     "~함에 따라"
+    ],
+    [
+     "be used to -ing",
+     "~하는 데 익숙하다"
+    ],
+    [
+     "arrange for",
+     "(남을 위해) 짜 주다, 마련해 주다"
+    ],
+    [
+     "rather than",
+     "~하기보다는"
+    ],
+    [
+     "actively",
+     "적극적으로"
+    ],
+    [
+     "path",
+     "길, 진로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As parents, our role should be that of gardeners, providing sunlight, rain, and fertile soil, allowing children to grow naturally at their own pace.",
-   "ans": "부모로서 우리의 역할은 정원사의 역할이어야 하는데, 햇빛과 비와 비옥한 토양을 제공하여 아이들이 자신의 속도로 자연스럽게 자라도록 하는 것이다."
+   "ans": "부모로서 우리의 역할은 정원사의 역할이어야 하는데, 햇빛과 비와 비옥한 토양을 제공하여 아이들이 자신의 속도로 자연스럽게 자라도록 하는 것이다.",
+   "gl": [
+    [
+     "role",
+     "역할"
+    ],
+    [
+     "that of",
+     "~의 그것(역할)"
+    ],
+    [
+     "gardener",
+     "정원사"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ],
+    [
+     "soil",
+     "흙, 토양"
+    ],
+    [
+     "naturally",
+     "자연스럽게"
+    ],
+    [
+     "pace",
+     "속도"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "It should not be that of carpenters, trying to carve out a “perfect” piece according to our will.",
-   "ans": "그것은 우리의 뜻에 따라 ‘완벽한’ 작품을 깎아 만들려고 하는 목수의 역할이 되어서는 안 된다."
+   "ans": "그것은 우리의 뜻에 따라 ‘완벽한’ 작품을 깎아 만들려고 하는 목수의 역할이 되어서는 안 된다.",
+   "gl": [
+    [
+     "that of",
+     "~의 그것(역할)"
+    ],
+    [
+     "carpenter",
+     "목수"
+    ],
+    [
+     "piece",
+     "작품"
+    ],
+    [
+     "according to",
+     "~에 따라"
+    ],
+    [
+     "will",
+     "의지, 뜻"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The core of education starts with understanding life and helping children find their own “map” to find their direction in a complex world.",
-   "ans": "교육의 핵심은 삶을 이해하고, 아이들이 복잡한 세상에서 방향을 찾을 수 있도록 자신만의 ‘지도’를 찾게 돕는 것에서 시작된다."
+   "ans": "교육의 핵심은 삶을 이해하고, 아이들이 복잡한 세상에서 방향을 찾을 수 있도록 자신만의 ‘지도’를 찾게 돕는 것에서 시작된다.",
+   "gl": [
+    [
+     "core",
+     "핵심"
+    ],
+    [
+     "education",
+     "교육"
+    ],
+    [
+     "direction",
+     "방향"
+    ],
+    [
+     "complex",
+     "복잡한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "To see how borrowing and lending changes a person’s worldview, consider what the rate of interest does to people’s perception of time.",
-   "ans": "빌리고 빌려주는 일이 한 사람의 세계관을 어떻게 바꾸는지 알려면, 이자율이 시간에 대한 사람들의 인식에 어떤 영향을 미치는지 생각해 보라."
+   "ans": "빌리고 빌려주는 일이 한 사람의 세계관을 어떻게 바꾸는지 알려면, 이자율이 시간에 대한 사람들의 인식에 어떤 영향을 미치는지 생각해 보라.",
+   "gl": [
+    [
+     "borrow",
+     "빌리다"
+    ],
+    [
+     "lend",
+     "빌려주다"
+    ],
+    [
+     "rate of interest",
+     "이자율"
+    ],
+    [
+     "perception",
+     "인식"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Imagine you are lending to somebody at an interest rate of 10 percent per year for five years.",
-   "ans": "여러분이 누군가에게 5년 동안 연 10퍼센트의 이자율로 돈을 빌려주고 있다고 상상해 보라."
+   "ans": "여러분이 누군가에게 5년 동안 연 10퍼센트의 이자율로 돈을 빌려주고 있다고 상상해 보라.",
+   "gl": [
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "lend to",
+     "~에게 빌려주다"
+    ],
+    [
+     "interest rate",
+     "이자율"
+    ],
+    [
+     "per year",
+     "1년에"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This rate tells us that the money lent has a cost that reflects the risk of you not being repaid and the opportunity cost of not spending that money yourself.",
-   "ans": "이 이자율은 빌려준 돈에 여러분이 돈을 돌려받지 못할 위험과 그 돈을 직접 쓰지 못하는 기회비용을 반영한 비용이 있다는 것을 알려 준다."
+   "ans": "이 이자율은 빌려준 돈에 여러분이 돈을 돌려받지 못할 위험과 그 돈을 직접 쓰지 못하는 기회비용을 반영한 비용이 있다는 것을 알려 준다.",
+   "gl": [
+    [
+     "rate",
+     "이자율"
+    ],
+    [
+     "lend",
+     "빌려주다"
+    ],
+    [
+     "cost",
+     "비용"
+    ],
+    [
+     "reflect",
+     "반영하다"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "opportunity cost",
+     "기회비용"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The longer the term of the loan, the higher the chance you won’t be paid back because it is further into the future—which by definition is unknowable—and the longer you will have to wait before spending the money yourself.",
-   "ans": "대출 기간이 길수록, 그것이 더 먼 미래, 즉 본래 알 수 없는 미래의 일이기 때문에 여러분이 돈을 돌려받지 못할 가능성이 더 높아지고, 그 돈을 직접 쓰기 전에 기다려야 하는 시간도 더 길어진다."
+   "ans": "대출 기간이 길수록, 그것이 더 먼 미래, 즉 본래 알 수 없는 미래의 일이기 때문에 여러분이 돈을 돌려받지 못할 가능성이 더 높아지고, 그 돈을 직접 쓰기 전에 기다려야 하는 시간도 더 길어진다.",
+   "gl": [
+    [
+     "the 비교급, the 비교급",
+     "~할수록 더 …하다"
+    ],
+    [
+     "loan",
+     "대출"
+    ],
+    [
+     "chance",
+     "가능성"
+    ],
+    [
+     "pay back",
+     "갚다"
+    ],
+    [
+     "further",
+     "더 먼"
+    ],
+    [
+     "by definition",
+     "정의상, 본래"
+    ],
+    [
+     "spend",
+     "(돈을) 쓰다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In order to make this worthwhile for the lender, money has to have a price—a cost to the borrower and income to the lender.",
-   "ans": "빌려준 사람에게 이것을 할 만한 일로 만들려면, 돈은 가격, 즉 빌린 사람에게는 비용이자 빌려준 사람에게는 수입인 것을 가져야 한다."
+   "ans": "빌려준 사람에게 이것을 할 만한 일로 만들려면, 돈은 가격, 즉 빌린 사람에게는 비용이자 빌려준 사람에게는 수입인 것을 가져야 한다.",
+   "gl": [
+    [
+     "in order to",
+     "~하기 위해"
+    ],
+    [
+     "lender",
+     "빌려주는 사람"
+    ],
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "borrower",
+     "빌리는 사람"
+    ],
+    [
+     "income",
+     "수입"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This price factors in the value of time.",
-   "ans": "이 가격에는 시간의 가치가 반영되어 있다."
+   "ans": "이 가격에는 시간의 가치가 반영되어 있다.",
+   "gl": [
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "value",
+     "가치"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "To put it another way, a bird in the hand is worth two in the bush.",
-   "ans": "달리 말하면, 손 안의 새 한 마리가 덤불 속의 새 두 마리만큼의 가치가 있다(지금 가진 것이 나중에 얻을지 모르는 더 많은 것만큼 값지다)."
+   "ans": "달리 말하면, 손 안의 새 한 마리가 덤불 속의 새 두 마리만큼의 가치가 있다(지금 가진 것이 나중에 얻을지 모르는 더 많은 것만큼 값지다).",
+   "gl": [
+    [
+     "to put it another way",
+     "다시 말해"
+    ],
+    [
+     "in the hand",
+     "손 안에"
+    ],
+    [
+     "bush",
+     "덤불"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Social and environmental responsibility has become an increasingly important ethical consideration for content creators.",
-   "ans": "사회적, 환경적 책임은 콘텐츠 제작자들에게 점점 더 중요한 윤리적 고려 사항이 되어 왔다."
+   "ans": "사회적, 환경적 책임은 콘텐츠 제작자들에게 점점 더 중요한 윤리적 고려 사항이 되어 왔다.",
+   "gl": [
+    [
+     "environmental",
+     "환경의"
+    ],
+    [
+     "responsibility",
+     "책임"
+    ],
+    [
+     "increasingly",
+     "점점 더"
+    ],
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As global awareness of social, environmental, and sustainability issues grows, many content creators are being called upon to consider the broader impact of their work.",
-   "ans": "사회, 환경, 지속 가능성 문제에 대한 전 세계적 인식이 커짐에 따라, 많은 콘텐츠 제작자들은 자기 작업의 더 폭넓은 영향을 고려하도록 요구받고 있다."
+   "ans": "사회, 환경, 지속 가능성 문제에 대한 전 세계적 인식이 커짐에 따라, 많은 콘텐츠 제작자들은 자기 작업의 더 폭넓은 영향을 고려하도록 요구받고 있다.",
+   "gl": [
+    [
+     "global",
+     "세계적인"
+    ],
+    [
+     "awareness",
+     "인식"
+    ],
+    [
+     "environmental",
+     "환경의"
+    ],
+    [
+     "issue",
+     "문제"
+    ],
+    [
+     "content creator",
+     "콘텐츠 제작자"
+    ],
+    [
+     "be called upon to",
+     "~하도록 요구받다"
+    ],
+    [
+     "broad",
+     "폭넓은"
+    ],
+    [
+     "impact",
+     "영향"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This includes addressing topics such as climate change, social justice, and ethical consumerism in their content.",
-   "ans": "이것은 자신의 콘텐츠에서 기후 변화, 사회 정의, 윤리적 소비주의와 같은 주제를 다루는 것을 포함한다."
+   "ans": "이것은 자신의 콘텐츠에서 기후 변화, 사회 정의, 윤리적 소비주의와 같은 주제를 다루는 것을 포함한다.",
+   "gl": [
+    [
+     "include",
+     "포함하다"
+    ],
+    [
+     "topic",
+     "주제"
+    ],
+    [
+     "such as",
+     "~와 같은"
+    ],
+    [
+     "climate change",
+     "기후 변화"
+    ],
+    [
+     "social justice",
+     "사회 정의"
+    ],
+    [
+     "ethical",
+     "윤리적인"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Content creators have a platform that can influence their audience’s attitudes and behaviors, and they have a responsibility to use that platform for positive change.",
-   "ans": "콘텐츠 제작자들은 청중의 태도와 행동에 영향을 미칠 수 있는 플랫폼을 가지고 있으며, 그 플랫폼을 긍정적인 변화를 위해 사용할 책임이 있다."
+   "ans": "콘텐츠 제작자들은 청중의 태도와 행동에 영향을 미칠 수 있는 플랫폼을 가지고 있으며, 그 플랫폼을 긍정적인 변화를 위해 사용할 책임이 있다.",
+   "gl": [
+    [
+     "platform",
+     "발판, 플랫폼"
+    ],
+    [
+     "influence",
+     "영향을 미치다"
+    ],
+    [
+     "attitude",
+     "태도"
+    ],
+    [
+     "behavior",
+     "행동"
+    ],
+    [
+     "responsibility",
+     "책임"
+    ],
+    [
+     "positive change",
+     "긍정적 변화"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "For example, promoting environmentally sustainable products or supporting causes related to equality and justice can help raise awareness and drive meaningful social impact.",
-   "ans": "예를 들어, 환경적으로 지속 가능한 제품을 홍보하거나 평등과 정의에 관련된 대의를 지지하는 것은 인식을 높이고 의미 있는 사회적 영향을 이끌어 내는 데 도움이 될 수 있다."
+   "ans": "예를 들어, 환경적으로 지속 가능한 제품을 홍보하거나 평등과 정의에 관련된 대의를 지지하는 것은 인식을 높이고 의미 있는 사회적 영향을 이끌어 내는 데 도움이 될 수 있다.",
+   "gl": [
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "environmentally",
+     "환경적으로"
+    ],
+    [
+     "product",
+     "제품"
+    ],
+    [
+     "cause",
+     "대의, 명분"
+    ],
+    [
+     "related to",
+     "~와 관련된"
+    ],
+    [
+     "equality",
+     "평등"
+    ],
+    [
+     "raise awareness",
+     "인식을 높이다"
+    ],
+    [
+     "drive",
+     "이끌어 내다"
+    ],
+    [
+     "meaningful",
+     "의미 있는"
+    ],
+    [
+     "impact",
+     "영향"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Ethical content creators not only focus on promoting their products or services but also consider the values and causes they support, ensuring that their content aligns with their social and environmental principles.",
-   "ans": "윤리적인 콘텐츠 제작자들은 자신의 제품이나 서비스를 홍보하는 데만 초점을 맞추는 것이 아니라 자신이 지지하는 가치와 대의도 고려하여, 자신의 콘텐츠가 자신의 사회적·환경적 원칙과 반드시 일치하도록 한다."
+   "ans": "윤리적인 콘텐츠 제작자들은 자신의 제품이나 서비스를 홍보하는 데만 초점을 맞추는 것이 아니라 자신이 지지하는 가치와 대의도 고려하여, 자신의 콘텐츠가 자신의 사회적·환경적 원칙과 반드시 일치하도록 한다.",
+   "gl": [
+    [
+     "ethical",
+     "윤리적인"
+    ],
+    [
+     "not only A but also B",
+     "A뿐 아니라 B도"
+    ],
+    [
+     "focus on",
+     "~에 집중하다"
+    ],
+    [
+     "promote",
+     "홍보하다"
+    ],
+    [
+     "value",
+     "가치"
+    ],
+    [
+     "cause",
+     "대의, 명분"
+    ],
+    [
+     "ensure",
+     "확실히 하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Research on cephalopod neurobiology suggests that an octopus possesses roughly five hundred million neurons.",
-   "ans": "두족류 신경 생물학에 관한 연구는 문어가 대략 5억 개의 뉴런을 가지고 있음을 시사한다."
+   "ans": "두족류 신경 생물학에 관한 연구는 문어가 대략 5억 개의 뉴런을 가지고 있음을 시사한다.",
+   "gl": [
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "cephalopod",
+     "두족류"
+    ],
+    [
+     "neurobiology",
+     "신경생물학"
+    ],
+    [
+     "suggest",
+     "시사하다"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "possess",
+     "가지고 있다"
+    ],
+    [
+     "neuron",
+     "신경 세포"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "What makes this system unusual is where many of those neurons are located.",
-   "ans": "이 체계를 특이하게 만드는 것은 그 뉴런들 중 다수가 어디에 위치해 있는가이다."
+   "ans": "이 체계를 특이하게 만드는 것은 그 뉴런들 중 다수가 어디에 위치해 있는가이다.",
+   "gl": [
+    [
+     "unusual",
+     "특이한"
+    ],
+    [
+     "neuron",
+     "신경 세포"
+    ],
+    [
+     "be located",
+     "위치해 있다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "More than half are distributed throughout the arms rather than concentrated entirely in the central brain.",
-   "ans": "그 절반 이상이 중앙의 뇌에 전부 모여 있지 않고 다리 전체에 퍼져 있다."
+   "ans": "그 절반 이상이 중앙의 뇌에 전부 모여 있지 않고 다리 전체에 퍼져 있다.",
+   "gl": [
+    [
+     "more than half",
+     "절반 넘게"
+    ],
+    [
+     "throughout",
+     "~ 곳곳에"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ],
+    [
+     "entirely",
+     "전적으로"
+    ],
+    [
+     "central brain",
+     "중앙 뇌"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Each arm contains networks of nerve cells capable of controlling complex movements and responding to sensory input locally.",
-   "ans": "각 다리에는 복잡한 움직임을 제어하고 감각 입력에 그 자리에서 반응할 수 있는 신경 세포망이 들어 있다."
+   "ans": "각 다리에는 복잡한 움직임을 제어하고 감각 입력에 그 자리에서 반응할 수 있는 신경 세포망이 들어 있다.",
+   "gl": [
+    [
+     "network",
+     "망, 연결망"
+    ],
+    [
+     "nerve cell",
+     "신경 세포"
+    ],
+    [
+     "capable of",
+     "~할 수 있는"
+    ],
+    [
+     "complex",
+     "복잡한"
+    ],
+    [
+     "movement",
+     "움직임"
+    ],
+    [
+     "respond to",
+     "~에 반응하다"
+    ],
+    [
+     "input",
+     "자극, 입력"
+    ],
+    [
+     "locally",
+     "그 자리에서, 국부적으로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This means that many actions do not require detailed instructions from the brain itself.",
-   "ans": "이것은 많은 행동이 뇌 자체로부터의 상세한 지시를 필요로 하지 않는다는 것을 의미한다."
+   "ans": "이것은 많은 행동이 뇌 자체로부터의 상세한 지시를 필요로 하지 않는다는 것을 의미한다.",
+   "gl": [
+    [
+     "this means that",
+     "이는 ~라는 뜻이다"
+    ],
+    [
+     "action",
+     "행동"
+    ],
+    [
+     "detailed",
+     "자세한"
+    ],
+    [
+     "instruction",
+     "지시"
+    ],
+    [
+     "itself",
+     "그 자체"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Instead, the arms function as highly capable extensions of the nervous system that interact with the environment directly.",
-   "ans": "대신에, 그 다리들은 환경과 직접 상호 작용하는, 대단히 유능한 신경계의 연장선으로서 작동한다."
+   "ans": "대신에, 그 다리들은 환경과 직접 상호 작용하는, 대단히 유능한 신경계의 연장선으로서 작동한다.",
+   "gl": [
+    [
+     "instead",
+     "대신에"
+    ],
+    [
+     "highly",
+     "매우"
+    ],
+    [
+     "capable",
+     "능력 있는"
+    ],
+    [
+     "nervous system",
+     "신경계"
+    ],
+    [
+     "interact with",
+     "~와 상호 작용하다"
+    ],
+    [
+     "directly",
+     "직접"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The suckers lining each arm play an important role in this process.",
-   "ans": "각 다리에 줄지어 붙어 있는 빨판은 이 과정에서 중요한 역할을 한다."
+   "ans": "각 다리에 줄지어 붙어 있는 빨판은 이 과정에서 중요한 역할을 한다.",
+   "gl": [
+    [
+     "sucker",
+     "빨판"
+    ],
+    [
+     "line",
+     "~을 따라 줄지어 붙어 있다"
+    ],
+    [
+     "process",
+     "과정"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "These structures provide strong grip but also detect chemical signals on surfaces they contact.",
-   "ans": "이 구조들은 강하게 붙잡는 힘을 제공할 뿐 아니라 접촉하는 표면의 화학적 신호도 감지한다."
+   "ans": "이 구조들은 강하게 붙잡는 힘을 제공할 뿐 아니라 접촉하는 표면의 화학적 신호도 감지한다.",
+   "gl": [
+    [
+     "structure",
+     "구조(물)"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ],
+    [
+     "grip",
+     "붙잡는 힘"
+    ],
+    [
+     "chemical signal",
+     "화학 신호"
+    ],
+    [
+     "surface",
+     "표면"
+    ],
+    [
+     "contact",
+     "접촉하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Marine biologists studying octopus behavior have shown that this allows the animal to gather chemical information through touch.",
-   "ans": "문어의 행동을 연구하는 해양 생물학자들은 이것이 그 동물로 하여금 접촉을 통해 화학 정보를 모을 수 있게 해 준다는 것을 보여 주었다."
+   "ans": "문어의 행동을 연구하는 해양 생물학자들은 이것이 그 동물로 하여금 접촉을 통해 화학 정보를 모을 수 있게 해 준다는 것을 보여 주었다.",
+   "gl": [
+    [
+     "marine biologist",
+     "해양 생물학자"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "behavior",
+     "행동"
+    ],
+    [
+     "allow A to V",
+     "A가 ~할 수 있게 하다"
+    ],
+    [
+     "gather",
+     "모으다"
+    ],
+    [
+     "chemical information",
+     "화학 정보"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In practical terms, an octopus can effectively taste what it touches.",
-   "ans": "실질적으로 말하면, 문어는 사실상 자신이 만지는 것을 맛볼 수 있다."
+   "ans": "실질적으로 말하면, 문어는 사실상 자신이 만지는 것을 맛볼 수 있다.",
+   "gl": [
+    [
+     "practical",
+     "실제적인"
+    ],
+    [
+     "octopus",
+     "문어"
+    ],
+    [
+     "taste",
+     "맛보다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Consistent though he may be, some of Aristotle’s ideas meet us today as strange.",
-   "ans": "비록 그가 일관적일지라도, 아리스토텔레스의 생각 중 일부는 오늘날 우리에게 낯설게 다가온다."
+   "ans": "비록 그가 일관적일지라도, 아리스토텔레스의 생각 중 일부는 오늘날 우리에게 낯설게 다가온다.",
+   "gl": [
+    [
+     "~ though he may be",
+     "비록 그가 ~하겠지만"
+    ],
+    [
+     "some of",
+     "~ 중 일부"
+    ],
+    [
+     "strange",
+     "이상한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "He had no difficulty justifying slavery, for example, and in his era, philosophers enjoyed positions of high privilege and influence.",
-   "ans": "예를 들어 그는 노예 제도를 정당화하는 데 아무런 어려움이 없었고, 그의 시대에 철학자들은 높은 특권과 영향력을 지닌 지위를 누렸다."
+   "ans": "예를 들어 그는 노예 제도를 정당화하는 데 아무런 어려움이 없었고, 그의 시대에 철학자들은 높은 특권과 영향력을 지닌 지위를 누렸다.",
+   "gl": [
+    [
+     "have no difficulty -ing",
+     "~하는 데 어려움이 없다"
+    ],
+    [
+     "slavery",
+     "노예 제도"
+    ],
+    [
+     "era",
+     "시대"
+    ],
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "position",
+     "지위"
+    ],
+    [
+     "influence",
+     "영향력"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Because of their practice of contemplation for the highest human good, philosophers were considered worthy to have all the best things in life.",
-   "ans": "인간의 최고선을 위해 사유를 실천했기 때문에, 철학자들은 삶의 가장 좋은 것들을 모두 가질 자격이 있다고 여겨졌다."
+   "ans": "인간의 최고선을 위해 사유를 실천했기 때문에, 철학자들은 삶의 가장 좋은 것들을 모두 가질 자격이 있다고 여겨졌다.",
+   "gl": [
+    [
+     "because of",
+     "~ 때문에"
+    ],
+    [
+     "practice",
+     "수행, 실천"
+    ],
+    [
+     "contemplation",
+     "사색, 관조"
+    ],
+    [
+     "the highest human good",
+     "인간 최고의 선"
+    ],
+    [
+     "philosopher",
+     "철학자"
+    ],
+    [
+     "worthy to V",
+     "~할 자격이 있는"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Somehow that assertion seems oddly self-serving.",
-   "ans": "어쩐지 그 주장은 이상하게도 자기 잇속만 차리는 것처럼 보인다."
+   "ans": "어쩐지 그 주장은 이상하게도 자기 잇속만 차리는 것처럼 보인다.",
+   "gl": [
+    [
+     "somehow",
+     "어쩐지"
+    ],
+    [
+     "oddly",
+     "이상하게"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "It serves us to remember that every great thinker is of her own time and speaks to a particular audience, and certainly Aristotle is no exception.",
-   "ans": "모든 위대한 사상가는 자기 시대에 속하며 특정한 청중에게 말한다는 것을 기억하는 것이 우리에게 도움이 되는데, 분명 아리스토텔레스도 예외가 아니다."
+   "ans": "모든 위대한 사상가는 자기 시대에 속하며 특정한 청중에게 말한다는 것을 기억하는 것이 우리에게 도움이 되는데, 분명 아리스토텔레스도 예외가 아니다.",
+   "gl": [
+    [
+     "serve",
+     "도움이 되다"
+    ],
+    [
+     "great thinker",
+     "위대한 사상가"
+    ],
+    [
+     "be of one's own time",
+     "자기 시대에 속하다"
+    ],
+    [
+     "particular",
+     "특정한"
+    ],
+    [
+     "audience",
+     "청중"
+    ],
+    [
+     "certainly",
+     "확실히"
+    ],
+    [
+     "exception",
+     "예외"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Human flourishing as he understood it probably would not be nearly as inclusive as we would want it to be today.",
-   "ans": "그가 이해한 인간의 번영은 아마 오늘날 우리가 바라는 만큼 포용적인 것과는 거리가 멀 것이다."
+   "ans": "그가 이해한 인간의 번영은 아마 오늘날 우리가 바라는 만큼 포용적인 것과는 거리가 멀 것이다.",
+   "gl": [
+    [
+     "human flourishing",
+     "인간의 번영, 잘 삶"
+    ],
+    [
+     "as he understood it",
+     "그가 이해한 대로의"
+    ],
+    [
+     "probably",
+     "아마"
+    ],
+    [
+     "not nearly as ~ as",
+     "~만큼 전혀 …하지 않은"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "How he understood right and good is best taken to be an indicator of how the privileged elite of ancient Greek society tended to understand right and good.",
-   "ans": "그가 옳음과 선을 이해한 방식은 고대 그리스 사회의 특권층 엘리트가 옳음과 선을 어떻게 이해하는 경향이 있었는지를 보여 주는 지표로 받아들이는 것이 가장 좋다."
+   "ans": "그가 옳음과 선을 이해한 방식은 고대 그리스 사회의 특권층 엘리트가 옳음과 선을 어떻게 이해하는 경향이 있었는지를 보여 주는 지표로 받아들이는 것이 가장 좋다.",
+   "gl": [
+    [
+     "right and good",
+     "옳음과 좋음"
+    ],
+    [
+     "be taken to be",
+     "~로 받아들여지다"
+    ],
+    [
+     "indicator",
+     "지표"
+    ],
+    [
+     "elite",
+     "엘리트층"
+    ],
+    [
+     "ancient Greek society",
+     "고대 그리스 사회"
+    ],
+    [
+     "tend to",
+     "~하는 경향이 있다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As a result, for all it does well, it is also deeply flawed.",
-   "ans": "결과적으로, 그것은 잘한 점이 많은데도 깊은 결함 또한 지니고 있다."
+   "ans": "결과적으로, 그것은 잘한 점이 많은데도 깊은 결함 또한 지니고 있다.",
+   "gl": [
+    [
+     "as a result",
+     "그 결과"
+    ],
+    [
+     "for all it does well",
+     "잘하는 점이 많음에도"
+    ],
+    [
+     "deeply",
+     "매우"
+    ]
+   ]
   }
  ]
 }

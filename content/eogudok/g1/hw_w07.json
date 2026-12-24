@@ -565,664 +565,3592 @@
   {
    "k": "pick",
    "q": "It is almost impossible [ for / of ] beginners to read this sophisticated novel without a good dictionary, because the author deliberately uses many rare and old-fashioned expressions.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "impossible",
+     "불가능한"
+    ],
+    [
+     "beginner",
+     "초보자"
+    ],
+    [
+     "sophisticated",
+     "수준 높은, 정교한"
+    ],
+    [
+     "novel",
+     "소설"
+    ],
+    [
+     "dictionary",
+     "사전"
+    ],
+    [
+     "author",
+     "작가"
+    ],
+    [
+     "deliberately",
+     "일부러, 의도적으로"
+    ],
+    [
+     "rare",
+     "드문"
+    ],
+    [
+     "old-fashioned",
+     "옛날식의"
+    ],
+    [
+     "expression",
+     "표현"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The river was too deep and fast [ for / of ] the children to cross safely without an adult’s help, so the hikers had to find another route through the forest.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "cross",
+     "건너다"
+    ],
+    [
+     "safely",
+     "안전하게"
+    ],
+    [
+     "adult",
+     "어른"
+    ],
+    [
+     "hiker",
+     "도보 여행자"
+    ],
+    [
+     "route",
+     "길, 경로"
+    ],
+    [
+     "forest",
+     "숲"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It is common [ of / for ] new employees to feel intimidated during their first week at a big company.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "common",
+     "흔한"
+    ],
+    [
+     "employee",
+     "직원"
+    ],
+    [
+     "intimidated",
+     "겁먹은, 위축된"
+    ],
+    [
+     "company",
+     "회사"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It was brave [ for / of ] the young boy to jump into the cold river to save the drowning puppy.",
-   "ans": "of"
+   "ans": "of",
+   "gl": [
+    [
+     "brave",
+     "용감한"
+    ],
+    [
+     "jump into",
+     "~로 뛰어들다"
+    ],
+    [
+     "drowning",
+     "물에 빠진"
+    ],
+    [
+     "puppy",
+     "강아지"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It was silly [ of / for ] me to believe that I could finish the whole project in a single night without any help.",
-   "ans": "of"
+   "ans": "of",
+   "gl": [
+    [
+     "silly",
+     "어리석은"
+    ],
+    [
+     "whole",
+     "전체의"
+    ],
+    [
+     "project",
+     "과제, 일"
+    ],
+    [
+     "in a single night",
+     "하룻밤 만에"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It was considerate [ of / for ] her to save a seat for me at the crowded concert hall.",
-   "ans": "of"
+   "ans": "of",
+   "gl": [
+    [
+     "considerate",
+     "사려 깊은, 배려하는"
+    ],
+    [
+     "save a seat",
+     "자리를 맡아 두다"
+    ],
+    [
+     "crowded",
+     "붐비는"
+    ],
+    [
+     "concert hall",
+     "공연장"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "My parents were worried about [ my / I ] going out alone so late at night, so they insisted that I take every precaution, such as carrying a fully charged phone.",
-   "ans": "my"
+   "ans": "my",
+   "gl": [
+    [
+     "alone",
+     "혼자"
+    ],
+    [
+     "insist",
+     "주장하다, 고집하다"
+    ],
+    [
+     "take every precaution",
+     "모든 예방 조치를 취하다"
+    ],
+    [
+     "fully charged",
+     "완전히 충전된"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The teacher did not mind [ we / our ] leaving the classroom a few minutes early to catch the last bus.",
-   "ans": "our"
+   "ans": "our",
+   "gl": [
+    [
+     "leave",
+     "나가다"
+    ],
+    [
+     "catch",
+     "(차를) 타다"
+    ],
+    [
+     "last bus",
+     "막차"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Everyone in the class was proud of [ he / his ] being chosen as the captain of the national youth team, which is a prestigious honor.",
-   "ans": "his"
+   "ans": "his",
+   "gl": [
+    [
+     "captain",
+     "주장"
+    ],
+    [
+     "national youth team",
+     "청소년 국가대표팀"
+    ],
+    [
+     "prestigious",
+     "명망 있는"
+    ],
+    [
+     "honor",
+     "영예"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The ancient city seems [ to be / to have been ] destroyed by a huge earthquake about two thousand years ago.",
-   "ans": "to have been"
+   "ans": "to have been",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "huge",
+     "거대한"
+    ],
+    [
+     "earthquake",
+     "지진"
+    ],
+    [
+     "destroy",
+     "파괴하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The old man is believed [ to have worked / to work ] as a sailor for thirty years when he was young.",
-   "ans": "to have worked"
+   "ans": "to have worked",
+   "gl": [
+    [
+     "be believed to",
+     "~했다고 여겨지다"
+    ],
+    [
+     "sailor",
+     "선원"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Judging from their sunburned faces, the campers seem [ to spend / to have spent ] a lot of time at the beach last week.",
-   "ans": "to have spent"
+   "ans": "to have spent",
+   "gl": [
+    [
+     "judging from",
+     "~으로 판단하건대"
+    ],
+    [
+     "sunburned",
+     "햇볕에 탄"
+    ],
+    [
+     "camper",
+     "야영객"
+    ],
+    [
+     "beach",
+     "해변"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The student admitted [ having taken / to have taken ] the money from the classroom’s charity box last Friday and promised to return it to the teacher the next morning.",
-   "ans": "having taken"
+   "ans": "having taken",
+   "gl": [
+    [
+     "admit",
+     "인정하다"
+    ],
+    [
+     "charity box",
+     "모금함"
+    ],
+    [
+     "promise",
+     "약속하다"
+    ],
+    [
+     "return",
+     "돌려주다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "I regret [ having spent / to have spent ] so much money on expensive clothes that I never wear.",
-   "ans": "having spent"
+   "ans": "having spent",
+   "gl": [
+    [
+     "regret",
+     "후회하다"
+    ],
+    [
+     "expensive",
+     "비싼"
+    ],
+    [
+     "clothes",
+     "옷"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "She is proud of [ to have won / having won ] the national piano competition when she was only twelve years old.",
-   "ans": "having won"
+   "ans": "having won",
+   "gl": [
+    [
+     "national",
+     "전국의"
+    ],
+    [
+     "competition",
+     "대회"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The broken printer in the teachers’ office needs [ to repair / to be repaired ] before the final exams next week, or the teachers cannot print the tests on time.",
-   "ans": "to be repaired"
+   "ans": "to be repaired",
+   "gl": [
+    [
+     "broken",
+     "고장 난"
+    ],
+    [
+     "teachers’ office",
+     "교무실"
+    ],
+    [
+     "final exam",
+     "기말고사"
+    ],
+    [
+     "on time",
+     "제때"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "All the reports are expected [ to submit / to be submitted ] online by midnight on Friday, and late submissions will not be accepted.",
-   "ans": "to be submitted"
+   "ans": "to be submitted",
+   "gl": [
+    [
+     "be expected to",
+     "~하기로 되어 있다"
+    ],
+    [
+     "report",
+     "보고서"
+    ],
+    [
+     "midnight",
+     "자정"
+    ],
+    [
+     "late",
+     "늦은"
+    ],
+    [
+     "accept",
+     "받아 주다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Old documents need [ to be kept / to keep ] in a cool, dry place to prevent damage.",
-   "ans": "to be kept"
+   "ans": "to be kept",
+   "gl": [
+    [
+     "document",
+     "문서"
+    ],
+    [
+     "dry",
+     "건조한"
+    ],
+    [
+     "prevent",
+     "막다"
+    ],
+    [
+     "damage",
+     "손상"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Nobody likes [ being laughed / laughing ] at in front of the class, so good teachers try not to intimidate students who are hesitant to answer questions.",
-   "ans": "being laughed"
+   "ans": "being laughed",
+   "gl": [
+    [
+     "in front of",
+     "~ 앞에서"
+    ],
+    [
+     "intimidate",
+     "겁주다, 위축시키다"
+    ],
+    [
+     "hesitant",
+     "망설이는"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The famous singer was angry about [ following / being followed ] by reporters everywhere during her vacation in the countryside.",
-   "ans": "being followed"
+   "ans": "being followed",
+   "gl": [
+    [
+     "reporter",
+     "기자"
+    ],
+    [
+     "vacation",
+     "휴가"
+    ],
+    [
+     "countryside",
+     "시골"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The boy denied [ having helped / having been helped ] by his older brother with his science homework, but his teacher remained skeptical.",
-   "ans": "having been helped"
+   "ans": "having been helped",
+   "gl": [
+    [
+     "deny",
+     "부인하다"
+    ],
+    [
+     "science homework",
+     "과학 숙제"
+    ],
+    [
+     "remain",
+     "여전히 ~이다"
+    ],
+    [
+     "skeptical",
+     "의심하는"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "I felt guilty for [ not calling / calling not ] my grandmother on her birthday, so I visited her the next weekend with flowers.",
-   "ans": "not calling"
+   "ans": "not calling",
+   "gl": [
+    [
+     "guilty",
+     "죄책감이 드는"
+    ],
+    [
+     "visit",
+     "찾아뵙다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The doctor warned the patient [ to lift not / not to lift ] anything heavy for at least two weeks after the surgery.",
-   "ans": "not to lift"
+   "ans": "not to lift",
+   "gl": [
+    [
+     "warn",
+     "경고하다"
+    ],
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "heavy",
+     "무거운"
+    ],
+    [
+     "at least",
+     "적어도"
+    ],
+    [
+     "surgery",
+     "수술"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The coach was disappointed with the players for [ not following / following not ] the strategy during the second half of the match.",
-   "ans": "not following"
+   "ans": "not following",
+   "gl": [
+    [
+     "be disappointed with",
+     "~에게 실망하다"
+    ],
+    [
+     "strategy",
+     "작전, 전략"
+    ],
+    [
+     "second half",
+     "후반전"
+    ],
+    [
+     "match",
+     "경기"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The [ discovery / discovering ] of a new kind of dinosaur in the desert fascinated scientists around the world, and it may prolong the debate about how dinosaurs evolved.",
-   "ans": "discovery"
+   "ans": "discovery",
+   "gl": [
+    [
+     "kind",
+     "종류"
+    ],
+    [
+     "dinosaur",
+     "공룡"
+    ],
+    [
+     "desert",
+     "사막"
+    ],
+    [
+     "fascinate",
+     "매료하다"
+    ],
+    [
+     "prolong",
+     "연장하다, 길게 끌다"
+    ],
+    [
+     "debate",
+     "논쟁"
+    ],
+    [
+     "evolve",
+     "진화하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Protection / Protecting ] the old trees in the park is the main goal of the new volunteer group, which meets every Saturday.",
-   "ans": "Protecting"
+   "ans": "Protecting",
+   "gl": [
+    [
+     "main goal",
+     "주된 목표"
+    ],
+    [
+     "volunteer group",
+     "봉사 단체"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The [ inventing / invention ] of the printing press made books much cheaper and easier to get for ordinary people.",
-   "ans": "invention"
+   "ans": "invention",
+   "gl": [
+    [
+     "printing press",
+     "인쇄기"
+    ],
+    [
+     "cheap",
+     "값싼"
+    ],
+    [
+     "ordinary",
+     "보통의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "My little brother seems [ to be / to have been ] very enthusiastic about the school trip to the zoo tomorrow, and he has already packed his bag.",
-   "ans": "to be"
+   "ans": "to be",
+   "gl": [
+    [
+     "enthusiastic",
+     "열성적인, 들뜬"
+    ],
+    [
+     "school trip",
+     "소풍"
+    ],
+    [
+     "pack",
+     "(짐을) 싸다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The two girls seem [ to know / to have known ] each other for years, because they talk like old friends.",
-   "ans": "to have known"
+   "ans": "to have known",
+   "gl": [
+    [
+     "each other",
+     "서로"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The store seems [ to have closed / to close ] early yesterday because of the heavy snowstorm that hit the city.",
-   "ans": "to have closed"
+   "ans": "to have closed",
+   "gl": [
+    [
+     "heavy snowstorm",
+     "심한 눈보라"
+    ],
+    [
+     "hit",
+     "강타하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It is important <u>of</u> young people to learn how to manage their money wisely.",
-   "ans": "X → for"
+   "ans": "X → for",
+   "gl": [
+    [
+     "manage",
+     "관리하다"
+    ],
+    [
+     "wisely",
+     "현명하게"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The box was too heavy <u>for</u> my little sister to lift by herself, so I helped her carry it upstairs.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "by herself",
+     "혼자서"
+    ],
+    [
+     "carry",
+     "나르다"
+    ],
+    [
+     "upstairs",
+     "위층으로"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It was very nice <u>of</u> your parents to invite me to such a magnificent dinner on my birthday, even though they were busy.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "invite",
+     "초대하다"
+    ],
+    [
+     "magnificent",
+     "훌륭한, 성대한"
+    ],
+    [
+     "even though",
+     "비록 ~이지만"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It was rude <u>for</u> the man to cut in line in front of the elderly woman at the bank.",
-   "ans": "X → of"
+   "ans": "X → of",
+   "gl": [
+    [
+     "rude",
+     "무례한"
+    ],
+    [
+     "cut in line",
+     "새치기하다"
+    ],
+    [
+     "elderly",
+     "나이 든"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Do you mind <u>my</u> using your laptop for a few minutes, since mine has suddenly stopped working and I need to submit a substantial report by noon?",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "mind",
+     "꺼리다"
+    ],
+    [
+     "laptop",
+     "노트북"
+    ],
+    [
+     "suddenly",
+     "갑자기"
+    ],
+    [
+     "submit",
+     "제출하다"
+    ],
+    [
+     "substantial",
+     "상당한 (분량의)"
+    ],
+    [
+     "by noon",
+     "정오까지"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The coach complained about <u>they</u> being late for practice three times this week.",
-   "ans": "X → their (them)"
+   "ans": "X → their (them)",
+   "gl": [
+    [
+     "coach",
+     "코치"
+    ],
+    [
+     "complain about",
+     "~에 대해 불평하다"
+    ],
+    [
+     "be late for",
+     "~에 늦다"
+    ],
+    [
+     "practice",
+     "연습"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The rare painting is said <u>to be stolen</u> from the museum about fifty years ago, and it has never been found despite a rigorous search by the police.",
-   "ans": "X → to have been stolen"
+   "ans": "X → to have been stolen",
+   "gl": [
+    [
+     "rare",
+     "희귀한"
+    ],
+    [
+     "painting",
+     "그림"
+    ],
+    [
+     "be said to",
+     "~라고들 한다"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "rigorous",
+     "철저한, 엄격한"
+    ],
+    [
+     "search",
+     "수색"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The young pianist seems <u>to have practiced</u> very hard, because she made no mistakes in yesterday’s concert.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "pianist",
+     "피아니스트"
+    ],
+    [
+     "mistake",
+     "실수"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "He is ashamed of <u>having told</u> a lie to his best friend last month, so he wrote a sincere letter of apology.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "ashamed",
+     "부끄러워하는"
+    ],
+    [
+     "sincere",
+     "진심 어린"
+    ],
+    [
+     "apology",
+     "사과"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "She denied <u>to have read</u> my diary, but I knew she was lying because my bookmark had moved.",
-   "ans": "X → having read"
+   "ans": "X → having read",
+   "gl": [
+    [
+     "deny",
+     "부인하다"
+    ],
+    [
+     "diary",
+     "일기"
+    ],
+    [
+     "lie",
+     "거짓말하다"
+    ],
+    [
+     "bookmark",
+     "책갈피"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The windows of our classroom need <u>to clean</u> before the parents visit the school next week.",
-   "ans": "X → to be cleaned (cleaning)"
+   "ans": "X → to be cleaned (cleaning)",
+   "gl": [
+    [
+     "parents",
+     "학부모"
+    ],
+    [
+     "visit",
+     "방문하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "This old bridge is expected <u>to be replaced</u> with a new one by the end of next year.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "by the end of",
+     "~ 말까지"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Most students hate <u>being asked</u> difficult questions in front of the whole class, especially when they have not prepared.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "difficult",
+     "어려운"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "prepare",
+     "준비하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The little boy was afraid of <u>leaving</u> alone at home while his parents were away on a business trip.",
-   "ans": "X → being left"
+   "ans": "X → being left",
+   "gl": [
+    [
+     "be away",
+     "집을 비우다"
+    ],
+    [
+     "business trip",
+     "출장"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The guide told us <u>not to feed</u> the animals in the zoo, because human food could make them seriously sick and the rule is mandatory for all visitors.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "guide",
+     "안내원"
+    ],
+    [
+     "seriously",
+     "심하게"
+    ],
+    [
+     "mandatory",
+     "의무적인"
+    ],
+    [
+     "visitor",
+     "관람객"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "I am sorry for <u>telling not</u> you the truth about what happened at school yesterday, but I was afraid that the news would overwhelm you.",
-   "ans": "X → not telling"
+   "ans": "X → not telling",
+   "gl": [
+    [
+     "truth",
+     "사실, 진실"
+    ],
+    [
+     "happen",
+     "일어나다"
+    ],
+    [
+     "overwhelm",
+     "감당 못 하게 하다, 압도하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "<u>Collect</u> stamps from different countries has been my hobby since I was in elementary school.",
-   "ans": "X → Collecting (To collect)"
+   "ans": "X → Collecting (To collect)",
+   "gl": [
+    [
+     "stamp",
+     "우표"
+    ],
+    [
+     "hobby",
+     "취미"
+    ],
+    [
+     "elementary school",
+     "초등학교"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The <u>arrival</u> of spring brought many tourists to the small mountain village famous for its cherry blossoms.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "tourist",
+     "관광객"
+    ],
+    [
+     "mountain village",
+     "산골 마을"
+    ],
+    [
+     "famous for",
+     "~으로 유명한"
+    ],
+    [
+     "cherry blossom",
+     "벚꽃"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "My grandparents seem <u>to enjoy</u> their quiet life in the countryside these days, growing vegetables in the garden.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "quiet",
+     "조용한"
+    ],
+    [
+     "countryside",
+     "시골"
+    ],
+    [
+     "vegetable",
+     "채소"
+    ],
+    [
+     "garden",
+     "텃밭"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The thief seems <u>to enter</u> the house through the kitchen window last night while the family was asleep.",
-   "ans": "X → to have entered"
+   "ans": "X → to have entered",
+   "gl": [
+    [
+     "thief",
+     "도둑"
+    ],
+    [
+     "kitchen window",
+     "부엌 창문"
+    ],
+    [
+     "asleep",
+     "잠든"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "It was difficult <u>①for</u> me to wake up early this morning because I had stayed up late. My alarm clock seems <u>②to break</u> during the night, so it did not ring at all. I hate <u>③being</u> late for school, so I ran all the way without stopping. It was kind <u>④of</u> my homeroom teacher <u>⑤not to scold</u> me in front of the class.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "wake up",
+     "깨다, 일어나다"
+    ],
+    [
+     "stay up late",
+     "늦게까지 깨어 있다"
+    ],
+    [
+     "alarm clock",
+     "자명종"
+    ],
+    [
+     "ring",
+     "울리다"
+    ],
+    [
+     "all the way",
+     "내내, 줄곧"
+    ],
+    [
+     "homeroom teacher",
+     "담임 선생님"
+    ],
+    [
+     "in front of",
+     "~ 앞에서"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The old castle near our town is believed <u>①to have been built</u> in the 14th century. These days, it needs <u>②to be repaired</u> because of the damage from heavy rain and strong winds. The city is worried about <u>③its</u> walls falling down, so visitors are asked <u>④to touch not</u> the old stones. The <u>⑤repair</u> of the castle is expected to take at least three years.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "castle",
+     "성"
+    ],
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "these days",
+     "요즘"
+    ],
+    [
+     "damage",
+     "피해, 손상"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ],
+    [
+     "fall down",
+     "무너지다"
+    ],
+    [
+     "stone",
+     "돌"
+    ],
+    [
+     "at least",
+     "적어도"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "It was foolish <u>①for</u> my brother to leave his new bike unlocked outside the convenience store. When he came out ten minutes later, it seemed <u>②to have been stolen</u>. He regretted <u>③not having locked</u> it, and he was upset about <u>④being</u> scolded by our parents that evening. Now he never forgets <u>⑤to lock</u> his bike, even when he stops for just a minute.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "foolish",
+     "어리석은"
+    ],
+    [
+     "leave",
+     "두다"
+    ],
+    [
+     "unlocked",
+     "잠기지 않은"
+    ],
+    [
+     "convenience store",
+     "편의점"
+    ],
+    [
+     "later",
+     "뒤에"
+    ],
+    [
+     "regret",
+     "후회하다"
+    ],
+    [
+     "upset",
+     "속상한"
+    ],
+    [
+     "scold",
+     "꾸짖다"
+    ],
+    [
+     "even when",
+     "~할 때조차"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Many students dislike <u>①being compared</u> with their classmates or siblings, and constant comparison can seriously hinder their growth. It is natural <u>②for</u> them <u>③to feel</u> hurt when their parents mention someone else’s grades. Parents should avoid <u>④making</u> such comparisons, and the <u>⑤encourage</u> of each child’s own strengths is much more helpful for building confidence.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "dislike",
+     "싫어하다"
+    ],
+    [
+     "classmate",
+     "반 친구"
+    ],
+    [
+     "sibling",
+     "형제자매"
+    ],
+    [
+     "constant",
+     "끊임없는"
+    ],
+    [
+     "comparison",
+     "비교"
+    ],
+    [
+     "seriously",
+     "심각하게"
+    ],
+    [
+     "hinder",
+     "방해하다"
+    ],
+    [
+     "growth",
+     "성장"
+    ],
+    [
+     "natural",
+     "당연한"
+    ],
+    [
+     "hurt",
+     "마음이 상한"
+    ],
+    [
+     "mention",
+     "언급하다"
+    ],
+    [
+     "grade",
+     "성적"
+    ],
+    [
+     "avoid",
+     "피하다"
+    ],
+    [
+     "strength",
+     "장점, 강점"
+    ],
+    [
+     "build confidence",
+     "자신감을 기르다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The famous scientist is said <u>①to have discovered</u> a new star when she was only twenty. She was proud of <u>②having been</u> invited to give a lecture at a prestigious university. Her students were surprised at <u>③she</u> refusing a large prize later, but she always told them <u>④not to work</u> only for money or fame. Her <u>⑤discovery</u> still inspires many young people who dream of exploring the distant corners of space.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "be said to",
+     "~라고들 한다"
+    ],
+    [
+     "lecture",
+     "강연"
+    ],
+    [
+     "prestigious",
+     "명망 있는"
+    ],
+    [
+     "refuse",
+     "거절하다"
+    ],
+    [
+     "prize",
+     "상"
+    ],
+    [
+     "fame",
+     "명성"
+    ],
+    [
+     "inspire",
+     "영감을 주다"
+    ],
+    [
+     "explore",
+     "탐험하다"
+    ],
+    [
+     "distant",
+     "먼"
+    ],
+    [
+     "corner",
+     "구석"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "<u>①Not knowing</u> anyone at the new school, Jisu felt lonely and anxious during the first week. It was kind <u>②of</u> a classmate <u>③to invite</u> Jisu to join the school reading club. Now Jisu enjoys <u>④being asked</u> for book recommendations by other members and seems <u>⑤to make</u> many friends since joining it.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "lonely",
+     "외로운"
+    ],
+    [
+     "anxious",
+     "불안한"
+    ],
+    [
+     "classmate",
+     "반 친구"
+    ],
+    [
+     "join",
+     "가입하다"
+    ],
+    [
+     "reading club",
+     "독서 동아리"
+    ],
+    [
+     "recommendation",
+     "추천"
+    ],
+    [
+     "member",
+     "회원"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The old bridge over the river needs <u>①to rebuild</u> because it has deteriorated badly over the years. Engineers are worried about <u>②its</u> being unsafe in strong winds and heavy snow. It is necessary <u>③for</u> the city <u>④to close</u> the bridge until the work is completely done. The <u>⑤construction</u> of the new bridge will start next month and will require a formidable amount of money.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "deteriorate",
+     "낡다, 악화되다"
+    ],
+    [
+     "badly",
+     "심하게"
+    ],
+    [
+     "over the years",
+     "여러 해에 걸쳐"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "unsafe",
+     "위험한"
+    ],
+    [
+     "heavy snow",
+     "폭설"
+    ],
+    [
+     "necessary",
+     "필요한"
+    ],
+    [
+     "completely",
+     "완전히"
+    ],
+    [
+     "require",
+     "필요로 하다"
+    ],
+    [
+     "formidable",
+     "엄청난"
+    ],
+    [
+     "amount",
+     "액수, 양"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "My grandmother seems <u>①to have been</u> a great dancer when she was young. She often talks about <u>②having performed</u> on stage in front of thousands of enthusiastic people. She still enjoys <u>③being watched</u> when she dances at family parties, and her graceful movements are still exquisite. It is hard <u>④of</u> me <u>⑤to believe</u> that she is already over eighty years old.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "dancer",
+     "무용수"
+    ],
+    [
+     "on stage",
+     "무대에서"
+    ],
+    [
+     "thousands of",
+     "수천의"
+    ],
+    [
+     "enthusiastic",
+     "열광적인"
+    ],
+    [
+     "graceful",
+     "우아한"
+    ],
+    [
+     "movement",
+     "동작"
+    ],
+    [
+     "exquisite",
+     "매우 아름다운, 정교한"
+    ],
+    [
+     "over eighty",
+     "여든이 넘은"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "It is important <u>①for</u> children to read books every day, even for a short time. However, many parents complain about <u>②they</u> spending too much time on smartphones and games. Experts advise parents <u>③not to force</u> children to read difficult books, because tedious stories can make reading a chore. Instead, children should be allowed <u>④to choose</u> their own books, and <u>⑤reading</u> together as a family can also help.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "even for a short time",
+     "잠깐이라도"
+    ],
+    [
+     "spend time on",
+     "~에 시간을 쓰다"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "advise",
+     "조언하다"
+    ],
+    [
+     "tedious",
+     "지루한"
+    ],
+    [
+     "chore",
+     "하기 싫은 일"
+    ],
+    [
+     "instead",
+     "대신에"
+    ],
+    [
+     "allow",
+     "허락하다"
+    ],
+    [
+     "as a family",
+     "가족이 다 함께"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The students were excited about <u>①being chosen</u> to perform a play at the school festival. They practiced hard for weeks, but the main actor seemed <u>②to have caught</u> a bad cold the night before. It was wise <u>③for</u> the teacher <u>④to prepare</u> another student as a backup. Thanks to the teacher’s quick <u>⑤decision</u>, the show went on without any problems.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "perform a play",
+     "연극을 공연하다"
+    ],
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "main actor",
+     "주연 배우"
+    ],
+    [
+     "the night before",
+     "전날 밤"
+    ],
+    [
+     "wise",
+     "현명한"
+    ],
+    [
+     "backup",
+     "대역, 예비"
+    ],
+    [
+     "thanks to",
+     "~ 덕분에"
+    ],
+    [
+     "go on",
+     "계속되다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It is unusual [ of / for ] a city this small to host a prestigious international film festival that attracts famous directors every autumn.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "unusual",
+     "흔치 않은"
+    ],
+    [
+     "host",
+     "개최하다"
+    ],
+    [
+     "prestigious",
+     "권위 있는"
+    ],
+    [
+     "international film festival",
+     "국제 영화제"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "director",
+     "감독"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The instructions in the manual were too complicated [ for / of ] my grandfather to follow, so he asked a staff member at the store to explain them carefully.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "instruction",
+     "설명, 사용법"
+    ],
+    [
+     "manual",
+     "설명서"
+    ],
+    [
+     "complicated",
+     "복잡한"
+    ],
+    [
+     "follow",
+     "따라 하다"
+    ],
+    [
+     "staff member",
+     "직원"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "carefully",
+     "자세히"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "For security reasons, it is mandatory [ for / of ] visitors to show a valid ticket at the entrance before they enter the exhibition hall.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "security",
+     "보안"
+    ],
+    [
+     "mandatory",
+     "의무적인"
+    ],
+    [
+     "visitor",
+     "관람객"
+    ],
+    [
+     "valid",
+     "유효한"
+    ],
+    [
+     "entrance",
+     "입구"
+    ],
+    [
+     "exhibition hall",
+     "전시장"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It was generous [ for / of ] the bakery owner to donate the leftover bread to the refugee shelter every evening instead of throwing it away.",
-   "ans": "of"
+   "ans": "of",
+   "gl": [
+    [
+     "generous",
+     "너그러운, 인심 좋은"
+    ],
+    [
+     "bakery owner",
+     "빵집 주인"
+    ],
+    [
+     "donate",
+     "기부하다"
+    ],
+    [
+     "leftover",
+     "남은"
+    ],
+    [
+     "refugee shelter",
+     "난민 보호소"
+    ],
+    [
+     "instead of",
+     "~ 대신에"
+    ],
+    [
+     "throw away",
+     "버리다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It was careless [ of / for ] the driver to leave the engine running while he went into the store.",
-   "ans": "of"
+   "ans": "of",
+   "gl": [
+    [
+     "careless",
+     "부주의한"
+    ],
+    [
+     "driver",
+     "운전자"
+    ],
+    [
+     "leave A running",
+     "A를 켜 둔 채로 두다"
+    ],
+    [
+     "engine",
+     "엔진"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It is very thoughtful [ for / of ] you to remember my favorite song and play it at my birthday party.",
-   "ans": "of"
+   "ans": "of",
+   "gl": [
+    [
+     "thoughtful",
+     "사려 깊은"
+    ],
+    [
+     "remember",
+     "기억하다"
+    ],
+    [
+     "favorite",
+     "가장 좋아하는"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "My mother was annoyed at [ my / I ] leaving wet towels on the bathroom floor, because she cares a lot about hygiene in the house.",
-   "ans": "my"
+   "ans": "my",
+   "gl": [
+    [
+     "annoyed",
+     "짜증 난"
+    ],
+    [
+     "leave",
+     "두다"
+    ],
+    [
+     "wet towel",
+     "젖은 수건"
+    ],
+    [
+     "bathroom floor",
+     "욕실 바닥"
+    ],
+    [
+     "care about",
+     "~에 신경 쓰다"
+    ],
+    [
+     "hygiene",
+     "위생"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The neighbors complained about [ we / our ] practicing the drums loudly in the garage late at night, calling the noise a serious nuisance.",
-   "ans": "our"
+   "ans": "our",
+   "gl": [
+    [
+     "neighbor",
+     "이웃"
+    ],
+    [
+     "complain about",
+     "~에 대해 불평하다"
+    ],
+    [
+     "drum",
+     "드럼"
+    ],
+    [
+     "loudly",
+     "시끄럽게"
+    ],
+    [
+     "garage",
+     "차고"
+    ],
+    [
+     "noise",
+     "소음"
+    ],
+    [
+     "nuisance",
+     "골칫거리, 민폐"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "I can’t imagine [ him / he ] giving up his dream of becoming a pilot after all those years of hard training.",
-   "ans": "him"
+   "ans": "him",
+   "gl": [
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "give up",
+     "포기하다"
+    ],
+    [
+     "pilot",
+     "조종사"
+    ],
+    [
+     "after all those years",
+     "그 오랜 세월 뒤에"
+    ],
+    [
+     "training",
+     "훈련"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The prehistoric tribe is said [ to live / to have lived ] on this remote island long before the first European explorers arrived by ship in the 16th century.",
-   "ans": "to have lived"
+   "ans": "to have lived",
+   "gl": [
+    [
+     "prehistoric",
+     "선사 시대의"
+    ],
+    [
+     "tribe",
+     "부족"
+    ],
+    [
+     "be said to",
+     "~라고들 한다"
+    ],
+    [
+     "remote",
+     "외딴"
+    ],
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "explorer",
+     "탐험가"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The famous poet is believed [ to have destroyed / to destroy ] most of her early manuscripts before she died in 1950, so only a few of her poems remain today.",
-   "ans": "to have destroyed"
+   "ans": "to have destroyed",
+   "gl": [
+    [
+     "poet",
+     "시인"
+    ],
+    [
+     "early",
+     "초기의"
+    ],
+    [
+     "manuscript",
+     "원고"
+    ],
+    [
+     "remain",
+     "남아 있다"
+    ],
+    [
+     "poem",
+     "시"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The stone bridge is known [ to survive / to have survived ] three major earthquakes since it was built in the 19th century.",
-   "ans": "to have survived"
+   "ans": "to have survived",
+   "gl": [
+    [
+     "be known to",
+     "~라고 알려져 있다"
+    ],
+    [
+     "stone bridge",
+     "돌다리"
+    ],
+    [
+     "major",
+     "큰, 주요한"
+    ],
+    [
+     "earthquake",
+     "지진"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The singer deeply regrets [ having cancelled / to have cancelled ] the concert at the last minute, because many fans had traveled far to see it.",
-   "ans": "having cancelled"
+   "ans": "having cancelled",
+   "gl": [
+    [
+     "deeply",
+     "몹시"
+    ],
+    [
+     "regret",
+     "후회하다"
+    ],
+    [
+     "at the last minute",
+     "막판에"
+    ],
+    [
+     "travel far",
+     "멀리서 오다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The boy denied [ to have broken / having broken ] the vase, but his mother found the pieces under his bed.",
-   "ans": "having broken"
+   "ans": "having broken",
+   "gl": [
+    [
+     "deny",
+     "부인하다"
+    ],
+    [
+     "vase",
+     "꽃병"
+    ],
+    [
+     "piece",
+     "조각"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Our team is proud of [ having won / to have won ] the regional championship three years in a row despite its small budget.",
-   "ans": "having won"
+   "ans": "having won",
+   "gl": [
+    [
+     "regional championship",
+     "지역 선수권 대회"
+    ],
+    [
+     "in a row",
+     "연속으로"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "budget",
+     "예산"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The heavy boxes in the hallway need [ to move / to be moved ] before the new furniture is delivered this afternoon, or the delivery workers cannot get in.",
-   "ans": "to be moved"
+   "ans": "to be moved",
+   "gl": [
+    [
+     "hallway",
+     "복도"
+    ],
+    [
+     "furniture",
+     "가구"
+    ],
+    [
+     "deliver",
+     "배달하다"
+    ],
+    [
+     "delivery worker",
+     "배달원"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The preliminary results of the survey are expected [ to be published / to publish ] in the school newspaper at the end of this month.",
-   "ans": "to be published"
+   "ans": "to be published",
+   "gl": [
+    [
+     "preliminary",
+     "예비의, 중간의"
+    ],
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "school newspaper",
+     "학교 신문"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every patient wants [ to treat / to be treated ] with respect and kindness by the doctors and nurses, especially when they are anxious about a serious operation.",
-   "ans": "to be treated"
+   "ans": "to be treated",
+   "gl": [
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "respect",
+     "존중"
+    ],
+    [
+     "kindness",
+     "친절"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "anxious about",
+     "~을 걱정하는"
+    ],
+    [
+     "serious",
+     "중대한"
+    ],
+    [
+     "operation",
+     "수술"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The little girl hates [ being told / telling ] what to do by her older cousins when the whole family gets together.",
-   "ans": "being told"
+   "ans": "being told",
+   "gl": [
+    [
+     "cousin",
+     "사촌"
+    ],
+    [
+     "whole family",
+     "온 가족"
+    ],
+    [
+     "get together",
+     "모이다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The athlete was upset about [ not choosing / not being chosen ] for the national team despite her exceptional record this season.",
-   "ans": "not being chosen"
+   "ans": "not being chosen",
+   "gl": [
+    [
+     "athlete",
+     "운동선수"
+    ],
+    [
+     "national team",
+     "국가 대표팀"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "exceptional",
+     "뛰어난"
+    ],
+    [
+     "record",
+     "기록"
+    ],
+    [
+     "season",
+     "시즌"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The violinist is proud of [ having invited / having been invited ] to perform at the royal palace last spring, which was the most memorable moment of her long career.",
-   "ans": "having been invited"
+   "ans": "having been invited",
+   "gl": [
+    [
+     "violinist",
+     "바이올리니스트"
+    ],
+    [
+     "perform",
+     "공연하다"
+    ],
+    [
+     "royal palace",
+     "왕궁"
+    ],
+    [
+     "memorable",
+     "기억에 남는"
+    ],
+    [
+     "career",
+     "경력"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The teacher reminded us [ to forget not / not to forget ] our passports for the school trip to Japan next week.",
-   "ans": "not to forget"
+   "ans": "not to forget",
+   "gl": [
+    [
+     "remind",
+     "일깨우다"
+    ],
+    [
+     "passport",
+     "여권"
+    ],
+    [
+     "school trip",
+     "수학여행"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "I apologized to my friend for [ not replying / replying not ] to her messages during the busy exam week.",
-   "ans": "not replying"
+   "ans": "not replying",
+   "gl": [
+    [
+     "apologize to",
+     "~에게 사과하다"
+    ],
+    [
+     "exam week",
+     "시험 주간"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Not knowing / Knowing not ] what to say to the angry customer, the young clerk just smiled and called the manager.",
-   "ans": "Not knowing"
+   "ans": "Not knowing",
+   "gl": [
+    [
+     "what to say",
+     "무슨 말을 할지"
+    ],
+    [
+     "customer",
+     "손님"
+    ],
+    [
+     "clerk",
+     "점원"
+    ],
+    [
+     "manager",
+     "지배인, 매니저"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The [ destruction / destroy ] of the old forest by the wildfire shocked the local people who had walked there for decades.",
-   "ans": "destruction"
+   "ans": "destruction",
+   "gl": [
+    [
+     "forest",
+     "숲"
+    ],
+    [
+     "wildfire",
+     "산불"
+    ],
+    [
+     "shock",
+     "충격을 주다"
+    ],
+    [
+     "local people",
+     "지역 주민"
+    ],
+    [
+     "for decades",
+     "수십 년 동안"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Reduction / Reducing ] the consumption of disposable plastic products in our daily lives is one of the easiest ways to protect the ocean.",
-   "ans": "Reducing"
+   "ans": "Reducing",
+   "gl": [
+    [
+     "consumption",
+     "소비"
+    ],
+    [
+     "disposable",
+     "일회용의"
+    ],
+    [
+     "product",
+     "제품"
+    ],
+    [
+     "daily life",
+     "일상생활"
+    ],
+    [
+     "protect",
+     "보호하다"
+    ],
+    [
+     "ocean",
+     "바다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The [ approve / approval ] of the new school rules by the parents took much longer than the principal had expected.",
-   "ans": "approval"
+   "ans": "approval",
+   "gl": [
+    [
+     "school rule",
+     "교칙"
+    ],
+    [
+     "principal",
+     "교장"
+    ],
+    [
+     "take longer",
+     "더 오래 걸리다"
+    ],
+    [
+     "expect",
+     "예상하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Our new neighbors seem [ to be / to have been ] very friendly, because they always greet us with a smile these days.",
-   "ans": "to be"
+   "ans": "to be",
+   "gl": [
+    [
+     "neighbor",
+     "이웃"
+    ],
+    [
+     "friendly",
+     "친절한"
+    ],
+    [
+     "greet",
+     "맞이하다, 인사하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The streets are still wet, so it seems [ to rain / to have rained ] heavily while we were sleeping last night.",
-   "ans": "to have rained"
+   "ans": "to have rained",
+   "gl": [
+    [
+     "street",
+     "거리"
+    ],
+    [
+     "wet",
+     "젖은"
+    ],
+    [
+     "heavily",
+     "많이, 심하게"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The famous actor seems [ to have grown / to grow ] up in a small fishing village, judging from the stories in his new book.",
-   "ans": "to have grown"
+   "ans": "to have grown",
+   "gl": [
+    [
+     "actor",
+     "배우"
+    ],
+    [
+     "fishing village",
+     "어촌"
+    ],
+    [
+     "judging from",
+     "~으로 판단하건대"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It is essential <u>of</u> every hiker to carry enough water and a first-aid kit when climbing the mountain in the summer heat.",
-   "ans": "X → for"
+   "ans": "X → for",
+   "gl": [
+    [
+     "essential",
+     "필수적인"
+    ],
+    [
+     "hiker",
+     "등산객"
+    ],
+    [
+     "first-aid kit",
+     "구급상자"
+    ],
+    [
+     "climb",
+     "오르다"
+    ],
+    [
+     "summer heat",
+     "여름 더위"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The last question was too tricky <u>for</u> even the smartest student in our class to answer correctly.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "tricky",
+     "까다로운"
+    ],
+    [
+     "even",
+     "~조차"
+    ],
+    [
+     "correctly",
+     "정확하게"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It was wise <u>for</u> you to bring an umbrella this morning, because the weather forecast said that heavy rain would continue all afternoon.",
-   "ans": "X → of"
+   "ans": "X → of",
+   "gl": [
+    [
+     "wise",
+     "현명한"
+    ],
+    [
+     "umbrella",
+     "우산"
+    ],
+    [
+     "weather forecast",
+     "일기 예보"
+    ],
+    [
+     "continue",
+     "계속되다"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It was selfish <u>of</u> the passenger to take up two seats on the crowded bus during rush hour.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "selfish",
+     "이기적인"
+    ],
+    [
+     "passenger",
+     "승객"
+    ],
+    [
+     "take up",
+     "차지하다"
+    ],
+    [
+     "crowded",
+     "붐비는"
+    ],
+    [
+     "rush hour",
+     "출퇴근 시간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Would you mind <u>I</u> turning down the volume a little so that the baby can sleep peacefully?",
-   "ans": "X → my (me)"
+   "ans": "X → my (me)",
+   "gl": [
+    [
+     "mind",
+     "꺼리다"
+    ],
+    [
+     "turn down",
+     "(소리를) 줄이다"
+    ],
+    [
+     "volume",
+     "음량"
+    ],
+    [
+     "so that",
+     "~하도록"
+    ],
+    [
+     "peacefully",
+     "편안하게"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "My teacher insisted on <u>my</u> rewriting the essay because the first draft had too many spelling mistakes and some confusing examples.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "insist on",
+     "~을 고집하다, 요구하다"
+    ],
+    [
+     "rewrite",
+     "다시 쓰다"
+    ],
+    [
+     "essay",
+     "글, 에세이"
+    ],
+    [
+     "first draft",
+     "초안"
+    ],
+    [
+     "spelling mistake",
+     "철자 실수"
+    ],
+    [
+     "confusing",
+     "헷갈리는"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The old temple is believed <u>to be built</u> by monks more than a thousand years ago, and its restoration has taken nearly a decade.",
-   "ans": "X → to have been built"
+   "ans": "X → to have been built",
+   "gl": [
+    [
+     "temple",
+     "절"
+    ],
+    [
+     "monk",
+     "승려"
+    ],
+    [
+     "more than",
+     "~ 넘게"
+    ],
+    [
+     "restoration",
+     "복원"
+    ],
+    [
+     "nearly",
+     "거의"
+    ],
+    [
+     "decade",
+     "10년"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The writer is said <u>to have traveled</u> to more than fifty countries before writing her first novel.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "more than",
+     "~ 넘게"
+    ],
+    [
+     "country",
+     "나라"
+    ],
+    [
+     "novel",
+     "소설"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "He deeply regrets <u>to have shouted</u> at his little sister in front of her friends yesterday afternoon.",
-   "ans": "X → having shouted (shouting)"
+   "ans": "X → having shouted (shouting)",
+   "gl": [
+    [
+     "deeply",
+     "몹시"
+    ],
+    [
+     "regret",
+     "후회하다"
+    ],
+    [
+     "little sister",
+     "여동생"
+    ],
+    [
+     "in front of",
+     "~ 앞에서"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "She is ashamed of <u>having forgotten</u> her best friend’s birthday, so she bought her a special gift the next day.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "ashamed",
+     "부끄러워하는"
+    ],
+    [
+     "special",
+     "특별한"
+    ],
+    [
+     "gift",
+     "선물"
+    ],
+    [
+     "the next day",
+     "다음 날"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "These old family photos need <u>to protect</u> from dust and direct sunlight, or they will gradually lose their colors and become hard to recognize.",
-   "ans": "X → to be protected (protecting)"
+   "ans": "X → to be protected (protecting)",
+   "gl": [
+    [
+     "family photo",
+     "가족사진"
+    ],
+    [
+     "dust",
+     "먼지"
+    ],
+    [
+     "direct sunlight",
+     "직사광선"
+    ],
+    [
+     "gradually",
+     "점점"
+    ],
+    [
+     "recognize",
+     "알아보다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The new public library is expected <u>to be opened</u> to local residents at the beginning of next month after a long renovation.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "public library",
+     "공공 도서관"
+    ],
+    [
+     "local resident",
+     "지역 주민"
+    ],
+    [
+     "renovation",
+     "보수 공사"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Most children enjoy <u>praising</u> by their parents when they help with the housework without being asked.",
-   "ans": "X → being praised"
+   "ans": "X → being praised",
+   "gl": [
+    [
+     "help with",
+     "~을 돕다"
+    ],
+    [
+     "housework",
+     "집안일"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The student was proud of <u>having been selected</u> to represent our school at the national science fair.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "represent",
+     "대표하다"
+    ],
+    [
+     "national science fair",
+     "전국 과학 경진 대회"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The doctor advised my father <u>to eat not</u> salty food and to reduce his daily intake of caffeine in order to lower his blood pressure.",
-   "ans": "X → not to eat"
+   "ans": "X → not to eat",
+   "gl": [
+    [
+     "advise",
+     "조언하다"
+    ],
+    [
+     "salty",
+     "짠"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "caffeine",
+     "카페인"
+    ],
+    [
+     "daily intake",
+     "하루 섭취량"
+    ],
+    [
+     "lower",
+     "낮추다"
+    ],
+    [
+     "blood pressure",
+     "혈압"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "I was worried about <u>not finishing</u> my homework on time, so I stayed up until midnight to complete it.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "on time",
+     "제시간에"
+    ],
+    [
+     "stay up",
+     "안 자고 깨어 있다"
+    ],
+    [
+     "midnight",
+     "자정"
+    ],
+    [
+     "complete",
+     "끝내다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The <u>decide</u> to cancel the school festival because of the flu outbreak disappointed many students who had prepared for weeks.",
-   "ans": "X → decision"
+   "ans": "X → decision",
+   "gl": [
+    [
+     "cancel",
+     "취소하다"
+    ],
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "flu outbreak",
+     "독감 유행"
+    ],
+    [
+     "disappoint",
+     "실망시키다"
+    ],
+    [
+     "prepare",
+     "준비하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "<u>Keeping</u> a diary in English every day is a simple but effective way to improve your writing skills.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "diary",
+     "일기"
+    ],
+    [
+     "simple",
+     "간단한"
+    ],
+    [
+     "effective",
+     "효과적인"
+    ],
+    [
+     "improve",
+     "향상시키다"
+    ],
+    [
+     "writing skill",
+     "쓰기 실력"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The workers seem <u>to finish</u> the construction of the bridge last week, because the road is open now.",
-   "ans": "X → to have finished"
+   "ans": "X → to have finished",
+   "gl": [
+    [
+     "worker",
+     "인부"
+    ],
+    [
+     "construction",
+     "공사"
+    ],
+    [
+     "bridge",
+     "다리"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The baby seems <u>to be</u> hungry again, because she keeps crying and putting her fingers in her mouth.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "hungry",
+     "배고픈"
+    ],
+    [
+     "put A in B",
+     "A를 B에 넣다"
+    ],
+    [
+     "finger",
+     "손가락"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "It is impossible <u>①of</u> anyone to read every book in a large library, even in a whole lifetime. My grandfather, however, seems <u>②to have read</u> almost all the books in our town library since he retired from his job twenty years ago. He enjoys <u>③being asked</u> about his favorite authors, and he once told me <u>④not to rush</u> through a good story just to finish it. His deep <u>⑤love</u> of books has inspired our whole family to read more.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "impossible",
+     "불가능한"
+    ],
+    [
+     "lifetime",
+     "평생"
+    ],
+    [
+     "however",
+     "하지만"
+    ],
+    [
+     "retire from",
+     "~에서 은퇴하다"
+    ],
+    [
+     "favorite",
+     "가장 좋아하는"
+    ],
+    [
+     "author",
+     "작가"
+    ],
+    [
+     "inspire",
+     "영감을 주다, 북돋우다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The museum’s oldest painting is believed <u>①to have been painted</u> by an unknown artist in the 15th century. Because it is extremely fragile, it needs <u>②to be kept</u> in a special glass case with controlled temperature and humidity. Last year, the museum was criticized for <u>③allow</u> visitors to take photos with a flash near the painting. The director admitted <u>④having made</u> a serious mistake, and the <u>⑤protection</u> of the painting is now the museum’s top priority.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "unknown",
+     "알려지지 않은"
+    ],
+    [
+     "extremely",
+     "매우"
+    ],
+    [
+     "fragile",
+     "깨지기 쉬운"
+    ],
+    [
+     "controlled",
+     "조절된"
+    ],
+    [
+     "temperature",
+     "온도"
+    ],
+    [
+     "humidity",
+     "습도"
+    ],
+    [
+     "criticize",
+     "비판하다"
+    ],
+    [
+     "director",
+     "관장"
+    ],
+    [
+     "admit",
+     "인정하다"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "top priority",
+     "최우선 과제"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "It was thoughtful <u>①of</u> my classmate to share her notes with me when I was absent from school for a week with the flu. She seemed <u>②to have spent</u> hours organizing them neatly with different colors for each subject. I was surprised at <u>③her</u> remembering every detail of the lessons, even the teacher’s jokes. Thanks to her, I avoided <u>④falling</u> behind in class, and I promised <u>⑤to forget never</u> her kindness.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "thoughtful",
+     "사려 깊은"
+    ],
+    [
+     "share",
+     "함께 보다, 나누다"
+    ],
+    [
+     "notes",
+     "필기"
+    ],
+    [
+     "be absent from",
+     "~에 결석하다"
+    ],
+    [
+     "flu",
+     "독감"
+    ],
+    [
+     "organize",
+     "정리하다"
+    ],
+    [
+     "neatly",
+     "깔끔하게"
+    ],
+    [
+     "subject",
+     "과목"
+    ],
+    [
+     "detail",
+     "세부 내용"
+    ],
+    [
+     "joke",
+     "농담"
+    ],
+    [
+     "avoid",
+     "피하다"
+    ],
+    [
+     "promise",
+     "약속하다"
+    ],
+    [
+     "kindness",
+     "친절"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Many young people dream of <u>①living</u> in a big city full of exciting jobs and opportunities. However, it is not easy <u>②of</u> young workers to pay the high rent there while saving money for the future. Some of them seem <u>③to have moved</u> back to their quiet hometowns in recent years. They say they enjoy <u>④not being</u> stuck in traffic every morning, and the drastic <u>⑤reduction</u> in their living costs is another clear benefit.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "dream of",
+     "~을 꿈꾸다"
+    ],
+    [
+     "full of",
+     "~으로 가득한"
+    ],
+    [
+     "opportunity",
+     "기회"
+    ],
+    [
+     "rent",
+     "집세, 월세"
+    ],
+    [
+     "save money",
+     "저축하다"
+    ],
+    [
+     "hometown",
+     "고향"
+    ],
+    [
+     "in recent years",
+     "최근 몇 년 사이"
+    ],
+    [
+     "stuck in traffic",
+     "차가 막혀 꼼짝 못 하는"
+    ],
+    [
+     "drastic",
+     "급격한"
+    ],
+    [
+     "cost",
+     "비용"
+    ],
+    [
+     "benefit",
+     "이점"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The old library downtown is said <u>①to have been</u> the first public library in the country when it opened in 1901. Last month, its roof seemed <u>②to have been damaged</u> by a strong storm that hit the city for two days. The city decided <u>③to close</u> the building for renovation, and thousands of old books need <u>④to move</u> to a safer place for the time being. The <u>⑤reopening</u> of the library is planned for next spring.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "downtown",
+     "시내에 있는"
+    ],
+    [
+     "roof",
+     "지붕"
+    ],
+    [
+     "storm",
+     "폭풍"
+    ],
+    [
+     "hit",
+     "강타하다"
+    ],
+    [
+     "renovation",
+     "보수 공사"
+    ],
+    [
+     "for the time being",
+     "당분간"
+    ],
+    [
+     "plan",
+     "계획하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The young climber seems <u>①to reach</u> the top of the mountain yesterday afternoon, but nobody has heard from him since then. His family is deeply worried about <u>②his</u> being lost in the heavy snow without enough food or water. It is necessary <u>③for</u> the rescue team <u>④to start</u> searching immediately, before another storm arrives tonight. <u>⑤Finding</u> him quickly is the most important task for everyone in the village now.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "climber",
+     "등반가"
+    ],
+    [
+     "since then",
+     "그 뒤로"
+    ],
+    [
+     "heavy snow",
+     "폭설"
+    ],
+    [
+     "rescue team",
+     "구조대"
+    ],
+    [
+     "necessary",
+     "필요한"
+    ],
+    [
+     "search",
+     "수색하다"
+    ],
+    [
+     "immediately",
+     "즉시"
+    ],
+    [
+     "task",
+     "일, 과제"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "<u>①Not having</u> enough time to cook in the morning, my older sister often skips breakfast and rushes to school. It is unhealthy <u>②for</u> her to start the day with an empty stomach, especially during the exam period. My mother is worried about <u>③she</u> skipping meals so often, and she has asked my sister <u>④not to leave</u> home without eating something. Her <u>⑤advice</u> is simple: even a banana or a glass of milk is better than nothing.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "skip",
+     "거르다"
+    ],
+    [
+     "rush to",
+     "~로 서둘러 가다"
+    ],
+    [
+     "empty stomach",
+     "빈속"
+    ],
+    [
+     "unhealthy",
+     "건강에 해로운"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "exam period",
+     "시험 기간"
+    ],
+    [
+     "meal",
+     "끼니, 식사"
+    ],
+    [
+     "better than nothing",
+     "없는 것보다는 나은"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The ancient coins in this case are believed <u>①to have been found</u> by a farmer while he was plowing his field in 1920. He seems <u>②to have kept</u> them in a wooden box in his house for many years without knowing their true value. It was wise <u>③of</u> his grandson <u>④to bring</u> them to the museum after the farmer passed away. <u>⑤Display</u> them in public has attracted thousands of curious visitors since last year.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "coin",
+     "동전"
+    ],
+    [
+     "case",
+     "진열장"
+    ],
+    [
+     "farmer",
+     "농부"
+    ],
+    [
+     "plow",
+     "(밭을) 갈다"
+    ],
+    [
+     "field",
+     "밭"
+    ],
+    [
+     "wooden",
+     "나무로 된"
+    ],
+    [
+     "true value",
+     "진짜 가치"
+    ],
+    [
+     "grandson",
+     "손자"
+    ],
+    [
+     "pass away",
+     "돌아가시다"
+    ],
+    [
+     "wise",
+     "현명한"
+    ],
+    [
+     "in public",
+     "공개적으로"
+    ],
+    [
+     "curious",
+     "호기심 많은"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Every student wants <u>①to be treated</u> fairly and respectfully by teachers, regardless of their grades or backgrounds. However, some students in our school complained about <u>②treating</u> differently because of their test scores. The principal said he was sorry for <u>③not noticing</u> the problem earlier and promised to change the situation. It was brave <u>④of</u> the students <u>⑤to speak</u> up about such a sensitive issue in front of the whole school.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "fairly",
+     "공정하게"
+    ],
+    [
+     "respectfully",
+     "정중하게"
+    ],
+    [
+     "regardless of",
+     "~에 상관없이"
+    ],
+    [
+     "background",
+     "배경"
+    ],
+    [
+     "complain about",
+     "~에 대해 불평하다"
+    ],
+    [
+     "differently",
+     "다르게"
+    ],
+    [
+     "principal",
+     "교장"
+    ],
+    [
+     "situation",
+     "상황"
+    ],
+    [
+     "brave",
+     "용감한"
+    ],
+    [
+     "sensitive",
+     "민감한"
+    ],
+    [
+     "issue",
+     "문제"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "It took a long time <u>①for</u> scientists to understand how migrating birds find their way across oceans and deserts. Some birds seem <u>②to use</u> the Earth’s magnetic field as a kind of invisible map during their long journeys. Others are known <u>③to have traveled</u> thousands of kilometers without getting lost, even in bad weather. The <u>④discover</u> of these abilities has amazed researchers, and they are still interested in <u>⑤learning</u> more about them.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "migrating bird",
+     "철새"
+    ],
+    [
+     "find one's way",
+     "길을 찾다"
+    ],
+    [
+     "desert",
+     "사막"
+    ],
+    [
+     "magnetic field",
+     "자기장"
+    ],
+    [
+     "invisible",
+     "보이지 않는"
+    ],
+    [
+     "journey",
+     "여정"
+    ],
+    [
+     "get lost",
+     "길을 잃다"
+    ],
+    [
+     "ability",
+     "능력"
+    ],
+    [
+     "amaze",
+     "놀라게 하다"
+    ],
+    [
+     "researcher",
+     "연구자"
+    ]
+   ]
   }
  ],
  "pattern": [
   {
    "k": "chunk",
    "q": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
-   "ans": "[It] is evident / through various case studies / that adopting digital minimalism / can lead to improved mental health outcomes. / 여러 사례 연구를 통해 디지털 미니멀리즘을 받아들이는 것이 정신 건강 결과의 개선으로 이어질 수 있다는 것이 분명하다."
+   "ans": "[It] is evident / through various case studies / that adopting digital minimalism / can lead to improved mental health outcomes. / 여러 사례 연구를 통해 디지털 미니멀리즘을 받아들이는 것이 정신 건강 결과의 개선으로 이어질 수 있다는 것이 분명하다.",
+   "gl": [
+    [
+     "various",
+     "다양한"
+    ],
+    [
+     "case study",
+     "사례 연구"
+    ],
+    [
+     "digital minimalism",
+     "디지털 미니멀리즘(디지털 기기를 최소한으로 쓰기)"
+    ],
+    [
+     "lead to",
+     "~으로 이어지다"
+    ],
+    [
+     "improved",
+     "나아진"
+    ],
+    [
+     "mental health",
+     "정신 건강"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being.",
-   "ans": "By reducing the constant stream / of information and notifications, / [individuals] were able to focus more / on meaningful interactions and activities / that promoted well-being. / 끊임없이 밀려드는 정보와 알림을 줄임으로써, 사람들은 의미 있는 상호 작용과 행복을 증진하는 활동에 더 집중할 수 있었다."
+   "ans": "By reducing the constant stream / of information and notifications, / [individuals] were able to focus more / on meaningful interactions and activities / that promoted well-being. / 끊임없이 밀려드는 정보와 알림을 줄임으로써, 사람들은 의미 있는 상호 작용과 행복을 증진하는 활동에 더 집중할 수 있었다.",
+   "gl": [
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "constant",
+     "끊임없는"
+    ],
+    [
+     "stream",
+     "흐름"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "focus on",
+     "~에 집중하다"
+    ],
+    [
+     "meaningful",
+     "의미 있는"
+    ],
+    [
+     "interaction",
+     "교류, 상호 작용"
+    ],
+    [
+     "well-being",
+     "행복, 건강"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "If someone is really concerned about their dog’s smell they can use waterless shampoo and thoroughly brush their dog every day but keep the baths down to once or twice a week at most.",
-   "ans": "If someone is really concerned / about their dog’s smell / [they] can use waterless shampoo / and thoroughly brush their dog every day / but keep the baths down / to once or twice a week at most. / 누군가 자기 개의 냄새가 정말 걱정된다면, 물 없이 쓰는 샴푸를 사용하고 매일 개를 꼼꼼히 빗질해 주되, 목욕은 많아야 일주일에 한두 번으로 줄일 수 있다."
+   "ans": "If someone is really concerned / about their dog’s smell / [they] can use waterless shampoo / and thoroughly brush their dog every day / but keep the baths down / to once or twice a week at most. / 누군가 자기 개의 냄새가 정말 걱정된다면, 물 없이 쓰는 샴푸를 사용하고 매일 개를 꼼꼼히 빗질해 주되, 목욕은 많아야 일주일에 한두 번으로 줄일 수 있다.",
+   "gl": [
+    [
+     "be concerned about",
+     "~을 걱정하다"
+    ],
+    [
+     "smell",
+     "냄새"
+    ],
+    [
+     "waterless shampoo",
+     "물 없이 쓰는 샴푸"
+    ],
+    [
+     "brush",
+     "빗질하다"
+    ],
+    [
+     "keep A down to B",
+     "A를 B로 줄이다"
+    ],
+    [
+     "at most",
+     "많아야"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Unless they have a skin condition for which a vet has prescribed medicated baths, most dogs don’t need to be bathed on a regular basis.",
-   "ans": "Unless they have a skin condition / for which a vet has prescribed medicated baths, / [most dogs] don’t need to be bathed / on a regular basis. / 수의사가 약용 목욕을 처방한 피부 질환이 있지 않다면, 대부분의 개는 정기적으로 목욕시킬 필요가 없다."
+   "ans": "Unless they have a skin condition / for which a vet has prescribed medicated baths, / [most dogs] don’t need to be bathed / on a regular basis. / 수의사가 약용 목욕을 처방한 피부 질환이 있지 않다면, 대부분의 개는 정기적으로 목욕시킬 필요가 없다.",
+   "gl": [
+    [
+     "unless",
+     "~하지 않는 한"
+    ],
+    [
+     "skin condition",
+     "피부 질환"
+    ],
+    [
+     "vet",
+     "수의사"
+    ],
+    [
+     "medicated bath",
+     "약용 목욕"
+    ],
+    [
+     "on a regular basis",
+     "정기적으로"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "During the Ice Age, not only was the planet much colder, with ice sheets covering much of what we call the northern hemisphere today, but, crucially, it was much drier.",
-   "ans": "During the Ice Age, / not only was [the planet] much colder, / with ice sheets covering much of / what we call the northern hemisphere today, / but, crucially, / it was much drier. / 빙하기 동안 지구는 오늘날 우리가 북반구라고 부르는 곳의 대부분을 빙상이 덮고 있을 만큼 훨씬 더 추웠을 뿐만 아니라, 결정적으로 훨씬 더 건조했다."
+   "ans": "During the Ice Age, / not only was [the planet] much colder, / with ice sheets covering much of / what we call the northern hemisphere today, / but, crucially, / it was much drier. / 빙하기 동안 지구는 오늘날 우리가 북반구라고 부르는 곳의 대부분을 빙상이 덮고 있을 만큼 훨씬 더 추웠을 뿐만 아니라, 결정적으로 훨씬 더 건조했다.",
+   "gl": [
+    [
+     "Ice Age",
+     "빙하기"
+    ],
+    [
+     "planet",
+     "행성(지구)"
+    ],
+    [
+     "ice sheet",
+     "빙상, 넓은 얼음층"
+    ],
+    [
+     "northern",
+     "북쪽의"
+    ],
+    [
+     "dry",
+     "건조한"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "This didn’t happen overnight; it probably took thousands of years, with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.",
-   "ans": "[This] didn’t happen overnight; / it probably took thousands of years, / with hunter-gatherers foraging and hunting, / while doing a little side hustle / in farming. / 이것은 하룻밤 사이에 일어나지 않았다. 아마도 수렵 채집인들이 채집과 사냥을 하면서 농사를 약간 부업으로 하는 가운데 수천 년이 걸렸을 것이다."
+   "ans": "[This] didn’t happen overnight; / it probably took thousands of years, / with hunter-gatherers foraging and hunting, / while doing a little side hustle / in farming. / 이것은 하룻밤 사이에 일어나지 않았다. 아마도 수렵 채집인들이 채집과 사냥을 하면서 농사를 약간 부업으로 하는 가운데 수천 년이 걸렸을 것이다.",
+   "gl": [
+    [
+     "probably",
+     "아마"
+    ],
+    [
+     "hunter-gatherer",
+     "수렵 채집인"
+    ],
+    [
+     "forage",
+     "먹을 것을 찾아다니다"
+    ],
+    [
+     "hunt",
+     "사냥하다"
+    ],
+    [
+     "side hustle",
+     "부업"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory.",
-   "ans": "[The big difference / between working and long-term memory] is / that we are explicitly aware of the information / in working memory, / but we are not able to directly access / the information in our long-term memory. / 작업 기억과 장기 기억의 큰 차이는 우리가 작업 기억 속의 정보는 명시적으로 인식하지만, 장기 기억 속의 정보에는 직접 접근할 수 없다는 것이다."
+   "ans": "[The big difference / between working and long-term memory] is / that we are explicitly aware of the information / in working memory, / but we are not able to directly access / the information in our long-term memory. / 작업 기억과 장기 기억의 큰 차이는 우리가 작업 기억 속의 정보는 명시적으로 인식하지만, 장기 기억 속의 정보에는 직접 접근할 수 없다는 것이다.",
+   "gl": [
+    [
+     "working memory",
+     "작업 기억"
+    ],
+    [
+     "long-term memory",
+     "장기 기억"
+    ],
+    [
+     "be aware of",
+     "~을 의식하다, 알고 있다"
+    ],
+    [
+     "directly",
+     "직접"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off.",
-   "ans": "However, / if I asked you / to list all the actors, / [you] would use your working memory / to retrieve them one by one / and reel them off. / 하지만 내가 여러분에게 모든 배우의 이름을 대 보라고 요청한다면, 여러분은 작업 기억을 이용해 그들을 하나씩 생각해 내고 술술 말할 것이다."
+   "ans": "However, / if I asked you / to list all the actors, / [you] would use your working memory / to retrieve them one by one / and reel them off. / 하지만 내가 여러분에게 모든 배우의 이름을 대 보라고 요청한다면, 여러분은 작업 기억을 이용해 그들을 하나씩 생각해 내고 술술 말할 것이다.",
+   "gl": [
+    [
+     "list",
+     "나열하다"
+    ],
+    [
+     "actor",
+     "배우"
+    ],
+    [
+     "working memory",
+     "작업 기억"
+    ],
+    [
+     "retrieve",
+     "불러오다, 되찾다"
+    ],
+    [
+     "one by one",
+     "하나씩"
+    ],
+    [
+     "reel off",
+     "줄줄 말하다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The objective is to complete a 9×9 grid, starting from a few given numbers or clues, while ensuring that each row, each column and each 3×3 block contains all the digits from 1 to 9 once and only once.",
-   "ans": "[The objective] is to complete a 9×9 grid, / starting from a few given numbers or clues, / while ensuring / that each row, each column and each 3×3 block / contains all the digits from 1 to 9 / once and only once. / 목표는 몇 개의 주어진 숫자나 단서에서 시작하여, 각 행, 각 열, 각 3×3 블록이 1부터 9까지의 모든 숫자를 한 번씩만 포함하도록 하면서 9×9 격자를 완성하는 것이다."
+   "ans": "[The objective] is to complete a 9×9 grid, / starting from a few given numbers or clues, / while ensuring / that each row, each column and each 3×3 block / contains all the digits from 1 to 9 / once and only once. / 목표는 몇 개의 주어진 숫자나 단서에서 시작하여, 각 행, 각 열, 각 3×3 블록이 1부터 9까지의 모든 숫자를 한 번씩만 포함하도록 하면서 9×9 격자를 완성하는 것이다.",
+   "gl": [
+    [
+     "complete",
+     "완성하다"
+    ],
+    [
+     "grid",
+     "격자판"
+    ],
+    [
+     "clue",
+     "단서"
+    ],
+    [
+     "ensure",
+     "확실히 하다"
+    ],
+    [
+     "row",
+     "가로줄"
+    ],
+    [
+     "column",
+     "세로줄"
+    ],
+    [
+     "contain",
+     "포함하다"
+    ],
+    [
+     "digit",
+     "숫자"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Could you imagine the promotion of an exhibition in the National Gallery with the slogan ‘No art involved, just painting and sculpture’?",
-   "ans": "Could [you] imagine / the promotion of an exhibition / in the National Gallery / with the slogan / ‘No art involved, just painting and sculpture’? / ‘예술은 없음, 그저 그림과 조각뿐’이라는 구호로 국립 미술관의 전시회를 홍보하는 것을 상상할 수 있겠는가?"
+   "ans": "Could [you] imagine / the promotion of an exhibition / in the National Gallery / with the slogan / ‘No art involved, just painting and sculpture’? / ‘예술은 없음, 그저 그림과 조각뿐’이라는 구호로 국립 미술관의 전시회를 홍보하는 것을 상상할 수 있겠는가?",
+   "gl": [
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "exhibition",
+     "전시회"
+    ],
+    [
+     "slogan",
+     "구호"
+    ],
+    [
+     "involve",
+     "포함하다, 관련되다"
+    ],
+    [
+     "sculpture",
+     "조각"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "He concluded that the view of the universe accepted at the time — that the Sun traveled around Earth — was wrong, and that it was in fact Earth that traveled around the Sun.",
-   "ans": "[He] concluded / that the view of the universe / accepted at the time / — that the Sun traveled around Earth — / was wrong, / and that it was in fact Earth / that traveled around the Sun. / 그는 그 당시 받아들여진 우주관, 즉 태양이 지구 주위를 돈다는 것이 틀렸고, 사실은 지구가 태양 주위를 돈다고 결론지었다."
+   "ans": "[He] concluded / that the view of the universe / accepted at the time / — that the Sun traveled around Earth — / was wrong, / and that it was in fact Earth / that traveled around the Sun. / 그는 그 당시 받아들여진 우주관, 즉 태양이 지구 주위를 돈다는 것이 틀렸고, 사실은 지구가 태양 주위를 돈다고 결론지었다.",
+   "gl": [
+    [
+     "conclude",
+     "결론짓다"
+    ],
+    [
+     "view",
+     "견해"
+    ],
+    [
+     "universe",
+     "우주"
+    ],
+    [
+     "accept",
+     "받아들이다"
+    ],
+    [
+     "at the time",
+     "그 당시"
+    ],
+    [
+     "travel around",
+     "~ 주위를 돌다"
+    ],
+    [
+     "in fact",
+     "사실은"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Using a telescope, the Italian scientist Galileo Galilei discovered the four largest moons of Jupiter and observed craters on Earth’s Moon.",
-   "ans": "Using a telescope, / [the Italian scientist Galileo Galilei] discovered / the four largest moons of Jupiter / and observed craters / on Earth’s Moon. / 망원경을 사용하여, 이탈리아 과학자 Galileo Galilei는 목성의 가장 큰 위성 네 개를 발견했고 지구의 달에 있는 분화구를 관찰했다."
+   "ans": "Using a telescope, / [the Italian scientist Galileo Galilei] discovered / the four largest moons of Jupiter / and observed craters / on Earth’s Moon. / 망원경을 사용하여, 이탈리아 과학자 Galileo Galilei는 목성의 가장 큰 위성 네 개를 발견했고 지구의 달에 있는 분화구를 관찰했다.",
+   "gl": [
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "discover",
+     "발견하다"
+    ],
+    [
+     "moon",
+     "위성"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ],
+    [
+     "crater",
+     "분화구"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1311,62 +4239,250 @@
   {
    "k": "chunk",
    "q": "The noise from the construction site next door was too loud for me to concentrate on my homework.",
-   "ans": "[The noise / from the construction site next door] was too loud / for me / to concentrate on my homework. / 옆 공사 현장에서 나는 소음이 너무 커서 나는 숙제에 집중할 수 없었다."
+   "ans": "[The noise / from the construction site next door] was too loud / for me / to concentrate on my homework. / 옆 공사 현장에서 나는 소음이 너무 커서 나는 숙제에 집중할 수 없었다.",
+   "gl": [
+    [
+     "noise",
+     "소음"
+    ],
+    [
+     "construction site",
+     "공사 현장"
+    ],
+    [
+     "next door",
+     "옆집의"
+    ],
+    [
+     "concentrate on",
+     "~에 집중하다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Some of the words in the old poem are too difficult for modern readers to understand without notes.",
-   "ans": "[Some of the words / in the old poem] are too difficult / for modern readers / to understand / without notes. / 그 옛 시에 나오는 낱말 중 일부는 너무 어려워서 현대 독자들은 주석 없이 이해할 수 없다."
+   "ans": "[Some of the words / in the old poem] are too difficult / for modern readers / to understand / without notes. / 그 옛 시에 나오는 낱말 중 일부는 너무 어려워서 현대 독자들은 주석 없이 이해할 수 없다.",
+   "gl": [
+    [
+     "poem",
+     "시"
+    ],
+    [
+     "modern",
+     "현대의"
+    ],
+    [
+     "reader",
+     "독자"
+    ],
+    [
+     "note",
+     "주석"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It is natural for teenagers to feel anxious when they move to a new school in a different city.",
-   "ans": "It is natural / for teenagers / to feel anxious / when they move to a new school / in a different city. / 십 대들이 다른 도시의 새 학교로 옮길 때 불안을 느끼는 것은 자연스럽다."
+   "ans": "It is natural / for teenagers / to feel anxious / when they move to a new school / in a different city. / 십 대들이 다른 도시의 새 학교로 옮길 때 불안을 느끼는 것은 자연스럽다.",
+   "gl": [
+    [
+     "natural",
+     "당연한"
+    ],
+    [
+     "teenager",
+     "십 대"
+    ],
+    [
+     "anxious",
+     "불안한"
+    ],
+    [
+     "different",
+     "다른"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It was hard for the volunteers to clean up the whole beach in one day, so they came back the next weekend.",
-   "ans": "It was hard / for the volunteers / to clean up the whole beach / in one day, / so [they] came back / the next weekend. / 자원봉사자들이 하루 만에 해변 전체를 청소하기는 어려워서, 그들은 그다음 주말에 다시 왔다."
+   "ans": "It was hard / for the volunteers / to clean up the whole beach / in one day, / so [they] came back / the next weekend. / 자원봉사자들이 하루 만에 해변 전체를 청소하기는 어려워서, 그들은 그다음 주말에 다시 왔다.",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "clean up",
+     "청소하다"
+    ],
+    [
+     "whole",
+     "전체의"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "You can protect your eyes by taking a short break from the screen every thirty minutes.",
-   "ans": "[You] can protect your eyes / by taking a short break / from the screen / every thirty minutes. / 30분마다 화면에서 잠깐 쉬는 시간을 가짐으로써 여러분은 눈을 보호할 수 있다."
+   "ans": "[You] can protect your eyes / by taking a short break / from the screen / every thirty minutes. / 30분마다 화면에서 잠깐 쉬는 시간을 가짐으로써 여러분은 눈을 보호할 수 있다.",
+   "gl": [
+    [
+     "take a break",
+     "잠깐 쉬다"
+    ],
+    [
+     "screen",
+     "화면"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The small village attracted thousands of tourists by turning its old houses into colorful art galleries.",
-   "ans": "[The small village] attracted thousands of tourists / by turning its old houses / into colorful art galleries. / 그 작은 마을은 오래된 집들을 화려한 미술관으로 바꿈으로써 수천 명의 관광객을 끌어모았다."
+   "ans": "[The small village] attracted thousands of tourists / by turning its old houses / into colorful art galleries. / 그 작은 마을은 오래된 집들을 화려한 미술관으로 바꿈으로써 수천 명의 관광객을 끌어모았다.",
+   "gl": [
+    [
+     "tourist",
+     "관광객"
+    ],
+    [
+     "turn A into B",
+     "A를 B로 바꾸다"
+    ],
+    [
+     "colorful",
+     "화려한"
+    ],
+    [
+     "art gallery",
+     "미술관"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It was the smell of fresh bread from the bakery downstairs that woke me up early on Sunday morning.",
-   "ans": "It was [the smell of fresh bread / from the bakery downstairs] / that woke me up / early on Sunday morning. / 일요일 아침 일찍 나를 깨운 것은 바로 아래층 빵집에서 나는 갓 구운 빵 냄새였다."
+   "ans": "It was [the smell of fresh bread / from the bakery downstairs] / that woke me up / early on Sunday morning. / 일요일 아침 일찍 나를 깨운 것은 바로 아래층 빵집에서 나는 갓 구운 빵 냄새였다.",
+   "gl": [
+    [
+     "smell",
+     "냄새"
+    ],
+    [
+     "fresh",
+     "갓 구운"
+    ],
+    [
+     "bakery",
+     "빵집"
+    ],
+    [
+     "downstairs",
+     "아래층의"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It is not the price but the quality of the food that makes this small restaurant so popular.",
-   "ans": "It is / not the price but the quality of the food / that makes this small restaurant / so popular. / 이 작은 식당을 그렇게 인기 있게 만드는 것은 바로 가격이 아니라 음식의 질이다."
+   "ans": "It is / not the price but the quality of the food / that makes this small restaurant / so popular. / 이 작은 식당을 그렇게 인기 있게 만드는 것은 바로 가격이 아니라 음식의 질이다.",
+   "gl": [
+    [
+     "It is not A but B that ~",
+     "~하는 것은 A가 아니라 B이다"
+    ],
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "quality",
+     "질, 품질"
+    ],
+    [
+     "popular",
+     "인기 있는"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The old tree in the middle of the park is tall enough to be seen from every classroom in our school.",
-   "ans": "[The old tree / in the middle of the park] is tall enough / to be seen / from every classroom / in our school. / 공원 한가운데 있는 그 오래된 나무는 우리 학교의 모든 교실에서 보일 만큼 충분히 키가 크다."
+   "ans": "[The old tree / in the middle of the park] is tall enough / to be seen / from every classroom / in our school. / 공원 한가운데 있는 그 오래된 나무는 우리 학교의 모든 교실에서 보일 만큼 충분히 키가 크다.",
+   "gl": [
+    [
+     "in the middle of",
+     "~ 한가운데에"
+    ],
+    [
+     "tall enough to",
+     "~할 만큼 충분히 높은"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "My little sister is not old enough to watch that movie, because it contains some violent scenes.",
-   "ans": "[My little sister] is not old enough / to watch that movie, / because it contains / some violent scenes. / 그 영화에는 폭력적인 장면이 몇 개 있어서, 내 여동생은 그 영화를 볼 만큼 나이가 들지 않았다."
+   "ans": "[My little sister] is not old enough / to watch that movie, / because it contains / some violent scenes. / 그 영화에는 폭력적인 장면이 몇 개 있어서, 내 여동생은 그 영화를 볼 만큼 나이가 들지 않았다.",
+   "gl": [
+    [
+     "not old enough to",
+     "~하기에는 어린"
+    ],
+    [
+     "contain",
+     "담고 있다"
+    ],
+    [
+     "violent",
+     "폭력적인"
+    ],
+    [
+     "scene",
+     "장면"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It is possible for anyone to learn to swim by practicing a little every day with a good coach.",
-   "ans": "It is possible / for anyone / to learn to swim / by practicing a little every day / with a good coach. / 좋은 코치와 함께 매일 조금씩 연습함으로써 누구나 수영을 배우는 것이 가능하다."
+   "ans": "It is possible / for anyone / to learn to swim / by practicing a little every day / with a good coach. / 좋은 코치와 함께 매일 조금씩 연습함으로써 누구나 수영을 배우는 것이 가능하다.",
+   "gl": [
+    [
+     "possible",
+     "가능한"
+    ],
+    [
+     "practice",
+     "연습하다"
+    ],
+    [
+     "coach",
+     "코치"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It was in the school library, not in the classroom, that I first met my best friend three years ago.",
-   "ans": "It was in the school library, / not in the classroom, / that [I] first met my best friend / three years ago. / 내가 3년 전 가장 친한 친구를 처음 만난 곳은 교실이 아니라 바로 학교 도서관이었다."
+   "ans": "It was in the school library, / not in the classroom, / that [I] first met my best friend / three years ago. / 내가 3년 전 가장 친한 친구를 처음 만난 곳은 교실이 아니라 바로 학교 도서관이었다.",
+   "gl": [
+    [
+     "It was A that ~",
+     "~한 것은 바로 A였다"
+    ],
+    [
+     "school library",
+     "학교 도서관"
+    ],
+    [
+     "best friend",
+     "가장 친한 친구"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1935,52 +5051,236 @@
   {
    "k": "fix",
    "q": "It was very thoughtful for you to bring flowers for our teacher on her last day at school, and she kept them on her desk for a week.",
-   "ans": "for → of"
+   "ans": "for → of",
+   "gl": [
+    [
+     "thoughtful",
+     "사려 깊은"
+    ],
+    [
+     "bring",
+     "가져오다"
+    ],
+    [
+     "last day",
+     "마지막 날"
+    ],
+    [
+     "keep",
+     "두다, 간직하다"
+    ],
+    [
+     "desk",
+     "책상"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "It is difficult of foreign students to understand the local accent during their first few months here.",
-   "ans": "of → for"
+   "ans": "of → for",
+   "gl": [
+    [
+     "foreign student",
+     "외국인 학생"
+    ],
+    [
+     "local accent",
+     "지역 말투, 억양"
+    ],
+    [
+     "first few months",
+     "처음 몇 달"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The teacher was angry about we talking loudly during the school assembly this morning, when a prominent scientist was giving a speech to the whole school.",
-   "ans": "we → our (us)"
+   "ans": "we → our (us)",
+   "gl": [
+    [
+     "talk loudly",
+     "시끄럽게 떠들다"
+    ],
+    [
+     "school assembly",
+     "전교 조회"
+    ],
+    [
+     "prominent",
+     "저명한"
+    ],
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "give a speech",
+     "연설하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The old painting seems to be painted by a famous artist about three hundred years ago, but some experts are still skeptical about it.",
-   "ans": "to be painted → to have been painted"
+   "ans": "to be painted → to have been painted",
+   "gl": [
+    [
+     "artist",
+     "화가"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "skeptical about",
+     "~에 대해 의심하는"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "She regrets not to have studied harder for the entrance exam when she had the chance.",
-   "ans": "not to have studied → not having studied"
+   "ans": "not to have studied → not having studied",
+   "gl": [
+    [
+     "regret",
+     "후회하다"
+    ],
+    [
+     "entrance exam",
+     "입학시험"
+    ],
+    [
+     "chance",
+     "기회"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "All the garbage on the beach needs to collect before the summer festival begins next weekend.",
-   "ans": "to collect → to be collected (collecting)"
+   "ans": "to collect → to be collected (collecting)",
+   "gl": [
+    [
+     "garbage",
+     "쓰레기"
+    ],
+    [
+     "beach",
+     "해변"
+    ],
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "begin",
+     "시작되다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Many workers complained about treating unfairly by the new manager at the factory, so they asked the union to tackle the problem.",
-   "ans": "treating → being treated"
+   "ans": "treating → being treated",
+   "gl": [
+    [
+     "complain about",
+     "~에 대해 불평하다"
+    ],
+    [
+     "unfairly",
+     "부당하게"
+    ],
+    [
+     "manager",
+     "관리자"
+    ],
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "union",
+     "노동조합"
+    ],
+    [
+     "tackle",
+     "해결하다, 다루다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The teacher told us to talk not during the exam, even if we had finished early.",
-   "ans": "to talk not → not to talk"
+   "ans": "to talk not → not to talk",
+   "gl": [
+    [
+     "exam",
+     "시험"
+    ],
+    [
+     "even if",
+     "비록 ~하더라도"
+    ],
+    [
+     "early",
+     "일찍"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The disappear of honeybees could cause serious problems for farmers, because many crops depend on them.",
-   "ans": "disappear → disappearance"
+   "ans": "disappear → disappearance",
+   "gl": [
+    [
+     "honeybee",
+     "꿀벌"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "farmer",
+     "농부"
+    ],
+    [
+     "crop",
+     "농작물"
+    ],
+    [
+     "depend on",
+     "~에 의존하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The two old friends seem to meet each other at the airport by chance last month, after spending almost twenty years apart in different countries.",
-   "ans": "to meet → to have met"
+   "ans": "to meet → to have met",
+   "gl": [
+    [
+     "by chance",
+     "우연히"
+    ],
+    [
+     "airport",
+     "공항"
+    ],
+    [
+     "spend",
+     "보내다"
+    ],
+    [
+     "apart",
+     "떨어져"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -2083,254 +5383,1314 @@
   {
    "k": "fix",
    "q": "It is not easy of elderly people to use the new self-service machines at the bank without the help of an employee.",
-   "ans": "of → for"
+   "ans": "of → for",
+   "gl": [
+    [
+     "elderly people",
+     "노인들"
+    ],
+    [
+     "self-service machine",
+     "무인 기계"
+    ],
+    [
+     "without the help of",
+     "~의 도움 없이"
+    ],
+    [
+     "employee",
+     "직원"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "It was very kind for the stranger to lend me his umbrella when it suddenly started to rain at the bus stop.",
-   "ans": "for → of"
+   "ans": "for → of",
+   "gl": [
+    [
+     "stranger",
+     "낯선 사람"
+    ],
+    [
+     "lend",
+     "빌려주다"
+    ],
+    [
+     "umbrella",
+     "우산"
+    ],
+    [
+     "suddenly",
+     "갑자기"
+    ],
+    [
+     "bus stop",
+     "버스 정류장"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The teacher was impressed by he solving the difficult problem without using a calculator.",
-   "ans": "he → his (him)"
+   "ans": "he → his (him)",
+   "gl": [
+    [
+     "be impressed by",
+     "~에 감명받다"
+    ],
+    [
+     "solve",
+     "풀다"
+    ],
+    [
+     "difficult",
+     "어려운"
+    ],
+    [
+     "calculator",
+     "계산기"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The ancient scrolls are said to be discovered by a young shepherd who was looking for a lost goat in a cave in 1947.",
-   "ans": "to be discovered → to have been discovered"
+   "ans": "to be discovered → to have been discovered",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "scroll",
+     "두루마리"
+    ],
+    [
+     "be said to",
+     "~라고들 한다"
+    ],
+    [
+     "shepherd",
+     "양치기"
+    ],
+    [
+     "look for",
+     "찾다"
+    ],
+    [
+     "goat",
+     "염소"
+    ],
+    [
+     "cave",
+     "동굴"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The man regrets to have ignored the doctor’s advice about his health when he was younger.",
-   "ans": "to have ignored → having ignored"
+   "ans": "to have ignored → having ignored",
+   "gl": [
+    [
+     "regret",
+     "후회하다"
+    ],
+    [
+     "advice",
+     "충고"
+    ],
+    [
+     "health",
+     "건강"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The dirty dishes in the sink need to wash before our guests arrive for dinner this evening.",
-   "ans": "to wash → to be washed (washing)"
+   "ans": "to wash → to be washed (washing)",
+   "gl": [
+    [
+     "dirty",
+     "더러운"
+    ],
+    [
+     "dish",
+     "그릇"
+    ],
+    [
+     "sink",
+     "개수대"
+    ],
+    [
+     "guest",
+     "손님"
+    ],
+    [
+     "arrive",
+     "도착하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Nobody enjoys criticizing in public, so our manager always gives honest feedback to each worker in private after the weekly meeting.",
-   "ans": "criticizing → being criticized"
+   "ans": "criticizing → being criticized",
+   "gl": [
+    [
+     "in public",
+     "사람들 앞에서"
+    ],
+    [
+     "manager",
+     "관리자"
+    ],
+    [
+     "honest",
+     "솔직한"
+    ],
+    [
+     "feedback",
+     "조언, 의견"
+    ],
+    [
+     "in private",
+     "따로, 개인적으로"
+    ],
+    [
+     "weekly meeting",
+     "주간 회의"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The guide politely asked the visitors to take not pictures inside the old temple, because the flash could damage the fragile wall paintings.",
-   "ans": "to take not → not to take"
+   "ans": "to take not → not to take",
+   "gl": [
+    [
+     "guide",
+     "안내원"
+    ],
+    [
+     "politely",
+     "정중하게"
+    ],
+    [
+     "temple",
+     "절"
+    ],
+    [
+     "flash",
+     "플래시"
+    ],
+    [
+     "damage",
+     "손상시키다"
+    ],
+    [
+     "fragile",
+     "손상되기 쉬운"
+    ],
+    [
+     "wall painting",
+     "벽화"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The protect of endangered animals and their natural habitats is the main goal of the new national park, which opened last year.",
-   "ans": "protect → protection"
+   "ans": "protect → protection",
+   "gl": [
+    [
+     "endangered animal",
+     "멸종 위기 동물"
+    ],
+    [
+     "natural habitat",
+     "자연 서식지"
+    ],
+    [
+     "main goal",
+     "주된 목표"
+    ],
+    [
+     "national park",
+     "국립 공원"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The students seem to enjoy the field trip yesterday, because they are still talking about it today.",
-   "ans": "to enjoy → to have enjoyed"
+   "ans": "to enjoy → to have enjoyed",
+   "gl": [
+    [
+     "field trip",
+     "현장 학습"
+    ],
+    [
+     "still",
+     "아직도"
+    ]
+   ]
   }
  ],
  "translation": [
   {
    "k": "tr",
    "q": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
-   "ans": "여러 사례 연구를 통해 디지털 미니멀리즘을 받아들이는 것이 정신 건강 결과의 개선으로 이어질 수 있다는 것이 분명하다."
+   "ans": "여러 사례 연구를 통해 디지털 미니멀리즘을 받아들이는 것이 정신 건강 결과의 개선으로 이어질 수 있다는 것이 분명하다.",
+   "gl": [
+    [
+     "various",
+     "다양한"
+    ],
+    [
+     "case study",
+     "사례 연구"
+    ],
+    [
+     "digital minimalism",
+     "디지털 미니멀리즘(디지털 기기를 최소한으로 쓰기)"
+    ],
+    [
+     "improved",
+     "나아진"
+    ],
+    [
+     "mental health",
+     "정신 건강"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "For instance, a study conducted by researchers at Stanford University found that participants who limited their use of social media and digital devices reported lower levels of stress, anxiety, and depression.",
-   "ans": "예를 들어, Stanford 대학의 연구자들이 수행한 한 연구는 소셜 미디어와 디지털 기기 사용을 제한한 참가자들이 더 낮은 수준의 스트레스, 불안, 우울을 보고했다는 것을 발견했다."
+   "ans": "예를 들어, Stanford 대학의 연구자들이 수행한 한 연구는 소셜 미디어와 디지털 기기 사용을 제한한 참가자들이 더 낮은 수준의 스트레스, 불안, 우울을 보고했다는 것을 발견했다.",
+   "gl": [
+    [
+     "for instance",
+     "예를 들어"
+    ],
+    [
+     "conduct",
+     "실시하다"
+    ],
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "limit",
+     "제한하다"
+    ],
+    [
+     "social media",
+     "소셜 미디어"
+    ],
+    [
+     "device",
+     "기기"
+    ],
+    [
+     "level",
+     "수준"
+    ],
+    [
+     "anxiety",
+     "불안"
+    ],
+    [
+     "depression",
+     "우울(증)"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being.",
-   "ans": "끊임없이 밀려드는 정보와 알림을 줄임으로써, 사람들은 의미 있는 상호 작용과 행복을 증진하는 활동에 더 집중할 수 있었다."
+   "ans": "끊임없이 밀려드는 정보와 알림을 줄임으로써, 사람들은 의미 있는 상호 작용과 행복을 증진하는 활동에 더 집중할 수 있었다.",
+   "gl": [
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "constant",
+     "끊임없는"
+    ],
+    [
+     "stream",
+     "흐름"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "meaningful",
+     "의미 있는"
+    ],
+    [
+     "interaction",
+     "교류, 상호 작용"
+    ],
+    [
+     "well-being",
+     "행복, 건강"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In another case, a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques, such as setting boundaries for phone usage and practicing mindfulness.",
-   "ans": "또 다른 사례에서, 번아웃과 불면증으로 고생하던 한 기업 직장인은 휴대폰 사용에 경계를 정하고 마음 챙김을 실천하는 것 같은 디지털 미니멀리즘 기법을 실행했다."
+   "ans": "또 다른 사례에서, 번아웃과 불면증으로 고생하던 한 기업 직장인은 휴대폰 사용에 경계를 정하고 마음 챙김을 실천하는 것 같은 디지털 미니멀리즘 기법을 실행했다.",
+   "gl": [
+    [
+     "corporate",
+     "회사의"
+    ],
+    [
+     "professional",
+     "전문직 종사자"
+    ],
+    [
+     "struggle with",
+     "~으로 고생하다"
+    ],
+    [
+     "burnout",
+     "극도의 피로, 번아웃"
+    ],
+    [
+     "insomnia",
+     "불면증"
+    ],
+    [
+     "technique",
+     "기법"
+    ],
+    [
+     "such as",
+     "~와 같은"
+    ],
+    [
+     "usage",
+     "사용"
+    ],
+    [
+     "mindfulness",
+     "마음 챙김(명상)"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As a result, he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and clarity.",
-   "ans": "그 결과, 그는 수면의 질이 좋아지고 스트레스 수준이 줄었으며, 새로이 평온함과 명료함을 느끼게 되었다."
+   "ans": "그 결과, 그는 수면의 질이 좋아지고 스트레스 수준이 줄었으며, 새로이 평온함과 명료함을 느끼게 되었다.",
+   "gl": [
+    [
+     "as a result",
+     "그 결과"
+    ],
+    [
+     "quality",
+     "질"
+    ],
+    [
+     "reduced",
+     "줄어든"
+    ],
+    [
+     "newfound",
+     "새로 찾은"
+    ],
+    [
+     "sense of calm",
+     "평온한 느낌"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Our number one criterion for how we care for our pets should be, “Is this what they actually need? How is it impacting them?” rather than, “What do I want?”",
-   "ans": "우리가 반려동물을 돌보는 방식에 대한 첫 번째 기준은 “내가 무엇을 원하는가?”가 아니라 “이것이 그들이 실제로 필요로 하는 것인가? 이것이 그들에게 어떤 영향을 주는가?”가 되어야 한다."
+   "ans": "우리가 반려동물을 돌보는 방식에 대한 첫 번째 기준은 “내가 무엇을 원하는가?”가 아니라 “이것이 그들이 실제로 필요로 하는 것인가? 이것이 그들에게 어떤 영향을 주는가?”가 되어야 한다.",
+   "gl": [
+    [
+     "care for",
+     "돌보다"
+    ],
+    [
+     "pet",
+     "반려동물"
+    ],
+    [
+     "actually",
+     "실제로"
+    ],
+    [
+     "impact",
+     "영향을 미치다"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "For example, we have encountered many dog owners who bathe their dogs religiously multiple times a week because they want to avoid the ‘doggy’ smell, but veterinary dermatologists warn against such practices, as they are not good for a dog’s skin.",
-   "ans": "예를 들어, 우리는 ‘개 냄새’를 피하고 싶어서 일주일에 여러 번 꼬박꼬박 개를 목욕시키는 많은 개 주인들을 만나 왔지만, 수의 피부과 전문의들은 그런 관행이 개의 피부에 좋지 않기 때문에 그것에 대해 경고한다."
+   "ans": "예를 들어, 우리는 ‘개 냄새’를 피하고 싶어서 일주일에 여러 번 꼬박꼬박 개를 목욕시키는 많은 개 주인들을 만나 왔지만, 수의 피부과 전문의들은 그런 관행이 개의 피부에 좋지 않기 때문에 그것에 대해 경고한다.",
+   "gl": [
+    [
+     "owner",
+     "주인"
+    ],
+    [
+     "bathe",
+     "목욕시키다"
+    ],
+    [
+     "multiple times",
+     "여러 번"
+    ],
+    [
+     "avoid",
+     "피하다"
+    ],
+    [
+     "veterinary dermatologist",
+     "수의 피부과 전문의"
+    ],
+    [
+     "warn against",
+     "~하지 말라고 경고하다"
+    ],
+    [
+     "practice",
+     "관행"
+    ],
+    [
+     "skin",
+     "피부"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If someone is really concerned about their dog’s smell they can use waterless shampoo and thoroughly brush their dog every day but keep the baths down to once or twice a week at most.",
-   "ans": "누군가 자기 개의 냄새가 정말 걱정된다면, 물 없이 쓰는 샴푸를 사용하고 매일 개를 꼼꼼히 빗질해 주되, 목욕은 많아야 일주일에 한두 번으로 줄일 수 있다."
+   "ans": "누군가 자기 개의 냄새가 정말 걱정된다면, 물 없이 쓰는 샴푸를 사용하고 매일 개를 꼼꼼히 빗질해 주되, 목욕은 많아야 일주일에 한두 번으로 줄일 수 있다.",
+   "gl": [
+    [
+     "be concerned about",
+     "~을 걱정하다"
+    ],
+    [
+     "smell",
+     "냄새"
+    ],
+    [
+     "waterless shampoo",
+     "물 없이 쓰는 샴푸"
+    ],
+    [
+     "brush",
+     "빗질하다"
+    ],
+    [
+     "at most",
+     "많아야"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Unless they have a skin condition for which a vet has prescribed medicated baths, most dogs don’t need to be bathed on a regular basis.",
-   "ans": "수의사가 약용 목욕을 처방한 피부 질환이 있지 않다면, 대부분의 개는 정기적으로 목욕시킬 필요가 없다."
+   "ans": "수의사가 약용 목욕을 처방한 피부 질환이 있지 않다면, 대부분의 개는 정기적으로 목욕시킬 필요가 없다.",
+   "gl": [
+    [
+     "unless",
+     "~하지 않는 한"
+    ],
+    [
+     "skin condition",
+     "피부 질환"
+    ],
+    [
+     "vet",
+     "수의사"
+    ],
+    [
+     "medicated bath",
+     "약용 목욕"
+    ],
+    [
+     "on a regular basis",
+     "정기적으로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Even dogs with thick, heavy coats generally only need baths every 6 to 8 weeks.",
-   "ans": "털이 두껍고 무거운 개들조차도 대개 6주에서 8주마다 한 번 목욕하면 된다."
+   "ans": "털이 두껍고 무거운 개들조차도 대개 6주에서 8주마다 한 번 목욕하면 된다.",
+   "gl": [
+    [
+     "thick",
+     "두꺼운"
+    ],
+    [
+     "coat",
+     "(동물의) 털"
+    ],
+    [
+     "generally",
+     "대체로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "During the Ice Age, not only was the planet much colder, with ice sheets covering much of what we call the northern hemisphere today, but, crucially, it was much drier.",
-   "ans": "빙하기 동안 지구는 오늘날 우리가 북반구라고 부르는 곳의 대부분을 빙상이 덮고 있을 만큼 훨씬 더 추웠을 뿐만 아니라, 결정적으로 훨씬 더 건조했다."
+   "ans": "빙하기 동안 지구는 오늘날 우리가 북반구라고 부르는 곳의 대부분을 빙상이 덮고 있을 만큼 훨씬 더 추웠을 뿐만 아니라, 결정적으로 훨씬 더 건조했다.",
+   "gl": [
+    [
+     "Ice Age",
+     "빙하기"
+    ],
+    [
+     "planet",
+     "행성(지구)"
+    ],
+    [
+     "ice sheet",
+     "빙상, 넓은 얼음층"
+    ],
+    [
+     "northern",
+     "북쪽의"
+    ],
+    [
+     "dry",
+     "건조한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In Ireland, we often associate the cold with the wet but if it is really cold, there is far less evaporation, fewer clouds, and less rain.",
-   "ans": "아일랜드에서 우리는 흔히 추위를 습기와 연관 짓지만, 정말 추우면 증발이 훨씬 적고 구름도 더 적으며 비도 더 적게 내린다."
+   "ans": "아일랜드에서 우리는 흔히 추위를 습기와 연관 짓지만, 정말 추우면 증발이 훨씬 적고 구름도 더 적으며 비도 더 적게 내린다.",
+   "gl": [
+    [
+     "wet",
+     "습한 것, 비"
+    ],
+    [
+     "evaporation",
+     "증발"
+    ],
+    [
+     "far less",
+     "훨씬 적은"
+    ],
+    [
+     "cloud",
+     "구름"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Our world in the Ice Age was cold and dry, meaning it was difficult for plants to grow.",
-   "ans": "빙하기의 우리 지구는 춥고 건조했는데, 이는 식물이 자라기 어려웠다는 것을 의미했다."
+   "ans": "빙하기의 우리 지구는 춥고 건조했는데, 이는 식물이 자라기 어려웠다는 것을 의미했다.",
+   "gl": [
+    [
+     "Ice Age",
+     "빙하기"
+    ],
+    [
+     "dry",
+     "건조한"
+    ],
+    [
+     "plant",
+     "식물"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In this type of climate, farming isn’t an option: it’s too risky to depend on any one piece of land to produce the energy you need.",
-   "ans": "이런 유형의 기후에서 농사는 선택지가 아니다. 즉, 필요한 에너지를 생산하기 위해 어느 한 땅에 의존하는 것은 너무 위험하다."
+   "ans": "이런 유형의 기후에서 농사는 선택지가 아니다. 즉, 필요한 에너지를 생산하기 위해 어느 한 땅에 의존하는 것은 너무 위험하다.",
+   "gl": [
+    [
+     "climate",
+     "기후"
+    ],
+    [
+     "farming",
+     "농사"
+    ],
+    [
+     "option",
+     "선택지"
+    ],
+    [
+     "risky",
+     "위험한"
+    ],
+    [
+     "depend on",
+     "~에 의존하다"
+    ],
+    [
+     "produce",
+     "생산하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As the temperature rose and the ice caps melted, we experienced a sudden explosion of life.",
-   "ans": "기온이 오르고 만년설이 녹으면서, 우리는 생명의 갑작스러운 폭발을 경험했다."
+   "ans": "기온이 오르고 만년설이 녹으면서, 우리는 생명의 갑작스러운 폭발을 경험했다.",
+   "gl": [
+    [
+     "temperature",
+     "기온"
+    ],
+    [
+     "ice cap",
+     "만년설, 빙원"
+    ],
+    [
+     "melt",
+     "녹다"
+    ],
+    [
+     "sudden",
+     "갑작스러운"
+    ],
+    [
+     "explosion",
+     "폭발(적 증가)"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The world got warmer and wetter, and people started to live around places where they could make food grow most intensively.",
-   "ans": "세상은 더 따뜻하고 습해졌고, 사람들은 식량을 가장 집약적으로 자라게 할 수 있는 곳 주변에 살기 시작했다."
+   "ans": "세상은 더 따뜻하고 습해졌고, 사람들은 식량을 가장 집약적으로 자라게 할 수 있는 곳 주변에 살기 시작했다.",
+   "gl": [
+    [
+     "wet",
+     "습한, 비가 많은"
+    ],
+    [
+     "around",
+     "~ 주변에"
+    ],
+    [
+     "make A grow",
+     "A를 자라게 하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This didn’t happen overnight; it probably took thousands of years, with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.",
-   "ans": "이것은 하룻밤 사이에 일어나지 않았다. 아마도 수렵 채집인들이 채집과 사냥을 하면서 농사를 약간 부업으로 하는 가운데 수천 년이 걸렸을 것이다."
+   "ans": "이것은 하룻밤 사이에 일어나지 않았다. 아마도 수렵 채집인들이 채집과 사냥을 하면서 농사를 약간 부업으로 하는 가운데 수천 년이 걸렸을 것이다.",
+   "gl": [
+    [
+     "probably",
+     "아마"
+    ],
+    [
+     "hunter-gatherer",
+     "수렵 채집인"
+    ],
+    [
+     "forage",
+     "먹을 것을 찾아다니다"
+    ],
+    [
+     "hunt",
+     "사냥하다"
+    ],
+    [
+     "side hustle",
+     "부업"
+    ],
+    [
+     "farming",
+     "농사"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information in our long-term memory.",
-   "ans": "작업 기억과 장기 기억의 큰 차이는 우리가 작업 기억 속의 정보는 명시적으로 인식하지만, 장기 기억 속의 정보에는 직접 접근할 수 없다는 것이다."
+   "ans": "작업 기억과 장기 기억의 큰 차이는 우리가 작업 기억 속의 정보는 명시적으로 인식하지만, 장기 기억 속의 정보에는 직접 접근할 수 없다는 것이다.",
+   "gl": [
+    [
+     "working memory",
+     "작업 기억"
+    ],
+    [
+     "long-term memory",
+     "장기 기억"
+    ],
+    [
+     "be aware of",
+     "~을 의식하다, 알고 있다"
+    ],
+    [
+     "directly",
+     "직접"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We access long-term memory by bringing the information into working memory.",
-   "ans": "우리는 정보를 작업 기억으로 불러옴으로써 장기 기억에 접근한다."
+   "ans": "우리는 정보를 작업 기억으로 불러옴으로써 장기 기억에 접근한다.",
+   "gl": [
+    [
+     "long-term memory",
+     "장기 기억"
+    ],
+    [
+     "bring A into B",
+     "A를 B로 가져오다"
+    ],
+    [
+     "working memory",
+     "작업 기억"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "For example, right now you are not aware of all the actors you have ever seen.",
-   "ans": "예를 들어, 지금 여러분은 여태껏 본 모든 배우를 인식하고 있지 않다."
+   "ans": "예를 들어, 지금 여러분은 여태껏 본 모든 배우를 인식하고 있지 않다.",
+   "gl": [
+    [
+     "for example",
+     "예를 들어"
+    ],
+    [
+     "actor",
+     "배우"
+    ],
+    [
+     "ever",
+     "지금까지"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "They are stored in your long-term memory outside your consciousness.",
-   "ans": "그것들(배우들)은 여러분의 의식 밖, 장기 기억 속에 저장되어 있다."
+   "ans": "그것들(배우들)은 여러분의 의식 밖, 장기 기억 속에 저장되어 있다.",
+   "gl": [
+    [
+     "store",
+     "저장하다"
+    ],
+    [
+     "long-term memory",
+     "장기 기억"
+    ],
+    [
+     "outside",
+     "~ 밖에"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off.",
-   "ans": "하지만 내가 여러분에게 모든 배우의 이름을 대 보라고 요청한다면, 여러분은 작업 기억을 이용해 그들을 하나씩 생각해 내고 술술 말할 것이다."
+   "ans": "하지만 내가 여러분에게 모든 배우의 이름을 대 보라고 요청한다면, 여러분은 작업 기억을 이용해 그들을 하나씩 생각해 내고 술술 말할 것이다.",
+   "gl": [
+    [
+     "list",
+     "나열하다"
+    ],
+    [
+     "actor",
+     "배우"
+    ],
+    [
+     "working memory",
+     "작업 기억"
+    ],
+    [
+     "retrieve",
+     "불러오다, 되찾다"
+    ],
+    [
+     "one by one",
+     "하나씩"
+    ],
+    [
+     "reel off",
+     "줄줄 말하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Your working memory can access your long-term memory and bring those memories to awareness.",
-   "ans": "여러분의 작업 기억은 장기 기억에 접근하여 그 기억들을 인식으로 불러올 수 있다."
+   "ans": "여러분의 작업 기억은 장기 기억에 접근하여 그 기억들을 인식으로 불러올 수 있다.",
+   "gl": [
+    [
+     "working memory",
+     "작업 기억"
+    ],
+    [
+     "long-term memory",
+     "장기 기억"
+    ],
+    [
+     "awareness",
+     "의식, 인식"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "But remember it has a limit of seven items or chunks.",
-   "ans": "하지만 그것에는 일곱 개의 항목 또는 덩어리라는 한계가 있다는 것을 기억하라."
+   "ans": "하지만 그것에는 일곱 개의 항목 또는 덩어리라는 한계가 있다는 것을 기억하라.",
+   "gl": [
+    [
+     "limit",
+     "한계"
+    ],
+    [
+     "item",
+     "항목"
+    ],
+    [
+     "chunk",
+     "덩어리"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "But you still would only be aware of a few actors at any one time.",
-   "ans": "하지만 여러분은 여전히 어느 한 시점에 몇 명의 배우만 인식하게 될 것이다."
+   "ans": "하지만 여러분은 여전히 어느 한 시점에 몇 명의 배우만 인식하게 될 것이다.",
+   "gl": [
+    [
+     "still",
+     "그래도"
+    ],
+    [
+     "be aware of",
+     "~을 의식하다"
+    ],
+    [
+     "at any one time",
+     "한 번에"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The central concerns of mathematics are not numbers, but patterns, structures, symmetries and connections.",
-   "ans": "수학의 주요 관심사는 숫자가 아니라 패턴, 구조, 대칭, 그리고 연결이다."
+   "ans": "수학의 주요 관심사는 숫자가 아니라 패턴, 구조, 대칭, 그리고 연결이다.",
+   "gl": [
+    [
+     "central",
+     "핵심적인"
+    ],
+    [
+     "concern",
+     "관심사"
+    ],
+    [
+     "mathematics",
+     "수학"
+    ],
+    [
+     "structure",
+     "구조"
+    ],
+    [
+     "symmetry",
+     "대칭"
+    ],
+    [
+     "connection",
+     "연결 관계"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The objective is to complete a 9×9 grid, starting from a few given numbers or clues, while ensuring that each row, each column and each 3×3 block contains all the digits from 1 to 9 once and only once.",
-   "ans": "목표는 몇 개의 주어진 숫자나 단서에서 시작하여, 각 행, 각 열, 각 3×3 블록이 1부터 9까지의 모든 숫자를 한 번씩만 포함하도록 하면서 9×9 격자를 완성하는 것이다."
+   "ans": "목표는 몇 개의 주어진 숫자나 단서에서 시작하여, 각 행, 각 열, 각 3×3 블록이 1부터 9까지의 모든 숫자를 한 번씩만 포함하도록 하면서 9×9 격자를 완성하는 것이다.",
+   "gl": [
+    [
+     "complete",
+     "완성하다"
+    ],
+    [
+     "grid",
+     "격자판"
+    ],
+    [
+     "clue",
+     "단서"
+    ],
+    [
+     "ensure",
+     "확실히 하다"
+    ],
+    [
+     "row",
+     "가로줄"
+    ],
+    [
+     "column",
+     "세로줄"
+    ],
+    [
+     "contain",
+     "포함하다"
+    ],
+    [
+     "digit",
+     "숫자"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "But the numerical values of the digits are irrelevant; what is important is that there are nine distinct symbols.",
-   "ans": "하지만 숫자의 수치적 값은 상관이 없다. 중요한 것은 서로 다른 아홉 개의 기호가 있다는 것이다."
+   "ans": "하지만 숫자의 수치적 값은 상관이 없다. 중요한 것은 서로 다른 아홉 개의 기호가 있다는 것이다.",
+   "gl": [
+    [
+     "numerical",
+     "수의, 숫자의"
+    ],
+    [
+     "value",
+     "값"
+    ],
+    [
+     "digit",
+     "숫자"
+    ],
+    [
+     "symbol",
+     "기호"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "One Irish daily paper publishes these puzzles with the statement ‘There’s no maths involved, simply use reasoning and logic!’",
-   "ans": "한 아일랜드 일간지는 ‘수학은 필요 없음, 그저 추론과 논리를 사용하라!’라는 문구와 함께 이 퍼즐을 싣는다."
+   "ans": "한 아일랜드 일간지는 ‘수학은 필요 없음, 그저 추론과 논리를 사용하라!’라는 문구와 함께 이 퍼즐을 싣는다.",
+   "gl": [
+    [
+     "daily paper",
+     "일간지"
+    ],
+    [
+     "publish",
+     "싣다"
+    ],
+    [
+     "statement",
+     "문구"
+    ],
+    [
+     "maths",
+     "수학"
+    ],
+    [
+     "involve",
+     "관련되다"
+    ],
+    [
+     "simply",
+     "그냥"
+    ],
+    [
+     "reasoning",
+     "추론"
+    ],
+    [
+     "logic",
+     "논리"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "It seems that even the idea that something might be spoiled by mathematics is enough to scare off potential solvers!",
-   "ans": "무언가가 수학 때문에 망쳐질지도 모른다는 생각조차도 잠재적인 풀이자들을 겁주어 쫓아 버리기에 충분한 것 같다!"
+   "ans": "무언가가 수학 때문에 망쳐질지도 모른다는 생각조차도 잠재적인 풀이자들을 겁주어 쫓아 버리기에 충분한 것 같다!",
+   "gl": [
+    [
+     "scare off",
+     "겁주어 쫓아내다"
+    ],
+    [
+     "potential",
+     "잠재적인"
+    ],
+    [
+     "solver",
+     "푸는 사람"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Could you imagine the promotion of an exhibition in the National Gallery with the slogan ‘No art involved, just painting and sculpture’?",
-   "ans": "‘예술은 없음, 그저 그림과 조각뿐’이라는 구호로 국립 미술관의 전시회를 홍보하는 것을 상상할 수 있겠는가?"
+   "ans": "‘예술은 없음, 그저 그림과 조각뿐’이라는 구호로 국립 미술관의 전시회를 홍보하는 것을 상상할 수 있겠는가?",
+   "gl": [
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "exhibition",
+     "전시회"
+    ],
+    [
+     "slogan",
+     "구호"
+    ],
+    [
+     "involve",
+     "포함하다, 관련되다"
+    ],
+    [
+     "sculpture",
+     "조각"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Even before telescopes existed, people looked out into space and tried to understand the universe.",
-   "ans": "망원경이 존재하기도 전에, 사람들은 우주를 내다보며 그것을 이해하려고 노력했다."
+   "ans": "망원경이 존재하기도 전에, 사람들은 우주를 내다보며 그것을 이해하려고 노력했다.",
+   "gl": [
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "exist",
+     "존재하다"
+    ],
+    [
+     "space",
+     "우주"
+    ],
+    [
+     "universe",
+     "우주"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The Egyptians, Babylonians, Greeks, and Maya were among the first peoples to map the movements of the stars.",
-   "ans": "이집트인, 바빌로니아인, 그리스인, 마야인은 별들의 움직임을 지도로 만든 최초의 민족에 속했다."
+   "ans": "이집트인, 바빌로니아인, 그리스인, 마야인은 별들의 움직임을 지도로 만든 최초의 민족에 속했다.",
+   "gl": [
+    [
+     "among",
+     "~ 중에"
+    ],
+    [
+     "people",
+     "민족"
+    ],
+    [
+     "map",
+     "지도에 담다"
+    ],
+    [
+     "movement",
+     "움직임"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In Europe, a 16th-century Polish mathematician named Nicolaus Copernicus put forth a revolutionary idea.",
-   "ans": "유럽에서는 Nicolaus Copernicus라는 16세기 폴란드 수학자가 혁명적인 생각을 내놓았다."
+   "ans": "유럽에서는 Nicolaus Copernicus라는 16세기 폴란드 수학자가 혁명적인 생각을 내놓았다.",
+   "gl": [
+    [
+     "16th-century",
+     "16세기의"
+    ],
+    [
+     "mathematician",
+     "수학자"
+    ],
+    [
+     "put forth",
+     "내놓다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Copernicus watched the stars and took measurements by eye.",
-   "ans": "Copernicus는 별들을 관찰했고 맨눈으로 측정했다."
+   "ans": "Copernicus는 별들을 관찰했고 맨눈으로 측정했다.",
+   "gl": [
+    [
+     "watch",
+     "관찰하다"
+    ],
+    [
+     "by eye",
+     "맨눈으로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "He concluded that the view of the universe accepted at the time — that the Sun traveled around Earth — was wrong, and that it was in fact Earth that traveled around the Sun.",
-   "ans": "그는 그 당시 받아들여진 우주관, 즉 태양이 지구 주위를 돈다는 것이 틀렸고, 사실은 지구가 태양 주위를 돈다고 결론지었다."
+   "ans": "그는 그 당시 받아들여진 우주관, 즉 태양이 지구 주위를 돈다는 것이 틀렸고, 사실은 지구가 태양 주위를 돈다고 결론지었다.",
+   "gl": [
+    [
+     "view",
+     "견해"
+    ],
+    [
+     "universe",
+     "우주"
+    ],
+    [
+     "accept",
+     "받아들이다"
+    ],
+    [
+     "at the time",
+     "그 당시"
+    ],
+    [
+     "travel around",
+     "~ 주위를 돌다"
+    ],
+    [
+     "in fact",
+     "사실은"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Despite widespread objections to his ideas, he published his theory in a book.",
-   "ans": "그의 생각에 대한 널리 퍼진 반대에도 불구하고, 그는 자신의 이론을 책으로 펴냈다."
+   "ans": "그의 생각에 대한 널리 퍼진 반대에도 불구하고, 그는 자신의 이론을 책으로 펴냈다.",
+   "gl": [
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "widespread",
+     "널리 퍼진"
+    ],
+    [
+     "publish",
+     "출판하다"
+    ],
+    [
+     "theory",
+     "이론"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Using a telescope, the Italian scientist Galileo Galilei discovered the four largest moons of Jupiter and observed craters on Earth’s Moon.",
-   "ans": "망원경을 사용하여, 이탈리아 과학자 Galileo Galilei는 목성의 가장 큰 위성 네 개를 발견했고 지구의 달에 있는 분화구를 관찰했다."
+   "ans": "망원경을 사용하여, 이탈리아 과학자 Galileo Galilei는 목성의 가장 큰 위성 네 개를 발견했고 지구의 달에 있는 분화구를 관찰했다.",
+   "gl": [
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "discover",
+     "발견하다"
+    ],
+    [
+     "moon",
+     "위성"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ],
+    [
+     "crater",
+     "분화구"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "He also confirmed that Copernicus’ theory was correct.",
-   "ans": "그는 또한 Copernicus의 이론이 옳다는 것을 확증했다."
+   "ans": "그는 또한 Copernicus의 이론이 옳다는 것을 확증했다.",
+   "gl": [
+    [
+     "theory",
+     "이론"
+    ],
+    [
+     "correct",
+     "옳은"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Over the centuries, scientific discoveries and information from telescopes advanced our knowledge of how the universe works.",
-   "ans": "수 세기에 걸쳐, 과학적 발견과 망원경에서 얻은 정보는 우주가 어떻게 작동하는지에 대한 우리의 지식을 발전시켰다."
+   "ans": "수 세기에 걸쳐, 과학적 발견과 망원경에서 얻은 정보는 우주가 어떻게 작동하는지에 대한 우리의 지식을 발전시켰다.",
+   "gl": [
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "scientific",
+     "과학의"
+    ],
+    [
+     "discovery",
+     "발견"
+    ],
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "advance",
+     "발전시키다"
+    ],
+    [
+     "knowledge",
+     "지식"
+    ],
+    [
+     "work",
+     "작동하다"
+    ]
+   ]
   }
  ]
 }

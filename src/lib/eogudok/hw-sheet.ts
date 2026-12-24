@@ -61,7 +61,7 @@ function build(){
   Array.prototype.slice.call(src.children).forEach(function(sec){
     var best=lay(sec,1);
     if(best.length>1&&fill(best[best.length-1])<0.35){
-      for(var z=0.96;z>=0.899;z-=0.03){var t=lay(sec,z);
+      for(var z=0.96;z>=0.869;z-=0.03){var t=lay(sec,z);
         if(t.length<best.length){best.forEach(function(s){s.remove();});best=t;break;}
         t.forEach(function(s){s.remove();});}
       if(best[0].parentNode!==book)best.forEach(function(s){book.appendChild(s);});
@@ -176,8 +176,15 @@ function choiceList(c: string[]) {
   return `<ol class="ch5">${c.map((t, i) => `<li><b>${NUM[i]}</b>${rich(t)}</li>`).join("")}</ol>`;
 }
 
-function itemHtml(it: EgHwItem, no: number): string {
+/** 문장 밑 회색 작은 글씨 단어 풀이 (선생님 2026-12-24 「기초 애들도 있어서 자세하게」) */
+function glossHtml(it: EgHwItem, on: boolean): string {
+  if (!on || !it.gl?.length) return "";
+  return `<div class="gl">${it.gl.map(([w, m]) => `<em><b>${esc(w)}</b> ${esc(m)}</em>`).join("<span>·</span>")}</div>`;
+}
+
+function itemHtml(it: EgHwItem, no: number, gloss = true): string {
   const n = `<i>${String(no).padStart(2, "0")}</i>`;
+  const gl = glossHtml(it, gloss);
   switch (it.k) {
     case "meaning":
       return `<li class="w">${n}<b>${esc(it.q ?? "")}</b><span class="ln"></span></li>`;
@@ -186,24 +193,24 @@ function itemHtml(it: EgHwItem, no: number): string {
     case "context":
       return `<li class="s">${n}<div>${rich(it.q).replace("____", `<span class="blank">${esc(it.hint ?? "")}</span>`)}</div></li>`;
     case "pick":
-      return `<li class="s">${n}<div>${rich(it.q).replace(/\[\s*([^\]/]+?)\s*\/\s*([^\]]+?)\s*\]/, '<span class="pk"><b>$1</b><b>$2</b></span>')}</div></li>`;
+      return `<li class="s">${n}<div>${rich(it.q).replace(/\[\s*([^\]/]+?)\s*\/\s*([^\]]+?)\s*\]/, '<span class="pk"><b>$1</b><b>$2</b></span>')}${gl}</div></li>`;
     case "ox":
-      return `<li class="s">${n}<div>${rich(it.q)}<span class="oxln">O / X : ______________</span></div></li>`;
+      return `<li class="s">${n}<div>${rich(it.q)}${gl}<span class="oxln">O / X : ______________</span></div></li>`;
     case "mcq":
       {
       // 독해 요약문처럼 물음 뒤에 글이 붙어 오면 물음과 상자를 나눈다
       const m = (it.q ?? "").match(/^(.*?[?？])\s+(\S[\s\S]*)$/);
       const qq = m ? `<div class="qq">${rich(m[1])}</div><div class="bogi">${rich(m[2])}</div>` : it.q ? `<div class="qq${it.choices?.length ? "" : " plain"}">${rich(it.q)}</div>` : "";
-      return `<li class="s">${n}<div>${qq}${it.choices?.length ? choiceList(it.choices) : ""}</div></li>`;
+      return `<li class="s">${n}<div>${qq}${gl}${it.choices?.length ? choiceList(it.choices) : ""}</div></li>`;
     }
     case "chunk":
-      return `<li class="s">${n}<div><div class="en">${rich(it.q)}</div><div class="ln2"></div></div></li>`;
+      return `<li class="s">${n}<div><div class="en">${rich(it.q)}</div>${gl}<div class="ln2"></div></div></li>`;
     case "arrange":
       return `<li class="s">${n}<div><div class="ko">${esc(it.ko ?? "")}${it.change ? " <small>(필요하면 형태를 바꿀 것)</small>" : ""}</div><div class="bogi">${esc(it.bogi ?? "")}</div><div class="ln2"></div></div></li>`;
     case "fix":
-      return `<li class="s">${n}<div><div class="en">${rich(it.q)}</div><div class="fixln">틀린 말 ________________ → 고친 말 ________________</div></div></li>`;
+      return `<li class="s">${n}<div><div class="en">${rich(it.q)}</div>${gl}<div class="fixln">틀린 말 ________________ → 고친 말 ________________</div></div></li>`;
     case "tr":
-      return `<li class="s">${n}<div><div class="en">${rich(it.q)}</div><div class="ln2"></div><div class="ln2"></div></div></li>`;
+      return `<li class="s">${n}<div><div class="en">${rich(it.q)}</div>${gl}<div class="ln2"></div><div class="ln2"></div></div></li>`;
   }
 }
 
@@ -220,7 +227,7 @@ const HEAD_TIP: Partial<Record<EgHwItem["k"], string>> = {
   tr: "우리말로 해석하기",
 };
 
-function partBody(part: EgHwPart, list: EgHwItem[], start: number): string {
+function partBody(part: EgHwPart, list: EgHwItem[], start: number, gloss = true): string {
   let no = start;
   let html = "";
   let lastK = "";
@@ -242,7 +249,7 @@ function partBody(part: EgHwPart, list: EgHwItem[], start: number): string {
       grp = false;
       lastK = it.k;
     }
-    html += itemHtml(it, ++no);
+    html += itemHtml(it, ++no, gloss);
   }
   return html + close();
 }
@@ -252,7 +259,7 @@ function keyHtml(it: EgHwItem, no: number): string {
   return `<li><i>${no}</i><span>${rich(it.ans)}${extra}</span></li>`;
 }
 
-export function egHwHtml(g: EgGrade, wk: EgWeek, hw: EgHw, counts: Partial<EgHwCounts>, round: 1 | 2, name = ""): string {
+export function egHwHtml(g: EgGrade, wk: EgWeek, hw: EgHw, counts: Partial<EgHwCounts>, round: 1 | 2, name = "", gloss = true): string {
   const c = COLOR[g], tint = TINT[g];
   const wn = String(wk.n).padStart(2, "0");
   const parts = EG_HW_PARTS.filter((p) => (counts[p] ?? 0) > 0 && (hw[p]?.length ?? 0) > 0);
@@ -275,7 +282,7 @@ export function egHwHtml(g: EgGrade, wk: EgWeek, hw: EgHw, counts: Partial<EgHwC
         egHwTitle(p),
         `어구독 ${g} W${wn} ${egHwTitle(p)} ${tag}`,
         head(egHwTitle(p)) + info(list.length),
-        `<h2><span>${egHwTitle(p)}</span>${EG_HW_LABEL[p]} 숙제 <small>${EG_HW_DESC[p]} · ${list.length}문항</small></h2>${partBody(p, list, 0)}`,
+        `<h2><span>${egHwTitle(p)}</span>${EG_HW_LABEL[p]} 숙제 <small>${EG_HW_DESC[p]} · ${list.length}문항</small></h2>${partBody(p, list, 0, gloss)}`,
       ),
     )
     .join("\n");
@@ -315,6 +322,7 @@ li.w{display:grid;grid-template-columns:7mm auto 1fr;align-items:end;gap:2mm;fon
 li.s{display:grid;grid-template-columns:7mm 1fr;gap:1mm;font-size:10pt;line-height:1.6;padding:1mm 0;border-bottom:.3pt dashed #ddd}
 .pk{white-space:nowrap;border:.6pt solid #888;border-radius:2px;margin:0 1mm}.pk b{font-weight:600;padding:0 1.6mm}.pk b+b{border-left:.6pt solid #888}
 .blank{display:inline-block;min-width:26mm;border-bottom:.6pt solid #333;color:#999;font-size:8.5pt;padding:0 1mm}
+.gl{font-size:8pt;color:#666;line-height:1.5;margin:.6mm 0 .2mm;font-weight:400}.gl b{font-weight:600;color:#3a3a3a}.gl em{font-style:normal;white-space:nowrap}.gl span{margin:0 1.5mm;color:#bbb}
 .oxln,.fixln{display:block;color:#888;font-size:8.5pt;margin-top:.8mm}
 u{text-underline-offset:2px}
 .ko{font-weight:600}.ko small{font-weight:500;color:#888;font-size:8pt}

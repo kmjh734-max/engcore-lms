@@ -565,664 +565,3548 @@
   {
    "k": "pick",
    "q": "The violations of safety rules at the construction site near our school [ was / were ] reported after a careful inspection by officials from the city two weeks ago.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "safety rule",
+     "안전 규칙"
+    ],
+    [
+     "construction site",
+     "공사 현장"
+    ],
+    [
+     "report",
+     "보고하다"
+    ],
+    [
+     "careful",
+     "꼼꼼한"
+    ],
+    [
+     "inspection",
+     "점검, 검사"
+    ],
+    [
+     "official",
+     "공무원, 관리"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The perception of time among people in different cultures [ varies / vary ] much more than we usually expect, as sociologists have found in many recent studies across the world.",
-   "ans": "varies"
+   "ans": "varies",
+   "gl": [
+    [
+     "culture",
+     "문화"
+    ],
+    [
+     "usually",
+     "보통"
+    ],
+    [
+     "expect",
+     "예상하다"
+    ],
+    [
+     "sociologist",
+     "사회학자"
+    ],
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "study",
+     "연구"
+    ],
+    [
+     "across the world",
+     "전 세계에 걸쳐"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The decision of the students to start recycling programs in their classrooms [ have / has ] impressed many teachers and parents.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "decision",
+     "결정"
+    ],
+    [
+     "recycling program",
+     "재활용 활동"
+    ],
+    [
+     "impress",
+     "깊은 인상을 주다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Sprinkling a little salt on fresh fruit [ brings / bring ] out its natural sweetness and flavor.",
-   "ans": "brings"
+   "ans": "brings",
+   "gl": [
+    [
+     "natural",
+     "자연 그대로의"
+    ],
+    [
+     "sweetness",
+     "단맛"
+    ],
+    [
+     "flavor",
+     "풍미, 맛"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Whether the new rules will actually reduce violations of school policies [ remain / remains ] unclear to many teachers who have to implement them in their classrooms every day.",
-   "ans": "remains"
+   "ans": "remains",
+   "gl": [
+    [
+     "actually",
+     "실제로"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "policy",
+     "규정, 방침"
+    ],
+    [
+     "unclear",
+     "분명하지 않은"
+    ],
+    [
+     "implement",
+     "시행하다, 실행하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "That so many young people feel disconnected from their local communities [ worries / worry ] sociologists around the world.",
-   "ans": "worries"
+   "ans": "worries",
+   "gl": [
+    [
+     "local community",
+     "지역 사회"
+    ],
+    [
+     "sociologist",
+     "사회학자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Professionals who [ hopes / hope ] that their careers will miraculously change someday often do little to improve their situation.",
-   "ans": "hope"
+   "ans": "hope",
+   "gl": [
+    [
+     "professional",
+     "전문직 종사자"
+    ],
+    [
+     "career",
+     "경력, 직업"
+    ],
+    [
+     "someday",
+     "언젠가"
+    ],
+    [
+     "do little to",
+     "~하려고 거의 하지 않다"
+    ],
+    [
+     "improve",
+     "개선하다"
+    ],
+    [
+     "situation",
+     "상황"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Dr. Lee is one of the few scientists in the country who [ study / studies ] how people in different cultures perceive and allocate their time at work.",
-   "ans": "study"
+   "ans": "study",
+   "gl": [
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "allocate",
+     "(시간 등을) 배분하다, 할당하다"
+    ],
+    [
+     "at work",
+     "직장에서"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The company that hired the two engineers from the research labs [ is / are ] planning to open a new office in Busan to facilitate its overseas business.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "hire",
+     "고용하다"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "research lab",
+     "연구소"
+    ],
+    [
+     "facilitate",
+     "쉽게 하다, 촉진하다"
+    ],
+    [
+     "overseas",
+     "해외의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "About half of the plastic bottles collected at the beach last weekend [ was / were ] too damaged to recycle.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "plastic bottle",
+     "플라스틱 병"
+    ],
+    [
+     "collect",
+     "모으다, 수거하다"
+    ],
+    [
+     "damaged",
+     "손상된"
+    ],
+    [
+     "recycle",
+     "재활용하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The rest of the snacks prepared for the school festival [ were / was ] given to children at a nearby shelter.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "prepare",
+     "준비하다"
+    ],
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "nearby",
+     "근처의"
+    ],
+    [
+     "shelter",
+     "보호 시설, 쉼터"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Most of the damage caused by the heavy rain last night [ was / were ] found in the older parts of the city, where the roads had already deteriorated.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "damage",
+     "피해, 손상"
+    ],
+    [
+     "cause",
+     "일으키다"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ],
+    [
+     "deteriorate",
+     "낡다, 악화되다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The number of informants who report illegal activities at large companies to the police [ have / has ] risen sharply in recent years, according to a new government report.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "report A to B",
+     "A를 B에 신고하다"
+    ],
+    [
+     "illegal",
+     "불법의"
+    ],
+    [
+     "rise sharply",
+     "급격히 늘다"
+    ],
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "government",
+     "정부"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A number of professionals unsatisfied with their jobs [ is / are ] looking for roles in different fields rather than retaining their current positions.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "professional",
+     "전문직 종사자"
+    ],
+    [
+     "look for",
+     "찾다"
+    ],
+    [
+     "field",
+     "분야"
+    ],
+    [
+     "role",
+     "자리, 역할"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ],
+    [
+     "retain",
+     "유지하다"
+    ],
+    [
+     "current position",
+     "현재 자리"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Recently a number of citizens in our neighborhood [ have / has ] complained about the noise from the new factory.",
-   "ans": "have"
+   "ans": "have",
+   "gl": [
+    [
+     "recently",
+     "최근에"
+    ],
+    [
+     "neighborhood",
+     "동네"
+    ],
+    [
+     "complain about",
+     "~에 대해 불평하다"
+    ],
+    [
+     "noise",
+     "소음"
+    ],
+    [
+     "factory",
+     "공장"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every violation of the safety rules in the factory [ are / is ] recorded, as the new regulations require.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "safety rule",
+     "안전 규칙"
+    ],
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "record",
+     "기록하다"
+    ],
+    [
+     "regulation",
+     "규정"
+    ],
+    [
+     "require",
+     "요구하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Each of the students who joined the volunteer program at the local hospital last summer [ was / were ] given a certificate at the end of the year.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "join",
+     "참여하다"
+    ],
+    [
+     "volunteer program",
+     "봉사 활동"
+    ],
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "certificate",
+     "수료증, 증명서"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every boy and girl in the village [ learn / learns ] to swim before the age of ten.",
-   "ans": "learns"
+   "ans": "learns",
+   "gl": [
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "before the age of ten",
+     "열 살이 되기 전에"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Either the coach or the players [ has / have ] to explain why the team lost so many games this season.",
-   "ans": "have"
+   "ans": "have",
+   "gl": [
+    [
+     "coach",
+     "감독, 코치"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "season",
+     "시즌, (경기) 철"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The students as well as their teacher [ were / was ] surprised by how quickly the plants grew.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "surprised",
+     "놀란"
+    ],
+    [
+     "plant",
+     "식물"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Neither the scientists in the lab nor their director [ were / was ] able to explain the strange results.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "lab",
+     "실험실"
+    ],
+    [
+     "director",
+     "소장, 책임자"
+    ],
+    [
+     "strange",
+     "이상한"
+    ],
+    [
+     "result",
+     "결과"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Fifty kilometers [ is / are ] a reasonable distance to cover by bike in a single day.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "reasonable",
+     "적당한, 무리 없는"
+    ],
+    [
+     "distance",
+     "거리"
+    ],
+    [
+     "cover",
+     "(거리를) 가다"
+    ],
+    [
+     "in a single day",
+     "하루 만에"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Thirty thousand won [ were / was ] the price of the concert ticket my sister bought online last month.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "concert ticket",
+     "공연 표"
+    ],
+    [
+     "online",
+     "인터넷으로"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Three months [ is / are ] not enough time to integrate a complex new habit into your daily life.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "complex",
+     "복잡한"
+    ],
+    [
+     "habit",
+     "습관"
+    ],
+    [
+     "daily life",
+     "일상생활"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The young in many cities [ spends / spend ] more time on their phones than on face-to-face conversations.",
-   "ans": "spend"
+   "ans": "spend",
+   "gl": [
+    [
+     "face-to-face",
+     "얼굴을 맞댄"
+    ],
+    [
+     "conversation",
+     "대화"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The injured from the accident on the highway [ were / was ] taken to the nearest hospital by helicopter.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "accident",
+     "사고"
+    ],
+    [
+     "highway",
+     "고속도로"
+    ],
+    [
+     "nearest",
+     "가장 가까운"
+    ],
+    [
+     "helicopter",
+     "헬리콥터"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "In many countries, the elderly who live alone [ need / needs ] regular visits from social workers and volunteers to prevent loneliness and depression.",
-   "ans": "need"
+   "ans": "need",
+   "gl": [
+    [
+     "regular",
+     "정기적인"
+    ],
+    [
+     "social worker",
+     "사회복지사"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "prevent",
+     "막다"
+    ],
+    [
+     "loneliness",
+     "외로움"
+    ],
+    [
+     "depression",
+     "우울증"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ is / are ] a number of reasons why many professionals stay in jobs that they do not really like, such as a strong fear of change.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "reason",
+     "이유"
+    ],
+    [
+     "professional",
+     "전문직 종사자"
+    ],
+    [
+     "such as",
+     "~와 같은"
+    ],
+    [
+     "fear of change",
+     "변화에 대한 두려움"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Next to the two tall towers in the center of the city [ stands / stand ] a small church built in the 1800s.",
-   "ans": "stands"
+   "ans": "stands",
+   "gl": [
+    [
+     "next to",
+     "~ 옆에"
+    ],
+    [
+     "tower",
+     "탑"
+    ],
+    [
+     "in the center of",
+     "~의 한가운데에"
+    ],
+    [
+     "church",
+     "교회"
+    ],
+    [
+     "built in the 1800s",
+     "1800년대에 지어진"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ were / was ] little evidence that the new medicine had induced any serious side effects in patients during the prolonged test period.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "evidence",
+     "증거"
+    ],
+    [
+     "medicine",
+     "약"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "side effect",
+     "부작용"
+    ],
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "prolonged",
+     "오래 계속된"
+    ],
+    [
+     "test period",
+     "시험 기간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The sense of accomplishment that comes from small daily successes <u>keeps</u> students motivated throughout the semester.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "sense",
+     "느낌, 감각"
+    ],
+    [
+     "daily",
+     "매일의"
+    ],
+    [
+     "success",
+     "성공"
+    ],
+    [
+     "motivated",
+     "의욕이 있는"
+    ],
+    [
+     "throughout",
+     "~ 내내"
+    ],
+    [
+     "semester",
+     "학기"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The keys to building a healthy friendship between two different people <u>is</u> honesty, patience, and trust.",
-   "ans": "X → are"
+   "ans": "X → are",
+   "gl": [
+    [
+     "key",
+     "비결, 열쇠"
+    ],
+    [
+     "build",
+     "쌓다"
+    ],
+    [
+     "healthy",
+     "건강한"
+    ],
+    [
+     "friendship",
+     "우정"
+    ],
+    [
+     "honesty",
+     "정직"
+    ],
+    [
+     "patience",
+     "인내"
+    ],
+    [
+     "trust",
+     "신뢰"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Exposing young children to many different languages at an early age <u>help</u> them develop listening skills.",
-   "ans": "X → helps"
+   "ans": "X → helps",
+   "gl": [
+    [
+     "at an early age",
+     "어린 나이에"
+    ],
+    [
+     "develop",
+     "기르다, 발달시키다"
+    ],
+    [
+     "listening skill",
+     "듣기 능력"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "How the brain stores memories during sleep <u>remains</u> one of the greatest mysteries of modern science.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "brain",
+     "뇌"
+    ],
+    [
+     "store",
+     "저장하다"
+    ],
+    [
+     "memory",
+     "기억"
+    ],
+    [
+     "mystery",
+     "수수께끼"
+    ],
+    [
+     "modern science",
+     "현대 과학"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Employees who <u>fear</u> reprisals from their managers rarely report the violations they have witnessed at work, even when the law protects them.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "employee",
+     "직원"
+    ],
+    [
+     "reprisal",
+     "보복"
+    ],
+    [
+     "manager",
+     "관리자, 상사"
+    ],
+    [
+     "rarely",
+     "거의 ~하지 않다"
+    ],
+    [
+     "report",
+     "신고하다"
+    ],
+    [
+     "witness",
+     "목격하다"
+    ],
+    [
+     "law",
+     "법"
+    ],
+    [
+     "protect",
+     "보호하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "My aunt is one of the doctors who <u>works</u> at the new hospital downtown.",
-   "ans": "X → work"
+   "ans": "X → work",
+   "gl": [
+    [
+     "aunt",
+     "이모, 고모"
+    ],
+    [
+     "downtown",
+     "시내에"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Half of the students in my class <u>has</u> already finished the science project due next Friday.",
-   "ans": "X → have"
+   "ans": "X → have",
+   "gl": [
+    [
+     "science project",
+     "과학 과제"
+    ],
+    [
+     "due",
+     "(제출) 기한인"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "About 70 percent of the Earth’s surface <u>is</u> covered with water, most of which is too salty to drink.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "surface",
+     "표면"
+    ],
+    [
+     "covered with",
+     "~로 덮인"
+    ],
+    [
+     "salty",
+     "짠"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The number of cases of corporate misconduct that came to light <u>have</u> increased dramatically over the last ten years, according to the latest government report.",
-   "ans": "X → has"
+   "ans": "X → has",
+   "gl": [
+    [
+     "case",
+     "사례, 사건"
+    ],
+    [
+     "corporate",
+     "기업의"
+    ],
+    [
+     "come to light",
+     "드러나다, 밝혀지다"
+    ],
+    [
+     "increase",
+     "증가하다"
+    ],
+    [
+     "dramatically",
+     "극적으로, 크게"
+    ],
+    [
+     "latest",
+     "최신의"
+    ],
+    [
+     "government report",
+     "정부 보고서"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A number of companies in the region <u>have</u> introduced strong programs to protect informants who expose illegal practices.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "company",
+     "회사"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "introduce",
+     "도입하다"
+    ],
+    [
+     "protect",
+     "보호하다"
+    ],
+    [
+     "illegal practice",
+     "불법 행위"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Each of the informants <u>was</u> given a new identity to stay safe from possible reprisals.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "safe",
+     "안전한"
+    ],
+    [
+     "possible",
+     "있을 수 있는"
+    ],
+    [
+     "reprisal",
+     "보복"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Every member of the drama club <u>have</u> to attend the meeting on Friday.",
-   "ans": "X → has"
+   "ans": "X → has",
+   "gl": [
+    [
+     "member",
+     "회원"
+    ],
+    [
+     "drama club",
+     "연극부"
+    ],
+    [
+     "attend",
+     "참석하다"
+    ],
+    [
+     "meeting",
+     "모임, 회의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Both the teacher and the students <u>was</u> skeptical about the results of the online survey.",
-   "ans": "X → were"
+   "ans": "X → were",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "online survey",
+     "온라인 설문 조사"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The coach as well as the players <u>were</u> disappointed with the result of the match.",
-   "ans": "X → was"
+   "ans": "X → was",
+   "gl": [
+    [
+     "coach",
+     "감독, 코치"
+    ],
+    [
+     "disappointed",
+     "실망한"
+    ],
+    [
+     "match",
+     "경기"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Two hundred dollars <u>are</u> too much to pay for a pair of running shoes.",
-   "ans": "X → is"
+   "ans": "X → is",
+   "gl": [
+    [
+     "dollar",
+     "달러"
+    ],
+    [
+     "running shoes",
+     "운동화"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Twenty minutes <u>is</u> all the time you need to finish this short reading test.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "reading test",
+     "읽기 시험"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The rich <u>has</u> a responsibility to help those who cannot afford basic medical care.",
-   "ans": "X → have"
+   "ans": "X → have",
+   "gl": [
+    [
+     "responsibility",
+     "책임"
+    ],
+    [
+     "afford",
+     "(비용을) 감당하다"
+    ],
+    [
+     "basic medical care",
+     "기본적인 의료 서비스"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The unemployed in the region <u>are</u> able to take free job training courses at the community center, which is fully funded by the municipal government.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "job training course",
+     "직업 훈련 과정"
+    ],
+    [
+     "community center",
+     "주민 센터"
+    ],
+    [
+     "fully",
+     "전액, 완전히"
+    ],
+    [
+     "fund",
+     "자금을 대다"
+    ],
+    [
+     "municipal government",
+     "시 정부"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "There <u>is</u> several ways to protect informants who expose misconduct in large companies.",
-   "ans": "X → are"
+   "ans": "X → are",
+   "gl": [
+    [
+     "protect",
+     "보호하다"
+    ],
+    [
+     "large company",
+     "대기업"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Behind the old library <u>stand</u> three tall trees that were planted by the school’s first students.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "behind",
+     "~ 뒤에"
+    ],
+    [
+     "library",
+     "도서관"
+    ],
+    [
+     "plant",
+     "심다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The rise of online learning platforms over the past few years <u>①has</u> changed how students study. Watching short videos before class <u>②helps</u> many learners understand difficult ideas, and the number of schools using such videos <u>③are</u> growing. However, some of the teachers who <u>④use</u> these platforms say that what students really need <u>⑤is</u> more face-to-face discussion.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "rise",
+     "증가, 성장"
+    ],
+    [
+     "over the past few years",
+     "지난 몇 년에 걸쳐"
+    ],
+    [
+     "online learning platform",
+     "온라인 학습 플랫폼"
+    ],
+    [
+     "learner",
+     "학습자"
+    ],
+    [
+     "such",
+     "그러한"
+    ],
+    [
+     "face-to-face discussion",
+     "얼굴을 맞댄 토론"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Among unsatisfied workers <u>①are</u> a common belief that a perfect job will appear someday. Many of them <u>②search</u> for roles with similar titles, but changing companies without a new approach rarely <u>③solves</u> the problem. What they need <u>④is</u> a new way of thinking, and each of their efforts <u>⑤has</u> to start with a clear goal.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "common belief",
+     "흔한 믿음"
+    ],
+    [
+     "perfect job",
+     "완벽한 직업"
+    ],
+    [
+     "appear",
+     "나타나다"
+    ],
+    [
+     "role",
+     "역할, 자리"
+    ],
+    [
+     "similar title",
+     "비슷한 직함"
+    ],
+    [
+     "rarely",
+     "거의 ~않다"
+    ],
+    [
+     "effort",
+     "노력"
+    ],
+    [
+     "clear goal",
+     "분명한 목표"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Every culture <u>①has</u> its own way of dividing time into units such as days, weeks, and months. In most countries, a week <u>②consists</u> of seven days, but the calendars of some ancient societies <u>③were</u> based on cycles of five or ten days. These differences <u>④show</u> that the seven-day week is not natural, and how we organize our days <u>⑤depend</u> largely on tradition.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "divide A into B",
+     "A를 B로 나누다"
+    ],
+    [
+     "unit",
+     "단위"
+    ],
+    [
+     "calendar",
+     "달력"
+    ],
+    [
+     "ancient society",
+     "고대 사회"
+    ],
+    [
+     "based on",
+     "~에 바탕을 둔"
+    ],
+    [
+     "cycle",
+     "주기"
+    ],
+    [
+     "difference",
+     "차이"
+    ],
+    [
+     "natural",
+     "자연스러운"
+    ],
+    [
+     "organize",
+     "짜다, 정리하다"
+    ],
+    [
+     "largely",
+     "주로"
+    ],
+    [
+     "tradition",
+     "전통"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The number of informants who <u>①report</u> illegal activities <u>②have</u> increased, and protecting these people <u>③is</u> now a major issue. A number of countries <u>④have</u> passed new laws, and either the government or the company <u>⑤is</u> responsible for keeping them safe.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "illegal activity",
+     "불법 행위"
+    ],
+    [
+     "protect",
+     "보호하다"
+    ],
+    [
+     "major issue",
+     "주요 문제"
+    ],
+    [
+     "pass a law",
+     "법을 통과시키다"
+    ],
+    [
+     "responsible for",
+     "~에 책임이 있는"
+    ],
+    [
+     "keep A safe",
+     "A를 안전하게 지키다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The young <u>①tend</u> to accept new technology faster than older people, but there <u>②are</u> many seniors who <u>③enjoy</u> learning new skills. In fact, about 40 percent of the people taking our computer classes <u>④is</u> over sixty, and each of them <u>⑤brings</u> great energy to class.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "accept",
+     "받아들이다"
+    ],
+    [
+     "technology",
+     "기술"
+    ],
+    [
+     "senior",
+     "노인, 어르신"
+    ],
+    [
+     "skill",
+     "기술"
+    ],
+    [
+     "in fact",
+     "사실"
+    ],
+    [
+     "over sixty",
+     "예순이 넘은"
+    ],
+    [
+     "energy",
+     "활기"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Five dollars <u>①is</u> not a lot of money, but small amounts <u>②add</u> up quickly. Buying a coffee on the way to school every day <u>③mean</u> spending more than a hundred dollars a month. Most of that money <u>④is</u> spent without much thought, and saving even half of these small amounts <u>⑤makes</u> a big difference.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "amount",
+     "액수, 양"
+    ],
+    [
+     "on the way to",
+     "~로 가는 길에"
+    ],
+    [
+     "spend",
+     "(돈을) 쓰다"
+    ],
+    [
+     "without much thought",
+     "별 생각 없이"
+    ],
+    [
+     "save",
+     "아끼다, 모으다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Sociologists who <u>①study</u> time argue that many of our daily routines <u>②are</u> social creations rather than natural facts. The idea that we should work from nine to five <u>③comes</u> from tradition, not nature. Similarly, the reasons why most people <u>④retire</u> at sixty-five <u>⑤has</u> more to do with history than with biology.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "sociologist",
+     "사회학자"
+    ],
+    [
+     "argue",
+     "주장하다"
+    ],
+    [
+     "daily routine",
+     "일상의 일과"
+    ],
+    [
+     "social creation",
+     "사회가 만든 것"
+    ],
+    [
+     "natural fact",
+     "자연적 사실"
+    ],
+    [
+     "tradition",
+     "전통"
+    ],
+    [
+     "nature",
+     "자연"
+    ],
+    [
+     "similarly",
+     "마찬가지로"
+    ],
+    [
+     "biology",
+     "생물학"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Fantasies about a perfect future <u>①gives</u> us a false sense of accomplishment and can undermine our motivation to work. When the idea of a goal <u>②is</u> disconnected from daily reality, neither our plans nor our motivation <u>③lasts</u> long. Research on such fantasies <u>④suggests</u> that people who <u>⑤picture</u> only success put in less effort.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "fantasy",
+     "공상"
+    ],
+    [
+     "perfect",
+     "완벽한"
+    ],
+    [
+     "false",
+     "잘못된, 거짓의"
+    ],
+    [
+     "sense",
+     "느낌"
+    ],
+    [
+     "undermine",
+     "약화시키다"
+    ],
+    [
+     "motivation",
+     "동기, 의욕"
+    ],
+    [
+     "goal",
+     "목표"
+    ],
+    [
+     "reality",
+     "현실"
+    ],
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "put in effort",
+     "노력을 들이다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The citizens of our town <u>①are</u> proud of the old bridge that <u>②crosses</u> the river. On the other side of the bridge <u>③stands</u> a small museum, and every visitor <u>④receive</u> a free map of the area. Two kilometers <u>⑤is</u> not a long distance, so most visitors walk there from the station.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "proud of",
+     "~을 자랑스러워하는"
+    ],
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "on the other side of",
+     "~의 건너편에"
+    ],
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "area",
+     "지역"
+    ],
+    [
+     "distance",
+     "거리"
+    ],
+    [
+     "station",
+     "역"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Learning about other cultures and languages <u>①helps</u> us become global citizens who understand people from different backgrounds. The connections between people around the world <u>②grows</u> stronger every year, and the challenges we face <u>③are</u> shared by everyone. This does not mean that our other identities <u>④disappear</u>; instead, global citizenship <u>⑤is</u> added on top of them.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "culture",
+     "문화"
+    ],
+    [
+     "global",
+     "세계적인"
+    ],
+    [
+     "background",
+     "배경"
+    ],
+    [
+     "connection",
+     "연결, 관계"
+    ],
+    [
+     "challenge",
+     "어려운 과제"
+    ],
+    [
+     "face",
+     "직면하다"
+    ],
+    [
+     "share",
+     "함께 겪다"
+    ],
+    [
+     "instead",
+     "대신에"
+    ],
+    [
+     "add A on top of B",
+     "A를 B 위에 더하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The photographs of endangered animals taken by the young photographer [ has / have ] won several prominent international awards this year.",
-   "ans": "have"
+   "ans": "have",
+   "gl": [
+    [
+     "photograph",
+     "사진"
+    ],
+    [
+     "endangered animal",
+     "멸종 위기 동물"
+    ],
+    [
+     "photographer",
+     "사진작가"
+    ],
+    [
+     "several",
+     "여러"
+    ],
+    [
+     "prominent",
+     "저명한, 유명한"
+    ],
+    [
+     "international award",
+     "국제적인 상"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The main purpose of the new regulations about using phones in the classrooms [ is / are ] to help students concentrate during lessons.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "main purpose",
+     "주된 목적"
+    ],
+    [
+     "regulation",
+     "규정"
+    ],
+    [
+     "concentrate",
+     "집중하다"
+    ],
+    [
+     "lesson",
+     "수업"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The traditions that the residents of this small island have retained for centuries [ attracts / attract ] thousands of tourists every summer.",
-   "ans": "attract"
+   "ans": "attract",
+   "gl": [
+    [
+     "tradition",
+     "전통"
+    ],
+    [
+     "resident",
+     "주민"
+    ],
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "retain",
+     "지키다, 유지하다"
+    ],
+    [
+     "for centuries",
+     "수 세기 동안"
+    ],
+    [
+     "tourist",
+     "관광객"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Keeping a record of the money you spend on snacks and drinks [ shows / show ] you how quickly small expenses grow into a substantial amount over a month.",
-   "ans": "shows"
+   "ans": "shows",
+   "gl": [
+    [
+     "keep a record of",
+     "~을 기록하다"
+    ],
+    [
+     "expense",
+     "지출, 비용"
+    ],
+    [
+     "grow into",
+     "~으로 불어나다"
+    ],
+    [
+     "substantial",
+     "상당한"
+    ],
+    [
+     "amount",
+     "액수"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Whether the city will build a new bridge over the river [ depend / depends ] on the results of the safety inspection.",
-   "ans": "depends"
+   "ans": "depends",
+   "gl": [
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "safety inspection",
+     "안전 점검"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "What many teenagers want from their parents during stressful exam periods [ is / are ] not advice but quiet support.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "teenager",
+     "10대"
+    ],
+    [
+     "stressful",
+     "스트레스가 많은"
+    ],
+    [
+     "exam period",
+     "시험 기간"
+    ],
+    [
+     "advice",
+     "충고"
+    ],
+    [
+     "support",
+     "지지, 도움"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Teachers who [ encourages / encourage ] students to ask questions in class often see a substantial improvement in their motivation.",
-   "ans": "encourage"
+   "ans": "encourage",
+   "gl": [
+    [
+     "substantial",
+     "상당한"
+    ],
+    [
+     "improvement",
+     "향상"
+    ],
+    [
+     "motivation",
+     "의욕"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "One of the few museums in the country that offer free guided tours in five languages [ is / are ] located in our city.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "offer",
+     "제공하다"
+    ],
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "guided tour",
+     "안내원이 딸린 관람"
+    ],
+    [
+     "located in",
+     "~에 있는"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The informant who exposed the violations at the two factories [ has / have ] asked the police for protection from possible reprisals.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "ask A for B",
+     "A에게 B를 요청하다"
+    ],
+    [
+     "protection",
+     "보호"
+    ],
+    [
+     "possible",
+     "있을 수 있는"
+    ],
+    [
+     "reprisal",
+     "보복"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Two-thirds of the volunteers at the festival [ was / were ] high school students who had applied through the municipal website.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "apply",
+     "신청하다, 지원하다"
+    ],
+    [
+     "municipal",
+     "시(市)의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Some of the information on the government’s website [ is / are ] out of date and needs to be verified before students use it.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "out of date",
+     "오래된, 낡은"
+    ],
+    [
+     "verify",
+     "확인하다, 검증하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Most of the trees planted along the river last spring [ has / have ] grown much taller than the city expected.",
-   "ans": "have"
+   "ans": "have",
+   "gl": [
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "along the river",
+     "강을 따라"
+    ],
+    [
+     "expect",
+     "예상하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The number of teenagers in Korea who read printed newspapers every day [ is / are ] much smaller than it was twenty years ago, before smartphones became so common.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "teenager",
+     "10대"
+    ],
+    [
+     "printed newspaper",
+     "종이 신문"
+    ],
+    [
+     "common",
+     "흔한"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A number of parents at the meeting [ was / were ] skeptical about the plan to start classes an hour earlier.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "plan",
+     "계획"
+    ],
+    [
+     "an hour earlier",
+     "한 시간 더 일찍"
+    ],
+    [
+     "meeting",
+     "모임, 회의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The number of mistakes in your essay [ drops / drop ] sharply when you read it aloud before submitting it.",
-   "ans": "drops"
+   "ans": "drops",
+   "gl": [
+    [
+     "mistake",
+     "실수"
+    ],
+    [
+     "essay",
+     "에세이, 글"
+    ],
+    [
+     "sharply",
+     "급격히"
+    ],
+    [
+     "aloud",
+     "소리 내어"
+    ],
+    [
+     "submit",
+     "제출하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Each of the paintings in the exhibition [ tell / tells ] a different story about life in the village a hundred years ago, when most families depended on agricultural work.",
-   "ans": "tells"
+   "ans": "tells",
+   "gl": [
+    [
+     "painting",
+     "그림"
+    ],
+    [
+     "exhibition",
+     "전시회"
+    ],
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "depend on",
+     "~에 의존하다"
+    ],
+    [
+     "agricultural",
+     "농업의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every room in the renovated dormitory [ comes / come ] with a desk, a bookshelf, and a small refrigerator for students.",
-   "ans": "comes"
+   "ans": "comes",
+   "gl": [
+    [
+     "renovated",
+     "새로 단장한, 개조한"
+    ],
+    [
+     "dormitory",
+     "기숙사"
+    ],
+    [
+     "bookshelf",
+     "책장"
+    ],
+    [
+     "refrigerator",
+     "냉장고"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every teacher and student at our school [ were / was ] asked to fill out a survey about the new lunch menu that started last month.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "fill out",
+     "(서류를) 작성하다"
+    ],
+    [
+     "lunch menu",
+     "점심 식단"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Neither the students nor their teacher [ knows / know ] exactly when the new library will open to the public.",
-   "ans": "knows"
+   "ans": "knows",
+   "gl": [
+    [
+     "exactly",
+     "정확히"
+    ],
+    [
+     "library",
+     "도서관"
+    ],
+    [
+     "the public",
+     "일반 사람들"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Either your parents or your homeroom teacher [ have / has ] to sign the permission form before you can participate in the field trip to the science museum next week.",
-   "ans": "has"
+   "ans": "has",
+   "gl": [
+    [
+     "homeroom teacher",
+     "담임 선생님"
+    ],
+    [
+     "sign",
+     "서명하다"
+    ],
+    [
+     "permission form",
+     "허락서"
+    ],
+    [
+     "participate in",
+     "~에 참가하다"
+    ],
+    [
+     "field trip",
+     "현장 학습"
+    ],
+    [
+     "science museum",
+     "과학관"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The players as well as their coach [ want / wants ] to watch the video of the final match again to analyze their mistakes thoroughly.",
-   "ans": "want"
+   "ans": "want",
+   "gl": [
+    [
+     "final match",
+     "결승전"
+    ],
+    [
+     "analyze",
+     "분석하다"
+    ],
+    [
+     "thoroughly",
+     "철저히"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Both the quality of the food and the friendly service [ makes / make ] this small restaurant popular with local residents.",
-   "ans": "make"
+   "ans": "make",
+   "gl": [
+    [
+     "quality",
+     "질"
+    ],
+    [
+     "friendly service",
+     "친절한 서비스"
+    ],
+    [
+     "popular with",
+     "~에게 인기 있는"
+    ],
+    [
+     "local resident",
+     "지역 주민"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Ten kilometers [ is / are ] a long way to run for students who have never joined a marathon before.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "a long way",
+     "먼 거리"
+    ],
+    [
+     "marathon",
+     "마라톤"
+    ],
+    [
+     "join",
+     "참가하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Three years [ were / was ] the time it took the scientists to demonstrate that the new vaccine was safe for children.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "vaccine",
+     "백신"
+    ],
+    [
+     "safe for",
+     "~에게 안전한"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Twenty dollars [ seems / seem ] a fair price for a book that students will use for the whole semester.",
-   "ans": "seems"
+   "ans": "seems",
+   "gl": [
+    [
+     "fair price",
+     "적당한 가격"
+    ],
+    [
+     "whole",
+     "전체의"
+    ],
+    [
+     "semester",
+     "학기"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The wealthy in this region [ donates / donate ] large amounts of money to local schools and hospitals every year.",
-   "ans": "donate"
+   "ans": "donate",
+   "gl": [
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "amount",
+     "액수"
+    ],
+    [
+     "local",
+     "지역의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The elderly who live in the countryside often [ feel / feels ] disconnected from their families in big cities.",
-   "ans": "feel"
+   "ans": "feel",
+   "gl": [
+    [
+     "countryside",
+     "시골"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ is / are ] several reasons why the city council rejected the plan to build a new stadium near the river.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "city council",
+     "시 의회"
+    ],
+    [
+     "reject",
+     "거절하다"
+    ],
+    [
+     "stadium",
+     "경기장"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "On the wall of the main hall [ hangs / hang ] several old photographs of the school’s first graduates.",
-   "ans": "hang"
+   "ans": "hang",
+   "gl": [
+    [
+     "on the wall",
+     "벽에"
+    ],
+    [
+     "main hall",
+     "본관 강당"
+    ],
+    [
+     "photograph",
+     "사진"
+    ],
+    [
+     "graduate",
+     "졸업생"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Most teenagers don’t like waking up early on weekends, nor [ do / does ] their parents, who work hard all week and look forward to a long, quiet morning.",
-   "ans": "do"
+   "ans": "do",
+   "gl": [
+    [
+     "teenager",
+     "10대"
+    ],
+    [
+     "wake up",
+     "잠에서 깨다"
+    ],
+    [
+     "all week",
+     "일주일 내내"
+    ],
+    [
+     "quiet",
+     "조용한"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The results of the preliminary experiment carried out by the students <u>was</u> published in a science magazine for teenagers.",
-   "ans": "X → were"
+   "ans": "X → were",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "preliminary",
+     "예비의"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "carry out",
+     "실시하다"
+    ],
+    [
+     "publish",
+     "싣다, 출판하다"
+    ],
+    [
+     "magazine",
+     "잡지"
+    ],
+    [
+     "teenager",
+     "10대"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The bridge between the two villages on opposite sides of the river <u>needs</u> to be repaired before the rainy season.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "opposite",
+     "맞은편의"
+    ],
+    [
+     "repair",
+     "수리하다"
+    ],
+    [
+     "rainy season",
+     "장마철"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Learning to play a musical instrument as a child <u>improve</u> both memory and concentration in later life.",
-   "ans": "X → improves"
+   "ans": "X → improves",
+   "gl": [
+    [
+     "musical instrument",
+     "악기"
+    ],
+    [
+     "as a child",
+     "어릴 때"
+    ],
+    [
+     "memory",
+     "기억력"
+    ],
+    [
+     "concentration",
+     "집중력"
+    ],
+    [
+     "later life",
+     "훗날, 나중의 삶"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "How people in different countries celebrate the new year <u>reveals</u> a great deal about their traditional values.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "celebrate",
+     "기념하다, 축하하다"
+    ],
+    [
+     "a great deal",
+     "많은 것"
+    ],
+    [
+     "traditional values",
+     "전통적 가치관"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Students who <u>volunteers</u> at the animal shelter on weekends learn a lot about responsibility and patience.",
-   "ans": "X → volunteer"
+   "ans": "X → volunteer",
+   "gl": [
+    [
+     "animal shelter",
+     "동물 보호소"
+    ],
+    [
+     "on weekends",
+     "주말마다"
+    ],
+    [
+     "responsibility",
+     "책임감"
+    ],
+    [
+     "patience",
+     "인내심"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The researcher who leads the two teams studying sleep habits <u>has</u> published a new report on teenagers who use their phones late at night.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "researcher",
+     "연구원"
+    ],
+    [
+     "lead",
+     "이끌다"
+    ],
+    [
+     "sleep habit",
+     "수면 습관"
+    ],
+    [
+     "publish",
+     "발표하다"
+    ],
+    [
+     "report",
+     "보고서"
+    ],
+    [
+     "late at night",
+     "밤늦게"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Half of the money collected at the charity concert <u>were</u> sent to families who had lost their homes in the flood.",
-   "ans": "X → was"
+   "ans": "X → was",
+   "gl": [
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "charity concert",
+     "자선 공연"
+    ],
+    [
+     "lose one's home",
+     "집을 잃다"
+    ],
+    [
+     "flood",
+     "홍수"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "About 60 percent of the participants in the survey <u>say</u> that they feel tired during morning classes.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "survey",
+     "설문 조사"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The number of foreign tourists visiting our city <u>have</u> doubled since the new airport and other infrastructure were completed three years ago.",
-   "ans": "X → has"
+   "ans": "X → has",
+   "gl": [
+    [
+     "foreign tourist",
+     "외국인 관광객"
+    ],
+    [
+     "double",
+     "두 배가 되다"
+    ],
+    [
+     "airport",
+     "공항"
+    ],
+    [
+     "infrastructure",
+     "기반 시설"
+    ],
+    [
+     "complete",
+     "완공하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A number of students in the drama club <u>have</u> decided to perform their own play at the school festival.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "drama club",
+     "연극부"
+    ],
+    [
+     "decide",
+     "결정하다"
+    ],
+    [
+     "perform",
+     "공연하다"
+    ],
+    [
+     "their own",
+     "자신들만의"
+    ],
+    [
+     "play",
+     "연극"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Each of the three candidates <u>have</u> to give a concise speech in front of the whole school on Monday morning.",
-   "ans": "X → has"
+   "ans": "X → has",
+   "gl": [
+    [
+     "candidate",
+     "후보"
+    ],
+    [
+     "give a speech",
+     "연설하다"
+    ],
+    [
+     "concise",
+     "간결한"
+    ],
+    [
+     "in front of",
+     "~의 앞에서"
+    ],
+    [
+     "whole school",
+     "전교생"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Every window in the classroom <u>was</u> left open during the lunch break, so the room was freezing.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "left open",
+     "열린 채로 둔"
+    ],
+    [
+     "lunch break",
+     "점심시간"
+    ],
+    [
+     "freezing",
+     "몹시 추운"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Either the principal or the teachers <u>is</u> going to announce the results of the contest this afternoon.",
-   "ans": "X → are"
+   "ans": "X → are",
+   "gl": [
+    [
+     "principal",
+     "교장 선생님"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ],
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "contest",
+     "대회"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Neither my parents nor my brother <u>was</u> at home when the package from my aunt finally arrived.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "package",
+     "소포"
+    ],
+    [
+     "finally",
+     "마침내"
+    ],
+    [
+     "arrive",
+     "도착하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Five hundred meters <u>are</u> the distance between our school and the nearest subway station.",
-   "ans": "X → is"
+   "ans": "X → is",
+   "gl": [
+    [
+     "distance",
+     "거리"
+    ],
+    [
+     "nearest",
+     "가장 가까운"
+    ],
+    [
+     "subway station",
+     "지하철역"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Ten thousand won <u>is</u> what most students in our class spend on snacks every week.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "snack",
+     "간식"
+    ],
+    [
+     "spend",
+     "(돈을) 쓰다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The homeless in our city <u>needs</u> more than food; they also need warm places to sleep in winter.",
-   "ans": "X → need"
+   "ans": "X → need",
+   "gl": [
+    [
+     "more than",
+     "~ 이상의 것"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The poor <u>are</u> often the first to suffer when the prices of basic goods rise suddenly.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "suffer",
+     "고통받다"
+    ],
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "basic goods",
+     "생필품"
+    ],
+    [
+     "rise",
+     "오르다"
+    ],
+    [
+     "suddenly",
+     "갑자기"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "There <u>is</u> many fundamental questions about the universe that science still cannot answer.",
-   "ans": "X → are"
+   "ans": "X → are",
+   "gl": [
+    [
+     "universe",
+     "우주"
+    ],
+    [
+     "science",
+     "과학"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "At the end of the hallway <u>are</u> two small rooms where students can study quietly after school without being disturbed by the noise from the gym.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "at the end of",
+     "~의 끝에"
+    ],
+    [
+     "hallway",
+     "복도"
+    ],
+    [
+     "quietly",
+     "조용히"
+    ],
+    [
+     "disturb",
+     "방해하다"
+    ],
+    [
+     "noise",
+     "소음"
+    ],
+    [
+     "gym",
+     "체육관"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The students in our science club <u>①have</u> started a project on the river near our school. Measuring the water quality every week <u>②takes</u> a lot of time, but the samples they collect <u>③reveals</u> clear changes in pollutant levels. Each of the members <u>④writes</u> a short report, and what surprises them most <u>⑤is</u> how quickly the river recovers after heavy rain.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "science club",
+     "과학 동아리"
+    ],
+    [
+     "project",
+     "프로젝트, 과제"
+    ],
+    [
+     "measure",
+     "측정하다"
+    ],
+    [
+     "water quality",
+     "수질"
+    ],
+    [
+     "sample",
+     "표본"
+    ],
+    [
+     "collect",
+     "채집하다"
+    ],
+    [
+     "pollutant",
+     "오염 물질"
+    ],
+    [
+     "level",
+     "수치"
+    ],
+    [
+     "report",
+     "보고서"
+    ],
+    [
+     "surprise",
+     "놀라게 하다"
+    ],
+    [
+     "recover",
+     "회복되다"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The idea that success comes only from talent <u>①are</u> common among young people. However, research on top athletes <u>②suggests</u> otherwise. Most of their skills <u>③come</u> from years of practice, and neither luck nor natural ability <u>④explains</u> their achievements fully. What really matters <u>⑤is</u> rigorous practice over a long period.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "success",
+     "성공"
+    ],
+    [
+     "talent",
+     "재능"
+    ],
+    [
+     "common",
+     "흔한"
+    ],
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "athlete",
+     "운동선수"
+    ],
+    [
+     "otherwise",
+     "다르게"
+    ],
+    [
+     "practice",
+     "연습"
+    ],
+    [
+     "luck",
+     "운"
+    ],
+    [
+     "natural ability",
+     "타고난 능력"
+    ],
+    [
+     "achievement",
+     "성취"
+    ],
+    [
+     "fully",
+     "완전히"
+    ],
+    [
+     "matter",
+     "중요하다"
+    ],
+    [
+     "rigorous",
+     "엄격한, 철저한"
+    ],
+    [
+     "over a long period",
+     "오랜 기간에 걸쳐"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "There <u>①are</u> many ways to reduce food waste at home. Planning meals for the whole week <u>②helps</u> families buy only what they need and send less food to the landfill. The leftovers that remain after dinner <u>③are</u> easy to use in the next day’s lunch. However, the number of households that actually plan their meals <u>④remain</u> small, and a number of experts <u>⑤believe</u> that schools should teach this skill.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "food waste",
+     "음식물 쓰레기"
+    ],
+    [
+     "plan meals",
+     "식단을 짜다"
+    ],
+    [
+     "landfill",
+     "쓰레기 매립지"
+    ],
+    [
+     "leftovers",
+     "남은 음식"
+    ],
+    [
+     "household",
+     "가구, 가정"
+    ],
+    [
+     "actually",
+     "실제로"
+    ],
+    [
+     "expert",
+     "전문가"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Every year, thousands of people <u>①visit</u> the old village on the hill. One of the most prominent attractions <u>②are</u> a stone bridge that was built about five hundred years ago. In the center of the village <u>③stands</u> a small temple, and the elderly who live nearby <u>④take</u> care of it. Walking through its narrow streets <u>⑤gives</u> visitors a sense of the past.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "hill",
+     "언덕"
+    ],
+    [
+     "prominent",
+     "눈에 띄는, 유명한"
+    ],
+    [
+     "attraction",
+     "명소"
+    ],
+    [
+     "stone bridge",
+     "돌다리"
+    ],
+    [
+     "temple",
+     "절, 사원"
+    ],
+    [
+     "nearby",
+     "근처에"
+    ],
+    [
+     "narrow",
+     "좁은"
+    ],
+    [
+     "a sense of the past",
+     "과거의 느낌"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The young <u>①are</u> often described as the most connected generation in history. A number of surveys <u>②show</u> that teenagers spend several hours a day online. Yet many of them <u>③report</u> feeling lonely, and the reason for this feeling <u>④is</u> not simple. Experts say that spending time with friends in person <u>⑤build</u> a kind of trust that online chats cannot provide.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "describe A as B",
+     "A를 B로 묘사하다"
+    ],
+    [
+     "connected",
+     "연결된"
+    ],
+    [
+     "generation",
+     "세대"
+    ],
+    [
+     "history",
+     "역사"
+    ],
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "lonely",
+     "외로운"
+    ],
+    [
+     "in person",
+     "직접 만나서"
+    ],
+    [
+     "simple",
+     "단순한"
+    ],
+    [
+     "trust",
+     "신뢰"
+    ],
+    [
+     "chat",
+     "대화"
+    ],
+    [
+     "provide",
+     "주다, 제공하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Two hours <u>①is</u> the average time that students in our school spend on homework each day. The teachers who <u>②designs</u> the homework try to keep it short, but the workload <u>③increases</u> sharply before exams. Both parents and students <u>④agree</u> that the schedule needs to change, and the school council <u>⑤is</u> now discussing a new plan.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "average",
+     "평균의"
+    ],
+    [
+     "keep it short",
+     "짧게 유지하다"
+    ],
+    [
+     "workload",
+     "(해야 할) 공부 양, 업무량"
+    ],
+    [
+     "sharply",
+     "급격히"
+    ],
+    [
+     "exam",
+     "시험"
+    ],
+    [
+     "schedule",
+     "일정"
+    ],
+    [
+     "school council",
+     "학교 운영 위원회"
+    ],
+    [
+     "discuss",
+     "논의하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The violation of traffic rules near schools <u>①puts</u> young children in danger. Most of the accidents in these areas <u>②happen</u> in the morning, when students <u>③are</u> rushing to class. Installing surveillance cameras and speed bumps <u>④reduce</u> the risk, and every driver who <u>⑤passes</u> through a school zone must comply with the speed limit.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "traffic rule",
+     "교통 법규"
+    ],
+    [
+     "danger",
+     "위험"
+    ],
+    [
+     "accident",
+     "사고"
+    ],
+    [
+     "rush",
+     "서두르다"
+    ],
+    [
+     "install",
+     "설치하다"
+    ],
+    [
+     "surveillance camera",
+     "감시 카메라"
+    ],
+    [
+     "speed bump",
+     "과속 방지 턱"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "school zone",
+     "어린이 보호 구역"
+    ],
+    [
+     "driver",
+     "운전자"
+    ],
+    [
+     "comply with",
+     "~을 지키다"
+    ],
+    [
+     "speed limit",
+     "제한 속도"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "What the history of the calendar shows <u>①are</u> that our units of time are human inventions. Some of the ancient calendars <u>②were</u> based on the moon, while others <u>③followed</u> the sun. The names of the months that we use today <u>④come</u> from Roman gods and leaders, and each of these names <u>⑤has</u> its own story.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "history",
+     "역사"
+    ],
+    [
+     "calendar",
+     "달력"
+    ],
+    [
+     "unit",
+     "단위"
+    ],
+    [
+     "human invention",
+     "사람이 만든 것"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "based on",
+     "~에 바탕을 둔"
+    ],
+    [
+     "Roman",
+     "로마의"
+    ],
+    [
+     "god",
+     "신"
+    ],
+    [
+     "leader",
+     "지도자"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Not only the students but also their teacher <u>①was</u> excited about the trip to the science museum. The museum, which <u>②attracts</u> thousands of visitors every month, has a special hall about space. Among its most popular displays <u>③is</u> a model of the rocket that first carried people to the moon. A number of the students <u>④were</u> so interested that they stayed until closing time, and the guide who led them <u>⑤were</u> happy to answer all their questions.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "excited",
+     "신난"
+    ],
+    [
+     "trip",
+     "견학"
+    ],
+    [
+     "special hall",
+     "특별관"
+    ],
+    [
+     "space",
+     "우주"
+    ],
+    [
+     "popular",
+     "인기 있는"
+    ],
+    [
+     "display",
+     "전시물"
+    ],
+    [
+     "model",
+     "모형"
+    ],
+    [
+     "rocket",
+     "로켓"
+    ],
+    [
+     "carry",
+     "태워 나르다"
+    ],
+    [
+     "closing time",
+     "문 닫는 시간"
+    ],
+    [
+     "guide",
+     "안내원"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The rich <u>①have</u> a greater ability to help others, but kindness does not depend on money. Many of the volunteers at the local shelter <u>②are</u> students with very little money. Giving a few hours of your time every week <u>③mean</u> a lot to people who feel forgotten, and every small act of kindness <u>④makes</u> our community stronger. What these volunteers prove <u>⑤is</u> that anyone can help.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "ability",
+     "능력"
+    ],
+    [
+     "kindness",
+     "친절"
+    ],
+    [
+     "depend on",
+     "~에 달려 있다"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "shelter",
+     "보호 시설"
+    ],
+    [
+     "forgotten",
+     "잊힌"
+    ],
+    [
+     "act of kindness",
+     "친절한 행동"
+    ],
+    [
+     "community",
+     "공동체"
+    ],
+    [
+     "prove",
+     "증명하다"
+    ]
+   ]
   }
  ],
  "pattern": [
   {
    "k": "chunk",
    "q": "The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion.",
-   "ans": "[The rise of nation-states] / over the last few centuries / has led people / to add state citizenship / to other identities, / such as family, people group, or religion. / 지난 몇 세기에 걸친 국민 국가의 등장으로 사람들은 가족, 민족, 종교 같은 다른 정체성에 국가 시민권을 더하게 되었다."
+   "ans": "[The rise of nation-states] / over the last few centuries / has led people / to add state citizenship / to other identities, / such as family, people group, or religion. / 지난 몇 세기에 걸친 국민 국가의 등장으로 사람들은 가족, 민족, 종교 같은 다른 정체성에 국가 시민권을 더하게 되었다.",
+   "gl": [
+    [
+     "rise",
+     "등장, 성장"
+    ],
+    [
+     "nation-state",
+     "국민 국가"
+    ],
+    [
+     "century",
+     "세기, 100년"
+    ],
+    [
+     "lead A to V",
+     "A가 ~하게 만들다"
+    ],
+    [
+     "add A to B",
+     "A를 B에 더하다"
+    ],
+    [
+     "state",
+     "국가"
+    ],
+    [
+     "people group",
+     "민족"
+    ],
+    [
+     "religion",
+     "종교"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities.",
-   "ans": "Given the connections / between people around the world / and the common challenges we face, / [we] need to layer global citizenship / on to these other identities. / 전 세계 사람들 사이의 연결과 우리가 직면한 공통의 과제를 고려하면, 우리는 이러한 다른 정체성들 위에 세계 시민 의식을 덧쌓을 필요가 있다."
+   "ans": "Given the connections / between people around the world / and the common challenges we face, / [we] need to layer global citizenship / on to these other identities. / 전 세계 사람들 사이의 연결과 우리가 직면한 공통의 과제를 고려하면, 우리는 이러한 다른 정체성들 위에 세계 시민 의식을 덧쌓을 필요가 있다.",
+   "gl": [
+    [
+     "given",
+     "~을 고려하면"
+    ],
+    [
+     "common",
+     "공통의"
+    ],
+    [
+     "challenge",
+     "어려운 과제"
+    ],
+    [
+     "face",
+     "직면하다"
+    ],
+    [
+     "global",
+     "세계적인"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world.",
-   "ans": "Instead, / [it]’s precisely because / we have obligations / to our families, / those in our community, / and those around the world. / 오히려 그것은 바로 우리가 가족, 지역 사회의 사람들, 그리고 전 세계 사람들에 대해 의무를 지니고 있기 때문이다."
+   "ans": "Instead, / [it]’s precisely because / we have obligations / to our families, / those in our community, / and those around the world. / 오히려 그것은 바로 우리가 가족, 지역 사회의 사람들, 그리고 전 세계 사람들에 대해 의무를 지니고 있기 때문이다.",
+   "gl": [
+    [
+     "instead",
+     "오히려, 대신에"
+    ],
+    [
+     "community",
+     "공동체"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Among unsatisfied professionals, there’s a repeating theme—the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career.",
-   "ans": "Among unsatisfied professionals, / there’s [a repeating theme]— / the belief that someday / (a mysterious day in the future) / things will miraculously change / and they’ll stumble into / the perfect job or career. / 불만족한 직업인들 사이에는 되풀이되는 주제가 있는데, 그것은 언젠가(미래의 어느 알 수 없는 날) 상황이 기적적으로 바뀌어 완벽한 직업이나 경력을 우연히 만나게 될 것이라는 믿음이다."
+   "ans": "Among unsatisfied professionals, / there’s [a repeating theme]— / the belief that someday / (a mysterious day in the future) / things will miraculously change / and they’ll stumble into / the perfect job or career. / 불만족한 직업인들 사이에는 되풀이되는 주제가 있는데, 그것은 언젠가(미래의 어느 알 수 없는 날) 상황이 기적적으로 바뀌어 완벽한 직업이나 경력을 우연히 만나게 될 것이라는 믿음이다.",
+   "gl": [
+    [
+     "professional",
+     "전문직 종사자"
+    ],
+    [
+     "repeating theme",
+     "되풀이되는 주제"
+    ],
+    [
+     "belief",
+     "믿음"
+    ],
+    [
+     "someday",
+     "언젠가"
+    ],
+    [
+     "mysterious",
+     "정체를 알 수 없는"
+    ],
+    [
+     "stumble into",
+     "우연히 얻게 되다"
+    ],
+    [
+     "career",
+     "경력, 직업"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "At the same time, they (typically) do little to meaningfully alter their current situation.",
-   "ans": "At the same time, / [they] (typically) do little / to meaningfully alter / their current situation. / 동시에 그들은 (대개) 자신의 현재 상황을 의미 있게 바꾸기 위해 거의 아무것도 하지 않는다."
+   "ans": "At the same time, / [they] (typically) do little / to meaningfully alter / their current situation. / 동시에 그들은 (대개) 자신의 현재 상황을 의미 있게 바꾸기 위해 거의 아무것도 하지 않는다.",
+   "gl": [
+    [
+     "at the same time",
+     "동시에"
+    ],
+    [
+     "typically",
+     "대개"
+    ],
+    [
+     "do little to",
+     "~하려고 거의 하지 않다"
+    ],
+    [
+     "current situation",
+     "현재 상황"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before.",
-   "ans": "[Efforts like this] make professionals / feel like they are doing something, / when really / they’re just setting themselves up / to take a new role / and quickly become just as disenchanted / as they were before. / 이와 같은 노력은 직업인들로 하여금 자신이 무언가를 하고 있다고 느끼게 하지만, 실제로 그들은 새 일을 맡았다가 곧 이전과 똑같이 환상이 깨질 상황을 스스로 만들고 있을 뿐이다."
+   "ans": "[Efforts like this] make professionals / feel like they are doing something, / when really / they’re just setting themselves up / to take a new role / and quickly become just as disenchanted / as they were before. / 이와 같은 노력은 직업인들로 하여금 자신이 무언가를 하고 있다고 느끼게 하지만, 실제로 그들은 새 일을 맡았다가 곧 이전과 똑같이 환상이 깨질 상황을 스스로 만들고 있을 뿐이다.",
+   "gl": [
+    [
+     "effort",
+     "노력"
+    ],
+    [
+     "professional",
+     "전문직 종사자"
+    ],
+    [
+     "set oneself up to",
+     "스스로 ~하게 만들다"
+    ],
+    [
+     "role",
+     "역할, 자리"
+    ],
+    [
+     "disenchanted",
+     "환멸을 느낀, 실망한"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience.",
-   "ans": "[Sociologists] argue / that our perception and usage of time / are not just basic properties of nature, / like a clock ticking away / in the background, / nor are they simply psychological phenomena / of individual experience. / 사회학자들은 시간에 대한 우리의 인식과 사용이 배경에서 째깍거리는 시계처럼 단순히 자연의 기본 속성도 아니고, 개인 경험의 심리적 현상도 아니라고 주장한다."
+   "ans": "[Sociologists] argue / that our perception and usage of time / are not just basic properties of nature, / like a clock ticking away / in the background, / nor are they simply psychological phenomena / of individual experience. / 사회학자들은 시간에 대한 우리의 인식과 사용이 배경에서 째깍거리는 시계처럼 단순히 자연의 기본 속성도 아니고, 개인 경험의 심리적 현상도 아니라고 주장한다.",
+   "gl": [
+    [
+     "sociologist",
+     "사회학자"
+    ],
+    [
+     "argue",
+     "주장하다"
+    ],
+    [
+     "usage",
+     "사용"
+    ],
+    [
+     "nature",
+     "자연"
+    ],
+    [
+     "tick away",
+     "째깍째깍 가다"
+    ],
+    [
+     "in the background",
+     "뒤에서"
+    ],
+    [
+     "psychological",
+     "심리적인"
+    ],
+    [
+     "individual",
+     "개인의"
+    ],
+    [
+     "experience",
+     "경험"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life.",
-   "ans": "[Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week], / demonstrates / how the week, / a fundamental unit of time, / is a social invention / that varies across cultures, / influencing how people structure / their activities and rhythms of life. / Eviatar Zerubavel의 저서 『The Seven Day Circle: The History and Meaning of the Week』는 시간의 기본 단위인 일주일이 어떻게 문화마다 다른 사회적 발명품으로서 사람들이 활동과 삶의 리듬을 짜는 방식에 영향을 미치는지를 보여 준다."
+   "ans": "[Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week], / demonstrates / how the week, / a fundamental unit of time, / is a social invention / that varies across cultures, / influencing how people structure / their activities and rhythms of life. / Eviatar Zerubavel의 저서 『The Seven Day Circle: The History and Meaning of the Week』는 시간의 기본 단위인 일주일이 어떻게 문화마다 다른 사회적 발명품으로서 사람들이 활동과 삶의 리듬을 짜는 방식에 영향을 미치는지를 보여 준다.",
+   "gl": [
+    [
+     "work",
+     "저서, 작품"
+    ],
+    [
+     "unit",
+     "단위"
+    ],
+    [
+     "social invention",
+     "사회가 만든 것"
+    ],
+    [
+     "vary",
+     "서로 다르다"
+    ],
+    [
+     "across cultures",
+     "문화마다"
+    ],
+    [
+     "influence",
+     "영향을 주다"
+    ],
+    [
+     "structure",
+     "짜다, 구성하다"
+    ],
+    [
+     "rhythm",
+     "리듬, 흐름"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it.",
-   "ans": "[Such misconduct] has often only been exposed / because brave informants have risked a great deal / in order to put an end to it. / 그러한 위법 행위는 흔히 용기 있는 제보자들이 그것을 끝내려고 큰 위험을 무릅써 왔기 때문에 비로소 드러났다."
+   "ans": "[Such misconduct] has often only been exposed / because brave informants have risked a great deal / in order to put an end to it. / 그러한 위법 행위는 흔히 용기 있는 제보자들이 그것을 끝내려고 큰 위험을 무릅써 왔기 때문에 비로소 드러났다.",
+   "gl": [
+    [
+     "brave",
+     "용감한"
+    ],
+    [
+     "risk",
+     "걸다, 위험을 무릅쓰다"
+    ],
+    [
+     "a great deal",
+     "많은 것"
+    ],
+    [
+     "in order to",
+     "~하기 위해"
+    ],
+    [
+     "put an end to",
+     "~을 끝내다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good.",
-   "ans": "[Protecting those / who would assist / in reducing unlawful or even criminal behaviour] / has two main functions: / Protecting the individual’s actions / as well as protecting the public good. / 불법적이거나 심지어 범죄적인 행동을 줄이는 데 도움을 줄 사람들을 보호하는 것에는 두 가지 주요 기능이 있는데, 개인의 행동을 보호하는 것과 공공의 이익을 보호하는 것이다."
+   "ans": "[Protecting those / who would assist / in reducing unlawful or even criminal behaviour] / has two main functions: / Protecting the individual’s actions / as well as protecting the public good. / 불법적이거나 심지어 범죄적인 행동을 줄이는 데 도움을 줄 사람들을 보호하는 것에는 두 가지 주요 기능이 있는데, 개인의 행동을 보호하는 것과 공공의 이익을 보호하는 것이다.",
+   "gl": [
+    [
+     "protect",
+     "보호하다"
+    ],
+    [
+     "assist in",
+     "~을 돕다"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "unlawful",
+     "불법의"
+    ],
+    [
+     "criminal",
+     "범죄의"
+    ],
+    [
+     "behaviour",
+     "행동"
+    ],
+    [
+     "function",
+     "기능"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "public good",
+     "공공의 이익"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it.",
-   "ans": "Unfortunately, / sometimes [the idea of a goal] is disconnected / from the daily reality / of what it will take / to achieve it. / 안타깝게도, 때때로 목표에 대한 생각은 그것을 이루는 데 필요한 일상의 현실과 동떨어져 있다."
+   "ans": "Unfortunately, / sometimes [the idea of a goal] is disconnected / from the daily reality / of what it will take / to achieve it. / 안타깝게도, 때때로 목표에 대한 생각은 그것을 이루는 데 필요한 일상의 현실과 동떨어져 있다.",
+   "gl": [
+    [
+     "unfortunately",
+     "안타깝게도"
+    ],
+    [
+     "goal",
+     "목표"
+    ],
+    [
+     "daily reality",
+     "일상의 현실"
+    ],
+    [
+     "take",
+     "(노력 등이) 필요하다"
+    ],
+    [
+     "achieve",
+     "이루다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen.",
-   "ans": "[We] fall in love / with the idea of a goal, / pushing out of mind / how different our day-to-day will need to be / for us to make it happen. / 우리는 목표에 대한 생각과 사랑에 빠져, 그것을 실현하기 위해 우리의 하루하루가 얼마나 달라져야 할지를 생각에서 밀어낸다."
+   "ans": "[We] fall in love / with the idea of a goal, / pushing out of mind / how different our day-to-day will need to be / for us to make it happen. / 우리는 목표에 대한 생각과 사랑에 빠져, 그것을 실현하기 위해 우리의 하루하루가 얼마나 달라져야 할지를 생각에서 밀어낸다.",
+   "gl": [
+    [
+     "fall in love with",
+     "~에 푹 빠지다"
+    ],
+    [
+     "push A out of mind",
+     "A를 머릿속에서 밀어내다"
+    ],
+    [
+     "day-to-day",
+     "하루하루의 생활"
+    ],
+    [
+     "make it happen",
+     "그것을 이루다"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1311,62 +4195,318 @@
   {
    "k": "chunk",
    "q": "How a country treats its oldest citizens tells us a great deal about its values and priorities.",
-   "ans": "[How a country treats its oldest citizens] / tells us a great deal / about its values and priorities. / 한 나라가 가장 나이 많은 시민들을 대하는 방식은 그 나라의 가치와 우선순위에 대해 많은 것을 말해 준다."
+   "ans": "[How a country treats its oldest citizens] / tells us a great deal / about its values and priorities. / 한 나라가 가장 나이 많은 시민들을 대하는 방식은 그 나라의 가치와 우선순위에 대해 많은 것을 말해 준다.",
+   "gl": [
+    [
+     "treat",
+     "대하다"
+    ],
+    [
+     "a great deal",
+     "많은 것"
+    ],
+    [
+     "values",
+     "가치관"
+    ],
+    [
+     "priority",
+     "우선순위"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "What the participants learned from the three-month project was that small, consistent actions can transform a whole community.",
-   "ans": "[What the participants learned / from the three-month project] / was / that small, consistent actions / can transform a whole community. / 참가자들이 석 달간의 프로젝트에서 배운 것은 작고 꾸준한 행동이 공동체 전체를 바꿀 수 있다는 것이었다."
+   "ans": "[What the participants learned / from the three-month project] / was / that small, consistent actions / can transform a whole community. / 참가자들이 석 달간의 프로젝트에서 배운 것은 작고 꾸준한 행동이 공동체 전체를 바꿀 수 있다는 것이었다.",
+   "gl": [
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "three-month",
+     "3개월간의"
+    ],
+    [
+     "consistent",
+     "꾸준한"
+    ],
+    [
+     "action",
+     "행동"
+    ],
+    [
+     "transform",
+     "완전히 바꾸다"
+    ],
+    [
+     "community",
+     "공동체"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "How much time teenagers spend outdoors has a direct effect on their mood and physical health.",
-   "ans": "[How much time teenagers spend outdoors] / has a direct effect / on their mood and physical health. / 십대들이 야외에서 얼마나 많은 시간을 보내는지는 그들의 기분과 신체 건강에 직접적인 영향을 미친다."
+   "ans": "[How much time teenagers spend outdoors] / has a direct effect / on their mood and physical health. / 십대들이 야외에서 얼마나 많은 시간을 보내는지는 그들의 기분과 신체 건강에 직접적인 영향을 미친다.",
+   "gl": [
+    [
+     "teenager",
+     "10대"
+    ],
+    [
+     "outdoors",
+     "야외에서"
+    ],
+    [
+     "direct effect",
+     "직접적인 영향"
+    ],
+    [
+     "mood",
+     "기분"
+    ],
+    [
+     "physical health",
+     "신체 건강"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Reading the comments under online news articles often makes people more skeptical about the accuracy of the media.",
-   "ans": "[Reading the comments / under online news articles] / often makes people / more skeptical / about the accuracy of the media. / 온라인 뉴스 기사 아래의 댓글을 읽는 것은 흔히 사람들을 언론의 정확성에 대해 더 회의적으로 만든다."
+   "ans": "[Reading the comments / under online news articles] / often makes people / more skeptical / about the accuracy of the media. / 온라인 뉴스 기사 아래의 댓글을 읽는 것은 흔히 사람들을 언론의 정확성에 대해 더 회의적으로 만든다.",
+   "gl": [
+    [
+     "comment",
+     "댓글"
+    ],
+    [
+     "article",
+     "기사"
+    ],
+    [
+     "accuracy",
+     "정확성"
+    ],
+    [
+     "media",
+     "언론"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Setting a clear deadline for each part of a project helps team members avoid last-minute stress and manage their workload.",
-   "ans": "[Setting a clear deadline / for each part of a project] / helps team members / avoid last-minute stress / and manage their workload. / 프로젝트의 각 부분마다 분명한 마감일을 정하는 것은 팀원들이 막판의 스트레스를 피하고 업무량을 관리하도록 돕는다."
+   "ans": "[Setting a clear deadline / for each part of a project] / helps team members / avoid last-minute stress / and manage their workload. / 프로젝트의 각 부분마다 분명한 마감일을 정하는 것은 팀원들이 막판의 스트레스를 피하고 업무량을 관리하도록 돕는다.",
+   "gl": [
+    [
+     "set a deadline",
+     "마감 기한을 정하다"
+    ],
+    [
+     "team member",
+     "팀원"
+    ],
+    [
+     "avoid",
+     "피하다"
+    ],
+    [
+     "last-minute",
+     "막판의"
+    ],
+    [
+     "stress",
+     "스트레스"
+    ],
+    [
+     "manage",
+     "관리하다"
+    ],
+    [
+     "workload",
+     "일의 양"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The success of the first concert led the band to plan a national tour for the following summer.",
-   "ans": "[The success of the first concert] / led the band / to plan a national tour / for the following summer. / 첫 콘서트의 성공으로 그 밴드는 이듬해 여름의 전국 투어를 계획하게 되었다."
+   "ans": "[The success of the first concert] / led the band / to plan a national tour / for the following summer. / 첫 콘서트의 성공으로 그 밴드는 이듬해 여름의 전국 투어를 계획하게 되었다.",
+   "gl": [
+    [
+     "success",
+     "성공"
+    ],
+    [
+     "concert",
+     "공연"
+    ],
+    [
+     "band",
+     "밴드"
+    ],
+    [
+     "national tour",
+     "전국 순회 공연"
+    ],
+    [
+     "following",
+     "다음의"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "A lack of sleep during the exam season can lead students to make careless mistakes on easy questions that they would normally answer without any difficulty.",
-   "ans": "[A lack of sleep / during the exam season] / can lead students / to make careless mistakes / on easy questions / that they would normally answer / without any difficulty. / 시험 기간의 수면 부족은 학생들이 평소라면 아무 어려움 없이 맞힐 쉬운 문제에서 부주의한 실수를 하게 만들 수 있다."
+   "ans": "[A lack of sleep / during the exam season] / can lead students / to make careless mistakes / on easy questions / that they would normally answer / without any difficulty. / 시험 기간의 수면 부족은 학생들이 평소라면 아무 어려움 없이 맞힐 쉬운 문제에서 부주의한 실수를 하게 만들 수 있다.",
+   "gl": [
+    [
+     "lack",
+     "부족"
+    ],
+    [
+     "exam season",
+     "시험 기간"
+    ],
+    [
+     "careless mistake",
+     "부주의한 실수"
+    ],
+    [
+     "normally",
+     "보통 때는"
+    ],
+    [
+     "without any difficulty",
+     "아무 어려움 없이"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Learning a second language at an early age leads children to see the world from different perspectives.",
-   "ans": "[Learning a second language / at an early age] / leads children / to see the world / from different perspectives. / 어린 나이에 제2 언어를 배우는 것은 아이들이 세상을 여러 관점에서 보게 해 준다."
+   "ans": "[Learning a second language / at an early age] / leads children / to see the world / from different perspectives. / 어린 나이에 제2 언어를 배우는 것은 아이들이 세상을 여러 관점에서 보게 해 준다.",
+   "gl": [
+    [
+     "second language",
+     "제2 언어"
+    ],
+    [
+     "at an early age",
+     "어린 나이에"
+    ],
+    [
+     "perspective",
+     "관점, 시각"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The warm welcome from the local people made the exchange students feel like they were part of the community from the first day of their stay.",
-   "ans": "[The warm welcome / from the local people] / made the exchange students / feel like they were part of the community / from the first day of their stay. / 그 지역 사람들의 따뜻한 환영은 교환 학생들이 머문 첫날부터 자신이 그 공동체의 일원인 것처럼 느끼게 했다."
+   "ans": "[The warm welcome / from the local people] / made the exchange students / feel like they were part of the community / from the first day of their stay. / 그 지역 사람들의 따뜻한 환영은 교환 학생들이 머문 첫날부터 자신이 그 공동체의 일원인 것처럼 느끼게 했다.",
+   "gl": [
+    [
+     "warm welcome",
+     "따뜻한 환영"
+    ],
+    [
+     "local people",
+     "지역 주민"
+    ],
+    [
+     "exchange student",
+     "교환 학생"
+    ],
+    [
+     "be part of",
+     "~의 일원이다"
+    ],
+    [
+     "stay",
+     "머무름"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Watching the documentary about ocean pollution made many viewers rethink their use of plastic bags.",
-   "ans": "[Watching the documentary / about ocean pollution] / made many viewers / rethink their use of plastic bags. / 해양 오염에 관한 다큐멘터리를 본 것은 많은 시청자들이 비닐봉지 사용을 다시 생각하게 만들었다."
+   "ans": "[Watching the documentary / about ocean pollution] / made many viewers / rethink their use of plastic bags. / 해양 오염에 관한 다큐멘터리를 본 것은 많은 시청자들이 비닐봉지 사용을 다시 생각하게 만들었다.",
+   "gl": [
+    [
+     "documentary",
+     "다큐멘터리"
+    ],
+    [
+     "ocean pollution",
+     "바다 오염"
+    ],
+    [
+     "viewer",
+     "시청자"
+    ],
+    [
+     "rethink",
+     "다시 생각하다"
+    ],
+    [
+     "plastic bag",
+     "비닐봉지"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Real friends are not the people who agree with you all the time but those who tell you the truth.",
-   "ans": "[Real friends] / are not the people / who agree with you all the time / but those / who tell you the truth. / 진정한 친구는 늘 너에게 동의하는 사람들이 아니라 너에게 진실을 말해 주는 사람들이다."
+   "ans": "[Real friends] / are not the people / who agree with you all the time / but those / who tell you the truth. / 진정한 친구는 늘 너에게 동의하는 사람들이 아니라 너에게 진실을 말해 주는 사람들이다.",
+   "gl": [
+    [
+     "not A but B",
+     "A가 아니라 B"
+    ],
+    [
+     "agree with",
+     "~에게 동의하다"
+    ],
+    [
+     "all the time",
+     "항상"
+    ],
+    [
+     "truth",
+     "진실"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The real problem was not a lack of money but rather a lack of clear communication between the two teams.",
-   "ans": "[The real problem] / was not a lack of money / but rather a lack of clear communication / between the two teams. / 진짜 문제는 돈이 부족한 것이 아니라 오히려 두 팀 사이에 분명한 소통이 부족한 것이었다."
+   "ans": "[The real problem] / was not a lack of money / but rather a lack of clear communication / between the two teams. / 진짜 문제는 돈이 부족한 것이 아니라 오히려 두 팀 사이에 분명한 소통이 부족한 것이었다.",
+   "gl": [
+    [
+     "real",
+     "진짜의"
+    ],
+    [
+     "lack",
+     "부족"
+    ],
+    [
+     "not A but rather B",
+     "A가 아니라 오히려 B"
+    ],
+    [
+     "clear",
+     "분명한"
+    ],
+    [
+     "communication",
+     "소통"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1907,52 +5047,272 @@
   {
    "k": "fix",
    "q": "The belief that things will miraculously change someday keep many workers in the same position for years.",
-   "ans": "keep → keeps"
+   "ans": "keep → keeps",
+   "gl": [
+    [
+     "belief",
+     "믿음"
+    ],
+    [
+     "someday",
+     "언젠가"
+    ],
+    [
+     "worker",
+     "직장인, 노동자"
+    ],
+    [
+     "position",
+     "자리, 직위"
+    ],
+    [
+     "for years",
+     "여러 해 동안"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Some of the advice that my teachers gave me were more useful than I expected.",
-   "ans": "were → was"
+   "ans": "were → was",
+   "gl": [
+    [
+     "advice",
+     "충고, 조언"
+    ],
+    [
+     "useful",
+     "쓸모 있는"
+    ],
+    [
+     "expect",
+     "예상하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The informants who exposed the company’s misconduct was protected by a new law that the national assembly passed unanimously last year.",
-   "ans": "was → were"
+   "ans": "was → were",
+   "gl": [
+    [
+     "company",
+     "회사"
+    ],
+    [
+     "protect",
+     "보호하다"
+    ],
+    [
+     "national assembly",
+     "국회"
+    ],
+    [
+     "pass",
+     "통과시키다"
+    ],
+    [
+     "unanimously",
+     "만장일치로"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Integrating new habits into our daily routine take much more effort than simply dreaming about change.",
-   "ans": "take → takes"
+   "ans": "take → takes",
+   "gl": [
+    [
+     "habit",
+     "습관"
+    ],
+    [
+     "daily routine",
+     "일상의 일과"
+    ],
+    [
+     "effort",
+     "노력"
+    ],
+    [
+     "simply",
+     "단지"
+    ],
+    [
+     "dream about",
+     "~을 꿈꾸다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "A number of studies on teenagers’ sleep suggests that late-night phone use affects their memory and concentration.",
-   "ans": "suggests → suggest"
+   "ans": "suggests → suggest",
+   "gl": [
+    [
+     "study",
+     "연구"
+    ],
+    [
+     "teenager",
+     "10대"
+    ],
+    [
+     "late-night",
+     "밤늦은"
+    ],
+    [
+     "phone use",
+     "휴대폰 사용"
+    ],
+    [
+     "affect",
+     "영향을 주다"
+    ],
+    [
+     "memory",
+     "기억력"
+    ],
+    [
+     "concentration",
+     "집중력"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Neither the coach nor the players was aware of the change in the rules before the match.",
-   "ans": "was → were"
+   "ans": "was → were",
+   "gl": [
+    [
+     "coach",
+     "감독, 코치"
+    ],
+    [
+     "aware of",
+     "~을 아는"
+    ],
+    [
+     "change",
+     "변화"
+    ],
+    [
+     "rule",
+     "규칙"
+    ],
+    [
+     "match",
+     "경기"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "There is many reasons why people remain skeptical about the idea of global citizenship, even in today’s world so closely connected by the Internet.",
-   "ans": "is → are"
+   "ans": "is → are",
+   "gl": [
+    [
+     "reason",
+     "이유"
+    ],
+    [
+     "remain",
+     "여전히 ~이다"
+    ],
+    [
+     "global",
+     "세계적인"
+    ],
+    [
+     "today's world",
+     "오늘날의 세상"
+    ],
+    [
+     "closely",
+     "긴밀하게"
+    ],
+    [
+     "connected",
+     "연결된"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The elderly in this small village depends on a single bus that comes twice a day.",
-   "ans": "depends → depend"
+   "ans": "depends → depend",
+   "gl": [
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "single",
+     "단 하나의"
+    ],
+    [
+     "twice a day",
+     "하루에 두 번"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "What these numbers and patterns show are that our sense of time is shaped by culture.",
-   "ans": "are → is"
+   "ans": "are → is",
+   "gl": [
+    [
+     "number",
+     "숫자"
+    ],
+    [
+     "pattern",
+     "규칙, 양식"
+    ],
+    [
+     "sense of time",
+     "시간 감각"
+    ],
+    [
+     "shape",
+     "형성하다"
+    ],
+    [
+     "culture",
+     "문화"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Every employee who reports violations of the law deserve protection from reprisals and other serious consequences.",
-   "ans": "deserve → deserves"
+   "ans": "deserve → deserves",
+   "gl": [
+    [
+     "employee",
+     "직원"
+    ],
+    [
+     "report",
+     "신고하다"
+    ],
+    [
+     "law",
+     "법"
+    ],
+    [
+     "protection",
+     "보호"
+    ],
+    [
+     "reprisal",
+     "보복"
+    ],
+    [
+     "serious",
+     "심각한"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -2055,239 +5415,1201 @@
   {
    "k": "fix",
    "q": "The quality of the photos taken with these old cameras are surprisingly good even by today’s standards.",
-   "ans": "are → is"
+   "ans": "are → is",
+   "gl": [
+    [
+     "quality",
+     "질, 화질"
+    ],
+    [
+     "take a photo",
+     "사진을 찍다"
+    ],
+    [
+     "surprisingly",
+     "놀랍게도"
+    ],
+    [
+     "even by today’s standards",
+     "오늘날 기준으로도"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Practicing a speech in front of a mirror several times give you more confidence on stage.",
-   "ans": "give → gives"
+   "ans": "give → gives",
+   "gl": [
+    [
+     "practice",
+     "연습하다"
+    ],
+    [
+     "speech",
+     "연설"
+    ],
+    [
+     "mirror",
+     "거울"
+    ],
+    [
+     "several times",
+     "여러 번"
+    ],
+    [
+     "confidence",
+     "자신감"
+    ],
+    [
+     "on stage",
+     "무대에서"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "One of the students who joined the science club this year have already won a national award for an innovative project on recycling plastic waste.",
-   "ans": "have → has"
+   "ans": "have → has",
+   "gl": [
+    [
+     "join",
+     "가입하다"
+    ],
+    [
+     "science club",
+     "과학 동아리"
+    ],
+    [
+     "win",
+     "받다, 타다"
+    ],
+    [
+     "national award",
+     "전국 규모의 상"
+    ],
+    [
+     "innovative",
+     "혁신적인"
+    ],
+    [
+     "recycle",
+     "재활용하다"
+    ],
+    [
+     "plastic waste",
+     "플라스틱 쓰레기"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Some of the old furniture in our classroom were replaced with new desks during the renovation last winter.",
-   "ans": "were → was"
+   "ans": "were → was",
+   "gl": [
+    [
+     "furniture",
+     "가구"
+    ],
+    [
+     "replace A with B",
+     "A를 B로 바꾸다"
+    ],
+    [
+     "renovation",
+     "수리, 개조 공사"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The number of electric cars on the roads have increased rapidly over the past five years thanks to government subsidies.",
-   "ans": "have → has"
+   "ans": "have → has",
+   "gl": [
+    [
+     "electric car",
+     "전기차"
+    ],
+    [
+     "increase",
+     "늘다"
+    ],
+    [
+     "rapidly",
+     "빠르게"
+    ],
+    [
+     "thanks to",
+     "~ 덕분에"
+    ],
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "subsidy",
+     "보조금"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Every seat and table in the cafeteria were cleaned carefully before the parents arrived for the meeting.",
-   "ans": "were → was"
+   "ans": "were → was",
+   "gl": [
+    [
+     "seat",
+     "좌석"
+    ],
+    [
+     "cafeteria",
+     "구내식당"
+    ],
+    [
+     "carefully",
+     "꼼꼼히"
+    ],
+    [
+     "arrive",
+     "도착하다"
+    ],
+    [
+     "meeting",
+     "모임"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Either my parents or my older brother pick me up from the academy every night at ten.",
-   "ans": "pick → picks"
+   "ans": "pick → picks",
+   "gl": [
+    [
+     "academy",
+     "학원"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Fifty minutes are not long enough to explain all the rules of the new board game to beginners.",
-   "ans": "are → is"
+   "ans": "are → is",
+   "gl": [
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "rule",
+     "규칙"
+    ],
+    [
+     "board game",
+     "보드게임"
+    ],
+    [
+     "beginner",
+     "초보자"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The homeless in this area depends heavily on the free meals provided by local churches.",
-   "ans": "depends → depend"
+   "ans": "depends → depend",
+   "gl": [
+    [
+     "area",
+     "지역"
+    ],
+    [
+     "heavily",
+     "크게, 많이"
+    ],
+    [
+     "free meal",
+     "무료 식사"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ],
+    [
+     "local church",
+     "지역 교회"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Behind the main building of our school stand a tall pine tree that was planted by the first graduates more than seventy years ago.",
-   "ans": "stand → stands"
+   "ans": "stand → stands",
+   "gl": [
+    [
+     "behind",
+     "~ 뒤에"
+    ],
+    [
+     "main building",
+     "본관"
+    ],
+    [
+     "pine tree",
+     "소나무"
+    ],
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "graduate",
+     "졸업생"
+    ],
+    [
+     "more than",
+     "~ 이상"
+    ]
+   ]
   }
  ],
  "translation": [
   {
    "k": "tr",
    "q": "We might not think of ourselves as global citizens yet, but it’s both necessary and possible to do so.",
-   "ans": "우리는 아직 스스로를 세계 시민이라고 생각하지 않을지도 모르지만, 그렇게 하는 것은 필요하기도 하고 가능하기도 하다."
+   "ans": "우리는 아직 스스로를 세계 시민이라고 생각하지 않을지도 모르지만, 그렇게 하는 것은 필요하기도 하고 가능하기도 하다.",
+   "gl": [
+    [
+     "yet",
+     "아직"
+    ],
+    [
+     "necessary",
+     "필요한"
+    ],
+    [
+     "possible",
+     "가능한"
+    ],
+    [
+     "do so",
+     "그렇게 하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Some people are skeptical about the idea of global citizenship, but for most of human history, people didn’t think of themselves as citizens of nation-states.",
-   "ans": "어떤 사람들은 세계 시민 의식이라는 생각에 회의적이지만, 인류 역사의 대부분 동안 사람들은 스스로를 국민 국가의 시민으로 생각하지 않았다."
+   "ans": "어떤 사람들은 세계 시민 의식이라는 생각에 회의적이지만, 인류 역사의 대부분 동안 사람들은 스스로를 국민 국가의 시민으로 생각하지 않았다.",
+   "gl": [
+    [
+     "human history",
+     "인류 역사"
+    ],
+    [
+     "think of A as B",
+     "A를 B로 여기다"
+    ],
+    [
+     "nation-state",
+     "국민 국가"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "After all, for most of human history, nation-states didn’t exist.",
-   "ans": "따지고 보면, 인류 역사의 대부분 동안 국민 국가는 존재하지도 않았다."
+   "ans": "따지고 보면, 인류 역사의 대부분 동안 국민 국가는 존재하지도 않았다.",
+   "gl": [
+    [
+     "after all",
+     "결국, 어쨌든"
+    ],
+    [
+     "exist",
+     "존재하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The rise of nation-states over the last few centuries has led people to add state citizenship to other identities, such as family, people group, or religion.",
-   "ans": "지난 몇 세기에 걸친 국민 국가의 등장으로 사람들은 가족, 민족, 종교 같은 다른 정체성에 국가 시민권을 더하게 되었다."
+   "ans": "지난 몇 세기에 걸친 국민 국가의 등장으로 사람들은 가족, 민족, 종교 같은 다른 정체성에 국가 시민권을 더하게 되었다.",
+   "gl": [
+    [
+     "rise",
+     "등장, 성장"
+    ],
+    [
+     "century",
+     "세기, 100년"
+    ],
+    [
+     "lead A to V",
+     "A가 ~하게 만들다"
+    ],
+    [
+     "add A to B",
+     "A를 B에 더하다"
+    ],
+    [
+     "state",
+     "국가"
+    ],
+    [
+     "people group",
+     "민족"
+    ],
+    [
+     "religion",
+     "종교"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities.",
-   "ans": "전 세계 사람들 사이의 연결과 우리가 직면한 공통의 과제를 고려하면, 우리는 이러한 다른 정체성들 위에 세계 시민 의식을 덧쌓을 필요가 있다."
+   "ans": "전 세계 사람들 사이의 연결과 우리가 직면한 공통의 과제를 고려하면, 우리는 이러한 다른 정체성들 위에 세계 시민 의식을 덧쌓을 필요가 있다.",
+   "gl": [
+    [
+     "given",
+     "~을 고려하면"
+    ],
+    [
+     "common",
+     "공통의"
+    ],
+    [
+     "challenge",
+     "어려운 과제"
+    ],
+    [
+     "face",
+     "직면하다"
+    ],
+    [
+     "global",
+     "세계적인"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This doesn’t mean that global citizenship replaces these other identities.",
-   "ans": "이것은 세계 시민 의식이 이러한 다른 정체성들을 대신한다는 뜻이 아니다."
+   "ans": "이것은 세계 시민 의식이 이러한 다른 정체성들을 대신한다는 뜻이 아니다.",
+   "gl": [
+    [
+     "global",
+     "세계적인"
+    ],
+    [
+     "replace",
+     "대신하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "There’s not a single story about our identities.",
-   "ans": "우리의 정체성에 관한 이야기는 단 하나만 있는 것이 아니다."
+   "ans": "우리의 정체성에 관한 이야기는 단 하나만 있는 것이 아니다.",
+   "gl": [
+    [
+     "single",
+     "단 하나의"
+    ],
+    [
+     "story",
+     "이야기"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world.",
-   "ans": "오히려 그것은 바로 우리가 가족, 지역 사회의 사람들, 그리고 전 세계 사람들에 대해 의무를 지니고 있기 때문이다."
+   "ans": "오히려 그것은 바로 우리가 가족, 지역 사회의 사람들, 그리고 전 세계 사람들에 대해 의무를 지니고 있기 때문이다.",
+   "gl": [
+    [
+     "instead",
+     "오히려, 대신에"
+    ],
+    [
+     "community",
+     "공동체"
+    ],
+    [
+     "those",
+     "사람들"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Among unsatisfied professionals, there’s a repeating theme—the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career.",
-   "ans": "불만족한 직업인들 사이에는 되풀이되는 주제가 있는데, 그것은 언젠가(미래의 어느 알 수 없는 날) 상황이 기적적으로 바뀌어 완벽한 직업이나 경력을 우연히 만나게 될 것이라는 믿음이다."
+   "ans": "불만족한 직업인들 사이에는 되풀이되는 주제가 있는데, 그것은 언젠가(미래의 어느 알 수 없는 날) 상황이 기적적으로 바뀌어 완벽한 직업이나 경력을 우연히 만나게 될 것이라는 믿음이다.",
+   "gl": [
+    [
+     "professional",
+     "전문직 종사자"
+    ],
+    [
+     "repeating theme",
+     "되풀이되는 주제"
+    ],
+    [
+     "belief",
+     "믿음"
+    ],
+    [
+     "mysterious",
+     "정체를 알 수 없는"
+    ],
+    [
+     "stumble into",
+     "우연히 얻게 되다"
+    ],
+    [
+     "career",
+     "경력, 직업"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "At the same time, they (typically) do little to meaningfully alter their current situation.",
-   "ans": "동시에 그들은 (대개) 자신의 현재 상황을 의미 있게 바꾸기 위해 거의 아무것도 하지 않는다."
+   "ans": "동시에 그들은 (대개) 자신의 현재 상황을 의미 있게 바꾸기 위해 거의 아무것도 하지 않는다.",
+   "gl": [
+    [
+     "typically",
+     "대개"
+    ],
+    [
+     "do little to",
+     "~하려고 거의 하지 않다"
+    ],
+    [
+     "current situation",
+     "현재 상황"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "They don’t like their job, so what do they do?",
-   "ans": "그들은 자신의 일을 좋아하지 않는데, 그러면 그들은 무엇을 할까?"
+   "ans": "그들은 자신의 일을 좋아하지 않는데, 그러면 그들은 무엇을 할까?",
+   "gl": [
+    [
+     "job",
+     "직업, 일"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "They head to job boards and search for roles with a similar job title, hoping that the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company.",
-   "ans": "그들은 구인 게시판으로 가서 비슷한 직책의 일자리를 찾으며, 다른 부서나 회사에서 새로고침 버튼만 누르면 우주가 자신의 경력에 약간의 마법을 뿌려 주기를 바란다."
+   "ans": "그들은 구인 게시판으로 가서 비슷한 직책의 일자리를 찾으며, 다른 부서나 회사에서 새로고침 버튼만 누르면 우주가 자신의 경력에 약간의 마법을 뿌려 주기를 바란다.",
+   "gl": [
+    [
+     "head to",
+     "~로 향하다"
+    ],
+    [
+     "job board",
+     "구인 게시판"
+    ],
+    [
+     "role",
+     "자리, 역할"
+    ],
+    [
+     "similar",
+     "비슷한"
+    ],
+    [
+     "job title",
+     "직함"
+    ],
+    [
+     "universe",
+     "우주, 세상"
+    ],
+    [
+     "a bit of magic",
+     "약간의 마법"
+    ],
+    [
+     "refresh button",
+     "새로 고침 단추"
+    ],
+    [
+     "department",
+     "부서"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before.",
-   "ans": "이와 같은 노력은 직업인들로 하여금 자신이 무언가를 하고 있다고 느끼게 하지만, 실제로 그들은 새 일을 맡았다가 곧 이전과 똑같이 환상이 깨질 상황을 스스로 만들고 있을 뿐이다."
+   "ans": "이와 같은 노력은 직업인들로 하여금 자신이 무언가를 하고 있다고 느끼게 하지만, 실제로 그들은 새 일을 맡았다가 곧 이전과 똑같이 환상이 깨질 상황을 스스로 만들고 있을 뿐이다.",
+   "gl": [
+    [
+     "effort",
+     "노력"
+    ],
+    [
+     "feel like",
+     "~처럼 느끼다"
+    ],
+    [
+     "set oneself up to",
+     "스스로 ~하게 만들다"
+    ],
+    [
+     "role",
+     "자리, 역할"
+    ],
+    [
+     "disenchanted",
+     "환멸을 느낀, 실망한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "It’s like rearranging deck chairs on the Titanic.",
-   "ans": "그것은 타이타닉호의 갑판 의자를 다시 배치하는 것과 같다."
+   "ans": "그것은 타이타닉호의 갑판 의자를 다시 배치하는 것과 같다.",
+   "gl": [
+    [
+     "deck chair",
+     "(배 갑판의) 접이식 의자"
+    ],
+    [
+     "the Titanic",
+     "타이타닉호(가라앉은 배)"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "You’ve got to completely switch up your approach.",
-   "ans": "여러분은 접근 방식을 완전히 바꿔야 한다."
+   "ans": "여러분은 접근 방식을 완전히 바꿔야 한다.",
+   "gl": [
+    [
+     "completely",
+     "완전히"
+    ],
+    [
+     "switch up",
+     "확 바꾸다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If you keep playing the same game, you’ll win the same prizes.",
-   "ans": "여러분이 계속해서 같은 게임을 한다면, 똑같은 보상을 얻게 될 것이다."
+   "ans": "여러분이 계속해서 같은 게임을 한다면, 똑같은 보상을 얻게 될 것이다.",
+   "gl": [
+    [
+     "keep -ing",
+     "계속 ~하다"
+    ],
+    [
+     "prize",
+     "상"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience.",
-   "ans": "사회학자들은 시간에 대한 우리의 인식과 사용이 배경에서 째깍거리는 시계처럼 단순히 자연의 기본 속성도 아니고, 개인 경험의 심리적 현상도 아니라고 주장한다."
+   "ans": "사회학자들은 시간에 대한 우리의 인식과 사용이 배경에서 째깍거리는 시계처럼 단순히 자연의 기본 속성도 아니고, 개인 경험의 심리적 현상도 아니라고 주장한다.",
+   "gl": [
+    [
+     "sociologist",
+     "사회학자"
+    ],
+    [
+     "argue",
+     "주장하다"
+    ],
+    [
+     "usage",
+     "사용"
+    ],
+    [
+     "nature",
+     "자연"
+    ],
+    [
+     "tick away",
+     "째깍째깍 가다"
+    ],
+    [
+     "in the background",
+     "뒤에서"
+    ],
+    [
+     "psychological",
+     "심리적인"
+    ],
+    [
+     "individual",
+     "개인의"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms.",
-   "ans": "오히려 우리가 시간을 인식하고 이해하는 방식은 상당 부분 전통과 문화적 규범에 의해 형성된다."
+   "ans": "오히려 우리가 시간을 인식하고 이해하는 방식은 상당 부분 전통과 문화적 규범에 의해 형성된다.",
+   "gl": [
+    [
+     "to a large degree",
+     "상당 부분"
+    ],
+    [
+     "shape",
+     "형성하다"
+    ],
+    [
+     "tradition",
+     "전통"
+    ],
+    [
+     "cultural norm",
+     "문화적 규범"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life.",
-   "ans": "Eviatar Zerubavel의 저서 『The Seven Day Circle: The History and Meaning of the Week』는 시간의 기본 단위인 일주일이 어떻게 문화마다 다른 사회적 발명품으로서 사람들이 활동과 삶의 리듬을 짜는 방식에 영향을 미치는지를 보여 준다."
+   "ans": "Eviatar Zerubavel의 저서 『The Seven Day Circle: The History and Meaning of the Week』는 시간의 기본 단위인 일주일이 어떻게 문화마다 다른 사회적 발명품으로서 사람들이 활동과 삶의 리듬을 짜는 방식에 영향을 미치는지를 보여 준다.",
+   "gl": [
+    [
+     "work",
+     "저서, 작품"
+    ],
+    [
+     "circle",
+     "순환"
+    ],
+    [
+     "unit",
+     "단위"
+    ],
+    [
+     "social invention",
+     "사회가 만든 것"
+    ],
+    [
+     "vary",
+     "서로 다르다"
+    ],
+    [
+     "across cultures",
+     "문화마다"
+    ],
+    [
+     "influence",
+     "영향을 주다"
+    ],
+    [
+     "structure",
+     "짜다, 구성하다"
+    ],
+    [
+     "rhythm",
+     "리듬, 흐름"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Why do we consider a nine-to-five job routine?",
-   "ans": "왜 우리는 9시부터 5시까지 일하는 것을 일상으로 여기는가?"
+   "ans": "왜 우리는 9시부터 5시까지 일하는 것을 일상으로 여기는가?",
+   "gl": [
+    [
+     "nine-to-five job",
+     "9시에서 5시까지 하는 일"
+    ],
+    [
+     "routine",
+     "일상적인 것"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Why don’t many of us work on the weekends?",
-   "ans": "왜 우리 중 많은 사람은 주말에 일하지 않는가?"
+   "ans": "왜 우리 중 많은 사람은 주말에 일하지 않는가?",
+   "gl": [
+    [
+     "on the weekends",
+     "주말에"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Why do we usually pay our bills at the end of the month?",
-   "ans": "왜 우리는 대개 월말에 청구된 요금을 내는가?"
+   "ans": "왜 우리는 대개 월말에 청구된 요금을 내는가?",
+   "gl": [
+    [
+     "bill",
+     "청구서, 요금"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Why is the retirement age sixty-five?",
-   "ans": "왜 은퇴 연령은 65세인가?"
+   "ans": "왜 은퇴 연령은 65세인가?",
+   "gl": [
+    [
+     "retirement age",
+     "은퇴 나이, 정년"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
-   "ans": "이러한 숫자와 양식은 실제로 자연이나 인간의 어떤 본질적인 특성에 의해 정해진 것이 아니라, 오히려 우리가 내면화하여 ‘정상적인 것’으로 받아들이게 된 사회적 창조물이다."
+   "ans": "이러한 숫자와 양식은 실제로 자연이나 인간의 어떤 본질적인 특성에 의해 정해진 것이 아니라, 오히려 우리가 내면화하여 ‘정상적인 것’으로 받아들이게 된 사회적 창조물이다.",
+   "gl": [
+    [
+     "pattern",
+     "규칙, 양식"
+    ],
+    [
+     "dictate",
+     "정하다, 지시하다"
+    ],
+    [
+     "essential",
+     "본질적인"
+    ],
+    [
+     "characteristic",
+     "특성"
+    ],
+    [
+     "social creation",
+     "사회가 만든 것"
+    ],
+    [
+     "come to accept",
+     "받아들이게 되다"
+    ],
+    [
+     "normal",
+     "정상적인, 당연한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In recent years, the number of illegal actions in particular at the corporate level has grown, or at least the number of cases that came to light, increased.",
-   "ans": "최근 몇 년 동안 특히 기업 차원에서 불법 행위의 수가 늘어났거나, 적어도 세상에 드러난 사례의 수가 증가했다."
+   "ans": "최근 몇 년 동안 특히 기업 차원에서 불법 행위의 수가 늘어났거나, 적어도 세상에 드러난 사례의 수가 증가했다.",
+   "gl": [
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "illegal",
+     "불법의"
+    ],
+    [
+     "in particular",
+     "특히"
+    ],
+    [
+     "corporate level",
+     "기업 수준"
+    ],
+    [
+     "at least",
+     "적어도"
+    ],
+    [
+     "case",
+     "사례, 사건"
+    ],
+    [
+     "come to light",
+     "드러나다, 밝혀지다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it.",
-   "ans": "그러한 위법 행위는 흔히 용기 있는 제보자들이 그것을 끝내려고 큰 위험을 무릅써 왔기 때문에 비로소 드러났다."
+   "ans": "그러한 위법 행위는 흔히 용기 있는 제보자들이 그것을 끝내려고 큰 위험을 무릅써 왔기 때문에 비로소 드러났다.",
+   "gl": [
+    [
+     "such",
+     "그러한"
+    ],
+    [
+     "brave",
+     "용감한"
+    ],
+    [
+     "risk",
+     "걸다, 위험을 무릅쓰다"
+    ],
+    [
+     "a great deal",
+     "많은 것"
+    ],
+    [
+     "in order to",
+     "~하기 위해"
+    ],
+    [
+     "put an end to",
+     "~을 끝내다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Hence, it is no surprise that whistleblower protection has come into focus.",
-   "ans": "그러므로 내부 고발자 보호가 주목받게 된 것은 놀라운 일이 아니다."
+   "ans": "그러므로 내부 고발자 보호가 주목받게 된 것은 놀라운 일이 아니다.",
+   "gl": [
+    [
+     "hence",
+     "그러므로"
+    ],
+    [
+     "no surprise",
+     "놀랄 일이 아닌"
+    ],
+    [
+     "whistleblower",
+     "내부 고발자"
+    ],
+    [
+     "protection",
+     "보호"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects.",
-   "ans": "회사 직원들이 보복이나 좋지 않은 결과가 두려워 불법 행위를 신고하기를 꺼리는 탓에 법과 질서의 위반이 수년 동안 발각되지 않고 처벌받지 않는다면, 그것은 여러 부정적인 영향을 미칠 수 있다."
+   "ans": "회사 직원들이 보복이나 좋지 않은 결과가 두려워 불법 행위를 신고하기를 꺼리는 탓에 법과 질서의 위반이 수년 동안 발각되지 않고 처벌받지 않는다면, 그것은 여러 부정적인 영향을 미칠 수 있다.",
+   "gl": [
+    [
+     "law and order",
+     "법과 질서"
+    ],
+    [
+     "go unpunished",
+     "처벌받지 않고 넘어가다"
+    ],
+    [
+     "employee",
+     "직원"
+    ],
+    [
+     "fear to",
+     "~하기를 두려워하다"
+    ],
+    [
+     "report",
+     "신고하다"
+    ],
+    [
+     "illegal",
+     "불법의"
+    ],
+    [
+     "for fear of",
+     "~이 두려워서"
+    ],
+    [
+     "reprisal",
+     "보복"
+    ],
+    [
+     "negative",
+     "부정적인"
+    ],
+    [
+     "effect",
+     "영향"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "It can harm the company itself, but also third-parties, the economy in general, the general public, and even the rule of law could be affected.",
-   "ans": "그것은 회사 자체뿐 아니라 제3자, 경제 전반, 일반 대중에게도 해를 끼칠 수 있고, 심지어 법치까지 영향을 받을 수 있다."
+   "ans": "그것은 회사 자체뿐 아니라 제3자, 경제 전반, 일반 대중에게도 해를 끼칠 수 있고, 심지어 법치까지 영향을 받을 수 있다.",
+   "gl": [
+    [
+     "harm",
+     "해를 끼치다"
+    ],
+    [
+     "third-party",
+     "제3자"
+    ],
+    [
+     "economy",
+     "경제"
+    ],
+    [
+     "in general",
+     "전반적인"
+    ],
+    [
+     "the general public",
+     "일반 대중"
+    ],
+    [
+     "the rule of law",
+     "법치"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good.",
-   "ans": "불법적이거나 심지어 범죄적인 행동을 줄이는 데 도움을 줄 사람들을 보호하는 것에는 두 가지 주요 기능이 있는데, 개인의 행동을 보호하는 것과 공공의 이익을 보호하는 것이다."
+   "ans": "불법적이거나 심지어 범죄적인 행동을 줄이는 데 도움을 줄 사람들을 보호하는 것에는 두 가지 주요 기능이 있는데, 개인의 행동을 보호하는 것과 공공의 이익을 보호하는 것이다.",
+   "gl": [
+    [
+     "assist in",
+     "~을 돕다"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "unlawful",
+     "불법의"
+    ],
+    [
+     "criminal",
+     "범죄의"
+    ],
+    [
+     "behaviour",
+     "행동"
+    ],
+    [
+     "function",
+     "기능"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "public good",
+     "공공의 이익"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "A well-balanced whistleblower protection may have positive effects on both of these.",
-   "ans": "균형 잡힌 내부 고발자 보호는 이 두 가지 모두에 긍정적인 효과를 가져올 수 있다."
+   "ans": "균형 잡힌 내부 고발자 보호는 이 두 가지 모두에 긍정적인 효과를 가져올 수 있다.",
+   "gl": [
+    [
+     "well-balanced",
+     "균형이 잘 잡힌"
+    ],
+    [
+     "whistleblower protection",
+     "내부 고발자 보호"
+    ],
+    [
+     "positive",
+     "긍정적인"
+    ],
+    [
+     "effect",
+     "효과"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it.",
-   "ans": "안타깝게도, 때때로 목표에 대한 생각은 그것을 이루는 데 필요한 일상의 현실과 동떨어져 있다."
+   "ans": "안타깝게도, 때때로 목표에 대한 생각은 그것을 이루는 데 필요한 일상의 현실과 동떨어져 있다.",
+   "gl": [
+    [
+     "unfortunately",
+     "안타깝게도"
+    ],
+    [
+     "goal",
+     "목표"
+    ],
+    [
+     "daily reality",
+     "일상의 현실"
+    ],
+    [
+     "take",
+     "(노력 등이) 필요하다"
+    ],
+    [
+     "achieve",
+     "이루다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen.",
-   "ans": "우리는 목표에 대한 생각과 사랑에 빠져, 그것을 실현하기 위해 우리의 하루하루가 얼마나 달라져야 할지를 생각에서 밀어낸다."
+   "ans": "우리는 목표에 대한 생각과 사랑에 빠져, 그것을 실현하기 위해 우리의 하루하루가 얼마나 달라져야 할지를 생각에서 밀어낸다.",
+   "gl": [
+    [
+     "fall in love with",
+     "~에 푹 빠지다"
+    ],
+    [
+     "push A out of mind",
+     "A를 머릿속에서 밀어내다"
+    ],
+    [
+     "day-to-day",
+     "하루하루의 생활"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment.",
-   "ans": "실제로, 연구는 심지어 우리의 미래에 대한 긍정적 환상이 우리에게 잘못되고 때 이른 성취감을 주기 때문에 우리가 목표에 노력을 덜 기울이게 할 수 있다는 것을 시사한다."
+   "ans": "실제로, 연구는 심지어 우리의 미래에 대한 긍정적 환상이 우리에게 잘못되고 때 이른 성취감을 주기 때문에 우리가 목표에 노력을 덜 기울이게 할 수 있다는 것을 시사한다.",
+   "gl": [
+    [
+     "in fact",
+     "사실"
+    ],
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "positive",
+     "긍정적인"
+    ],
+    [
+     "fantasy",
+     "공상"
+    ],
+    [
+     "lead A to V",
+     "A가 ~하게 만들다"
+    ],
+    [
+     "put effort into",
+     "~에 노력을 쏟다"
+    ],
+    [
+     "provide A with B",
+     "A에게 B를 주다"
+    ],
+    [
+     "false",
+     "거짓의, 잘못된"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We romanticize a goal—falling in love with the idea of a change.",
-   "ans": "우리는 목표를 미화한다. 즉, 변화라는 생각과 사랑에 빠지는 것이다."
+   "ans": "우리는 목표를 미화한다. 즉, 변화라는 생각과 사랑에 빠지는 것이다.",
+   "gl": [
+    [
+     "goal",
+     "목표"
+    ],
+    [
+     "fall in love with",
+     "~에 푹 빠지다"
+    ],
+    [
+     "change",
+     "변화"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life.",
-   "ans": "그 과정에서 우리는 복잡한 새 행동을 삶에 받아들이는 일의 복잡함과 어려움을 얼버무리고 넘어간다."
+   "ans": "그 과정에서 우리는 복잡한 새 행동을 삶에 받아들이는 일의 복잡함과 어려움을 얼버무리고 넘어간다.",
+   "gl": [
+    [
+     "in the process",
+     "그 과정에서"
+    ],
+    [
+     "gloss over",
+     "대충 얼버무리고 넘어가다"
+    ],
+    [
+     "intricacy",
+     "복잡한 사정"
+    ],
+    [
+     "challenge",
+     "어려움"
+    ],
+    [
+     "complex",
+     "복잡한"
+    ],
+    [
+     "behavior",
+     "행동"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now”—and because we don’t reflect on why our fantasy is not yet our future, “a necessity to act is not induced.”",
-   "ans": "한 연구가 잘 요약했듯이, 긍정적인 미래에 대해 환상을 품는 것은 ‘사람으로 하여금 바라는 미래를 지금 여기에서 마음속으로 즐기도록 현혹하며’, 우리는 왜 우리의 환상이 아직 우리의 미래가 아닌지를 깊이 생각하지 않기 때문에 ‘행동할 필요성이 생기지 않는다.’"
+   "ans": "한 연구가 잘 요약했듯이, 긍정적인 미래에 대해 환상을 품는 것은 ‘사람으로 하여금 바라는 미래를 지금 여기에서 마음속으로 즐기도록 현혹하며’, 우리는 왜 우리의 환상이 아직 우리의 미래가 아닌지를 깊이 생각하지 않기 때문에 ‘행동할 필요성이 생기지 않는다.’",
+   "gl": [
+    [
+     "nicely",
+     "잘, 멋지게"
+    ],
+    [
+     "sum up",
+     "요약하다"
+    ],
+    [
+     "fantasize about",
+     "~을 공상하다"
+    ],
+    [
+     "seduce A to",
+     "A가 ~하도록 꾀다"
+    ],
+    [
+     "mentally",
+     "마음속으로"
+    ],
+    [
+     "desired",
+     "바라던"
+    ],
+    [
+     "in the here and now",
+     "바로 지금 여기서"
+    ],
+    [
+     "reflect on",
+     "~을 곰곰이 생각하다"
+    ],
+    [
+     "necessity",
+     "필요성"
+    ]
+   ]
   }
  ]
 }

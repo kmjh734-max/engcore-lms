@@ -565,664 +565,4556 @@
   {
    "k": "pick",
    "q": "The renovated stadium is now almost [ as large as / as larger as ] the national arena, but it uses far less energy thanks to the solar panels installed on its roof last year.",
-   "ans": "as large as"
+   "ans": "as large as",
+   "gl": [
+    [
+     "renovate",
+     "개조하다, 보수하다"
+    ],
+    [
+     "stadium",
+     "경기장"
+    ],
+    [
+     "national arena",
+     "국립 경기장"
+    ],
+    [
+     "energy",
+     "에너지"
+    ],
+    [
+     "solar panel",
+     "태양광 판"
+    ],
+    [
+     "install",
+     "설치하다"
+    ],
+    [
+     "roof",
+     "지붕"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "According to a recent survey, teenagers today spend twice [ as more time / as much time ] online as their parents did at the same age.",
-   "ans": "as much time"
+   "ans": "as much time",
+   "gl": [
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "teenager",
+     "십 대"
+    ],
+    [
+     "online",
+     "인터넷에서"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The new electric car is not [ so / more ] expensive as many consumers had feared, thanks to substantial government subsidies.",
-   "ans": "so"
+   "ans": "so",
+   "gl": [
+    [
+     "electric car",
+     "전기차"
+    ],
+    [
+     "expensive",
+     "비싼"
+    ],
+    [
+     "consumer",
+     "소비자"
+    ],
+    [
+     "fear",
+     "걱정하다, 두려워하다"
+    ],
+    [
+     "substantial",
+     "상당한"
+    ],
+    [
+     "government subsidy",
+     "정부 보조금"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The average salary of nurses in private clinics is substantially higher than [ those / that ] of nurses in public hospitals.",
-   "ans": "that"
+   "ans": "that",
+   "gl": [
+    [
+     "average",
+     "평균의"
+    ],
+    [
+     "salary",
+     "급여, 월급"
+    ],
+    [
+     "nurse",
+     "간호사"
+    ],
+    [
+     "private clinic",
+     "개인 병원"
+    ],
+    [
+     "substantially",
+     "상당히"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The symptoms reported by patients who received the new treatment were far milder than [ that / those ] of patients in the control group of the clinical trial.",
-   "ans": "those"
+   "ans": "those",
+   "gl": [
+    [
+     "symptom",
+     "증상"
+    ],
+    [
+     "report",
+     "보고하다"
+    ],
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "treatment",
+     "치료"
+    ],
+    [
+     "mild",
+     "가벼운, 순한"
+    ],
+    [
+     "control group",
+     "대조군"
+    ],
+    [
+     "clinical trial",
+     "임상 시험"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The climate of this coastal city is much milder than [ that / those ] of the inland regions, which is why so many couples settle here after retirement.",
-   "ans": "that"
+   "ans": "that",
+   "gl": [
+    [
+     "climate",
+     "기후"
+    ],
+    [
+     "coastal",
+     "해안의"
+    ],
+    [
+     "mild",
+     "온화한"
+    ],
+    [
+     "inland region",
+     "내륙 지역"
+    ],
+    [
+     "couple",
+     "부부"
+    ],
+    [
+     "settle",
+     "정착하다"
+    ],
+    [
+     "retirement",
+     "은퇴"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Thanks to the new tunnel, the commute from the suburbs to the metropolitan area is now [ very / much ] shorter than it used to be.",
-   "ans": "much"
+   "ans": "much",
+   "gl": [
+    [
+     "thanks to",
+     "~ 덕분에"
+    ],
+    [
+     "tunnel",
+     "터널"
+    ],
+    [
+     "commute",
+     "통근"
+    ],
+    [
+     "suburb",
+     "교외"
+    ],
+    [
+     "metropolitan area",
+     "대도시 지역"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The second version of the software proved [ even / very ] more reliable than the first, so the company quickly abandoned the outdated system.",
-   "ans": "even"
+   "ans": "even",
+   "gl": [
+    [
+     "version",
+     "판, 버전"
+    ],
+    [
+     "software",
+     "소프트웨어"
+    ],
+    [
+     "prove",
+     "~으로 드러나다"
+    ],
+    [
+     "reliable",
+     "믿을 만한"
+    ],
+    [
+     "abandon",
+     "버리다, 그만두다"
+    ],
+    [
+     "outdated",
+     "낡은, 구식의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "This year’s flood was [ very / by far ] the most devastating disaster that the region had experienced in a century.",
-   "ans": "by far"
+   "ans": "by far",
+   "gl": [
+    [
+     "flood",
+     "홍수"
+    ],
+    [
+     "devastating",
+     "엄청난 피해를 주는"
+    ],
+    [
+     "disaster",
+     "재난, 재해"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "experience",
+     "겪다"
+    ],
+    [
+     "century",
+     "100년, 세기"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The more prudently you plan your monthly budget, the [ less / least ] likely you are to run out of money before payday.",
-   "ans": "less"
+   "ans": "less",
+   "gl": [
+    [
+     "prudently",
+     "신중하게"
+    ],
+    [
+     "monthly budget",
+     "월 예산"
+    ],
+    [
+     "run out of",
+     "~이 바닥나다"
+    ],
+    [
+     "be likely to",
+     "~할 것 같다"
+    ],
+    [
+     "payday",
+     "월급날"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "As election day approached, the competition between the two candidates over the controversial housing policy grew [ fiercer and fiercer / fierce and fierce ].",
-   "ans": "fiercer and fiercer"
+   "ans": "fiercer and fiercer",
+   "gl": [
+    [
+     "election",
+     "선거"
+    ],
+    [
+     "approach",
+     "다가오다"
+    ],
+    [
+     "competition",
+     "경쟁"
+    ],
+    [
+     "candidate",
+     "후보"
+    ],
+    [
+     "controversial",
+     "논란이 많은"
+    ],
+    [
+     "housing policy",
+     "주택 정책"
+    ],
+    [
+     "grow",
+     "(점점) ~해지다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The longer the negotiations dragged on, the [ most / more ] frustrated the workers became with the management’s proposals.",
-   "ans": "more"
+   "ans": "more",
+   "gl": [
+    [
+     "negotiation",
+     "협상"
+    ],
+    [
+     "drag on",
+     "질질 끌다"
+    ],
+    [
+     "frustrated",
+     "불만스러운, 좌절한"
+    ],
+    [
+     "management",
+     "경영진"
+    ],
+    [
+     "proposal",
+     "제안"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Mount Everest is higher than any other [ mountains / mountain ] in the world, attracting hundreds of climbers every spring despite the serious risks of altitude sickness.",
-   "ans": "mountain"
+   "ans": "mountain",
+   "gl": [
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "hundreds of",
+     "수백의"
+    ],
+    [
+     "climber",
+     "등반가"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "altitude sickness",
+     "고산병"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The coral reef is one of the most threatened [ ecosystem / ecosystems ] on the planet because of rising ocean temperatures and pollution from nearby farms.",
-   "ans": "ecosystems"
+   "ans": "ecosystems",
+   "gl": [
+    [
+     "coral reef",
+     "산호초"
+    ],
+    [
+     "threatened",
+     "위협받는"
+    ],
+    [
+     "planet",
+     "지구, 행성"
+    ],
+    [
+     "rising",
+     "올라가는"
+    ],
+    [
+     "ocean temperature",
+     "바다 수온"
+    ],
+    [
+     "pollution",
+     "오염"
+    ],
+    [
+     "nearby",
+     "근처의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "No other athlete on the national team trained [ harder / hardest ] than the young swimmer, whose remarkable performance earned her three gold medals.",
-   "ans": "harder"
+   "ans": "harder",
+   "gl": [
+    [
+     "athlete",
+     "운동선수"
+    ],
+    [
+     "national team",
+     "국가대표 팀"
+    ],
+    [
+     "train",
+     "훈련하다"
+    ],
+    [
+     "swimmer",
+     "수영 선수"
+    ],
+    [
+     "remarkable",
+     "놀라운"
+    ],
+    [
+     "performance",
+     "성적, 경기력"
+    ],
+    [
+     "earn",
+     "(상을) 안겨 주다"
+    ],
+    [
+     "gold medal",
+     "금메달"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The museum [ has acquired / acquired ] a rare collection of medieval manuscripts from a private collector two years ago.",
-   "ans": "acquired"
+   "ans": "acquired",
+   "gl": [
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "rare",
+     "희귀한"
+    ],
+    [
+     "collection",
+     "소장품, 모음"
+    ],
+    [
+     "medieval",
+     "중세의"
+    ],
+    [
+     "manuscript",
+     "필사본, 원고"
+    ],
+    [
+     "private collector",
+     "개인 수집가"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Since the city introduced free bicycle rentals, traffic congestion downtown [ decreased / has decreased ] considerably, and the air has become noticeably cleaner.",
-   "ans": "has decreased"
+   "ans": "has decreased",
+   "gl": [
+    [
+     "introduce",
+     "도입하다"
+    ],
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "bicycle rental",
+     "자전거 대여"
+    ],
+    [
+     "traffic congestion",
+     "교통 체증"
+    ],
+    [
+     "downtown",
+     "도심에서"
+    ],
+    [
+     "noticeably",
+     "눈에 띄게"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "When [ did the company launch / has the company launched ] its first electric vehicle, and how did skeptical consumers react to it?",
-   "ans": "did the company launch"
+   "ans": "did the company launch",
+   "gl": [
+    [
+     "electric vehicle",
+     "전기차"
+    ],
+    [
+     "skeptical",
+     "회의적인"
+    ],
+    [
+     "consumer",
+     "소비자"
+    ],
+    [
+     "react to",
+     "~에 반응하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Scientists [ monitored / have monitored ] the endangered cranes in this wetland for three decades, and the work continues today.",
-   "ans": "have monitored"
+   "ans": "have monitored",
+   "gl": [
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "endangered",
+     "멸종 위기의"
+    ],
+    [
+     "crane",
+     "두루미"
+    ],
+    [
+     "wetland",
+     "습지"
+    ],
+    [
+     "decade",
+     "10년"
+    ],
+    [
+     "continue",
+     "계속되다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The rescue workers [ have been searching / are searching ] for survivors since the devastating earthquake struck early this morning.",
-   "ans": "have been searching"
+   "ans": "have been searching",
+   "gl": [
+    [
+     "rescue worker",
+     "구조대원"
+    ],
+    [
+     "survivor",
+     "생존자"
+    ],
+    [
+     "devastating",
+     "엄청난 피해를 주는"
+    ],
+    [
+     "earthquake",
+     "지진"
+    ],
+    [
+     "strike",
+     "(재난이) 덮치다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "By the time the firefighters arrived at the scene, the flames [ have already destroyed / had already destroyed ] most of the warehouse.",
-   "ans": "had already destroyed"
+   "ans": "had already destroyed",
+   "gl": [
+    [
+     "firefighter",
+     "소방관"
+    ],
+    [
+     "arrive at",
+     "~에 도착하다"
+    ],
+    [
+     "scene",
+     "현장"
+    ],
+    [
+     "flame",
+     "불길"
+    ],
+    [
+     "warehouse",
+     "창고"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The detective discovered that the stolen paintings [ had been hidden / have been hidden ] in an abandoned warehouse for a decade.",
-   "ans": "had been hidden"
+   "ans": "had been hidden",
+   "gl": [
+    [
+     "detective",
+     "형사, 탐정"
+    ],
+    [
+     "discover",
+     "알아내다"
+    ],
+    [
+     "stolen",
+     "도난당한"
+    ],
+    [
+     "painting",
+     "그림"
+    ],
+    [
+     "abandoned",
+     "버려진"
+    ],
+    [
+     "warehouse",
+     "창고"
+    ],
+    [
+     "decade",
+     "10년"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The outdoor concert in the park will be postponed if the heavy rain [ will continue / continues ] through Saturday evening, as the weather forecast suggests.",
-   "ans": "continues"
+   "ans": "continues",
+   "gl": [
+    [
+     "outdoor",
+     "야외의"
+    ],
+    [
+     "concert",
+     "공연"
+    ],
+    [
+     "postpone",
+     "미루다, 연기하다"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ],
+    [
+     "through",
+     "~까지 내내"
+    ],
+    [
+     "weather forecast",
+     "일기 예보"
+    ],
+    [
+     "suggest",
+     "시사하다, 내비치다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Many employees wonder if the new manager [ will accept / accepts ] their proposal when she reviews it next week.",
-   "ans": "will accept"
+   "ans": "will accept",
+   "gl": [
+    [
+     "employee",
+     "직원"
+    ],
+    [
+     "wonder",
+     "궁금해하다"
+    ],
+    [
+     "manager",
+     "관리자, 부장"
+    ],
+    [
+     "proposal",
+     "제안"
+    ],
+    [
+     "review",
+     "검토하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Our science teacher explained that water [ boiled / boils ] at a lower temperature on top of a high mountain because the air pressure up there is much lower than at sea level.",
-   "ans": "boils"
+   "ans": "boils",
+   "gl": [
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "temperature",
+     "온도"
+    ],
+    [
+     "top",
+     "꼭대기"
+    ],
+    [
+     "air pressure",
+     "기압"
+    ],
+    [
+     "sea level",
+     "해수면"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The textbook states that the Korean War [ broke / has broken ] out in 1950, causing millions of casualties.",
-   "ans": "broke"
+   "ans": "broke",
+   "gl": [
+    [
+     "textbook",
+     "교과서"
+    ],
+    [
+     "state",
+     "(문서에) 적다, 진술하다"
+    ],
+    [
+     "cause",
+     "일으키다"
+    ],
+    [
+     "millions of",
+     "수백만의"
+    ],
+    [
+     "casualty",
+     "사상자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "By the time the new hospital opens next spring, the construction company [ will have spent / has spent ] nearly five years and a substantial budget on the project.",
-   "ans": "will have spent"
+   "ans": "will have spent",
+   "gl": [
+    [
+     "hospital",
+     "병원"
+    ],
+    [
+     "construction company",
+     "건설 회사"
+    ],
+    [
+     "nearly",
+     "거의"
+    ],
+    [
+     "substantial",
+     "상당한"
+    ],
+    [
+     "budget",
+     "예산"
+    ],
+    [
+     "project",
+     "사업"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "If current trends continue, the glacier [ will have lost / had lost ] most of its ice by the end of this century, according to climate scientists.",
-   "ans": "will have lost"
+   "ans": "will have lost",
+   "gl": [
+    [
+     "current",
+     "현재의"
+    ],
+    [
+     "trend",
+     "추세, 경향"
+    ],
+    [
+     "glacier",
+     "빙하"
+    ],
+    [
+     "ice",
+     "얼음"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "climate scientist",
+     "기후 과학자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Teenagers today spend far more time in front of screens than their grandparents [ did / were ] at the same age.",
-   "ans": "did"
+   "ans": "did",
+   "gl": [
+    [
+     "teenager",
+     "십 대"
+    ],
+    [
+     "spend",
+     "(시간을) 보내다"
+    ],
+    [
+     "in front of",
+     "~ 앞에서"
+    ],
+    [
+     "screen",
+     "(전자 기기) 화면"
+    ],
+    [
+     "grandparents",
+     "조부모"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Small local farms recovered from the severe drought much faster than [ were / did ] the large agricultural corporations in the region.",
-   "ans": "did"
+   "ans": "did",
+   "gl": [
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "farm",
+     "농장"
+    ],
+    [
+     "recover from",
+     "~에서 회복하다"
+    ],
+    [
+     "severe",
+     "극심한"
+    ],
+    [
+     "drought",
+     "가뭄"
+    ],
+    [
+     "agricultural",
+     "농업의"
+    ],
+    [
+     "corporation",
+     "기업"
+    ],
+    [
+     "region",
+     "지역"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The new public library is almost three times <u>as large as</u> the old one, yet it consumes less electricity thanks to its solar panels.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "yet",
+     "그런데도"
+    ],
+    [
+     "consume",
+     "소비하다, 쓰다"
+    ],
+    [
+     "electricity",
+     "전기"
+    ],
+    [
+     "solar panel",
+     "태양광 판"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The population of Busan is considerably smaller than <u>those</u> of Seoul, but the city attracts more tourists to its beaches in summer.",
-   "ans": "X → that"
+   "ans": "X → that",
+   "gl": [
+    [
+     "population",
+     "인구"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "tourist",
+     "관광객"
+    ],
+    [
+     "beach",
+     "해변"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Online courses have become <u>very</u> more popular than traditional classes among working adults, presumably because of their flexibility.",
-   "ans": "X → much (far, even, still, a lot)"
+   "ans": "X → much (far, even, still, a lot)",
+   "gl": [
+    [
+     "online course",
+     "온라인 강좌"
+    ],
+    [
+     "popular",
+     "인기 있는"
+    ],
+    [
+     "traditional",
+     "전통적인"
+    ],
+    [
+     "working adult",
+     "직장인"
+    ],
+    [
+     "presumably",
+     "아마, 짐작건대"
+    ],
+    [
+     "flexibility",
+     "유연성, 융통성"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The more you practice speaking with native speakers, <u>the more confident</u> you will become in real conversations, even if you make many mistakes at first.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "practice",
+     "연습하다"
+    ],
+    [
+     "native speaker",
+     "원어민"
+    ],
+    [
+     "real",
+     "실제의"
+    ],
+    [
+     "conversation",
+     "대화"
+    ],
+    [
+     "make a mistake",
+     "실수하다"
+    ],
+    [
+     "at first",
+     "처음에는"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Seoul is one of the most crowded <u>city</u> in Asia, with nearly ten million people living within its borders.",
-   "ans": "X → cities"
+   "ans": "X → cities",
+   "gl": [
+    [
+     "crowded",
+     "붐비는, 복잡한"
+    ],
+    [
+     "nearly",
+     "거의"
+    ],
+    [
+     "within",
+     "~ 안에"
+    ],
+    [
+     "border",
+     "경계, 국경"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The researchers <u>have published</u> their findings on microplastics in a prestigious scientific journal three years ago.",
-   "ans": "X → published"
+   "ans": "X → published",
+   "gl": [
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "finding",
+     "연구 결과"
+    ],
+    [
+     "microplastic",
+     "미세 플라스틱"
+    ],
+    [
+     "prestigious",
+     "권위 있는, 일류의"
+    ],
+    [
+     "scientific journal",
+     "과학 학술지"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "My grandmother <u>has lived</u> in the same small fishing village since she got married in 1965, and she refuses to leave.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "grandmother",
+     "할머니"
+    ],
+    [
+     "fishing village",
+     "어촌"
+    ],
+    [
+     "get married",
+     "결혼하다"
+    ],
+    [
+     "refuse",
+     "거부하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "When the ambulance finally arrived at the scene of the accident, the injured driver <u>had already lost</u> a lot of blood, so he was rushed to the nearest hospital.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "ambulance",
+     "구급차"
+    ],
+    [
+     "finally",
+     "마침내"
+    ],
+    [
+     "scene",
+     "현장"
+    ],
+    [
+     "accident",
+     "사고"
+    ],
+    [
+     "injured",
+     "다친"
+    ],
+    [
+     "blood",
+     "피"
+    ],
+    [
+     "rush",
+     "급히 옮기다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The school will cancel all outdoor activities tomorrow if the concentration of fine dust <u>will rise</u> above the limit set by the new regulations.",
-   "ans": "X → rises"
+   "ans": "X → rises",
+   "gl": [
+    [
+     "cancel",
+     "취소하다"
+    ],
+    [
+     "outdoor activity",
+     "야외 활동"
+    ],
+    [
+     "concentration",
+     "농도"
+    ],
+    [
+     "fine dust",
+     "미세 먼지"
+    ],
+    [
+     "limit",
+     "한도, 기준치"
+    ],
+    [
+     "set",
+     "정하다"
+    ],
+    [
+     "regulation",
+     "규정"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Copernicus argued that the Earth <u>moved</u> around the Sun, a controversial idea that shocked many people in the sixteenth century.",
-   "ans": "X → moves"
+   "ans": "X → moves",
+   "gl": [
+    [
+     "argue",
+     "주장하다"
+    ],
+    [
+     "controversial",
+     "논란이 많은"
+    ],
+    [
+     "shock",
+     "충격을 주다"
+    ],
+    [
+     "century",
+     "세기"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "By the end of next year, the coffee company <u>will have opened</u> fifty new stores in metropolitan areas across the country.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "coffee company",
+     "커피 회사"
+    ],
+    [
+     "store",
+     "매장"
+    ],
+    [
+     "metropolitan area",
+     "대도시 지역"
+    ],
+    [
+     "across the country",
+     "전국에 걸쳐"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Small businesses adapted to the economic crisis more quickly than <u>did</u> the large corporations in the capital.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "small business",
+     "소기업, 작은 가게"
+    ],
+    [
+     "adapt to",
+     "~에 적응하다"
+    ],
+    [
+     "economic crisis",
+     "경제 위기"
+    ],
+    [
+     "corporation",
+     "기업"
+    ],
+    [
+     "capital",
+     "수도"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Electric buses produce <u>far</u> less pollution than diesel buses, although their batteries are still relatively costly to manufacture.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "electric bus",
+     "전기 버스"
+    ],
+    [
+     "produce",
+     "만들어 내다"
+    ],
+    [
+     "pollution",
+     "오염 물질"
+    ],
+    [
+     "diesel",
+     "경유"
+    ],
+    [
+     "battery",
+     "배터리"
+    ],
+    [
+     "relatively",
+     "비교적"
+    ],
+    [
+     "costly",
+     "비용이 많이 드는"
+    ],
+    [
+     "manufacture",
+     "제조하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The second experiment was not as <u>successfully</u> as the first one because some of the samples had been contaminated.",
-   "ans": "X → successful"
+   "ans": "X → successful",
+   "gl": [
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "sample",
+     "시료, 표본"
+    ],
+    [
+     "contaminate",
+     "오염시키다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Water can store more heat than any other common <u>liquids</u>, which keeps coastal cities mild.",
-   "ans": "X → liquid"
+   "ans": "X → liquid",
+   "gl": [
+    [
+     "store",
+     "저장하다"
+    ],
+    [
+     "heat",
+     "열"
+    ],
+    [
+     "common",
+     "흔한"
+    ],
+    [
+     "coastal",
+     "해안의"
+    ],
+    [
+     "mild",
+     "온화한"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The volunteers <u>had been working</u> at the shelter for six hours when a sudden blackout plunged the building into darkness.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "shelter",
+     "보호소"
+    ],
+    [
+     "sudden",
+     "갑작스러운"
+    ],
+    [
+     "blackout",
+     "정전"
+    ],
+    [
+     "plunge A into B",
+     "A를 B에 빠뜨리다"
+    ],
+    [
+     "darkness",
+     "어둠"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Since the new traffic regulations were introduced, the number of accidents near elementary schools <u>decreased</u> dramatically.",
-   "ans": "X → has decreased"
+   "ans": "X → has decreased",
+   "gl": [
+    [
+     "traffic regulation",
+     "교통 규정"
+    ],
+    [
+     "introduce",
+     "도입하다"
+    ],
+    [
+     "accident",
+     "사고"
+    ],
+    [
+     "elementary school",
+     "초등학교"
+    ],
+    [
+     "dramatically",
+     "크게, 극적으로"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The guide told us that the magnificent palace <u>has been built</u> in the fifteenth century.",
-   "ans": "X → was built"
+   "ans": "X → was built",
+   "gl": [
+    [
+     "guide",
+     "안내원"
+    ],
+    [
+     "magnificent",
+     "웅장한"
+    ],
+    [
+     "palace",
+     "궁전"
+    ],
+    [
+     "century",
+     "세기"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Please call me as soon as the test results <u>arrive</u>, because the surgeon needs them before the operation.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "test result",
+     "검사 결과"
+    ],
+    [
+     "surgeon",
+     "외과 의사"
+    ],
+    [
+     "operation",
+     "수술"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Thanks to new wage legislation, factory workers in the region now earn twice as much as their parents <u>were</u> thirty years ago.",
-   "ans": "X → did"
+   "ans": "X → did",
+   "gl": [
+    [
+     "wage legislation",
+     "임금 법안"
+    ],
+    [
+     "factory worker",
+     "공장 노동자"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "earn",
+     "(돈을) 벌다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Over the past twenty years, the number of people who work from home <u>①has increased</u> dramatically. Many workers say that their productivity is <u>②much</u> higher at home than it was in the crowded office. However, a recent study <u>③has shown</u> last year that remote workers feel lonelier than <u>④those</u> who work with colleagues. The longer they work alone, the <u>⑤more</u> isolated they feel, and some even develop symptoms of depression.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "over the past",
+     "지난 ~ 동안"
+    ],
+    [
+     "work from home",
+     "재택근무하다"
+    ],
+    [
+     "dramatically",
+     "크게, 극적으로"
+    ],
+    [
+     "productivity",
+     "생산성"
+    ],
+    [
+     "crowded",
+     "붐비는"
+    ],
+    [
+     "office",
+     "사무실"
+    ],
+    [
+     "however",
+     "그러나"
+    ],
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "study",
+     "연구"
+    ],
+    [
+     "remote worker",
+     "원격 근무자"
+    ],
+    [
+     "lonely",
+     "외로운"
+    ],
+    [
+     "colleague",
+     "동료"
+    ],
+    [
+     "isolated",
+     "고립된"
+    ],
+    [
+     "develop",
+     "(병이) 생기다"
+    ],
+    [
+     "symptom",
+     "증상"
+    ],
+    [
+     "depression",
+     "우울증"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "When the exhausted explorers <u>①reached</u> the summit, the storm <u>②had already passed</u>, and the sky was clearer than it <u>③had been</u> all week. They photographed the glacier below, which <u>④has shrunk</u> dramatically over the past century. Scientists predict that the glacier <u>⑤had disappeared</u> completely by 2080 unless emissions are substantially reduced.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "exhausted",
+     "지친"
+    ],
+    [
+     "explorer",
+     "탐험가"
+    ],
+    [
+     "summit",
+     "정상"
+    ],
+    [
+     "storm",
+     "폭풍"
+    ],
+    [
+     "photograph",
+     "사진을 찍다"
+    ],
+    [
+     "glacier",
+     "빙하"
+    ],
+    [
+     "dramatically",
+     "크게"
+    ],
+    [
+     "predict",
+     "예측하다"
+    ],
+    [
+     "completely",
+     "완전히"
+    ],
+    [
+     "emission",
+     "배출가스"
+    ],
+    [
+     "substantially",
+     "상당히"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "This year’s rice harvest was <u>①very</u> larger than last year’s, thanks to abundant rain and improved irrigation. Farmers in the region now produce three times <u>②as much</u> rice as they did in the 1980s, when most of the work was still done by hand. The more efficiently they use water, <u>③the more</u> profit they make, and <u>④no other</u> region in the country grows rice <u>⑤more cheaply</u> than this one.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "rice harvest",
+     "쌀 수확(량)"
+    ],
+    [
+     "abundant",
+     "풍부한"
+    ],
+    [
+     "improved",
+     "개선된"
+    ],
+    [
+     "irrigation",
+     "관개, 물 대기"
+    ],
+    [
+     "farmer",
+     "농부"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "produce",
+     "생산하다"
+    ],
+    [
+     "by hand",
+     "손으로"
+    ],
+    [
+     "efficiently",
+     "효율적으로"
+    ],
+    [
+     "profit",
+     "이익"
+    ],
+    [
+     "grow",
+     "재배하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Marie Curie remains one of the most influential <u>①scientists</u> in the history of modern medicine. She <u>②won</u> the Nobel Prize twice, a remarkable feat that few researchers <u>③have achieved</u> since then. Before she died in 1934, she <u>④has trained</u> dozens of young scientists, and her laboratory produced <u>⑤more</u> discoveries than almost any other laboratory of its time.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "remain",
+     "여전히 ~이다"
+    ],
+    [
+     "influential",
+     "영향력 있는"
+    ],
+    [
+     "history",
+     "역사"
+    ],
+    [
+     "modern medicine",
+     "현대 의학"
+    ],
+    [
+     "remarkable",
+     "놀라운"
+    ],
+    [
+     "feat",
+     "업적, 위업"
+    ],
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "dozens of",
+     "수십 명의"
+    ],
+    [
+     "laboratory",
+     "연구소, 실험실"
+    ],
+    [
+     "discovery",
+     "발견"
+    ],
+    [
+     "of its time",
+     "당대의"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The city council will announce its final decision as soon as the engineers <u>①finish</u> their inspection of the old bridge. Residents are anxiously wondering whether the city <u>②closes</u> the bridge next year, because it is the only route to the hospital in the adjacent town. The engineers say that the bridge is <u>③much</u> weaker than it <u>④was</u> a decade ago, and they <u>⑤have found</u> several deep cracks so far.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "city council",
+     "시 의회"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ],
+    [
+     "final decision",
+     "최종 결정"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "inspection",
+     "점검"
+    ],
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "resident",
+     "주민"
+    ],
+    [
+     "anxiously",
+     "걱정스럽게"
+    ],
+    [
+     "wonder",
+     "궁금해하다"
+    ],
+    [
+     "route",
+     "길, 경로"
+    ],
+    [
+     "adjacent",
+     "인접한, 이웃한"
+    ],
+    [
+     "decade",
+     "10년"
+    ],
+    [
+     "several",
+     "몇몇의"
+    ],
+    [
+     "deep crack",
+     "깊은 균열"
+    ],
+    [
+     "so far",
+     "지금까지"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Light <u>①travels</u> about 300,000 kilometers per second, which is <u>②far</u> faster than the speed of sound. Our physics teacher explained that this <u>③is</u> why we always see lightning before we hear thunder. The closer the storm is, <u>④the shorter</u> the gap between the flash and the sound. Last night the gap was less than two seconds, so the storm was <u>⑤very</u> closer than we had thought.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "kilometer",
+     "킬로미터"
+    ],
+    [
+     "per second",
+     "초당"
+    ],
+    [
+     "speed of sound",
+     "소리의 속도"
+    ],
+    [
+     "physics",
+     "물리"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "lightning",
+     "번개"
+    ],
+    [
+     "thunder",
+     "천둥"
+    ],
+    [
+     "storm",
+     "폭풍"
+    ],
+    [
+     "gap",
+     "간격, 차이"
+    ],
+    [
+     "flash",
+     "번쩍임"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Teenagers today read fewer printed books and newspapers than their parents <u>①did</u> at their age, according to several surveys. However, they read <u>②much</u> more text online, and some researchers argue that their reading skills <u>③had not declined</u> at all. In fact, the total amount of time young people spend reading <u>④has grown</u> considerably since smartphones <u>⑤became</u> common in the late 2000s, especially among students.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "teenager",
+     "십 대"
+    ],
+    [
+     "printed",
+     "인쇄된"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "several",
+     "몇몇의"
+    ],
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "however",
+     "그러나"
+    ],
+    [
+     "text",
+     "글"
+    ],
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "argue",
+     "주장하다"
+    ],
+    [
+     "reading skill",
+     "읽기 능력"
+    ],
+    [
+     "in fact",
+     "사실"
+    ],
+    [
+     "total amount",
+     "총량"
+    ],
+    [
+     "common",
+     "흔한"
+    ],
+    [
+     "especially",
+     "특히"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The Pacific Ocean is larger than any other <u>①ocean</u> on Earth and covers about one third of the planet’s surface. Its deepest point is <u>②deep</u> than Mount Everest is high, so the pressure there is enormous. Scientists <u>③have explored</u> only a small part of it so far, and the more they explore, <u>④the more</u> new species they <u>⑤discover</u> in the darkness.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "cover",
+     "덮다, 차지하다"
+    ],
+    [
+     "one third",
+     "3분의 1"
+    ],
+    [
+     "planet",
+     "지구, 행성"
+    ],
+    [
+     "surface",
+     "표면"
+    ],
+    [
+     "deepest point",
+     "가장 깊은 곳"
+    ],
+    [
+     "pressure",
+     "압력"
+    ],
+    [
+     "enormous",
+     "엄청난"
+    ],
+    [
+     "so far",
+     "지금까지"
+    ],
+    [
+     "species",
+     "(생물의) 종"
+    ],
+    [
+     "darkness",
+     "어둠"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "In 1969, astronauts <u>①landed</u> on the Moon for the first time in human history. The computers that guided them were <u>②far</u> less powerful than <u>③those</u> in today’s sophisticated smartphones. Since then, space agencies <u>④sent</u> robots to Mars several times, and by 2040 they <u>⑤will have built</u> a permanent base there, according to some optimistic experts.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "astronaut",
+     "우주 비행사"
+    ],
+    [
+     "human history",
+     "인류 역사"
+    ],
+    [
+     "guide",
+     "안내하다, 조종하다"
+    ],
+    [
+     "powerful",
+     "성능이 좋은"
+    ],
+    [
+     "sophisticated",
+     "정교한"
+    ],
+    [
+     "space agency",
+     "우주 기관"
+    ],
+    [
+     "robot",
+     "로봇"
+    ],
+    [
+     "several times",
+     "여러 번"
+    ],
+    [
+     "base",
+     "기지"
+    ],
+    [
+     "optimistic",
+     "낙관적인"
+    ],
+    [
+     "expert",
+     "전문가"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "When the old textile factory <u>①has closed</u> in 2015, hundreds of workers lost their jobs almost overnight. Since then, the town <u>②has changed</u> a great deal, mainly because of a booming tourism industry and new infrastructure. The new shopping center attracts <u>③more</u> visitors than the factory ever <u>④did</u>, and rents downtown are now twice <u>⑤as high as</u> they were a decade ago.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "textile factory",
+     "섬유 공장"
+    ],
+    [
+     "lose one's job",
+     "일자리를 잃다"
+    ],
+    [
+     "hundreds of",
+     "수백의"
+    ],
+    [
+     "overnight",
+     "하룻밤 새"
+    ],
+    [
+     "since then",
+     "그때 이후로"
+    ],
+    [
+     "a great deal",
+     "많이"
+    ],
+    [
+     "mainly",
+     "주로"
+    ],
+    [
+     "booming",
+     "급성장하는"
+    ],
+    [
+     "tourism industry",
+     "관광 산업"
+    ],
+    [
+     "infrastructure",
+     "기반 시설"
+    ],
+    [
+     "shopping center",
+     "쇼핑센터"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "rent",
+     "집세, 임대료"
+    ],
+    [
+     "downtown",
+     "도심에서"
+    ],
+    [
+     "decade",
+     "10년"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The new parking garage can hold nearly three times [ as much / as many ] cars as the old lot, which had space for only two hundred vehicles.",
-   "ans": "as many"
+   "ans": "as many",
+   "gl": [
+    [
+     "parking garage",
+     "주차 건물"
+    ],
+    [
+     "hold",
+     "수용하다"
+    ],
+    [
+     "nearly",
+     "거의"
+    ],
+    [
+     "lot",
+     "(주차) 부지"
+    ],
+    [
+     "space",
+     "공간"
+    ],
+    [
+     "vehicle",
+     "차량"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Although the two smartphones look almost identical, the cheaper model is not [ as reliable / more reliable ] as the expensive one, according to consumer reports.",
-   "ans": "as reliable"
+   "ans": "as reliable",
+   "gl": [
+    [
+     "smartphone",
+     "스마트폰"
+    ],
+    [
+     "identical",
+     "똑같은"
+    ],
+    [
+     "model",
+     "모델, 제품"
+    ],
+    [
+     "expensive",
+     "비싼"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "consumer report",
+     "소비자 보고서"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "In this region, summer rainfall is now about three times [ as heavy as / heavier as ] it was in the 1970s, causing frequent floods.",
-   "ans": "as heavy as"
+   "ans": "as heavy as",
+   "gl": [
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "rainfall",
+     "강우량"
+    ],
+    [
+     "cause",
+     "일으키다"
+    ],
+    [
+     "frequent",
+     "잦은"
+    ],
+    [
+     "flood",
+     "홍수"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The unemployment rate among young people in the capital is considerably lower than [ those / that ] in the southern provinces, where many factories have abruptly closed.",
-   "ans": "that"
+   "ans": "that",
+   "gl": [
+    [
+     "unemployment rate",
+     "실업률"
+    ],
+    [
+     "capital",
+     "수도"
+    ],
+    [
+     "southern",
+     "남부의"
+    ],
+    [
+     "province",
+     "지방, 도"
+    ],
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "abruptly",
+     "갑자기"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The houses in the affluent new suburb are much larger than [ those / that ] in the old downtown area, but commuters complain that they are far from the subway stations.",
-   "ans": "those"
+   "ans": "those",
+   "gl": [
+    [
+     "affluent",
+     "부유한"
+    ],
+    [
+     "suburb",
+     "교외"
+    ],
+    [
+     "downtown area",
+     "도심 지역"
+    ],
+    [
+     "commuter",
+     "통근자"
+    ],
+    [
+     "complain",
+     "불평하다"
+    ],
+    [
+     "far from",
+     "~에서 먼"
+    ],
+    [
+     "subway station",
+     "지하철역"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The handwriting in the second letter was quite different from [ those / that ] in the first, which made the prosecutors suspect that two people had written them.",
-   "ans": "that"
+   "ans": "that",
+   "gl": [
+    [
+     "handwriting",
+     "필체, 손글씨"
+    ],
+    [
+     "quite",
+     "꽤"
+    ],
+    [
+     "different from",
+     "~와 다른"
+    ],
+    [
+     "prosecutor",
+     "검사"
+    ],
+    [
+     "suspect",
+     "의심하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The new vaccine turned out to be [ very / far ] more effective against the virus than scientists had expected after the first clinical trial involving two thousand volunteers.",
-   "ans": "far"
+   "ans": "far",
+   "gl": [
+    [
+     "vaccine",
+     "백신"
+    ],
+    [
+     "turn out",
+     "~으로 드러나다"
+    ],
+    [
+     "effective",
+     "효과 있는"
+    ],
+    [
+     "against",
+     "~에 맞서"
+    ],
+    [
+     "virus",
+     "바이러스"
+    ],
+    [
+     "expect",
+     "예상하다"
+    ],
+    [
+     "clinical trial",
+     "임상 시험"
+    ],
+    [
+     "involve",
+     "포함하다, 참여시키다"
+    ],
+    [
+     "volunteer",
+     "지원자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Among all the applicants, the young engineer was [ by far / very ] the most qualified for the position, so the committee hired her immediately despite her lack of management experience.",
-   "ans": "by far"
+   "ans": "by far",
+   "gl": [
+    [
+     "among",
+     "~ 중에서"
+    ],
+    [
+     "applicant",
+     "지원자"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "qualified",
+     "자격을 갖춘"
+    ],
+    [
+     "position",
+     "자리, 직책"
+    ],
+    [
+     "committee",
+     "위원회"
+    ],
+    [
+     "hire",
+     "고용하다"
+    ],
+    [
+     "immediately",
+     "곧바로"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "lack",
+     "부족"
+    ],
+    [
+     "management experience",
+     "관리 경험"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The more thoroughly the scientists examined the ancient bones, the [ more clearly / clearer ] it became that the animal had died of a disease rather than an injury.",
-   "ans": "clearer"
+   "ans": "clearer",
+   "gl": [
+    [
+     "thoroughly",
+     "철저히"
+    ],
+    [
+     "examine",
+     "조사하다"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "bone",
+     "뼈"
+    ],
+    [
+     "die of",
+     "~으로 죽다"
+    ],
+    [
+     "disease",
+     "병"
+    ],
+    [
+     "rather than",
+     "~이 아니라"
+    ],
+    [
+     "injury",
+     "부상"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "As the deadline for the rigorous science competition approached, the students in the laboratory became [ more and more nervous / more nervous and nervous ] about their unfinished experiments.",
-   "ans": "more and more nervous"
+   "ans": "more and more nervous",
+   "gl": [
+    [
+     "deadline",
+     "마감 기한"
+    ],
+    [
+     "rigorous",
+     "엄격한, 까다로운"
+    ],
+    [
+     "competition",
+     "대회"
+    ],
+    [
+     "approach",
+     "다가오다"
+    ],
+    [
+     "laboratory",
+     "실험실"
+    ],
+    [
+     "unfinished",
+     "끝나지 않은"
+    ],
+    [
+     "experiment",
+     "실험"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The higher the climbers went up the mountain, the [ harder / hardly ] it became for them to breathe without extra oxygen.",
-   "ans": "harder"
+   "ans": "harder",
+   "gl": [
+    [
+     "climber",
+     "등반가"
+    ],
+    [
+     "breathe",
+     "숨 쉬다"
+    ],
+    [
+     "extra",
+     "추가의"
+    ],
+    [
+     "oxygen",
+     "산소"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The Nile is often described as one of the longest [ river / rivers ] in the world, flowing through eleven countries before it reaches the Mediterranean Sea.",
-   "ans": "rivers"
+   "ans": "rivers",
+   "gl": [
+    [
+     "describe A as B",
+     "A를 B로 묘사하다"
+    ],
+    [
+     "flow",
+     "흐르다"
+    ],
+    [
+     "reach",
+     "이르다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "According to the annual survey, the new science museum, whose curator had organized an exhibition of dinosaur fossils, attracted more visitors last year than any other [ museum / museums ] in the city.",
-   "ans": "museum"
+   "ans": "museum",
+   "gl": [
+    [
+     "annual",
+     "연례의"
+    ],
+    [
+     "survey",
+     "조사"
+    ],
+    [
+     "curator",
+     "큐레이터, 전시 책임자"
+    ],
+    [
+     "organize",
+     "기획하다"
+    ],
+    [
+     "exhibition",
+     "전시회"
+    ],
+    [
+     "dinosaur",
+     "공룡"
+    ],
+    [
+     "fossil",
+     "화석"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "No other planet in our solar system is [ hottest / hotter ] than Venus, whose thick clouds trap heat from the Sun like a greenhouse.",
-   "ans": "hotter"
+   "ans": "hotter",
+   "gl": [
+    [
+     "planet",
+     "행성"
+    ],
+    [
+     "solar system",
+     "태양계"
+    ],
+    [
+     "thick",
+     "두꺼운"
+    ],
+    [
+     "trap",
+     "가두다"
+    ],
+    [
+     "heat",
+     "열"
+    ],
+    [
+     "greenhouse",
+     "온실"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The famous author [ has written / wrote ] her first novel in 1998, while she was still working as a nurse in the countryside.",
-   "ans": "wrote"
+   "ans": "wrote",
+   "gl": [
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "novel",
+     "소설"
+    ],
+    [
+     "work as",
+     "~로 일하다"
+    ],
+    [
+     "nurse",
+     "간호사"
+    ],
+    [
+     "countryside",
+     "시골"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Since the factory installed new filters, the amount of pollutants released into the river [ has dropped / dropped ] sharply, and the fish have begun to return.",
-   "ans": "has dropped"
+   "ans": "has dropped",
+   "gl": [
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "install",
+     "설치하다"
+    ],
+    [
+     "filter",
+     "여과 장치"
+    ],
+    [
+     "amount",
+     "양"
+    ],
+    [
+     "pollutant",
+     "오염 물질"
+    ],
+    [
+     "release",
+     "내보내다, 방출하다"
+    ],
+    [
+     "sharply",
+     "급격히"
+    ],
+    [
+     "return",
+     "돌아오다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Two weeks ago, the city council [ has approved / approved ] a controversial plan to build a new bridge connecting the island to the mainland.",
-   "ans": "approved"
+   "ans": "approved",
+   "gl": [
+    [
+     "city council",
+     "시 의회"
+    ],
+    [
+     "controversial",
+     "논란이 많은"
+    ],
+    [
+     "plan",
+     "계획"
+    ],
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "connect A to B",
+     "A를 B와 잇다"
+    ],
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "mainland",
+     "본토"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The volunteers [ have been cleaning / cleaned ] the beach contaminated by the oil spill since early this morning, and they still have a lot of work to do before sunset.",
-   "ans": "have been cleaning"
+   "ans": "have been cleaning",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "beach",
+     "해변"
+    ],
+    [
+     "contaminate",
+     "오염시키다"
+    ],
+    [
+     "oil spill",
+     "기름 유출"
+    ],
+    [
+     "sunset",
+     "해 질 녘"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "My family has lived in this apartment [ for / since ] more than fifteen years, so we know almost all of the other tenants by name.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "apartment",
+     "아파트"
+    ],
+    [
+     "tenant",
+     "세입자, 입주자"
+    ],
+    [
+     "by name",
+     "이름으로"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The national museum has been closed to visitors [ for / since ] the earthquake damaged its roof last spring, and its manuscripts have been moved elsewhere.",
-   "ans": "since"
+   "ans": "since",
+   "gl": [
+    [
+     "national museum",
+     "국립 박물관"
+    ],
+    [
+     "closed",
+     "문을 닫은"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "earthquake",
+     "지진"
+    ],
+    [
+     "damage",
+     "손상시키다"
+    ],
+    [
+     "roof",
+     "지붕"
+    ],
+    [
+     "manuscript",
+     "필사본, 원고"
+    ],
+    [
+     "elsewhere",
+     "다른 곳으로"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "When the firefighters finally arrived, the old wooden house [ had already burned / has already burned ] to the ground, leaving nothing but ashes and a few stone walls.",
-   "ans": "had already burned"
+   "ans": "had already burned",
+   "gl": [
+    [
+     "firefighter",
+     "소방관"
+    ],
+    [
+     "finally",
+     "마침내"
+    ],
+    [
+     "wooden",
+     "나무로 된"
+    ],
+    [
+     "leave",
+     "남기다"
+    ],
+    [
+     "nothing but",
+     "오직 ~뿐"
+    ],
+    [
+     "ash",
+     "재"
+    ],
+    [
+     "stone wall",
+     "돌담"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The scientists realized that the samples [ have been contaminated / had been contaminated ] before they reached the laboratory, so they had to repeat the entire experiment from the beginning.",
-   "ans": "had been contaminated"
+   "ans": "had been contaminated",
+   "gl": [
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "realize",
+     "깨닫다"
+    ],
+    [
+     "sample",
+     "시료, 표본"
+    ],
+    [
+     "laboratory",
+     "실험실"
+    ],
+    [
+     "repeat",
+     "되풀이하다"
+    ],
+    [
+     "entire",
+     "전체의"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "from the beginning",
+     "처음부터"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Tourists will not be able to visit the ancient temple until the workers [ will finish / finish ] the renovation of its damaged stone steps.",
-   "ans": "finish"
+   "ans": "finish",
+   "gl": [
+    [
+     "tourist",
+     "관광객"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "temple",
+     "사원, 절"
+    ],
+    [
+     "renovation",
+     "보수 공사"
+    ],
+    [
+     "damaged",
+     "손상된"
+    ],
+    [
+     "stone step",
+     "돌계단"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Nobody knows exactly when the next big earthquake [ will strike / strikes ] this region, but scientists warn that every building must be prepared for it.",
-   "ans": "will strike"
+   "ans": "will strike",
+   "gl": [
+    [
+     "nobody",
+     "아무도 ~ 않다"
+    ],
+    [
+     "exactly",
+     "정확히"
+    ],
+    [
+     "earthquake",
+     "지진"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "scientist",
+     "과학자"
+    ],
+    [
+     "warn",
+     "경고하다"
+    ],
+    [
+     "prepared",
+     "대비된"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "If the price of oil [ will rise / rises ] again next month, airlines are likely to increase their fares, which have already risen because of inflation.",
-   "ans": "rises"
+   "ans": "rises",
+   "gl": [
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "oil",
+     "석유"
+    ],
+    [
+     "airline",
+     "항공사"
+    ],
+    [
+     "be likely to",
+     "~할 것 같다"
+    ],
+    [
+     "increase",
+     "올리다"
+    ],
+    [
+     "fare",
+     "요금"
+    ],
+    [
+     "inflation",
+     "물가 상승"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Our geography teacher reminded us that the Earth [ rotates / rotated ] once every twenty-four hours, which is why we have day and night.",
-   "ans": "rotates"
+   "ans": "rotates",
+   "gl": [
+    [
+     "geography",
+     "지리"
+    ],
+    [
+     "remind",
+     "상기시키다"
+    ],
+    [
+     "once",
+     "한 번"
+    ],
+    [
+     "day and night",
+     "낮과 밤"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The guide explained that the Great Wall [ was built / is built ] over many centuries to protect the empire from invaders from the north.",
-   "ans": "was built"
+   "ans": "was built",
+   "gl": [
+    [
+     "guide",
+     "안내원"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "protect",
+     "지키다, 보호하다"
+    ],
+    [
+     "empire",
+     "제국"
+    ],
+    [
+     "invader",
+     "침략자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "By the end of this year, the charity [ has planted / will have planted ] more than one million trees in mountain areas damaged by forest fires, which have dramatically increased in recent years.",
-   "ans": "will have planted"
+   "ans": "will have planted",
+   "gl": [
+    [
+     "charity",
+     "자선 단체"
+    ],
+    [
+     "million",
+     "백만"
+    ],
+    [
+     "mountain area",
+     "산지"
+    ],
+    [
+     "damaged",
+     "피해를 입은"
+    ],
+    [
+     "forest fire",
+     "산불"
+    ],
+    [
+     "dramatically",
+     "크게, 급격히"
+    ],
+    [
+     "increase",
+     "늘어나다"
+    ],
+    [
+     "recent",
+     "최근의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "People in this mountain village live much longer than [ do / are ] people in the nearby industrial city, probably because of the clean air and fresh food.",
-   "ans": "do"
+   "ans": "do",
+   "gl": [
+    [
+     "mountain village",
+     "산골 마을"
+    ],
+    [
+     "nearby",
+     "근처의"
+    ],
+    [
+     "industrial city",
+     "공업 도시"
+    ],
+    [
+     "probably",
+     "아마"
+    ],
+    [
+     "clean air",
+     "깨끗한 공기"
+    ],
+    [
+     "fresh",
+     "신선한"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The new solar panels produce more electricity in winter than [ are / do ] the older models, even on cloudy days with little sunshine.",
-   "ans": "do"
+   "ans": "do",
+   "gl": [
+    [
+     "solar panel",
+     "태양광 판"
+    ],
+    [
+     "produce",
+     "만들어 내다"
+    ],
+    [
+     "electricity",
+     "전기"
+    ],
+    [
+     "model",
+     "모델, 제품"
+    ],
+    [
+     "cloudy",
+     "흐린"
+    ],
+    [
+     "sunshine",
+     "햇빛"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The new bridge is about twice <u>as long as</u> the old one, and it can carry much heavier trucks.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "carry",
+     "(무게를) 견디다, 실어 나르다"
+    ],
+    [
+     "truck",
+     "트럭"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The new warehouse can store three times <u>as more goods as</u> the old one, which has helped the company meet the growing demand.",
-   "ans": "X → as many goods as"
+   "ans": "X → as many goods as",
+   "gl": [
+    [
+     "warehouse",
+     "창고"
+    ],
+    [
+     "store",
+     "저장하다"
+    ],
+    [
+     "meet the demand",
+     "수요를 맞추다"
+    ],
+    [
+     "growing",
+     "늘어나는"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The salaries of young doctors are much higher than <u>that</u> of young teachers, but their working hours are also longer.",
-   "ans": "X → those"
+   "ans": "X → those",
+   "gl": [
+    [
+     "salary",
+     "급여, 월급"
+    ],
+    [
+     "working hours",
+     "근무 시간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The taste of this traditional soup, which is made with fermented soybean paste, is quite different from <u>that</u> of the version served in most restaurants.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "taste",
+     "맛"
+    ],
+    [
+     "traditional",
+     "전통적인"
+    ],
+    [
+     "soup",
+     "국"
+    ],
+    [
+     "fermented",
+     "발효된"
+    ],
+    [
+     "soybean paste",
+     "된장"
+    ],
+    [
+     "quite",
+     "꽤"
+    ],
+    [
+     "version",
+     "형태, 판"
+    ],
+    [
+     "serve",
+     "(음식을) 내다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The second half of the match was <u>very</u> more exciting than the first, and the spectators kept cheering until the final whistle.",
-   "ans": "X → much (far, even, still, a lot)"
+   "ans": "X → much (far, even, still, a lot)",
+   "gl": [
+    [
+     "half",
+     "반, 절반"
+    ],
+    [
+     "match",
+     "경기"
+    ],
+    [
+     "exciting",
+     "흥미진진한"
+    ],
+    [
+     "spectator",
+     "관중"
+    ],
+    [
+     "cheer",
+     "환호하다"
+    ],
+    [
+     "final whistle",
+     "경기 종료 휘슬"
+    ],
+    [
+     "keep -ing",
+     "계속 ~하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The more you read in English, <u>the more easily</u> you will find it to understand difficult passages on your exams.",
-   "ans": "X → the easier"
+   "ans": "X → the easier",
+   "gl": [
+    [
+     "passage",
+     "지문, 글"
+    ],
+    [
+     "exam",
+     "시험"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Thanks to intensive rehabilitation, the patient’s condition is <u>even</u> better today than it was yesterday, and the doctors are optimistic.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "thanks to",
+     "~ 덕분에"
+    ],
+    [
+     "intensive",
+     "집중적인"
+    ],
+    [
+     "rehabilitation",
+     "재활 치료"
+    ],
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "condition",
+     "상태"
+    ],
+    [
+     "optimistic",
+     "낙관적인"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "As more and more families moved to suburban areas, the traffic on the main roads into the city became <u>heavier and heavier</u>, especially during the morning rush hour.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "move to",
+     "~로 이사하다"
+    ],
+    [
+     "suburban area",
+     "교외 지역"
+    ],
+    [
+     "traffic",
+     "교통량"
+    ],
+    [
+     "main road",
+     "간선 도로"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "rush hour",
+     "출퇴근 혼잡 시간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "This is one of the most beautiful <u>beach</u> on the east coast, so it is always crowded in summer.",
-   "ans": "X → beaches"
+   "ans": "X → beaches",
+   "gl": [
+    [
+     "east coast",
+     "동해안"
+    ],
+    [
+     "crowded",
+     "붐비는"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "No other student in our class has read <u>more</u> books this year than Jiwoo, who borrows at least three novels from the library every week.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "borrow",
+     "빌리다"
+    ],
+    [
+     "at least",
+     "적어도"
+    ],
+    [
+     "novel",
+     "소설"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The famous physicist <u>has died</u> in 1955, but his theories still influence the way scientists think about space and time.",
-   "ans": "X → died"
+   "ans": "X → died",
+   "gl": [
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "physicist",
+     "물리학자"
+    ],
+    [
+     "theory",
+     "이론"
+    ],
+    [
+     "influence",
+     "영향을 주다"
+    ],
+    [
+     "the way",
+     "~하는 방식"
+    ],
+    [
+     "space and time",
+     "공간과 시간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The number of people who use public transportation <u>has increased</u> steadily since the municipal government reduced subway fares two years ago.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "transportation",
+     "교통 (수단)"
+    ],
+    [
+     "steadily",
+     "꾸준히"
+    ],
+    [
+     "municipal government",
+     "시 정부"
+    ],
+    [
+     "reduce",
+     "내리다, 줄이다"
+    ],
+    [
+     "subway fare",
+     "지하철 요금"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "My grandparents have been married <u>since</u> fifty years, and they still hold hands when they take a walk in the park.",
-   "ans": "X → for"
+   "ans": "X → for",
+   "gl": [
+    [
+     "grandparents",
+     "조부모"
+    ],
+    [
+     "be married",
+     "결혼한 상태이다"
+    ],
+    [
+     "hold hands",
+     "손을 잡다"
+    ],
+    [
+     "take a walk",
+     "산책하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "When I got to the theater, the movie <u>had already started</u>, so I had to find my seat in the dark without disturbing anyone.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "theater",
+     "극장"
+    ],
+    [
+     "seat",
+     "좌석"
+    ],
+    [
+     "dark",
+     "어둠"
+    ],
+    [
+     "disturb",
+     "방해하다"
+    ],
+    [
+     "get to",
+     "~에 도착하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The detectives found out from the testimony of a guard that the jewels <u>have been stolen</u> before the museum closed that night.",
-   "ans": "X → had been stolen"
+   "ans": "X → had been stolen",
+   "gl": [
+    [
+     "detective",
+     "형사"
+    ],
+    [
+     "find out",
+     "알아내다"
+    ],
+    [
+     "testimony",
+     "증언"
+    ],
+    [
+     "guard",
+     "경비원"
+    ],
+    [
+     "jewel",
+     "보석"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Our class will go on an excursion to the national park tomorrow unless it <u>will rain</u> heavily in the morning.",
-   "ans": "X → rains"
+   "ans": "X → rains",
+   "gl": [
+    [
+     "excursion",
+     "소풍, 견학"
+    ],
+    [
+     "national park",
+     "국립 공원"
+    ],
+    [
+     "heavily",
+     "심하게, 많이"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The concert will begin as soon as the orchestra <u>arrives</u> at the hall, so please take your seats and turn off your phones until the performance is over.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "concert",
+     "공연"
+    ],
+    [
+     "orchestra",
+     "관현악단"
+    ],
+    [
+     "hall",
+     "공연장"
+    ],
+    [
+     "take one's seat",
+     "자리에 앉다"
+    ],
+    [
+     "turn off",
+     "끄다"
+    ],
+    [
+     "performance",
+     "공연"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Our biology teacher explained that the human heart <u>pumped</u> blood through the body about seventy times a minute.",
-   "ans": "X → pumps"
+   "ans": "X → pumps",
+   "gl": [
+    [
+     "biology",
+     "생물"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "human heart",
+     "사람의 심장"
+    ],
+    [
+     "blood",
+     "피"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "By the time we reach the summit, the sun <u>will have set</u>, so we should bring flashlights.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "reach",
+     "이르다"
+    ],
+    [
+     "summit",
+     "정상"
+    ],
+    [
+     "flashlight",
+     "손전등"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Children in this town spend more time reading books than <u>do</u> children in most other parts of the country.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "spend time -ing",
+     "~하는 데 시간을 보내다"
+    ],
+    [
+     "part",
+     "지역"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Over the last decade, the town’s population <u>①has grown</u> rapidly because of the new pharmaceutical factories. Housing prices are now almost twice <u>②as high as</u> they were ten years ago, and the roads are <u>③much</u> busier than before. Last year, the city <u>④has opened</u> a new subway line to reduce traffic, and residents say that commuting has become <u>⑤far</u> easier since then.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "over the last",
+     "지난 ~ 동안"
+    ],
+    [
+     "decade",
+     "10년"
+    ],
+    [
+     "population",
+     "인구"
+    ],
+    [
+     "rapidly",
+     "빠르게"
+    ],
+    [
+     "pharmaceutical",
+     "제약의"
+    ],
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "housing price",
+     "집값"
+    ],
+    [
+     "road",
+     "도로"
+    ],
+    [
+     "busy",
+     "붐비는"
+    ],
+    [
+     "subway line",
+     "지하철 노선"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "traffic",
+     "교통량"
+    ],
+    [
+     "resident",
+     "주민"
+    ],
+    [
+     "commuting",
+     "통근"
+    ],
+    [
+     "since then",
+     "그때 이후로"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Many experts believe that the more time children spend outdoors, <u>①the healthier</u> they become. However, a recent survey shows that children today play outside <u>②very</u> less than their parents did. In fact, screen time now takes up more of their free time than <u>③any other</u> activity. The researchers <u>④have warned</u> that this trend will increase childhood obesity unless schools <u>⑤encourage</u> more outdoor activities.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "outdoors",
+     "야외에서"
+    ],
+    [
+     "however",
+     "그러나"
+    ],
+    [
+     "recent",
+     "최근의"
+    ],
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "in fact",
+     "사실"
+    ],
+    [
+     "screen time",
+     "화면 보는 시간"
+    ],
+    [
+     "take up",
+     "차지하다"
+    ],
+    [
+     "free time",
+     "여가"
+    ],
+    [
+     "activity",
+     "활동"
+    ],
+    [
+     "trend",
+     "추세"
+    ],
+    [
+     "increase",
+     "늘리다"
+    ],
+    [
+     "childhood obesity",
+     "소아 비만"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "When the explorers <u>①returned</u> to the base camp, they discovered that a storm <u>②had destroyed</u> their tents. Fortunately, they <u>③had stored</u> most of their food in a cave nearby. The next morning, the weather was <u>④much</u> calmer, and they decided to stay at the camp until the rescue helicopter <u>⑤would arrive</u>.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "explorer",
+     "탐험가"
+    ],
+    [
+     "base camp",
+     "베이스캠프"
+    ],
+    [
+     "discover",
+     "알게 되다"
+    ],
+    [
+     "storm",
+     "폭풍"
+    ],
+    [
+     "fortunately",
+     "다행히"
+    ],
+    [
+     "food",
+     "식량"
+    ],
+    [
+     "cave",
+     "동굴"
+    ],
+    [
+     "nearby",
+     "근처의"
+    ],
+    [
+     "calm",
+     "잔잔한"
+    ],
+    [
+     "decide",
+     "결정하다"
+    ],
+    [
+     "rescue helicopter",
+     "구조 헬리콥터"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The Amazon River carries more water than any other <u>①rivers</u> in the world. The forests along its banks are home to <u>②the most diverse</u> collection of plants and animals on the planet, but they <u>③have lost</u> a huge area of trees since the 1970s. Scientists warn that the forest <u>④will have shrunk</u> by another twenty percent by 2050 if deforestation continues, and that the damage will be <u>⑤far</u> harder to reverse.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "carry",
+     "실어 나르다"
+    ],
+    [
+     "bank",
+     "강둑, 기슭"
+    ],
+    [
+     "another",
+     "추가로 ~ 더"
+    ],
+    [
+     "be home to",
+     "~의 서식지이다"
+    ],
+    [
+     "collection",
+     "모음"
+    ],
+    [
+     "planet",
+     "지구, 행성"
+    ],
+    [
+     "huge",
+     "거대한"
+    ],
+    [
+     "area",
+     "면적"
+    ],
+    [
+     "warn",
+     "경고하다"
+    ],
+    [
+     "percent",
+     "퍼센트"
+    ],
+    [
+     "deforestation",
+     "삼림 벌채"
+    ],
+    [
+     "damage",
+     "피해"
+    ],
+    [
+     "reverse",
+     "되돌리다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Yesterday our class <u>①visited</u> the national science museum. The guide told us that the universe <u>②is</u> about 13.8 billion years old and that the museum’s oldest fossil <u>③has been found</u> in a quarry in 1950. The exhibition hall was <u>④even</u> larger than we had expected, and we were sorry to leave when the museum <u>⑤closed</u> at six.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "national science museum",
+     "국립 과학관"
+    ],
+    [
+     "guide",
+     "안내원"
+    ],
+    [
+     "universe",
+     "우주"
+    ],
+    [
+     "billion",
+     "10억"
+    ],
+    [
+     "fossil",
+     "화석"
+    ],
+    [
+     "quarry",
+     "채석장"
+    ],
+    [
+     "exhibition hall",
+     "전시실"
+    ],
+    [
+     "expect",
+     "예상하다"
+    ],
+    [
+     "be sorry to",
+     "~하게 되어 아쉽다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Small coffee shops in our neighborhood survived the recession of 2020 better than <u>①did</u> the big chain stores. Their prices are not <u>②as low as</u> those of the chains, but their customers are much more loyal. The longer a shop stays in the neighborhood, <u>③the more</u> regular customers it attracts. Most owners <u>④have worked</u> in the area for years, and they believe that personal service will matter <u>⑤very</u> more than price in the future.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "coffee shop",
+     "커피숍"
+    ],
+    [
+     "neighborhood",
+     "동네"
+    ],
+    [
+     "survive",
+     "견뎌 내다"
+    ],
+    [
+     "recession",
+     "경기 침체"
+    ],
+    [
+     "chain store",
+     "체인점"
+    ],
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "customer",
+     "손님"
+    ],
+    [
+     "loyal",
+     "충성스러운, 단골인"
+    ],
+    [
+     "stay",
+     "머무르다"
+    ],
+    [
+     "regular customer",
+     "단골손님"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "owner",
+     "주인"
+    ],
+    [
+     "area",
+     "지역"
+    ],
+    [
+     "personal service",
+     "개인 맞춤 서비스"
+    ],
+    [
+     "matter",
+     "중요하다"
+    ],
+    [
+     "future",
+     "미래"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The new library is <u>①three times</u> as large as the old one, and it has <u>②far</u> more computers for students. Since it opened, the number of visitors <u>③increased</u> every month, especially during exam periods. Librarians say that teenagers now use the library more than <u>④any other</u> age group, and they hope the trend <u>⑤will continue</u>.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "library",
+     "도서관"
+    ],
+    [
+     "computer",
+     "컴퓨터"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "exam period",
+     "시험 기간"
+    ],
+    [
+     "librarian",
+     "사서"
+    ],
+    [
+     "teenager",
+     "십 대"
+    ],
+    [
+     "age group",
+     "연령대"
+    ],
+    [
+     "trend",
+     "추세"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "By the time the night train <u>①will reach</u> Busan, most of the passengers will have fallen asleep. The journey takes <u>②much</u> longer at night because the train stops at more stations. However, night tickets are <u>③less</u> expensive than day tickets, so many students <u>④have chosen</u> this option since the fares <u>⑤went</u> up last year.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "night train",
+     "야간 열차"
+    ],
+    [
+     "passenger",
+     "승객"
+    ],
+    [
+     "fall asleep",
+     "잠들다"
+    ],
+    [
+     "journey",
+     "여정, 여행"
+    ],
+    [
+     "stop",
+     "서다, 정차하다"
+    ],
+    [
+     "station",
+     "역"
+    ],
+    [
+     "ticket",
+     "표"
+    ],
+    [
+     "expensive",
+     "비싼"
+    ],
+    [
+     "option",
+     "선택지"
+    ],
+    [
+     "fare",
+     "요금"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "My grandmother <u>①has kept</u> a diary every day since she was a teenager. She told me that she <u>②has written</u> her first entry on the day the Korean War ended in 1953. Her diaries are <u>③much</u> more interesting than history textbooks, because they show how ordinary people lived. The older she gets, <u>④the more</u> she enjoys reading her old entries, and she says that she <u>⑤will keep</u> writing as long as she can.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "grandmother",
+     "할머니"
+    ],
+    [
+     "teenager",
+     "십 대"
+    ],
+    [
+     "entry",
+     "(일기의) 한 편"
+    ],
+    [
+     "history textbook",
+     "역사 교과서"
+    ],
+    [
+     "ordinary",
+     "평범한"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Electric cars are becoming <u>①more and more</u> popular around the world. In one Northern European country, they now account for <u>②a far</u> larger share of new car sales than <u>③do</u> gasoline cars. The government <u>④has introduced</u> generous subsidies for electric vehicles in the early 2000s, and by 2030 the country <u>⑤will have stopped</u> selling new gasoline cars altogether.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "electric car",
+     "전기차"
+    ],
+    [
+     "popular",
+     "인기 있는"
+    ],
+    [
+     "around the world",
+     "전 세계에서"
+    ],
+    [
+     "Northern European",
+     "북유럽의"
+    ],
+    [
+     "account for",
+     "차지하다"
+    ],
+    [
+     "share",
+     "몫, 점유율"
+    ],
+    [
+     "new car sale",
+     "신차 판매"
+    ],
+    [
+     "gasoline car",
+     "휘발유 차"
+    ],
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "generous",
+     "넉넉한"
+    ],
+    [
+     "subsidy",
+     "보조금"
+    ],
+    [
+     "electric vehicle",
+     "전기차"
+    ],
+    [
+     "altogether",
+     "완전히"
+    ]
+   ]
   }
  ],
  "pattern": [
   {
    "k": "chunk",
    "q": "Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies.",
-   "ans": "[Phenomena / such as prices being charged and products being sold] exist, / but [the categories and classification frameworks / supporting the collection, aggregation, and organisation of official statistics] / are devised / to serve the purposes of the state, / for macroeconomic or for social policies. / 부과되는 가격이나 판매되는 상품 같은 현상은 존재하지만, 공식 통계의 수집, 집계, 정리를 뒷받침하는 범주와 분류 체계는 거시 경제 정책이나 사회 정책을 위해 국가의 목적에 이바지하도록 고안된다."
+   "ans": "[Phenomena / such as prices being charged and products being sold] exist, / but [the categories and classification frameworks / supporting the collection, aggregation, and organisation of official statistics] / are devised / to serve the purposes of the state, / for macroeconomic or for social policies. / 부과되는 가격이나 판매되는 상품 같은 현상은 존재하지만, 공식 통계의 수집, 집계, 정리를 뒷받침하는 범주와 분류 체계는 거시 경제 정책이나 사회 정책을 위해 국가의 목적에 이바지하도록 고안된다.",
+   "gl": [
+    [
+     "phenomenon",
+     "현상"
+    ],
+    [
+     "charge",
+     "(값을) 매기다"
+    ],
+    [
+     "category",
+     "범주"
+    ],
+    [
+     "framework",
+     "틀, 체계"
+    ],
+    [
+     "support",
+     "뒷받침하다"
+    ],
+    [
+     "collection",
+     "수집"
+    ],
+    [
+     "aggregation",
+     "집계"
+    ],
+    [
+     "organisation",
+     "정리"
+    ],
+    [
+     "official statistics",
+     "공식 통계"
+    ],
+    [
+     "serve the purpose of",
+     "~의 목적에 쓰이다"
+    ],
+    [
+     "macroeconomic",
+     "거시 경제의"
+    ],
+    [
+     "social policy",
+     "사회 정책"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others.",
-   "ans": "Just as an expert in the taste and colour of wine / will gain much / by being aware of the chemistry / that underlies those qualities, / so [each perspective on the body] / can potentially enhance the others. / 와인의 맛과 색에 대한 전문가가 그러한 특성의 바탕이 되는 화학을 앎으로써 많은 것을 얻듯이, 몸에 대한 각각의 관점은 잠재적으로 다른 관점들을 향상시킬 수 있다."
+   "ans": "Just as an expert in the taste and colour of wine / will gain much / by being aware of the chemistry / that underlies those qualities, / so [each perspective on the body] / can potentially enhance the others. / 와인의 맛과 색에 대한 전문가가 그러한 특성의 바탕이 되는 화학을 앎으로써 많은 것을 얻듯이, 몸에 대한 각각의 관점은 잠재적으로 다른 관점들을 향상시킬 수 있다.",
+   "gl": [
+    [
+     "just as A, so B",
+     "A인 것처럼 B도 그렇다"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "taste",
+     "맛"
+    ],
+    [
+     "gain much",
+     "많이 얻다"
+    ],
+    [
+     "be aware of",
+     "~을 알다"
+    ],
+    [
+     "chemistry",
+     "화학"
+    ],
+    [
+     "underlie",
+     "~의 바탕이 되다"
+    ],
+    [
+     "quality",
+     "특성"
+    ],
+    [
+     "perspective",
+     "관점"
+    ],
+    [
+     "potentially",
+     "잠재적으로"
+    ],
+    [
+     "enhance",
+     "높이다, 향상시키다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’.",
-   "ans": "As long ago as 1890, / [The Times newspaper] commented / that knowledge ‘had already become too vast / to be manageable’. / 일찍이 1890년에 The Times 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다."
+   "ans": "As long ago as 1890, / [The Times newspaper] commented / that knowledge ‘had already become too vast / to be manageable’. / 일찍이 1890년에 The Times 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다.",
+   "gl": [
+    [
+     "as long ago as",
+     "일찍이 ~에"
+    ],
+    [
+     "comment",
+     "논평하다"
+    ],
+    [
+     "knowledge",
+     "지식"
+    ],
+    [
+     "vast",
+     "방대한"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The introduction of large windows in palaces allowed rulers to literally look down upon their subjects, emphasizing their elevated position.",
-   "ans": "[The introduction of large windows in palaces] / allowed rulers / to literally look down upon their subjects, / emphasizing their elevated position. / 궁전에 큰 창문이 도입되면서 통치자들은 말 그대로 백성들을 내려다볼 수 있게 되었고, 이는 그들의 높은 지위를 강조했다."
+   "ans": "[The introduction of large windows in palaces] / allowed rulers / to literally look down upon their subjects, / emphasizing their elevated position. / 궁전에 큰 창문이 도입되면서 통치자들은 말 그대로 백성들을 내려다볼 수 있게 되었고, 이는 그들의 높은 지위를 강조했다.",
+   "gl": [
+    [
+     "introduction",
+     "도입"
+    ],
+    [
+     "palace",
+     "궁전"
+    ],
+    [
+     "ruler",
+     "통치자"
+    ],
+    [
+     "literally",
+     "말 그대로"
+    ],
+    [
+     "look down upon",
+     "~을 내려다보다"
+    ],
+    [
+     "subject",
+     "신하, 백성"
+    ],
+    [
+     "emphasize",
+     "강조하다"
+    ],
+    [
+     "elevated",
+     "높은"
+    ],
+    [
+     "position",
+     "지위"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Consider the Palace of Versailles: its Hall of Mirrors, lined with reflective surfaces, not only magnified the grandeur of the space but also placed the king at the center of a dazzling display, reinforcing his absolute authority.",
-   "ans": "Consider the Palace of Versailles: / [its Hall of Mirrors], / lined with reflective surfaces, / not only magnified the grandeur of the space / but also placed the king / at the center of a dazzling display, / reinforcing his absolute authority. / 베르사유 궁전을 생각해 보라. 반사되는 표면들로 둘러싸인 그곳의 거울의 방은 공간의 웅장함을 극대화했을 뿐 아니라 왕을 눈부신 장식의 중심에 두어 그의 절대 권력을 강화했다."
+   "ans": "Consider the Palace of Versailles: / [its Hall of Mirrors], / lined with reflective surfaces, / not only magnified the grandeur of the space / but also placed the king / at the center of a dazzling display, / reinforcing his absolute authority. / 베르사유 궁전을 생각해 보라. 반사되는 표면들로 둘러싸인 그곳의 거울의 방은 공간의 웅장함을 극대화했을 뿐 아니라 왕을 눈부신 장식의 중심에 두어 그의 절대 권력을 강화했다.",
+   "gl": [
+    [
+     "consider",
+     "생각해 보다"
+    ],
+    [
+     "hall",
+     "홀, 큰 방"
+    ],
+    [
+     "line A with B",
+     "A에 B를 대다(늘어놓다)"
+    ],
+    [
+     "reflective surface",
+     "반사면"
+    ],
+    [
+     "grandeur",
+     "웅장함"
+    ],
+    [
+     "space",
+     "공간"
+    ],
+    [
+     "dazzling",
+     "눈부신"
+    ],
+    [
+     "display",
+     "광경, 전시"
+    ],
+    [
+     "reinforce",
+     "강화하다"
+    ],
+    [
+     "absolute",
+     "절대적인"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet.",
-   "ans": "[The spiral of silence] occurs / when individuals / who perceive that their opinions are popular / express them, / whereas those / who do not think their opinions are popular / remain quiet. / 침묵의 나선은 자신의 의견이 인기 있다고 인식하는 사람들은 그것을 표현하는 반면, 자신의 의견이 인기 있다고 생각하지 않는 사람들은 침묵할 때 일어난다."
+   "ans": "[The spiral of silence] occurs / when individuals / who perceive that their opinions are popular / express them, / whereas those / who do not think their opinions are popular / remain quiet. / 침묵의 나선은 자신의 의견이 인기 있다고 인식하는 사람들은 그것을 표현하는 반면, 자신의 의견이 인기 있다고 생각하지 않는 사람들은 침묵할 때 일어난다.",
+   "gl": [
+    [
+     "spiral of silence",
+     "침묵의 나선"
+    ],
+    [
+     "occur",
+     "일어나다"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "perceive",
+     "인식하다, 여기다"
+    ],
+    [
+     "opinion",
+     "의견"
+    ],
+    [
+     "popular",
+     "다수가 지지하는"
+    ],
+    [
+     "whereas",
+     "반면에"
+    ],
+    [
+     "remain quiet",
+     "침묵을 지키다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "We further conclude that any feature depending on that choice, such as the particular numerical value assigned to the spatial separation between two locations, is not out there in the world apart from a choice of unit.",
-   "ans": "[We] further conclude / that any feature depending on that choice, / such as the particular numerical value / assigned to the spatial separation between two locations, / is not out there in the world / apart from a choice of unit. / 우리는 더 나아가, 두 위치 사이의 공간적 간격에 부여되는 특정한 수치처럼 그 선택에 따라 달라지는 어떤 특징도 단위의 선택과 별개로 세계에 존재하는 것은 아니라고 결론짓는다."
+   "ans": "[We] further conclude / that any feature depending on that choice, / such as the particular numerical value / assigned to the spatial separation between two locations, / is not out there in the world / apart from a choice of unit. / 우리는 더 나아가, 두 위치 사이의 공간적 간격에 부여되는 특정한 수치처럼 그 선택에 따라 달라지는 어떤 특징도 단위의 선택과 별개로 세계에 존재하는 것은 아니라고 결론짓는다.",
+   "gl": [
+    [
+     "further",
+     "더 나아가"
+    ],
+    [
+     "conclude",
+     "결론짓다"
+    ],
+    [
+     "feature",
+     "특징"
+    ],
+    [
+     "depend on",
+     "~에 달려 있다"
+    ],
+    [
+     "particular",
+     "특정한"
+    ],
+    [
+     "value",
+     "값"
+    ],
+    [
+     "separation",
+     "떨어진 거리"
+    ],
+    [
+     "location",
+     "위치"
+    ],
+    [
+     "out there in the world",
+     "세상에 실제로 존재하는"
+    ],
+    [
+     "apart from",
+     "~와 별개로"
+    ],
+    [
+     "unit",
+     "단위"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "On the other hand, if the amount of salt in the seawater is higher than the amount of salt in the body fluids of a sea animal, the extra salt in the water will draw fluids out of the creature’s body, causing it to dehydrate and shrink.",
-   "ans": "On the other hand, / if the amount of salt in the seawater / is higher than the amount of salt / in the body fluids of a sea animal, / [the extra salt in the water] / will draw fluids out of the creature’s body, / causing it to dehydrate and shrink. / 반면에 바닷물의 소금 양이 바다 동물 체액의 소금 양보다 많으면, 물속의 여분의 소금이 생물의 몸에서 체액을 빼내어 그것을 탈수시키고 쪼그라들게 할 것이다."
+   "ans": "On the other hand, / if the amount of salt in the seawater / is higher than the amount of salt / in the body fluids of a sea animal, / [the extra salt in the water] / will draw fluids out of the creature’s body, / causing it to dehydrate and shrink. / 반면에 바닷물의 소금 양이 바다 동물 체액의 소금 양보다 많으면, 물속의 여분의 소금이 생물의 몸에서 체액을 빼내어 그것을 탈수시키고 쪼그라들게 할 것이다.",
+   "gl": [
+    [
+     "on the other hand",
+     "반면에"
+    ],
+    [
+     "amount",
+     "양"
+    ],
+    [
+     "salt",
+     "소금, 염분"
+    ],
+    [
+     "seawater",
+     "바닷물"
+    ],
+    [
+     "sea animal",
+     "바다 동물"
+    ],
+    [
+     "extra",
+     "여분의"
+    ],
+    [
+     "draw A out of B",
+     "A를 B에서 빼내다"
+    ],
+    [
+     "creature",
+     "생물"
+    ],
+    [
+     "dehydrate",
+     "탈수되다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view.",
-   "ans": "[Butterflies] tend to rest / with their wings held shut / above their body, / whereas moths more usually rest / with the upper sides of the wings / on full view. / 나비는 날개를 몸 위로 접은 채 쉬는 경향이 있는 반면, 나방은 대개 날개의 윗면이 다 보이게 펼친 채 쉰다."
+   "ans": "[Butterflies] tend to rest / with their wings held shut / above their body, / whereas moths more usually rest / with the upper sides of the wings / on full view. / 나비는 날개를 몸 위로 접은 채 쉬는 경향이 있는 반면, 나방은 대개 날개의 윗면이 다 보이게 펼친 채 쉰다.",
+   "gl": [
+    [
+     "butterfly",
+     "나비"
+    ],
+    [
+     "tend to",
+     "~하는 경향이 있다"
+    ],
+    [
+     "rest",
+     "쉬다, 앉아 있다"
+    ],
+    [
+     "wing",
+     "날개"
+    ],
+    [
+     "held shut",
+     "접힌 채"
+    ],
+    [
+     "whereas",
+     "반면에"
+    ],
+    [
+     "moth",
+     "나방"
+    ],
+    [
+     "upper side",
+     "윗면"
+    ],
+    [
+     "on full view",
+     "다 보이게"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "If population numbers are too low for the goal of management agencies, other active management can be incorporated, such as predator control to minimize neonatal deaths or habitat improvement to provide required cover for neonates from predators.",
-   "ans": "If population numbers are too low / for the goal of management agencies, / [other active management] can be incorporated, / such as predator control / to minimize neonatal deaths / or habitat improvement / to provide required cover for neonates / from predators. / 개체 수가 관리 기관의 목표에 비해 너무 적으면, 갓 태어난 개체의 죽음을 최소화하기 위한 포식자 통제나 갓 태어난 새끼들에게 포식자로부터 필요한 은신처를 제공하기 위한 서식지 개선 같은 다른 적극적 관리가 포함될 수 있다."
+   "ans": "If population numbers are too low / for the goal of management agencies, / [other active management] can be incorporated, / such as predator control / to minimize neonatal deaths / or habitat improvement / to provide required cover for neonates / from predators. / 개체 수가 관리 기관의 목표에 비해 너무 적으면, 갓 태어난 개체의 죽음을 최소화하기 위한 포식자 통제나 갓 태어난 새끼들에게 포식자로부터 필요한 은신처를 제공하기 위한 서식지 개선 같은 다른 적극적 관리가 포함될 수 있다.",
+   "gl": [
+    [
+     "population",
+     "개체 수"
+    ],
+    [
+     "management agency",
+     "관리 기관"
+    ],
+    [
+     "active management",
+     "적극적 관리"
+    ],
+    [
+     "incorporate",
+     "도입하다, 포함하다"
+    ],
+    [
+     "predator control",
+     "포식자 통제"
+    ],
+    [
+     "neonatal",
+     "갓 태어난"
+    ],
+    [
+     "habitat improvement",
+     "서식지 개선"
+    ],
+    [
+     "required",
+     "필요한"
+    ],
+    [
+     "cover",
+     "은신처"
+    ],
+    [
+     "neonate",
+     "새끼, 갓난 개체"
+    ],
+    [
+     "predator",
+     "포식자"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Many strategies have been incorporated into product design and use to ensure that waste is inevitable, such as planned obsolescence, limited access to tools for repairs, and use of cheap materials.",
-   "ans": "[Many strategies] have been incorporated / into product design and use / to ensure that waste is inevitable, / such as planned obsolescence, / limited access to tools for repairs, / and use of cheap materials. / 계획적 노후화, 수리 도구에 대한 제한된 접근, 값싼 재료의 사용처럼 폐기를 불가피하게 만들기 위한 많은 전략이 제품 설계와 사용에 포함되어 왔다."
+   "ans": "[Many strategies] have been incorporated / into product design and use / to ensure that waste is inevitable, / such as planned obsolescence, / limited access to tools for repairs, / and use of cheap materials. / 계획적 노후화, 수리 도구에 대한 제한된 접근, 값싼 재료의 사용처럼 폐기를 불가피하게 만들기 위한 많은 전략이 제품 설계와 사용에 포함되어 왔다.",
+   "gl": [
+    [
+     "incorporate",
+     "포함하다, 담다"
+    ],
+    [
+     "product design",
+     "제품 설계"
+    ],
+    [
+     "ensure",
+     "확실히 하다"
+    ],
+    [
+     "waste",
+     "낭비, 쓰레기"
+    ],
+    [
+     "planned obsolescence",
+     "계획적 노후화"
+    ],
+    [
+     "limited",
+     "제한된"
+    ],
+    [
+     "access to",
+     "~을 쓸 수 있는 기회"
+    ],
+    [
+     "repair",
+     "수리"
+    ],
+    [
+     "cheap material",
+     "값싼 재료"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century.",
-   "ans": "Indeed, / [the Earth’s spin] is generally slowing / because the moon’s gravity / is acting as a drag, / so days are getting longer / by about 1.7 milliseconds per century. / 실제로 달의 중력이 제동 장치 역할을 하기 때문에 지구의 자전은 대체로 느려지고 있어서, 하루는 한 세기마다 약 1.7밀리초씩 길어지고 있다."
+   "ans": "Indeed, / [the Earth’s spin] is generally slowing / because the moon’s gravity / is acting as a drag, / so days are getting longer / by about 1.7 milliseconds per century. / 실제로 달의 중력이 제동 장치 역할을 하기 때문에 지구의 자전은 대체로 느려지고 있어서, 하루는 한 세기마다 약 1.7밀리초씩 길어지고 있다.",
+   "gl": [
+    [
+     "indeed",
+     "실제로"
+    ],
+    [
+     "spin",
+     "자전"
+    ],
+    [
+     "generally",
+     "전반적으로"
+    ],
+    [
+     "gravity",
+     "중력"
+    ],
+    [
+     "act as",
+     "~의 역할을 하다"
+    ],
+    [
+     "drag",
+     "끌어당기는 힘, 제동"
+    ],
+    [
+     "millisecond",
+     "밀리초"
+    ],
+    [
+     "century",
+     "세기"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1311,62 +5203,462 @@
   {
    "k": "chunk",
    "q": "Theodore Porter described the use of statistics to create state authority: “Quantification is a way of making decisions without seeming to decide”, characterising it as a “social technology” intended to build trust in authority.",
-   "ans": "[Theodore Porter] described the use of statistics / to create state authority: / “Quantification is a way of making decisions / without seeming to decide”, / characterising it as a “social technology” / intended to build trust in authority. / Theodore Porter는 국가 권위를 만들어 내기 위한 통계의 사용을 “계량화는 결정하는 것처럼 보이지 않으면서 결정을 내리는 방법이다”라고 묘사하며, 그것을 권위에 대한 신뢰를 쌓기 위한 ‘사회적 기술’로 규정했다."
+   "ans": "[Theodore Porter] described the use of statistics / to create state authority: / “Quantification is a way of making decisions / without seeming to decide”, / characterising it as a “social technology” / intended to build trust in authority. / Theodore Porter는 국가 권위를 만들어 내기 위한 통계의 사용을 “계량화는 결정하는 것처럼 보이지 않으면서 결정을 내리는 방법이다”라고 묘사하며, 그것을 권위에 대한 신뢰를 쌓기 위한 ‘사회적 기술’로 규정했다.",
+   "gl": [
+    [
+     "describe",
+     "설명하다"
+    ],
+    [
+     "statistics",
+     "통계"
+    ],
+    [
+     "quantification",
+     "수량화"
+    ],
+    [
+     "make a decision",
+     "결정하다"
+    ],
+    [
+     "seem to",
+     "~하는 것처럼 보이다"
+    ],
+    [
+     "characterise A as B",
+     "A를 B로 규정하다"
+    ],
+    [
+     "social technology",
+     "사회적 기술"
+    ],
+    [
+     "be intended to",
+     "~하려는 의도이다"
+    ],
+    [
+     "trust",
+     "신뢰"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary.",
-   "ans": "And yet / [every scientific tool, from microscopes to mathematics, / and every aspect of the body, from the brain to the microorganism,] / requires such depth of expertise / that this tends not to happen: / [we] tend to study the human body in silos, / each community sectioned from the others / by its own specialised vocabulary. / 그러나 현미경에서 수학에 이르는 모든 과학 도구와 뇌에서 미생물에 이르는 신체의 모든 측면은 너무나 깊은 전문 지식을 요구해서 이런 일은 잘 일어나지 않는다. 즉, 우리는 인체를 개별적으로 분리해서 연구하는 경향이 있으며, 각 공동체는 저마다의 전문 어휘로 다른 공동체와 나뉘어 있다."
+   "ans": "And yet / [every scientific tool, from microscopes to mathematics, / and every aspect of the body, from the brain to the microorganism,] / requires such depth of expertise / that this tends not to happen: / [we] tend to study the human body in silos, / each community sectioned from the others / by its own specialised vocabulary. / 그러나 현미경에서 수학에 이르는 모든 과학 도구와 뇌에서 미생물에 이르는 신체의 모든 측면은 너무나 깊은 전문 지식을 요구해서 이런 일은 잘 일어나지 않는다. 즉, 우리는 인체를 개별적으로 분리해서 연구하는 경향이 있으며, 각 공동체는 저마다의 전문 어휘로 다른 공동체와 나뉘어 있다.",
+   "gl": [
+    [
+     "and yet",
+     "그런데도"
+    ],
+    [
+     "scientific tool",
+     "과학 도구"
+    ],
+    [
+     "microscope",
+     "현미경"
+    ],
+    [
+     "aspect",
+     "측면"
+    ],
+    [
+     "depth",
+     "깊이"
+    ],
+    [
+     "expertise",
+     "전문 지식"
+    ],
+    [
+     "tend to",
+     "~하는 경향이 있다"
+    ],
+    [
+     "in silos",
+     "따로따로 고립되어"
+    ],
+    [
+     "community",
+     "집단, 공동체"
+    ],
+    [
+     "section",
+     "나누다, 구획하다"
+    ],
+    [
+     "specialised",
+     "전문화된"
+    ],
+    [
+     "vocabulary",
+     "용어"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Conversely, it also allowed subjects to gaze up at their leaders, creating a sense of awe and distance.",
-   "ans": "Conversely, / [it] also allowed subjects / to gaze up at their leaders, / creating a sense of awe and distance. / 반대로, 그것은 백성들이 자신의 지도자를 올려다보게도 하여 경외감과 거리감을 만들어 냈다."
+   "ans": "Conversely, / [it] also allowed subjects / to gaze up at their leaders, / creating a sense of awe and distance. / 반대로, 그것은 백성들이 자신의 지도자를 올려다보게도 하여 경외감과 거리감을 만들어 냈다.",
+   "gl": [
+    [
+     "conversely",
+     "반대로"
+    ],
+    [
+     "subject",
+     "신하, 백성"
+    ],
+    [
+     "gaze up at",
+     "~을 올려다보다"
+    ],
+    [
+     "leader",
+     "지도자"
+    ],
+    [
+     "sense",
+     "느낌"
+    ],
+    [
+     "awe",
+     "경외감"
+    ],
+    [
+     "distance",
+     "거리감"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "As a political researcher in Germany, Noelle-Neumann observed that during election campaigns, certain views seemed to get more play than others, and sometimes people muted their opinions rather than talking about them, especially if those opinions were perceived to be unpopular.",
-   "ans": "As a political researcher in Germany, / [Noelle-Neumann] observed / that during election campaigns, / certain views seemed to get more play than others, / and sometimes people muted their opinions / rather than talking about them, / especially if those opinions were perceived / to be unpopular. / 독일의 정치 연구자로서 Noelle-Neumann은 선거 운동 기간에 어떤 견해들이 다른 견해들보다 더 많이 다루어지는 것처럼 보이고, 때때로 사람들이 자기 의견을 말하기보다 감춘다는 것, 특히 그 의견이 인기 없다고 여겨질 때 그렇다는 것을 관찰했다."
+   "ans": "As a political researcher in Germany, / [Noelle-Neumann] observed / that during election campaigns, / certain views seemed to get more play than others, / and sometimes people muted their opinions / rather than talking about them, / especially if those opinions were perceived / to be unpopular. / 독일의 정치 연구자로서 Noelle-Neumann은 선거 운동 기간에 어떤 견해들이 다른 견해들보다 더 많이 다루어지는 것처럼 보이고, 때때로 사람들이 자기 의견을 말하기보다 감춘다는 것, 특히 그 의견이 인기 없다고 여겨질 때 그렇다는 것을 관찰했다.",
+   "gl": [
+    [
+     "political researcher",
+     "정치 연구자"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ],
+    [
+     "election campaign",
+     "선거 운동"
+    ],
+    [
+     "certain",
+     "어떤"
+    ],
+    [
+     "view",
+     "견해"
+    ],
+    [
+     "get more play",
+     "더 많이 다뤄지다"
+    ],
+    [
+     "mute",
+     "(의견을) 말하지 않다, 숨기다"
+    ],
+    [
+     "opinion",
+     "의견"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "perceive",
+     "인식하다, 여기다"
+    ],
+    [
+     "unpopular",
+     "인기 없는"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Temperatures can likewise be given in terms of the Fahrenheit or Celsius or Kelvin scale, and nothing in the physics changes when we switch from one scale to another.",
-   "ans": "[Temperatures] can likewise be given / in terms of the Fahrenheit or Celsius or Kelvin scale, / and [nothing in the physics] changes / when we switch from one scale to another. / 온도도 마찬가지로 화씨, 섭씨, 또는 켈빈 척도로 나타낼 수 있으며, 한 척도에서 다른 척도로 바꿀 때 물리학에서는 아무것도 달라지지 않는다."
+   "ans": "[Temperatures] can likewise be given / in terms of the Fahrenheit or Celsius or Kelvin scale, / and [nothing in the physics] changes / when we switch from one scale to another. / 온도도 마찬가지로 화씨, 섭씨, 또는 켈빈 척도로 나타낼 수 있으며, 한 척도에서 다른 척도로 바꿀 때 물리학에서는 아무것도 달라지지 않는다.",
+   "gl": [
+    [
+     "temperature",
+     "온도"
+    ],
+    [
+     "likewise",
+     "마찬가지로"
+    ],
+    [
+     "in terms of",
+     "~의 단위로"
+    ],
+    [
+     "scale",
+     "척도, 눈금"
+    ],
+    [
+     "physics",
+     "물리 법칙"
+    ],
+    [
+     "switch",
+     "바꾸다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The stereotypical differences, with moths cast as the gloomy, nocturnal cousins of colourful sun-loving butterflies are simply wrong.",
-   "ans": "[The stereotypical differences, / with moths cast as the gloomy, nocturnal cousins / of colourful sun-loving butterflies] / are simply wrong. / 나방을 화려하고 햇빛을 좋아하는 나비의 우중충한 야행성 사촌으로 그리는 고정 관념적인 차이는 그야말로 틀렸다."
+   "ans": "[The stereotypical differences, / with moths cast as the gloomy, nocturnal cousins / of colourful sun-loving butterflies] / are simply wrong. / 나방을 화려하고 햇빛을 좋아하는 나비의 우중충한 야행성 사촌으로 그리는 고정 관념적인 차이는 그야말로 틀렸다.",
+   "gl": [
+    [
+     "difference",
+     "차이"
+    ],
+    [
+     "moth",
+     "나방"
+    ],
+    [
+     "cast A as B",
+     "A를 B로 그리다"
+    ],
+    [
+     "gloomy",
+     "우중충한, 음울한"
+    ],
+    [
+     "nocturnal",
+     "야행성의"
+    ],
+    [
+     "cousin",
+     "사촌, 친척"
+    ],
+    [
+     "colourful",
+     "화려한"
+    ],
+    [
+     "sun-loving",
+     "햇빛을 좋아하는"
+    ],
+    [
+     "simply",
+     "그야말로"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Those who supported the idea that waste is necessary to drive demand failed to realize that prioritizing the elimination of waste via repair and remanufacturing creates a different kind of demand: products as a service.",
-   "ans": "[Those / who supported the idea / that waste is necessary to drive demand] / failed to realize / that prioritizing the elimination of waste / via repair and remanufacturing / creates a different kind of demand: / products as a service. / 폐기가 수요를 이끄는 데 필요하다는 생각을 지지한 사람들은 수리와 재제조를 통해 폐기를 없애는 것을 우선시하면 다른 종류의 수요, 즉 서비스로서의 제품이 생겨난다는 것을 깨닫지 못했다."
+   "ans": "[Those / who supported the idea / that waste is necessary to drive demand] / failed to realize / that prioritizing the elimination of waste / via repair and remanufacturing / creates a different kind of demand: / products as a service. / 폐기가 수요를 이끄는 데 필요하다는 생각을 지지한 사람들은 수리와 재제조를 통해 폐기를 없애는 것을 우선시하면 다른 종류의 수요, 즉 서비스로서의 제품이 생겨난다는 것을 깨닫지 못했다.",
+   "gl": [
+    [
+     "support",
+     "지지하다"
+    ],
+    [
+     "necessary",
+     "필요한"
+    ],
+    [
+     "drive demand",
+     "수요를 이끌다"
+    ],
+    [
+     "fail to",
+     "~하지 못하다"
+    ],
+    [
+     "realize",
+     "깨닫다"
+    ],
+    [
+     "prioritize",
+     "우선시하다"
+    ],
+    [
+     "elimination",
+     "없앰, 제거"
+    ],
+    [
+     "via",
+     "~을 통해"
+    ],
+    [
+     "repair",
+     "수리"
+    ],
+    [
+     "remanufacturing",
+     "재제조"
+    ],
+    [
+     "demand",
+     "수요"
+    ],
+    [
+     "product as a service",
+     "서비스형 제품"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Such events disturb the similarity between man-made time and more flexible time based on the Earth’s naturally occurring rotation.",
-   "ans": "[Such events] disturb the similarity / between man-made time / and more flexible time / based on the Earth’s naturally occurring rotation. / 그런 사건들은 인간이 만든 시간과, 지구의 자연적인 자전에 기반한 더 유연한 시간 사이의 유사성을 깨뜨린다."
+   "ans": "[Such events] disturb the similarity / between man-made time / and more flexible time / based on the Earth’s naturally occurring rotation. / 그런 사건들은 인간이 만든 시간과, 지구의 자연적인 자전에 기반한 더 유연한 시간 사이의 유사성을 깨뜨린다.",
+   "gl": [
+    [
+     "event",
+     "사건"
+    ],
+    [
+     "disturb",
+     "어지럽히다"
+    ],
+    [
+     "similarity",
+     "일치, 유사성"
+    ],
+    [
+     "man-made",
+     "인간이 만든"
+    ],
+    [
+     "flexible",
+     "유연한"
+    ],
+    [
+     "based on",
+     "~에 바탕을 둔"
+    ],
+    [
+     "naturally occurring",
+     "자연적으로 일어나는"
+    ],
+    [
+     "rotation",
+     "자전"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The new recycling program not only reduced the amount of trash in the city but also created hundreds of jobs for local residents.",
-   "ans": "[The new recycling program] / not only reduced the amount of trash in the city / but also created hundreds of jobs / for local residents. / 새 재활용 프로그램은 도시의 쓰레기 양을 줄였을 뿐만 아니라 지역 주민들을 위한 수백 개의 일자리도 만들어 냈다."
+   "ans": "[The new recycling program] / not only reduced the amount of trash in the city / but also created hundreds of jobs / for local residents. / 새 재활용 프로그램은 도시의 쓰레기 양을 줄였을 뿐만 아니라 지역 주민들을 위한 수백 개의 일자리도 만들어 냈다.",
+   "gl": [
+    [
+     "recycling program",
+     "재활용 사업"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "amount",
+     "양"
+    ],
+    [
+     "trash",
+     "쓰레기"
+    ],
+    [
+     "local resident",
+     "지역 주민"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The price of fresh vegetables rose sharply after the long drought, forcing many small restaurants to change their menus.",
-   "ans": "[The price of fresh vegetables] rose sharply / after the long drought, / forcing many small restaurants / to change their menus. / 긴 가뭄 뒤에 신선한 채소의 가격이 급격히 올라서, 많은 작은 식당들이 메뉴를 바꾸어야 했다."
+   "ans": "[The price of fresh vegetables] rose sharply / after the long drought, / forcing many small restaurants / to change their menus. / 긴 가뭄 뒤에 신선한 채소의 가격이 급격히 올라서, 많은 작은 식당들이 메뉴를 바꾸어야 했다.",
+   "gl": [
+    [
+     "price",
+     "가격"
+    ],
+    [
+     "fresh vegetable",
+     "신선 채소"
+    ],
+    [
+     "sharply",
+     "급격히"
+    ],
+    [
+     "drought",
+     "가뭄"
+    ],
+    [
+     "force A to",
+     "A가 ~하도록 만들다"
+    ],
+    [
+     "restaurant",
+     "식당"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The old woman sat on the bench with her eyes closed, listening to the birds singing in the trees above her.",
-   "ans": "[The old woman] sat on the bench / with her eyes closed, / listening to the birds / singing in the trees above her. / 그 할머니는 눈을 감은 채 벤치에 앉아 머리 위 나무에서 지저귀는 새소리를 듣고 있었다."
+   "ans": "[The old woman] sat on the bench / with her eyes closed, / listening to the birds / singing in the trees above her. / 그 할머니는 눈을 감은 채 벤치에 앉아 머리 위 나무에서 지저귀는 새소리를 듣고 있었다.",
+   "gl": [
+    [
+     "bench",
+     "벤치"
+    ],
+    [
+     "with one's eyes closed",
+     "눈을 감은 채"
+    ],
+    [
+     "listen to",
+     "~을 듣다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The new model of the electric car is cheaper than the previous one by about three thousand dollars, which has greatly increased its sales.",
-   "ans": "[The new model of the electric car] is cheaper / than the previous one / by about three thousand dollars, / which has greatly increased its sales. / 그 전기차의 새 모델은 이전 모델보다 약 3천 달러만큼 더 싸서, 판매량이 크게 늘었다."
+   "ans": "[The new model of the electric car] is cheaper / than the previous one / by about three thousand dollars, / which has greatly increased its sales. / 그 전기차의 새 모델은 이전 모델보다 약 3천 달러만큼 더 싸서, 판매량이 크게 늘었다.",
+   "gl": [
+    [
+     "model",
+     "모델, 제품"
+    ],
+    [
+     "electric car",
+     "전기차"
+    ],
+    [
+     "previous",
+     "이전의"
+    ],
+    [
+     "greatly",
+     "크게"
+    ],
+    [
+     "increase",
+     "늘리다"
+    ],
+    [
+     "sales",
+     "판매량"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -2117,52 +6409,268 @@
   {
    "k": "fix",
    "q": "The new smartphone is twice as expensive as the outdated model, but its battery lasts three times as longer.",
-   "ans": "longer → long"
+   "ans": "longer → long",
+   "gl": [
+    [
+     "smartphone",
+     "스마트폰"
+    ],
+    [
+     "expensive",
+     "비싼"
+    ],
+    [
+     "outdated",
+     "구식의"
+    ],
+    [
+     "model",
+     "모델, 제품"
+    ],
+    [
+     "battery",
+     "배터리"
+    ],
+    [
+     "last",
+     "지속되다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The average rainfall in Seoul this summer was much higher than those of last summer, forcing thousands of residents to evacuate.",
-   "ans": "those → that"
+   "ans": "those → that",
+   "gl": [
+    [
+     "average",
+     "평균의"
+    ],
+    [
+     "rainfall",
+     "강우량"
+    ],
+    [
+     "force A to",
+     "A가 ~하도록 만들다"
+    ],
+    [
+     "thousands of",
+     "수천 명의"
+    ],
+    [
+     "resident",
+     "주민"
+    ],
+    [
+     "evacuate",
+     "대피하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "This year’s winter was very colder than last year’s, so heating costs rose dramatically in most households.",
-   "ans": "very → much (far, even, still, a lot)"
+   "ans": "very → much (far, even, still, a lot)",
+   "gl": [
+    [
+     "winter",
+     "겨울"
+    ],
+    [
+     "heating cost",
+     "난방비"
+    ],
+    [
+     "rise",
+     "오르다"
+    ],
+    [
+     "dramatically",
+     "크게"
+    ],
+    [
+     "household",
+     "가정, 가구"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The more rigorously you train before the national competition, the most likely you are to win a medal.",
-   "ans": "most → more"
+   "ans": "most → more",
+   "gl": [
+    [
+     "rigorously",
+     "엄격하게, 철저히"
+    ],
+    [
+     "train",
+     "훈련하다"
+    ],
+    [
+     "be likely to",
+     "~할 것 같다"
+    ],
+    [
+     "national competition",
+     "전국 대회"
+    ],
+    [
+     "win a medal",
+     "메달을 따다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The Amazon rainforest is one of the most important ecosystem on Earth, producing a substantial share of the planet’s oxygen.",
-   "ans": "ecosystem → ecosystems"
+   "ans": "ecosystem → ecosystems",
+   "gl": [
+    [
+     "rainforest",
+     "열대 우림"
+    ],
+    [
+     "produce",
+     "만들어 내다"
+    ],
+    [
+     "substantial",
+     "상당한"
+    ],
+    [
+     "share",
+     "몫"
+    ],
+    [
+     "planet",
+     "지구, 행성"
+    ],
+    [
+     "oxygen",
+     "산소"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The municipal government has built a new sports complex last year to host the national youth games in the summer.",
-   "ans": "has built → built"
+   "ans": "has built → built",
+   "gl": [
+    [
+     "municipal government",
+     "시 정부"
+    ],
+    [
+     "sports complex",
+     "종합 운동장"
+    ],
+    [
+     "host",
+     "개최하다"
+    ],
+    [
+     "youth game",
+     "청소년 대회"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The two pharmaceutical companies have competed with each other since twenty years, but they have never cooperated.",
-   "ans": "since → for"
+   "ans": "since → for",
+   "gl": [
+    [
+     "pharmaceutical company",
+     "제약 회사"
+    ],
+    [
+     "compete with",
+     "~와 경쟁하다"
+    ],
+    [
+     "cooperate",
+     "협력하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "When I finally arrived at the station, the last train has already left, so I had to take an expensive taxi home in the rain.",
-   "ans": "has already left → had already left"
+   "ans": "has already left → had already left",
+   "gl": [
+    [
+     "finally",
+     "마침내"
+    ],
+    [
+     "station",
+     "역"
+    ],
+    [
+     "expensive",
+     "비싼"
+    ],
+    [
+     "taxi",
+     "택시"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Please let us know as soon as you will receive the documents from the immigration office, so that we can book your flight.",
-   "ans": "will receive → receive"
+   "ans": "will receive → receive",
+   "gl": [
+    [
+     "let A know",
+     "A에게 알려 주다"
+    ],
+    [
+     "document",
+     "서류"
+    ],
+    [
+     "immigration office",
+     "출입국 관리 사무소"
+    ],
+    [
+     "book",
+     "예약하다"
+    ],
+    [
+     "flight",
+     "항공편"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Children today spend much less time playing outdoors than their parents were, which may partly explain rising obesity.",
-   "ans": "were → did"
+   "ans": "were → did",
+   "gl": [
+    [
+     "outdoors",
+     "야외에서"
+    ],
+    [
+     "partly",
+     "부분적으로"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "rising",
+     "늘어나는"
+    ],
+    [
+     "obesity",
+     "비만"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -2265,254 +6773,1634 @@
   {
    "k": "fix",
    "q": "The new airport, with its four runways, is three times as busier as the old one, handling more than fifty million passengers a year.",
-   "ans": "busier → busy"
+   "ans": "busier → busy",
+   "gl": [
+    [
+     "airport",
+     "공항"
+    ],
+    [
+     "runway",
+     "활주로"
+    ],
+    [
+     "handle",
+     "처리하다"
+    ],
+    [
+     "million",
+     "백만"
+    ],
+    [
+     "passenger",
+     "승객"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The cost of a train ticket to Busan is now much higher than those of a bus ticket, so many students on tight budgets take the bus.",
-   "ans": "those → that"
+   "ans": "those → that",
+   "gl": [
+    [
+     "cost",
+     "비용"
+    ],
+    [
+     "train ticket",
+     "기차표"
+    ],
+    [
+     "bus ticket",
+     "버스표"
+    ],
+    [
+     "tight budget",
+     "빠듯한 예산"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The weather this weekend will be very warmer than last weekend, so it is a good time to go hiking.",
-   "ans": "very → much (far, even, still, a lot)"
+   "ans": "very → much (far, even, still, a lot)",
+   "gl": [
+    [
+     "weather",
+     "날씨"
+    ],
+    [
+     "go hiking",
+     "등산하러 가다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The harder you study during the vacation, the best your grades will be when the new semester begins.",
-   "ans": "best → better"
+   "ans": "best → better",
+   "gl": [
+    [
+     "vacation",
+     "방학"
+    ],
+    [
+     "grade",
+     "성적"
+    ],
+    [
+     "semester",
+     "학기"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Jeju Island is one of the most popular destination for honeymooners and families from all over the country.",
-   "ans": "destination → destinations"
+   "ans": "destination → destinations",
+   "gl": [
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "popular",
+     "인기 있는"
+    ],
+    [
+     "honeymooner",
+     "신혼부부"
+    ],
+    [
+     "all over the country",
+     "전국의"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The government has announced new legislation to reduce pollutants from factories in industrial areas two weeks ago.",
-   "ans": "has announced → announced"
+   "ans": "has announced → announced",
+   "gl": [
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "legislation",
+     "법안, 법률"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "pollutant",
+     "오염 물질"
+    ],
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "industrial area",
+     "공업 지역"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "My father has worked at the same hospital since he has graduated from medical school, and he knows almost every nurse and doctor there.",
-   "ans": "has graduated → graduated"
+   "ans": "has graduated → graduated",
+   "gl": [
+    [
+     "hospital",
+     "병원"
+    ],
+    [
+     "medical school",
+     "의과 대학"
+    ],
+    [
+     "nurse",
+     "간호사"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "When we got to the stadium, the first half of the game has already ended, so we watched only the second half.",
-   "ans": "has already ended → had already ended"
+   "ans": "has already ended → had already ended",
+   "gl": [
+    [
+     "stadium",
+     "경기장"
+    ],
+    [
+     "first half",
+     "전반전"
+    ],
+    [
+     "game",
+     "경기"
+    ],
+    [
+     "second half",
+     "후반전"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "If it will snow heavily tonight, all the schools in the city will be closed tomorrow morning.",
-   "ans": "will snow → snows"
+   "ans": "will snow → snows",
+   "gl": [
+    [
+     "heavily",
+     "많이"
+    ],
+    [
+     "closed",
+     "문을 닫은"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "My younger brother eats far more vegetables than I am, because he grows them himself in the garden behind our house.",
-   "ans": "am → do"
+   "ans": "am → do",
+   "gl": [
+    [
+     "younger brother",
+     "남동생"
+    ],
+    [
+     "vegetable",
+     "채소"
+    ],
+    [
+     "grow",
+     "기르다"
+    ],
+    [
+     "garden",
+     "정원, 텃밭"
+    ]
+   ]
   }
  ],
  "translation": [
   {
    "k": "tr",
    "q": "Statistics in the twentieth century became the systematic collection of quantitative information needed by the state.",
-   "ans": "20세기에 통계는 국가가 필요로 하는 양적 정보를 체계적으로 수집하는 일이 되었다."
+   "ans": "20세기에 통계는 국가가 필요로 하는 양적 정보를 체계적으로 수집하는 일이 되었다.",
+   "gl": [
+    [
+     "statistics",
+     "통계(학)"
+    ],
+    [
+     "systematic",
+     "체계적인"
+    ],
+    [
+     "collection",
+     "수집"
+    ],
+    [
+     "quantitative",
+     "양적인, 수량의"
+    ],
+    [
+     "information",
+     "정보"
+    ],
+    [
+     "the state",
+     "국가"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This process occurred in all the industrialised countries as a key part of their becoming modern states.",
-   "ans": "이러한 과정은 모든 산업화된 나라에서 그 나라들이 근대 국가가 되는 핵심적인 부분으로 일어났다."
+   "ans": "이러한 과정은 모든 산업화된 나라에서 그 나라들이 근대 국가가 되는 핵심적인 부분으로 일어났다.",
+   "gl": [
+    [
+     "process",
+     "과정"
+    ],
+    [
+     "industrialised country",
+     "산업화된 나라"
+    ],
+    [
+     "key part",
+     "핵심 부분"
+    ],
+    [
+     "modern state",
+     "근대 국가"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Desrosières writes: “It is difficult to think simultaneously that the objects being measured really do exist and that this is only a convention”.",
-   "ans": "Desrosières는 “측정되는 대상이 실제로 존재한다는 것과 이것이 단지 관습일 뿐이라는 것을 동시에 생각하기는 어렵다”라고 쓴다."
+   "ans": "Desrosières는 “측정되는 대상이 실제로 존재한다는 것과 이것이 단지 관습일 뿐이라는 것을 동시에 생각하기는 어렵다”라고 쓴다.",
+   "gl": [
+    [
+     "object",
+     "대상"
+    ],
+    [
+     "measure",
+     "측정하다"
+    ],
+    [
+     "really do exist",
+     "정말로 존재하다"
+    ],
+    [
+     "convention",
+     "관습, 약속"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Phenomena such as prices being charged and products being sold exist, but the categories and classification frameworks supporting the collection, aggregation, and organisation of official statistics are devised to serve the purposes of the state, for macroeconomic or for social policies.",
-   "ans": "부과되는 가격이나 판매되는 상품 같은 현상은 존재하지만, 공식 통계의 수집, 집계, 정리를 뒷받침하는 범주와 분류 체계는 거시 경제 정책이나 사회 정책을 위해 국가의 목적에 이바지하도록 고안된다."
+   "ans": "부과되는 가격이나 판매되는 상품 같은 현상은 존재하지만, 공식 통계의 수집, 집계, 정리를 뒷받침하는 범주와 분류 체계는 거시 경제 정책이나 사회 정책을 위해 국가의 목적에 이바지하도록 고안된다.",
+   "gl": [
+    [
+     "phenomenon",
+     "현상"
+    ],
+    [
+     "charge",
+     "(값을) 매기다"
+    ],
+    [
+     "category",
+     "범주"
+    ],
+    [
+     "framework",
+     "틀, 체계"
+    ],
+    [
+     "support",
+     "뒷받침하다"
+    ],
+    [
+     "collection",
+     "수집"
+    ],
+    [
+     "aggregation",
+     "집계"
+    ],
+    [
+     "organisation",
+     "정리"
+    ],
+    [
+     "official statistics",
+     "공식 통계"
+    ],
+    [
+     "purpose",
+     "목적"
+    ],
+    [
+     "macroeconomic",
+     "거시 경제의"
+    ],
+    [
+     "social policy",
+     "사회 정책"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Just as an expert in the taste and colour of wine will gain much by being aware of the chemistry that underlies those qualities, so each perspective on the body can potentially enhance the others.",
-   "ans": "와인의 맛과 색에 대한 전문가가 그러한 특성의 바탕이 되는 화학을 앎으로써 많은 것을 얻듯이, 몸에 대한 각각의 관점은 잠재적으로 다른 관점들을 향상시킬 수 있다."
+   "ans": "와인의 맛과 색에 대한 전문가가 그러한 특성의 바탕이 되는 화학을 앎으로써 많은 것을 얻듯이, 몸에 대한 각각의 관점은 잠재적으로 다른 관점들을 향상시킬 수 있다.",
+   "gl": [
+    [
+     "just as A, so B",
+     "A인 것처럼 B도 그렇다"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "taste",
+     "맛"
+    ],
+    [
+     "be aware of",
+     "~을 알다"
+    ],
+    [
+     "chemistry",
+     "화학"
+    ],
+    [
+     "underlie",
+     "~의 바탕이 되다"
+    ],
+    [
+     "quality",
+     "특성"
+    ],
+    [
+     "perspective",
+     "관점"
+    ],
+    [
+     "potentially",
+     "잠재적으로"
+    ],
+    [
+     "enhance",
+     "높이다, 향상시키다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "And yet every scientific tool, from microscopes to mathematics, and every aspect of the body, from the brain to the microorganism, requires such depth of expertise that this tends not to happen: we tend to study the human body in silos, each community sectioned from the others by its own specialised vocabulary.",
-   "ans": "그러나 현미경에서 수학에 이르는 모든 과학 도구와 뇌에서 미생물에 이르는 몸의 모든 측면은 매우 깊은 전문 지식을 필요로 해서 이런 일은 잘 일어나지 않는다. 우리는 인체를 개별적으로 분리해서 연구하는 경향이 있고, 각 공동체는 저마다의 전문 어휘로 다른 공동체와 나뉘어 있다."
+   "ans": "그러나 현미경에서 수학에 이르는 모든 과학 도구와 뇌에서 미생물에 이르는 몸의 모든 측면은 매우 깊은 전문 지식을 필요로 해서 이런 일은 잘 일어나지 않는다. 우리는 인체를 개별적으로 분리해서 연구하는 경향이 있고, 각 공동체는 저마다의 전문 어휘로 다른 공동체와 나뉘어 있다.",
+   "gl": [
+    [
+     "and yet",
+     "그런데도"
+    ],
+    [
+     "scientific tool",
+     "과학 도구"
+    ],
+    [
+     "microscope",
+     "현미경"
+    ],
+    [
+     "aspect",
+     "측면"
+    ],
+    [
+     "depth",
+     "깊이"
+    ],
+    [
+     "expertise",
+     "전문 지식"
+    ],
+    [
+     "in silos",
+     "따로따로 고립되어"
+    ],
+    [
+     "community",
+     "집단, 공동체"
+    ],
+    [
+     "section",
+     "나누다, 구획하다"
+    ],
+    [
+     "specialised",
+     "전문화된"
+    ],
+    [
+     "vocabulary",
+     "용어"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Even simple forms of life on Earth are now rarely studied as a whole, and the human body is evidently much more complex.",
-   "ans": "지구상의 단순한 생명체조차 이제는 전체로 연구되는 일이 드물며, 인체는 분명히 훨씬 더 복잡하다."
+   "ans": "지구상의 단순한 생명체조차 이제는 전체로 연구되는 일이 드물며, 인체는 분명히 훨씬 더 복잡하다.",
+   "gl": [
+    [
+     "simple",
+     "단순한"
+    ],
+    [
+     "form of life",
+     "생명체"
+    ],
+    [
+     "rarely",
+     "거의 ~않다"
+    ],
+    [
+     "as a whole",
+     "전체로서"
+    ],
+    [
+     "complex",
+     "복잡한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As long ago as 1890, The Times newspaper commented that knowledge ‘had already become too vast to be manageable’.",
-   "ans": "일찍이 1890년에 The Times 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다."
+   "ans": "일찍이 1890년에 The Times 신문은 지식이 ‘이미 너무 방대해져서 다룰 수 없게 되었다’고 논평했다.",
+   "gl": [
+    [
+     "as long ago as",
+     "일찍이 ~에"
+    ],
+    [
+     "comment",
+     "논평하다"
+    ],
+    [
+     "knowledge",
+     "지식"
+    ],
+    [
+     "vast",
+     "방대한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Historically, palaces weren’t just homes; they were carefully constructed stages designed to impress and intimidate.",
-   "ans": "역사적으로 궁전은 단지 집이 아니었다. 그것은 감동을 주고 위압하도록 설계된, 신중하게 지어진 무대였다."
+   "ans": "역사적으로 궁전은 단지 집이 아니었다. 그것은 감동을 주고 위압하도록 설계된, 신중하게 지어진 무대였다.",
+   "gl": [
+    [
+     "historically",
+     "역사적으로"
+    ],
+    [
+     "palace",
+     "궁전"
+    ],
+    [
+     "carefully",
+     "정성 들여"
+    ],
+    [
+     "construct",
+     "짓다, 만들다"
+    ],
+    [
+     "stage",
+     "무대"
+    ],
+    [
+     "design",
+     "설계하다"
+    ],
+    [
+     "impress",
+     "깊은 인상을 주다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The introduction of large windows in palaces allowed rulers to literally look down upon their subjects, emphasizing their elevated position.",
-   "ans": "궁전에 큰 창문이 도입되면서 통치자들은 말 그대로 백성들을 내려다볼 수 있게 되었고, 이는 그들의 높은 지위를 강조했다."
+   "ans": "궁전에 큰 창문이 도입되면서 통치자들은 말 그대로 백성들을 내려다볼 수 있게 되었고, 이는 그들의 높은 지위를 강조했다.",
+   "gl": [
+    [
+     "introduction",
+     "도입"
+    ],
+    [
+     "ruler",
+     "통치자"
+    ],
+    [
+     "literally",
+     "말 그대로"
+    ],
+    [
+     "look down upon",
+     "~을 내려다보다"
+    ],
+    [
+     "subject",
+     "신하, 백성"
+    ],
+    [
+     "emphasize",
+     "강조하다"
+    ],
+    [
+     "elevated",
+     "높은"
+    ],
+    [
+     "position",
+     "지위"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Consider the Palace of Versailles: its Hall of Mirrors, lined with reflective surfaces, not only magnified the grandeur of the space but also placed the king at the center of a dazzling display, reinforcing his absolute authority.",
-   "ans": "베르사유 궁전을 생각해 보라. 반사되는 표면들로 둘러싸인 그곳의 거울의 방은 공간의 웅장함을 극대화했을 뿐 아니라 왕을 눈부신 장식의 중심에 두어 그의 절대 권력을 강화했다."
+   "ans": "베르사유 궁전을 생각해 보라. 반사되는 표면들로 둘러싸인 그곳의 거울의 방은 공간의 웅장함을 극대화했을 뿐 아니라 왕을 눈부신 장식의 중심에 두어 그의 절대 권력을 강화했다.",
+   "gl": [
+    [
+     "consider",
+     "생각해 보다"
+    ],
+    [
+     "line A with B",
+     "A에 B를 대다(늘어놓다)"
+    ],
+    [
+     "reflective surface",
+     "반사면"
+    ],
+    [
+     "grandeur",
+     "웅장함"
+    ],
+    [
+     "dazzling",
+     "눈부신"
+    ],
+    [
+     "display",
+     "광경, 전시"
+    ],
+    [
+     "reinforce",
+     "강화하다"
+    ],
+    [
+     "absolute",
+     "절대적인"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Courtiers and visitors were constantly aware of being observed, contributing to an atmosphere of careful obedience and respect.",
-   "ans": "신하와 방문객은 자신이 관찰당하고 있다는 것을 늘 의식했고, 이는 조심스러운 복종과 존경의 분위기에 기여했다."
+   "ans": "신하와 방문객은 자신이 관찰당하고 있다는 것을 늘 의식했고, 이는 조심스러운 복종과 존경의 분위기에 기여했다.",
+   "gl": [
+    [
+     "courtier",
+     "신하, 궁정 사람"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "constantly",
+     "늘, 끊임없이"
+    ],
+    [
+     "be aware of",
+     "~을 의식하다"
+    ],
+    [
+     "observe",
+     "지켜보다"
+    ],
+    [
+     "contribute to",
+     "~에 기여하다"
+    ],
+    [
+     "atmosphere",
+     "분위기"
+    ],
+    [
+     "respect",
+     "존경"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As a political researcher in Germany, Noelle-Neumann observed that during election campaigns, certain views seemed to get more play than others, and sometimes people muted their opinions rather than talking about them, especially if those opinions were perceived to be unpopular.",
-   "ans": "독일의 정치 연구자로서 Noelle-Neumann은 선거 운동 기간 동안 어떤 견해들은 다른 견해들보다 더 많이 다루어지는 것처럼 보였고, 때때로 사람들은 특히 자신의 의견이 인기가 없다고 여겨질 때 그것에 대해 말하기보다 침묵한다는 것을 관찰했다."
+   "ans": "독일의 정치 연구자로서 Noelle-Neumann은 선거 운동 기간 동안 어떤 견해들은 다른 견해들보다 더 많이 다루어지는 것처럼 보였고, 때때로 사람들은 특히 자신의 의견이 인기가 없다고 여겨질 때 그것에 대해 말하기보다 침묵한다는 것을 관찰했다.",
+   "gl": [
+    [
+     "political researcher",
+     "정치 연구자"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ],
+    [
+     "election campaign",
+     "선거 운동"
+    ],
+    [
+     "certain",
+     "어떤"
+    ],
+    [
+     "view",
+     "견해"
+    ],
+    [
+     "get more play",
+     "더 많이 다뤄지다"
+    ],
+    [
+     "mute",
+     "(의견을) 말하지 않다, 숨기다"
+    ],
+    [
+     "perceive",
+     "인식하다, 여기다"
+    ],
+    [
+     "unpopular",
+     "인기 없는"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The spiral of silence occurs when individuals who perceive that their opinions are popular express them, whereas those who do not think their opinions are popular remain quiet.",
-   "ans": "침묵의 나선은 자신의 의견이 인기 있다고 인식하는 사람들은 그것을 표현하는 반면, 자신의 의견이 인기 있다고 생각하지 않는 사람들은 침묵할 때 일어난다."
+   "ans": "침묵의 나선은 자신의 의견이 인기 있다고 인식하는 사람들은 그것을 표현하는 반면, 자신의 의견이 인기 있다고 생각하지 않는 사람들은 침묵할 때 일어난다.",
+   "gl": [
+    [
+     "spiral of silence",
+     "침묵의 나선"
+    ],
+    [
+     "occur",
+     "일어나다"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "perceive",
+     "인식하다, 여기다"
+    ],
+    [
+     "opinion",
+     "의견"
+    ],
+    [
+     "popular",
+     "다수가 지지하는"
+    ],
+    [
+     "whereas",
+     "반면에"
+    ],
+    [
+     "remain quiet",
+     "침묵을 지키다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This process occurs in a spiral, so that one side of an issue ends up with considerable publicity and the other side with very little.",
-   "ans": "이 과정은 나선형으로 일어나서, 어떤 쟁점의 한쪽은 결국 상당한 주목을 받고 다른 쪽은 거의 주목을 받지 못하게 된다."
+   "ans": "이 과정은 나선형으로 일어나서, 어떤 쟁점의 한쪽은 결국 상당한 주목을 받고 다른 쪽은 거의 주목을 받지 못하게 된다.",
+   "gl": [
+    [
+     "process",
+     "과정"
+    ],
+    [
+     "spiral",
+     "나선"
+    ],
+    [
+     "so that",
+     "그래서 ~하다"
+    ],
+    [
+     "issue",
+     "쟁점"
+    ],
+    [
+     "end up with",
+     "결국 ~을 갖게 되다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "According to this theory, people are more apt to do these kinds of things when they perceive that others share their opinions.",
-   "ans": "이 이론에 따르면, 사람들은 다른 사람들이 자신의 의견을 공유한다고 인식할 때 이런 종류의 일을 더 하는 경향이 있다."
+   "ans": "이 이론에 따르면, 사람들은 다른 사람들이 자신의 의견을 공유한다고 인식할 때 이런 종류의 일을 더 하는 경향이 있다.",
+   "gl": [
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "theory",
+     "이론"
+    ],
+    [
+     "be apt to",
+     "~하는 경향이 있다"
+    ],
+    [
+     "perceive",
+     "인식하다, 여기다"
+    ],
+    [
+     "share",
+     "공유하다"
+    ],
+    [
+     "opinion",
+     "의견"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Spatial distances can be given in terms of feet or meters or some other unit, and the physics will be the same regardless.",
-   "ans": "공간적 거리는 피트나 미터 또는 다른 어떤 단위로도 나타낼 수 있으며, 물리학은 그와 상관없이 똑같을 것이다."
+   "ans": "공간적 거리는 피트나 미터 또는 다른 어떤 단위로도 나타낼 수 있으며, 물리학은 그와 상관없이 똑같을 것이다.",
+   "gl": [
+    [
+     "distance",
+     "거리"
+    ],
+    [
+     "in terms of",
+     "~의 단위로"
+    ],
+    [
+     "unit",
+     "단위"
+    ],
+    [
+     "physics",
+     "물리 법칙"
+    ],
+    [
+     "regardless",
+     "상관없이"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We conclude from this that physics does not prefer one unit of length over any other, and we may choose any one we like for reasons of convenience.",
-   "ans": "우리는 이것으로부터 물리학이 어떤 한 길이 단위를 다른 단위보다 선호하지 않으며, 편리함을 이유로 우리가 좋아하는 어떤 단위든 골라도 된다고 결론짓는다."
+   "ans": "우리는 이것으로부터 물리학이 어떤 한 길이 단위를 다른 단위보다 선호하지 않으며, 편리함을 이유로 우리가 좋아하는 어떤 단위든 골라도 된다고 결론짓는다.",
+   "gl": [
+    [
+     "conclude",
+     "결론짓다"
+    ],
+    [
+     "prefer A over B",
+     "B보다 A를 선호하다"
+    ],
+    [
+     "length",
+     "길이"
+    ],
+    [
+     "for reasons of",
+     "~의 이유로"
+    ],
+    [
+     "convenience",
+     "편리"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We further conclude that any feature depending on that choice, such as the particular numerical value assigned to the spatial separation between two locations, is not out there in the world apart from a choice of unit.",
-   "ans": "우리는 더 나아가, 두 위치 사이의 공간적 간격에 부여되는 특정한 수치처럼 그 선택에 따라 달라지는 어떤 특징도 단위의 선택과 별개로 세계에 존재하는 것은 아니라고 결론짓는다."
+   "ans": "우리는 더 나아가, 두 위치 사이의 공간적 간격에 부여되는 특정한 수치처럼 그 선택에 따라 달라지는 어떤 특징도 단위의 선택과 별개로 세계에 존재하는 것은 아니라고 결론짓는다.",
+   "gl": [
+    [
+     "further",
+     "더 나아가"
+    ],
+    [
+     "conclude",
+     "결론짓다"
+    ],
+    [
+     "feature",
+     "특징"
+    ],
+    [
+     "depend on",
+     "~에 달려 있다"
+    ],
+    [
+     "particular",
+     "특정한"
+    ],
+    [
+     "value",
+     "값"
+    ],
+    [
+     "separation",
+     "떨어진 거리"
+    ],
+    [
+     "location",
+     "위치"
+    ],
+    [
+     "out there in the world",
+     "세상에 실제로 존재하는"
+    ],
+    [
+     "apart from",
+     "~와 별개로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We conclude that the choice of scale is an arbitrary choice in description, and that any feature that depends on that choice is scale-dependent.",
-   "ans": "우리는 척도의 선택은 기술(記述)에서의 임의적인 선택이며, 그 선택에 따라 달라지는 어떤 특징도 척도에 의존한다고 결론짓는다."
+   "ans": "우리는 척도의 선택은 기술(記述)에서의 임의적인 선택이며, 그 선택에 따라 달라지는 어떤 특징도 척도에 의존한다고 결론짓는다.",
+   "gl": [
+    [
+     "conclude",
+     "결론짓다"
+    ],
+    [
+     "scale",
+     "척도, 눈금"
+    ],
+    [
+     "arbitrary",
+     "임의의"
+    ],
+    [
+     "description",
+     "기술, 묘사"
+    ],
+    [
+     "feature",
+     "특징"
+    ],
+    [
+     "scale-dependent",
+     "척도에 따라 달라지는"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Even though sea creatures live in it, they still need to take in water for their bodies to function properly.",
-   "ans": "바다 생물은 바닷물 속에 살지만, 그래도 몸이 제대로 기능하려면 물을 섭취해야 한다."
+   "ans": "바다 생물은 바닷물 속에 살지만, 그래도 몸이 제대로 기능하려면 물을 섭취해야 한다.",
+   "gl": [
+    [
+     "even though",
+     "비록 ~이지만"
+    ],
+    [
+     "sea creature",
+     "바다 생물"
+    ],
+    [
+     "take in",
+     "받아들이다, 섭취하다"
+    ],
+    [
+     "function",
+     "기능하다"
+    ],
+    [
+     "properly",
+     "제대로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If you put a tiny mountain of salt on a small plate, then add enough water to the side, making sure an edge touches the salt, the salt will absorb the water.",
-   "ans": "작은 접시에 조그만 소금 더미를 올려놓고 가장자리가 소금에 닿도록 하면서 옆에 충분한 물을 부으면, 소금이 물을 흡수할 것이다."
+   "ans": "작은 접시에 조그만 소금 더미를 올려놓고 가장자리가 소금에 닿도록 하면서 옆에 충분한 물을 부으면, 소금이 물을 흡수할 것이다.",
+   "gl": [
+    [
+     "tiny",
+     "아주 작은"
+    ],
+    [
+     "plate",
+     "접시"
+    ],
+    [
+     "side",
+     "옆, 가장자리"
+    ],
+    [
+     "make sure",
+     "반드시 ~하게 하다"
+    ],
+    [
+     "edge",
+     "가장자리"
+    ],
+    [
+     "touch",
+     "닿다"
+    ],
+    [
+     "absorb",
+     "흡수하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If the body fluids in a sea animal are saltier than the seawater it lives in, then the extra salt in the creature’s body will absorb seawater.",
-   "ans": "바다 동물의 체액이 그것이 사는 바닷물보다 더 짜면, 그 생물의 몸속에 있는 여분의 소금이 바닷물을 흡수할 것이다."
+   "ans": "바다 동물의 체액이 그것이 사는 바닷물보다 더 짜면, 그 생물의 몸속에 있는 여분의 소금이 바닷물을 흡수할 것이다.",
+   "gl": [
+    [
+     "sea animal",
+     "바다 동물"
+    ],
+    [
+     "salty",
+     "짠"
+    ],
+    [
+     "seawater",
+     "바닷물"
+    ],
+    [
+     "extra",
+     "여분의"
+    ],
+    [
+     "creature",
+     "생물"
+    ],
+    [
+     "absorb",
+     "흡수하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "On the other hand, if the amount of salt in the seawater is higher than the amount of salt in the body fluids of a sea animal, the extra salt in the water will draw fluids out of the creature’s body, causing it to dehydrate and shrink.",
-   "ans": "반면에 바닷물의 소금 양이 바다 동물 체액의 소금 양보다 많으면, 물속의 여분의 소금이 생물의 몸에서 체액을 빼내어 그것을 탈수시키고 쪼그라들게 할 것이다."
+   "ans": "반면에 바닷물의 소금 양이 바다 동물 체액의 소금 양보다 많으면, 물속의 여분의 소금이 생물의 몸에서 체액을 빼내어 그것을 탈수시키고 쪼그라들게 할 것이다.",
+   "gl": [
+    [
+     "on the other hand",
+     "반면에"
+    ],
+    [
+     "amount",
+     "양"
+    ],
+    [
+     "seawater",
+     "바닷물"
+    ],
+    [
+     "extra",
+     "여분의"
+    ],
+    [
+     "draw A out of B",
+     "A를 B에서 빼내다"
+    ],
+    [
+     "creature",
+     "생물"
+    ],
+    [
+     "dehydrate",
+     "탈수되다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In most butterflies the antennae end with a small club-shaped swelling, whereas in moths they are usually feathery or narrow to a fine tip.",
-   "ans": "대부분의 나비는 더듬이 끝이 작은 곤봉 모양으로 부풀어 있는 반면, 나방의 더듬이는 대개 깃털 모양이거나 끝으로 갈수록 가늘어진다."
+   "ans": "대부분의 나비는 더듬이 끝이 작은 곤봉 모양으로 부풀어 있는 반면, 나방의 더듬이는 대개 깃털 모양이거나 끝으로 갈수록 가늘어진다.",
+   "gl": [
+    [
+     "butterfly",
+     "나비"
+    ],
+    [
+     "antenna",
+     "더듬이"
+    ],
+    [
+     "club-shaped",
+     "곤봉 모양의"
+    ],
+    [
+     "swelling",
+     "부푼 곳"
+    ],
+    [
+     "whereas",
+     "반면에"
+    ],
+    [
+     "moth",
+     "나방"
+    ],
+    [
+     "feathery",
+     "깃털 같은"
+    ],
+    [
+     "narrow",
+     "가늘어지다"
+    ],
+    [
+     "fine tip",
+     "뾰족한 끝"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Butterflies tend to rest with their wings held shut above their body, whereas moths more usually rest with the upper sides of the wings on full view.",
-   "ans": "나비는 날개를 몸 위로 접은 채 쉬는 경향이 있는 반면, 나방은 대개 날개의 윗면이 다 보이게 펼친 채 쉰다."
+   "ans": "나비는 날개를 몸 위로 접은 채 쉬는 경향이 있는 반면, 나방은 대개 날개의 윗면이 다 보이게 펼친 채 쉰다.",
+   "gl": [
+    [
+     "tend to",
+     "~하는 경향이 있다"
+    ],
+    [
+     "rest",
+     "쉬다, 앉아 있다"
+    ],
+    [
+     "wing",
+     "날개"
+    ],
+    [
+     "held shut",
+     "접힌 채"
+    ],
+    [
+     "whereas",
+     "반면에"
+    ],
+    [
+     "upper side",
+     "윗면"
+    ],
+    [
+     "on full view",
+     "다 보이게"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The stereotypical differences, with moths cast as the gloomy, nocturnal cousins of colourful sun-loving butterflies are simply wrong.",
-   "ans": "나방을 화려한 색의 햇빛을 좋아하는 나비의 우울한 야행성 사촌으로 그리는 정형화된 차이는 그야말로 틀렸다."
+   "ans": "나방을 화려한 색의 햇빛을 좋아하는 나비의 우울한 야행성 사촌으로 그리는 정형화된 차이는 그야말로 틀렸다.",
+   "gl": [
+    [
+     "difference",
+     "차이"
+    ],
+    [
+     "cast A as B",
+     "A를 B로 그리다"
+    ],
+    [
+     "gloomy",
+     "우중충한, 음울한"
+    ],
+    [
+     "nocturnal",
+     "야행성의"
+    ],
+    [
+     "cousin",
+     "사촌, 친척"
+    ],
+    [
+     "colourful",
+     "화려한"
+    ],
+    [
+     "sun-loving",
+     "햇빛을 좋아하는"
+    ],
+    [
+     "simply",
+     "그야말로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "There are many brightly coloured moths and many which are active throughout the day.",
-   "ans": "밝은 색을 띤 나방도 많고, 낮 동안 내내 활동하는 나방도 많다."
+   "ans": "밝은 색을 띤 나방도 많고, 낮 동안 내내 활동하는 나방도 많다.",
+   "gl": [
+    [
+     "brightly",
+     "밝게, 선명하게"
+    ],
+    [
+     "coloured",
+     "색을 띤"
+    ],
+    [
+     "active",
+     "활동하는"
+    ],
+    [
+     "throughout the day",
+     "낮 내내"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "There are numerous ways wildlife is managed, but they all imply stewardship and can be classified into two broad categories: active management and inactive management.",
-   "ans": "야생 생물이 관리되는 수많은 방법들이 있지만, 그것들은 모두 관리 책임을 수반하며 적극적 관리와 소극적 관리라는 두 가지 넓은 범주로 분류될 수 있다."
+   "ans": "야생 생물이 관리되는 수많은 방법들이 있지만, 그것들은 모두 관리 책임을 수반하며 적극적 관리와 소극적 관리라는 두 가지 넓은 범주로 분류될 수 있다.",
+   "gl": [
+    [
+     "wildlife",
+     "야생 동물"
+    ],
+    [
+     "manage",
+     "관리하다"
+    ],
+    [
+     "imply",
+     "내포하다"
+    ],
+    [
+     "stewardship",
+     "책임 있는 관리"
+    ],
+    [
+     "broad",
+     "넓은"
+    ],
+    [
+     "category",
+     "범주"
+    ],
+    [
+     "active management",
+     "적극적 관리"
+    ],
+    [
+     "inactive management",
+     "소극적 관리"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Active management does something to the population — such as increasing or decreasing its size — in a direct manner through strategies like translocations or hunting, respectively.",
-   "ans": "적극적 관리는 각각 이주나 사냥 같은 전략을 통해 개체군의 크기를 늘리거나 줄이는 것처럼 개체군에 직접적인 방식으로 어떤 일을 한다."
+   "ans": "적극적 관리는 각각 이주나 사냥 같은 전략을 통해 개체군의 크기를 늘리거나 줄이는 것처럼 개체군에 직접적인 방식으로 어떤 일을 한다.",
+   "gl": [
+    [
+     "population",
+     "개체군"
+    ],
+    [
+     "increase",
+     "늘리다"
+    ],
+    [
+     "decrease",
+     "줄이다"
+    ],
+    [
+     "size",
+     "규모, 크기"
+    ],
+    [
+     "in a direct manner",
+     "직접적인 방식으로"
+    ],
+    [
+     "translocation",
+     "(다른 곳으로) 옮겨 놓기, 이주"
+    ],
+    [
+     "hunting",
+     "사냥"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If population numbers are too low for the goal of management agencies, other active management can be incorporated, such as predator control to minimize neonatal deaths or habitat improvement to provide required cover for neonates from predators.",
-   "ans": "개체 수가 관리 기관의 목표에 비해 너무 적으면, 갓 태어난 개체의 죽음을 최소화하기 위한 포식자 통제나 갓 태어난 새끼들에게 포식자로부터 필요한 은신처를 제공하기 위한 서식지 개선 같은 다른 적극적 관리가 포함될 수 있다."
+   "ans": "개체 수가 관리 기관의 목표에 비해 너무 적으면, 갓 태어난 개체의 죽음을 최소화하기 위한 포식자 통제나 갓 태어난 새끼들에게 포식자로부터 필요한 은신처를 제공하기 위한 서식지 개선 같은 다른 적극적 관리가 포함될 수 있다.",
+   "gl": [
+    [
+     "population",
+     "개체 수"
+    ],
+    [
+     "management agency",
+     "관리 기관"
+    ],
+    [
+     "incorporate",
+     "도입하다, 포함하다"
+    ],
+    [
+     "predator control",
+     "포식자 통제"
+    ],
+    [
+     "neonatal",
+     "갓 태어난"
+    ],
+    [
+     "habitat improvement",
+     "서식지 개선"
+    ],
+    [
+     "required",
+     "필요한"
+    ],
+    [
+     "cover",
+     "은신처"
+    ],
+    [
+     "neonate",
+     "새끼, 갓난 개체"
+    ],
+    [
+     "predator",
+     "포식자"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In such situations, management activities minimize external influences on populations and habitat, which often involves management of humans and not animals.",
-   "ans": "그러한 상황에서 관리 활동은 개체군과 서식지에 대한 외부의 영향을 최소화하는데, 그것은 흔히 동물이 아니라 인간에 대한 관리를 포함한다."
+   "ans": "그러한 상황에서 관리 활동은 개체군과 서식지에 대한 외부의 영향을 최소화하는데, 그것은 흔히 동물이 아니라 인간에 대한 관리를 포함한다.",
+   "gl": [
+    [
+     "situation",
+     "상황"
+    ],
+    [
+     "management activity",
+     "관리 활동"
+    ],
+    [
+     "external",
+     "외부의"
+    ],
+    [
+     "influence",
+     "영향"
+    ],
+    [
+     "population",
+     "개체군"
+    ],
+    [
+     "habitat",
+     "서식지"
+    ],
+    [
+     "involve",
+     "수반하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Sales are tied to the amount of a product supplied, which is directly dependent on the demand for that product.",
-   "ans": "판매량은 공급되는 제품의 양과 연결되어 있으며, 그것은 그 제품에 대한 수요에 직접적으로 달려 있다."
+   "ans": "판매량은 공급되는 제품의 양과 연결되어 있으며, 그것은 그 제품에 대한 수요에 직접적으로 달려 있다.",
+   "gl": [
+    [
+     "sales",
+     "판매량"
+    ],
+    [
+     "be tied to",
+     "~와 연결되어 있다"
+    ],
+    [
+     "amount",
+     "양"
+    ],
+    [
+     "supply",
+     "공급하다"
+    ],
+    [
+     "directly",
+     "직접"
+    ],
+    [
+     "be dependent on",
+     "~에 좌우되다"
+    ],
+    [
+     "demand",
+     "수요"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Therefore, if you design the product to eventually be wasted, you can ensure that the demand for more products will be sustained.",
-   "ans": "그러므로 제품이 결국 버려지도록 설계하면, 더 많은 제품에 대한 수요가 계속 유지되도록 확실히 할 수 있다."
+   "ans": "그러므로 제품이 결국 버려지도록 설계하면, 더 많은 제품에 대한 수요가 계속 유지되도록 확실히 할 수 있다.",
+   "gl": [
+    [
+     "therefore",
+     "그러므로"
+    ],
+    [
+     "design",
+     "설계하다"
+    ],
+    [
+     "eventually",
+     "결국"
+    ],
+    [
+     "waste",
+     "버리다"
+    ],
+    [
+     "ensure",
+     "확실히 하다"
+    ],
+    [
+     "demand",
+     "수요"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Many strategies have been incorporated into product design and use to ensure that waste is inevitable, such as planned obsolescence, limited access to tools for repairs, and use of cheap materials.",
-   "ans": "계획적 노후화, 수리 도구에 대한 제한된 접근, 값싼 재료의 사용처럼 폐기를 불가피하게 만들기 위한 많은 전략이 제품 설계와 사용에 포함되어 왔다."
+   "ans": "계획적 노후화, 수리 도구에 대한 제한된 접근, 값싼 재료의 사용처럼 폐기를 불가피하게 만들기 위한 많은 전략이 제품 설계와 사용에 포함되어 왔다.",
+   "gl": [
+    [
+     "incorporate",
+     "포함하다, 담다"
+    ],
+    [
+     "product design",
+     "제품 설계"
+    ],
+    [
+     "ensure",
+     "확실히 하다"
+    ],
+    [
+     "waste",
+     "쓰레기, 낭비"
+    ],
+    [
+     "planned obsolescence",
+     "계획적 노후화"
+    ],
+    [
+     "limited",
+     "제한된"
+    ],
+    [
+     "access to",
+     "~을 쓸 수 있는 기회"
+    ],
+    [
+     "repair",
+     "수리"
+    ],
+    [
+     "material",
+     "재료"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "With this transition of ownership, companies maintain profit by offering maintenance and repair services and are encouraged to develop long-lasting products.",
-   "ans": "이러한 소유권의 이전으로 기업은 유지·보수 서비스를 제공함으로써 이윤을 유지하고, 오래가는 제품을 개발하도록 장려된다."
+   "ans": "이러한 소유권의 이전으로 기업은 유지·보수 서비스를 제공함으로써 이윤을 유지하고, 오래가는 제품을 개발하도록 장려된다.",
+   "gl": [
+    [
+     "transition",
+     "전환, 이행"
+    ],
+    [
+     "ownership",
+     "소유(권)"
+    ],
+    [
+     "maintain",
+     "유지하다"
+    ],
+    [
+     "profit",
+     "이익"
+    ],
+    [
+     "maintenance",
+     "정비, 유지 보수"
+    ],
+    [
+     "repair service",
+     "수리 서비스"
+    ],
+    [
+     "encourage",
+     "장려하다"
+    ],
+    [
+     "long-lasting",
+     "오래가는"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Viewing time as a purchasable and consistent product cemented artificial views on time into our psyche, but every now and again we are forced to acknowledge this mistake.",
-   "ans": "시간을 구매할 수 있고 일정한 상품으로 보는 것은 인위적인 시간관을 우리 정신에 굳게 새겼지만, 때때로 우리는 이 잘못을 인정할 수밖에 없다."
+   "ans": "시간을 구매할 수 있고 일정한 상품으로 보는 것은 인위적인 시간관을 우리 정신에 굳게 새겼지만, 때때로 우리는 이 잘못을 인정할 수밖에 없다.",
+   "gl": [
+    [
+     "view A as B",
+     "A를 B로 보다"
+    ],
+    [
+     "purchasable",
+     "살 수 있는"
+    ],
+    [
+     "consistent",
+     "일정한"
+    ],
+    [
+     "cement",
+     "굳히다"
+    ],
+    [
+     "artificial",
+     "인위적인"
+    ],
+    [
+     "psyche",
+     "정신, 마음"
+    ],
+    [
+     "every now and again",
+     "이따금"
+    ],
+    [
+     "be forced to",
+     "~할 수밖에 없다"
+    ],
+    [
+     "mistake",
+     "잘못"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Indeed, the Earth’s spin is generally slowing because the moon’s gravity is acting as a drag, so days are getting longer by about 1.7 milliseconds per century.",
-   "ans": "실제로 달의 중력이 제동 장치 역할을 하기 때문에 지구의 자전은 대체로 느려지고 있어서, 하루는 한 세기마다 약 1.7밀리초씩 길어지고 있다."
+   "ans": "실제로 달의 중력이 제동 장치 역할을 하기 때문에 지구의 자전은 대체로 느려지고 있어서, 하루는 한 세기마다 약 1.7밀리초씩 길어지고 있다.",
+   "gl": [
+    [
+     "indeed",
+     "실제로"
+    ],
+    [
+     "spin",
+     "자전"
+    ],
+    [
+     "generally",
+     "전반적으로"
+    ],
+    [
+     "gravity",
+     "중력"
+    ],
+    [
+     "act as",
+     "~의 역할을 하다"
+    ],
+    [
+     "drag",
+     "끌어당기는 힘, 제동"
+    ],
+    [
+     "millisecond",
+     "밀리초"
+    ],
+    [
+     "century",
+     "세기"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "When events like this happen, a bunch of humans make the decision to add a small slice of time to your day, without your knowledge.",
-   "ans": "이런 일이 일어나면, 한 무리의 사람들이 여러분이 모르는 사이에 여러분의 하루에 작은 시간 조각을 더하기로 결정한다."
+   "ans": "이런 일이 일어나면, 한 무리의 사람들이 여러분이 모르는 사이에 여러분의 하루에 작은 시간 조각을 더하기로 결정한다.",
+   "gl": [
+    [
+     "a bunch of",
+     "한 무리의"
+    ],
+    [
+     "make the decision",
+     "결정을 내리다"
+    ],
+    [
+     "slice",
+     "조각"
+    ],
+    [
+     "without one's knowledge",
+     "~ 모르는 사이에"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We try to force our fixed, man-made view of time on to nature in the false hope that it will yield.",
-   "ans": "우리는 자연이 굴복할 것이라는 헛된 희망을 품고, 고정되고 인간이 만든 우리의 시간관을 자연에 억지로 강요하려 한다."
+   "ans": "우리는 자연이 굴복할 것이라는 헛된 희망을 품고, 고정되고 인간이 만든 우리의 시간관을 자연에 억지로 강요하려 한다.",
+   "gl": [
+    [
+     "force A on B",
+     "A를 B에 강요하다"
+    ],
+    [
+     "fixed",
+     "고정된"
+    ],
+    [
+     "man-made",
+     "인간이 만든"
+    ],
+    [
+     "nature",
+     "자연"
+    ],
+    [
+     "false hope",
+     "헛된 희망"
+    ],
+    [
+     "yield",
+     "굴복하다, 따르다"
+    ]
+   ]
   }
  ]
 }

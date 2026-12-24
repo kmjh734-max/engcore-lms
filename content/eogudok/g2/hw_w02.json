@@ -565,664 +565,3784 @@
   {
    "k": "pick",
    "q": "The wetlands near the river, which thousands of migrating birds visit every spring, [ protect / are protected ] by strict regulations that ban any kind of construction in the area.",
-   "ans": "are protected"
+   "ans": "are protected",
+   "gl": [
+    [
+     "wetland",
+     "습지"
+    ],
+    [
+     "migrating bird",
+     "철새"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "regulation",
+     "규정"
+    ],
+    [
+     "ban",
+     "금지하다"
+    ],
+    [
+     "construction",
+     "건설, 공사"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The volunteers who joined the reforestation project in the wilderness last autumn [ planted / were planted ] more than five hundred native seedlings in a single morning.",
-   "ans": "planted"
+   "ans": "planted",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "join",
+     "참가하다"
+    ],
+    [
+     "project",
+     "사업, 활동"
+    ],
+    [
+     "in a single morning",
+     "오전 한나절에"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The promotional brochure that the teachers designed for students from local middle schools [ printed / was printed ] in full color by a prominent company in the metropolitan area.",
-   "ans": "was printed"
+   "ans": "was printed",
+   "gl": [
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "in full color",
+     "컬러로"
+    ],
+    [
+     "prominent",
+     "유명한, 저명한"
+    ],
+    [
+     "metropolitan area",
+     "대도시권"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every application for the scholarship program [ reviews / is reviewed ] carefully by a panel of experts before the final decision is announced to the applicants.",
-   "ans": "is reviewed"
+   "ans": "is reviewed",
+   "gl": [
+    [
+     "application",
+     "지원서"
+    ],
+    [
+     "scholarship program",
+     "장학 제도"
+    ],
+    [
+     "carefully",
+     "꼼꼼히"
+    ],
+    [
+     "panel",
+     "위원단"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "final decision",
+     "최종 결정"
+    ],
+    [
+     "applicant",
+     "지원자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Thousands of trees [ were cut / cut ] down every year in the region before the authorities finally introduced a strict reforestation policy to prevent soil erosion and flooding.",
-   "ans": "were cut"
+   "ans": "were cut",
+   "gl": [
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "authorities",
+     "당국"
+    ],
+    [
+     "introduce",
+     "도입하다"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "policy",
+     "정책"
+    ],
+    [
+     "prevent",
+     "막다"
+    ],
+    [
+     "soil erosion",
+     "토양 침식"
+    ],
+    [
+     "flooding",
+     "홍수"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The historic garden that Olmsted designed in the 1880s [ still attracts / is still attracted ] thousands of visitors who come to admire its scenery and learn about the principles of landscape preservation.",
-   "ans": "still attracts"
+   "ans": "still attracts",
+   "gl": [
+    [
+     "historic",
+     "역사적인"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "admire",
+     "감상하다, 감탄하다"
+    ],
+    [
+     "principle",
+     "원리"
+    ],
+    [
+     "preservation",
+     "보존"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A full scholarship was offered [ to / for ] the student who designed the most creative and sophisticated brochure for the school’s annual festival, which attracts visitors from neighboring cities.",
-   "ans": "to"
+   "ans": "to",
+   "gl": [
+    [
+     "full scholarship",
+     "전액 장학금"
+    ],
+    [
+     "creative",
+     "창의적인"
+    ],
+    [
+     "sophisticated",
+     "세련된"
+    ],
+    [
+     "annual",
+     "해마다 하는"
+    ],
+    [
+     "neighboring",
+     "이웃한"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A special cake was made [ to / for ] the retiring clerk by the staff, who had worked with him for twenty years.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "special",
+     "특별한"
+    ],
+    [
+     "retiring",
+     "은퇴를 앞둔"
+    ],
+    [
+     "staff",
+     "직원들"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The young landscape architect [ was awarded / awarded ] a national prize for her design of a public garden in the crowded city center.",
-   "ans": "was awarded"
+   "ans": "was awarded",
+   "gl": [
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "national prize",
+     "전국 규모의 상"
+    ],
+    [
+     "public garden",
+     "공공 정원"
+    ],
+    [
+     "crowded",
+     "붐비는"
+    ],
+    [
+     "city center",
+     "도심"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "All participants in the reforestation event are required [ bringing / to bring ] their own hats and gloves because the municipal staff cannot provide them.",
-   "ans": "to bring"
+   "ans": "to bring",
+   "gl": [
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "be required to V",
+     "~해야 하다"
+    ],
+    [
+     "event",
+     "행사"
+    ],
+    [
+     "glove",
+     "장갑"
+    ],
+    [
+     "municipal",
+     "시의"
+    ],
+    [
+     "staff",
+     "직원"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The old house where the renowned architect lived for forty years [ was named / named ] a National Historic Site by the government in 1979.",
-   "ans": "was named"
+   "ans": "was named",
+   "gl": [
+    [
+     "renowned",
+     "유명한"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "historic site",
+     "사적지"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The newly planted forest along the coast is expected [ to become / becoming ] a home for many endangered species within the next twenty years, according to ecologists who monitor the area.",
-   "ans": "to become"
+   "ans": "to become",
+   "gl": [
+    [
+     "newly",
+     "새로"
+    ],
+    [
+     "coast",
+     "해안"
+    ],
+    [
+     "be expected to V",
+     "~할 것으로 예상되다"
+    ],
+    [
+     "endangered species",
+     "멸종 위기종"
+    ],
+    [
+     "within",
+     "~ 이내에"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "ecologist",
+     "생태학자"
+    ],
+    [
+     "monitor",
+     "관찰하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "During the long rehearsal, the band members were made [ practice / to practice ] the opening song again and again until their performance sounded flawless.",
-   "ans": "to practice"
+   "ans": "to practice",
+   "gl": [
+    [
+     "rehearsal",
+     "예행연습, 리허설"
+    ],
+    [
+     "band member",
+     "밴드 단원"
+    ],
+    [
+     "opening song",
+     "첫 곡"
+    ],
+    [
+     "again and again",
+     "몇 번이고"
+    ],
+    [
+     "performance",
+     "연주"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The suspect was seen [ leave / leaving ] the bank only a few minutes before the alarm went off, according to several witnesses.",
-   "ans": "leaving"
+   "ans": "leaving",
+   "gl": [
+    [
+     "suspect",
+     "용의자"
+    ],
+    [
+     "alarm",
+     "경보"
+    ],
+    [
+     "go off",
+     "울리다"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "witness",
+     "목격자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The children [ were allowed / were let ] to plant their own seedlings in the school garden during the reforestation week, which was organized by environmental volunteers from the university.",
-   "ans": "were allowed"
+   "ans": "were allowed",
+   "gl": [
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "school garden",
+     "학교 정원"
+    ],
+    [
+     "organize",
+     "준비하다, 조직하다"
+    ],
+    [
+     "environmental",
+     "환경의"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The damaged bridge over the river [ is repairing / is being repaired ] by a team of engineers, so drivers must take a considerably longer detour through the industrial district this week.",
-   "ans": "is being repaired"
+   "ans": "is being repaired",
+   "gl": [
+    [
+     "damaged",
+     "손상된"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "considerably",
+     "상당히"
+    ],
+    [
+     "detour",
+     "우회로"
+    ],
+    [
+     "industrial district",
+     "공업 지역"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Since the national park was established, more than two hundred species of native birds [ have been recorded / have recorded ] in its wilderness areas.",
-   "ans": "have been recorded"
+   "ans": "have been recorded",
+   "gl": [
+    [
+     "national park",
+     "국립공원"
+    ],
+    [
+     "establish",
+     "세우다, 설립하다"
+    ],
+    [
+     "species",
+     "종"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The results of the dance competition [ will announce / will be announced ] on the school website as soon as the judges finish their discussion.",
-   "ans": "will be announced"
+   "ans": "will be announced",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "competition",
+     "대회"
+    ],
+    [
+     "judge",
+     "심사위원"
+    ],
+    [
+     "discussion",
+     "논의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The elderly residents who live alone in the remote mountain village [ are taken care / are taken care of ] by volunteers from the municipal hospital.",
-   "ans": "are taken care of"
+   "ans": "are taken care of",
+   "gl": [
+    [
+     "elderly",
+     "나이 든"
+    ],
+    [
+     "resident",
+     "주민"
+    ],
+    [
+     "alone",
+     "혼자"
+    ],
+    [
+     "remote",
+     "외딴"
+    ],
+    [
+     "municipal hospital",
+     "시립 병원"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The founder of the company, who started his business as a simple clerk, [ is looked up to / is looked up ] by many young entrepreneurs today.",
-   "ans": "is looked up to"
+   "ans": "is looked up to",
+   "gl": [
+    [
+     "founder",
+     "창업자"
+    ],
+    [
+     "start a business",
+     "사업을 시작하다"
+    ],
+    [
+     "simple",
+     "평범한"
+    ],
+    [
+     "entrepreneur",
+     "기업가"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A serious disagreement [ arose / was arisen ] between the designers and the printing company over the overall layout of the brochure, and the project was consequently delayed for weeks.",
-   "ans": "arose"
+   "ans": "arose",
+   "gl": [
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "disagreement",
+     "의견 충돌"
+    ],
+    [
+     "printing company",
+     "인쇄 회사"
+    ],
+    [
+     "layout",
+     "배치, 구성"
+    ],
+    [
+     "consequently",
+     "그 결과"
+    ],
+    [
+     "delay",
+     "늦추다, 지연시키다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The jury for the national landscape design competition [ consists of / is consisted of ] five architects and two environmental scientists from different countries.",
-   "ans": "consists of"
+   "ans": "consists of",
+   "gl": [
+    [
+     "jury",
+     "심사위원단"
+    ],
+    [
+     "competition",
+     "대회"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "environmental scientist",
+     "환경 과학자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Many members of the band were [ disappointing / disappointed ] when they heard the name of the winner, but it turned out to be a joke.",
-   "ans": "disappointed"
+   "ans": "disappointed",
+   "gl": [
+    [
+     "band",
+     "밴드"
+    ],
+    [
+     "winner",
+     "우승자"
+    ],
+    [
+     "turn out to be",
+     "~로 드러나다"
+    ],
+    [
+     "joke",
+     "농담, 장난"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The news that the forest would be fully restored within ten years was [ encouraging / encouraged ] to the villagers who had lost their land.",
-   "ans": "encouraging"
+   "ans": "encouraging",
+   "gl": [
+    [
+     "forest",
+     "숲"
+    ],
+    [
+     "fully",
+     "완전히"
+    ],
+    [
+     "within",
+     "~ 안에"
+    ],
+    [
+     "villager",
+     "마을 사람"
+    ],
+    [
+     "land",
+     "땅"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The old oak tree in the center of the village is said [ to be planted / to have been planted ] by the town’s founder more than three hundred years ago.",
-   "ans": "to have been planted"
+   "ans": "to have been planted",
+   "gl": [
+    [
+     "oak tree",
+     "참나무"
+    ],
+    [
+     "founder",
+     "창립자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It [ believes / is believed ] that walking through green landscapes for twenty minutes a day can substantially reduce stress and improve concentration, even among people who live in crowded metropolitan environments.",
-   "ans": "is believed"
+   "ans": "is believed",
+   "gl": [
+    [
+     "substantially",
+     "상당히"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "concentration",
+     "집중력"
+    ],
+    [
+     "crowded",
+     "붐비는"
+    ],
+    [
+     "metropolitan",
+     "대도시의"
+    ],
+    [
+     "environment",
+     "환경"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Most professional performers hate [ interrupting / being interrupted ] while they are rehearsing, especially in the last few days before an important audition.",
-   "ans": "being interrupted"
+   "ans": "being interrupted",
+   "gl": [
+    [
+     "professional",
+     "전문적인"
+    ],
+    [
+     "performer",
+     "공연자"
+    ],
+    [
+     "rehearse",
+     "리허설하다"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "audition",
+     "오디션"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Damaged / Damaging ] badly by the severe storm, the old greenhouse had to be thoroughly rebuilt before the spring planting season began.",
-   "ans": "Damaged"
+   "ans": "Damaged",
+   "gl": [
+    [
+     "badly",
+     "심하게"
+    ],
+    [
+     "storm",
+     "폭풍"
+    ],
+    [
+     "greenhouse",
+     "온실"
+    ],
+    [
+     "thoroughly",
+     "완전히"
+    ],
+    [
+     "rebuild",
+     "다시 짓다"
+    ],
+    [
+     "planting season",
+     "심는 철"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The seedlings [ planted / planting ] by the volunteers last spring have already grown taller than the children who helped plant them.",
-   "ans": "planted"
+   "ans": "planted",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "grow taller",
+     "더 크게 자라다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Visitors [ hoped / hoping ] to see the renowned garden in full bloom are advised to come in early May, when most flowers open.",
-   "ans": "hoping"
+   "ans": "hoping",
+   "gl": [
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "renowned",
+     "유명한"
+    ],
+    [
+     "in full bloom",
+     "꽃이 만발한"
+    ],
+    [
+     "advise",
+     "권하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The final design of the brochure <u>was approved</u> by the principal after several drafts had been revised.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "final",
+     "최종의"
+    ],
+    [
+     "principal",
+     "교장"
+    ],
+    [
+     "draft",
+     "초안"
+    ],
+    [
+     "revise",
+     "고치다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A serious problem <u>was occurred</u> during the printing process, so the brochures could not be delivered to the schools on time.",
-   "ans": "X → occurred"
+   "ans": "X → occurred",
+   "gl": [
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "printing process",
+     "인쇄 과정"
+    ],
+    [
+     "deliver",
+     "배달하다"
+    ],
+    [
+     "on time",
+     "제때"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Five hundred copies of the brochure <u>will distribute</u> to local middle schools before the registration period for new students begins next month.",
-   "ans": "X → will be distributed"
+   "ans": "X → will be distributed",
+   "gl": [
+    [
+     "copy",
+     "부, 권"
+    ],
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "registration period",
+     "등록 기간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The student who <u>was given</u> the commemorative badge had planted more trees than anyone else at the event, despite the extremely hot and humid weather.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "badge",
+     "배지"
+    ],
+    [
+     "event",
+     "행사"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "extremely",
+     "매우"
+    ],
+    [
+     "humid",
+     "습한"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The audience was made <u>wait</u> outside the hall for nearly an hour because the stage lights had suddenly stopped working.",
-   "ans": "X → to wait"
+   "ans": "X → to wait",
+   "gl": [
+    [
+     "audience",
+     "관객"
+    ],
+    [
+     "hall",
+     "강당"
+    ],
+    [
+     "nearly",
+     "거의"
+    ],
+    [
+     "stage light",
+     "무대 조명"
+    ],
+    [
+     "suddenly",
+     "갑자기"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The acclaimed landscape architect is said <u>to have designed</u> more than a hundred public parks and gardens during his long career.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "acclaimed",
+     "호평받는"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "public park",
+     "공원"
+    ],
+    [
+     "career",
+     "경력"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Much of the ancient forest <u>has destroyed</u> by illegal logging, and only a small part of the original wilderness survives today.",
-   "ans": "X → has been destroyed"
+   "ans": "X → has been destroyed",
+   "gl": [
+    [
+     "ancient",
+     "아주 오래된"
+    ],
+    [
+     "illegal logging",
+     "불법 벌목"
+    ],
+    [
+     "original",
+     "원래의"
+    ],
+    [
+     "survive",
+     "남아 있다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The new members of the dance club <u>are being taught</u> the basic movements by senior students who won the national competition.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "dance club",
+     "댄스 동아리"
+    ],
+    [
+     "basic movement",
+     "기본 동작"
+    ],
+    [
+     "senior student",
+     "선배"
+    ],
+    [
+     "national competition",
+     "전국 대회"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Children with serious illnesses in the village <u>are looked after</u> by trained nurses who visit their homes twice a week to monitor their condition and provide medication.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "illness",
+     "병"
+    ],
+    [
+     "trained",
+     "훈련받은"
+    ],
+    [
+     "nurse",
+     "간호사"
+    ],
+    [
+     "monitor",
+     "살피다"
+    ],
+    [
+     "condition",
+     "상태"
+    ],
+    [
+     "medication",
+     "약"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The rare native plants found in the wetland <u>are belonged</u> to a species that scientists thought had disappeared long ago.",
-   "ans": "X → belong"
+   "ans": "X → belong",
+   "gl": [
+    [
+     "rare",
+     "희귀한"
+    ],
+    [
+     "plant",
+     "식물"
+    ],
+    [
+     "wetland",
+     "습지"
+    ],
+    [
+     "species",
+     "종"
+    ],
+    [
+     "disappear",
+     "사라지다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The results of the audition were so <u>surprised</u> that even the judges could hardly believe what they had heard.",
-   "ans": "X → surprising"
+   "ans": "X → surprising",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "audition",
+     "오디션"
+    ],
+    [
+     "judge",
+     "심사위원"
+    ],
+    [
+     "hardly",
+     "거의 ~않다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The band members were <u>delighted</u> to learn that their performance had been chosen as the best of the night by a jury of professional musicians and critics.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "performance",
+     "공연"
+    ],
+    [
+     "jury",
+     "심사위원단"
+    ],
+    [
+     "professional musician",
+     "전문 음악가"
+    ],
+    [
+     "critic",
+     "평론가"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It <u>is reported</u> that the number of volunteers joining reforestation events has doubled over the past three years.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "event",
+     "행사"
+    ],
+    [
+     "double",
+     "두 배가 되다"
+    ],
+    [
+     "past",
+     "지난"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Having <u>damaged</u> by the severe flood, the historic garden was closed to visitors for almost a year during the restoration work.",
-   "ans": "X → been damaged"
+   "ans": "X → been damaged",
+   "gl": [
+    [
+     "flood",
+     "홍수"
+    ],
+    [
+     "historic",
+     "역사적인"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "almost",
+     "거의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The volunteers <u>trained</u> by the municipal government last year were sent to restore the forests destroyed by the devastating wildfire that had spread across the eastern mountains.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "municipal government",
+     "시 당국"
+    ],
+    [
+     "forest",
+     "숲"
+    ],
+    [
+     "destroy",
+     "파괴하다"
+    ],
+    [
+     "devastating",
+     "엄청난 피해를 주는"
+    ],
+    [
+     "wildfire",
+     "산불"
+    ],
+    [
+     "eastern",
+     "동쪽의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The new printing company <u>chosen</u> by the teachers offered a much lower price than the one they had used for years.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "printing company",
+     "인쇄 회사"
+    ],
+    [
+     "offer",
+     "제시하다"
+    ],
+    [
+     "price",
+     "가격"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The old house <u>designating</u> as a National Historic Site in 1979 now attracts thousands of visitors every year.",
-   "ans": "X → designated"
+   "ans": "X → designated",
+   "gl": [
+    [
+     "historic site",
+     "사적지"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Most young athletes dislike <u>being compared</u> with older players, especially when they are criticized in front of their teammates.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "athlete",
+     "운동선수"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "criticize",
+     "비판하다"
+    ],
+    [
+     "teammate",
+     "팀 동료"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A special lunch was cooked <u>to</u> the guests from our sister school by students in the cooking club, who had spent the entire morning preparing traditional dishes.",
-   "ans": "X → for"
+   "ans": "X → for",
+   "gl": [
+    [
+     "special",
+     "특별한"
+    ],
+    [
+     "guest",
+     "손님"
+    ],
+    [
+     "sister school",
+     "자매 학교"
+    ],
+    [
+     "cooking club",
+     "요리 동아리"
+    ],
+    [
+     "entire",
+     "온, 전체의"
+    ],
+    [
+     "traditional dish",
+     "전통 음식"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The shuttle buses that <u>provide</u> by the organizers will run every twenty minutes between the subway station and the venue.",
-   "ans": "X → are provided"
+   "ans": "X → are provided",
+   "gl": [
+    [
+     "shuttle bus",
+     "셔틀버스"
+    ],
+    [
+     "organizer",
+     "주최 측"
+    ],
+    [
+     "run",
+     "운행하다"
+    ],
+    [
+     "subway station",
+     "지하철역"
+    ],
+    [
+     "venue",
+     "행사장"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The Olmsted Garden <u>①was designed</u> in the 1880s by a landscape architect who loved natural scenery. Today, the garden <u>②visits</u> by more than two million people every year, most of whom come to enjoy its peaceful landscape. Most of the trees that <u>③were planted</u> at that time still stand, and the paths <u>④lined</u> with native flowers remain popular. In 1979, the garden <u>⑤was designated</u> a historic site to honor its designer’s legacy.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "natural",
+     "자연의"
+    ],
+    [
+     "peaceful",
+     "평화로운"
+    ],
+    [
+     "path",
+     "길, 산책로"
+    ],
+    [
+     "stand",
+     "서 있다"
+    ],
+    [
+     "remain",
+     "여전히 ~이다"
+    ],
+    [
+     "historic site",
+     "사적지"
+    ],
+    [
+     "honor",
+     "기리다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Our school <u>①is preparing</u> a new promotional brochure for students who <u>②are interested</u> in our programs. We hope it <u>③will be printed</u> in full color, and five hundred copies <u>④will be sent</u> to local middle schools. Before we proceed, however, the cost of printing <u>⑤must check</u> carefully so that we can set our budget more effectively.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "program",
+     "교육 과정"
+    ],
+    [
+     "copy",
+     "부"
+    ],
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "cost",
+     "비용"
+    ],
+    [
+     "carefully",
+     "꼼꼼히"
+    ],
+    [
+     "set",
+     "정하다"
+    ],
+    [
+     "effectively",
+     "효과적으로"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "A strange thing <u>①was happened</u> at the audition that our school band had prepared for since the beginning of the semester. When I arrived late, the members of my band <u>②were sitting</u> with long faces, and I <u>③was told</u> that another band had won. Later, however, I <u>④was surprised</u> to learn that we had been chosen, and the joke that my friends <u>⑤had played</u> on me made everyone laugh.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "strange",
+     "이상한"
+    ],
+    [
+     "audition",
+     "오디션"
+    ],
+    [
+     "semester",
+     "학기"
+    ],
+    [
+     "arrive",
+     "도착하다"
+    ],
+    [
+     "later",
+     "나중에"
+    ],
+    [
+     "joke",
+     "장난"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The Ashwood Reforestation Event <u>①is held</u> every September in the dunes near the coast. Volunteers <u>②are encouraged</u> to register online in advance, and no special skills <u>③are required</u> to take part. Each volunteer <u>④gives</u> a commemorative badge at the end of the morning, and those who plant ten or more seedlings <u>⑤receive</u> a T-shirt as well.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "event",
+     "행사"
+    ],
+    [
+     "dune",
+     "모래 언덕"
+    ],
+    [
+     "coast",
+     "해안"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "register",
+     "등록하다"
+    ],
+    [
+     "in advance",
+     "미리"
+    ],
+    [
+     "special skill",
+     "특별한 기술"
+    ],
+    [
+     "take part",
+     "참가하다"
+    ],
+    [
+     "badge",
+     "배지"
+    ],
+    [
+     "plant",
+     "심다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Dance workshops for teenagers who are interested in modern dance <u>①are offered</u> at the studio every autumn. On the first day, participants <u>②are taught</u> basic movements by professional dancers who have performed on international stages. On the second day, the performance skills of each participant <u>③refine</u> through practice with a partner. On the last day, friends and family <u>④are invited</u> to see what the participants <u>⑤have created</u> during the program.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "teenager",
+     "십대"
+    ],
+    [
+     "modern dance",
+     "현대 무용"
+    ],
+    [
+     "studio",
+     "연습실"
+    ],
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "movement",
+     "동작"
+    ],
+    [
+     "professional dancer",
+     "전문 무용수"
+    ],
+    [
+     "international stage",
+     "국제 무대"
+    ],
+    [
+     "performance skill",
+     "공연 실력"
+    ],
+    [
+     "partner",
+     "짝"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The old manuscripts in the basement of the city archive <u>①discovered</u> by workers last month. They <u>②are believed</u> to have been written by the city’s first mayor, and experts <u>③are examining</u> them thoroughly to verify their age. The pages, <u>④damaged</u> by water and insects over the centuries, <u>⑤will be restored</u> before they are displayed to the public.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "manuscript",
+     "필사본, 원고"
+    ],
+    [
+     "basement",
+     "지하실"
+    ],
+    [
+     "archive",
+     "기록 보관소"
+    ],
+    [
+     "mayor",
+     "시장"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "thoroughly",
+     "철저히"
+    ],
+    [
+     "verify",
+     "확인하다"
+    ],
+    [
+     "insect",
+     "곤충"
+    ],
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "public",
+     "대중"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Frederick Law Olmsted, <u>①known</u> as the father of American landscape architecture, grew up loving scenery. At fourteen, his eyesight <u>②was damaged</u> by a severe poisoning, so he <u>③was not entered</u> Yale College. Instead, he <u>④worked</u> as a clerk, a sailor, and a farmer, and these experiences <u>⑤are said</u> to have shaped his later designs.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "architecture",
+     "건축"
+    ],
+    [
+     "grow up",
+     "자라다"
+    ],
+    [
+     "poisoning",
+     "중독"
+    ],
+    [
+     "sailor",
+     "선원"
+    ],
+    [
+     "farmer",
+     "농부"
+    ],
+    [
+     "experience",
+     "경험"
+    ],
+    [
+     "shape",
+     "형성하다"
+    ],
+    [
+     "later",
+     "나중의"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Tons of plastic waste <u>①are thrown</u> into the ocean every day, and much of it <u>②is eaten</u> by sea animals that mistake it for food. Scientists <u>③have warned</u> that the problem will become far more serious unless strict regulations <u>④are passed</u> soon. Still, the amount of plastic that <u>⑤produces</u> around the world each year keeps rising.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "tons of",
+     "수많은"
+    ],
+    [
+     "plastic waste",
+     "플라스틱 쓰레기"
+    ],
+    [
+     "ocean",
+     "바다"
+    ],
+    [
+     "mistake A for B",
+     "A를 B로 착각하다"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "unless",
+     "~하지 않는 한"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "regulation",
+     "규제"
+    ],
+    [
+     "amount",
+     "양"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The school festival <u>①was planned</u> for months by the students, who wanted it to be the most memorable event of the year. However, a few days before the event, it <u>②called off</u> because a severe typhoon was approaching the coast. The students <u>③were disappointed</u>, but the principal promised that the festival <u>④would be held</u> next month, and everyone <u>⑤was relieved</u>.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "memorable",
+     "기억에 남는"
+    ],
+    [
+     "typhoon",
+     "태풍"
+    ],
+    [
+     "approach",
+     "다가오다"
+    ],
+    [
+     "coast",
+     "해안"
+    ],
+    [
+     "principal",
+     "교장"
+    ],
+    [
+     "promise",
+     "약속하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Many traditional villages in the mountains <u>①have disappeared</u> as young people moved to big cities in search of better jobs. The houses that <u>②were left</u> empty slowly deteriorated, and the fields <u>③surrounding</u> them turned into wilderness. Recently, however, some of these villages <u>④have restored</u> by volunteers, and many visitors <u>⑤are attracted</u> by their peaceful scenery and quiet streets.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "traditional",
+     "전통적인"
+    ],
+    [
+     "in search of",
+     "~을 찾아서"
+    ],
+    [
+     "empty",
+     "빈"
+    ],
+    [
+     "deteriorate",
+     "낡다, 허물어지다"
+    ],
+    [
+     "field",
+     "밭"
+    ],
+    [
+     "turn into",
+     "~으로 변하다"
+    ],
+    [
+     "recently",
+     "최근에"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "peaceful",
+     "평화로운"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The renovation of the old concert hall, which the city council approved after years of heated debate, [ supervised / was supervised ] by an architect who specializes in acoustics.",
-   "ans": "was supervised"
+   "ans": "was supervised",
+   "gl": [
+    [
+     "renovation",
+     "보수, 개조"
+    ],
+    [
+     "concert hall",
+     "공연장"
+    ],
+    [
+     "city council",
+     "시의회"
+    ],
+    [
+     "approve",
+     "승인하다"
+    ],
+    [
+     "heated debate",
+     "열띤 논쟁"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "specialize in",
+     "~을 전문으로 하다"
+    ],
+    [
+     "acoustics",
+     "음향(학)"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The applicants who passed the first round of the prestigious scholarship program [ submitted / were submitted ] several essays about their goals before the final interview.",
-   "ans": "submitted"
+   "ans": "submitted",
+   "gl": [
+    [
+     "applicant",
+     "지원자"
+    ],
+    [
+     "first round",
+     "1차 심사"
+    ],
+    [
+     "prestigious",
+     "명망 있는"
+    ],
+    [
+     "scholarship program",
+     "장학 제도"
+    ],
+    [
+     "essay",
+     "글, 에세이"
+    ],
+    [
+     "goal",
+     "목표"
+    ],
+    [
+     "final interview",
+     "최종 면접"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The rare photographs kept in the storage room of the city library for decades [ will be shown / will show ] to the public for the first time next month.",
-   "ans": "will be shown"
+   "ans": "will be shown",
+   "gl": [
+    [
+     "rare",
+     "희귀한"
+    ],
+    [
+     "photograph",
+     "사진"
+    ],
+    [
+     "storage room",
+     "창고"
+    ],
+    [
+     "decade",
+     "10년"
+    ],
+    [
+     "public",
+     "대중"
+    ],
+    [
+     "for the first time",
+     "처음으로"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Every year, hundreds of hectares of forest [ are cut down / cut down ] illegally in the region, which has led to severe soil erosion and the loss of biodiversity.",
-   "ans": "are cut down"
+   "ans": "are cut down",
+   "gl": [
+    [
+     "hectare",
+     "헥타르"
+    ],
+    [
+     "illegally",
+     "불법으로"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "lead to",
+     "~로 이어지다"
+    ],
+    [
+     "soil erosion",
+     "토양 침식"
+    ],
+    [
+     "loss",
+     "손실"
+    ],
+    [
+     "biodiversity",
+     "생물 다양성"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The final version of the brochure [ checked / was checked ] carefully by three teachers before it was sent to the printing company for production.",
-   "ans": "was checked"
+   "ans": "was checked",
+   "gl": [
+    [
+     "final version",
+     "최종본"
+    ],
+    [
+     "carefully",
+     "꼼꼼히"
+    ],
+    [
+     "printing company",
+     "인쇄 회사"
+    ],
+    [
+     "production",
+     "제작"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A prize for the most innovative design was awarded [ to / for ] a team of high school students who had built a robot that sorts recycling.",
-   "ans": "to"
+   "ans": "to",
+   "gl": [
+    [
+     "prize",
+     "상"
+    ],
+    [
+     "innovative",
+     "혁신적인"
+    ],
+    [
+     "sort",
+     "분류하다"
+    ],
+    [
+     "recycling",
+     "재활용품"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A new costume for the final performance was bought [ for / to ] the young dancer by the members of the club, who had collected donations for months.",
-   "ans": "for"
+   "ans": "for",
+   "gl": [
+    [
+     "costume",
+     "의상"
+    ],
+    [
+     "final performance",
+     "마지막 공연"
+    ],
+    [
+     "club",
+     "동아리"
+    ],
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "donation",
+     "기부금"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Several difficult questions about the budget were asked [ to / of ] the mayor by reporters at the press conference held after the cancellation of the festival.",
-   "ans": "of"
+   "ans": "of",
+   "gl": [
+    [
+     "mayor",
+     "시장"
+    ],
+    [
+     "reporter",
+     "기자"
+    ],
+    [
+     "press conference",
+     "기자 회견"
+    ],
+    [
+     "cancellation",
+     "취소"
+    ],
+    [
+     "festival",
+     "축제"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "All visitors to the wildlife area are asked [ keeping / to keep ] their dogs on a leash so that the nesting birds are not disturbed during the breeding season.",
-   "ans": "to keep"
+   "ans": "to keep",
+   "gl": [
+    [
+     "wildlife area",
+     "야생 동물 보호 구역"
+    ],
+    [
+     "leash",
+     "목줄"
+    ],
+    [
+     "nesting bird",
+     "둥지를 튼 새"
+    ],
+    [
+     "disturb",
+     "방해하다"
+    ],
+    [
+     "breeding season",
+     "번식기"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The abandoned chemical factory near the river was considered [ hazardous / hazardously ] by local residents, who had complained about strange smells for years.",
-   "ans": "hazardous"
+   "ans": "hazardous",
+   "gl": [
+    [
+     "abandoned",
+     "버려진"
+    ],
+    [
+     "chemical factory",
+     "화학 공장"
+    ],
+    [
+     "local resident",
+     "지역 주민"
+    ],
+    [
+     "complain about",
+     "~에 대해 불평하다"
+    ],
+    [
+     "strange smell",
+     "이상한 냄새"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Students taking the final exam [ were allowed / were let ] to use a dictionary, but only one that had been approved by the teacher in advance.",
-   "ans": "were allowed"
+   "ans": "were allowed",
+   "gl": [
+    [
+     "final exam",
+     "기말고사"
+    ],
+    [
+     "dictionary",
+     "사전"
+    ],
+    [
+     "approve",
+     "승인하다"
+    ],
+    [
+     "in advance",
+     "미리"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Two volunteers were seen [ plant / planting ] young seedlings along the edge of the dunes long after the event had officially ended, which impressed the organizers enormously.",
-   "ans": "planting"
+   "ans": "planting",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "edge",
+     "가장자리"
+    ],
+    [
+     "dune",
+     "모래 언덕"
+    ],
+    [
+     "officially",
+     "공식적으로"
+    ],
+    [
+     "impress",
+     "깊은 인상을 주다"
+    ],
+    [
+     "organizer",
+     "주최 측"
+    ],
+    [
+     "enormously",
+     "크게"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The students were heard [ cheering / cheer ] loudly in the music room when the principal announced the results of the national competition.",
-   "ans": "cheering"
+   "ans": "cheering",
+   "gl": [
+    [
+     "loudly",
+     "크게"
+    ],
+    [
+     "music room",
+     "음악실"
+    ],
+    [
+     "principal",
+     "교장"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ],
+    [
+     "national competition",
+     "전국 대회"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "A new wing of the children’s hospital [ is building / is being built ] at the moment, so patients must use the temporary entrance on the north side.",
-   "ans": "is being built"
+   "ans": "is being built",
+   "gl": [
+    [
+     "wing",
+     "부속 건물, 동"
+    ],
+    [
+     "at the moment",
+     "지금"
+    ],
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "temporary",
+     "임시의"
+    ],
+    [
+     "entrance",
+     "출입구"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Since the dune restoration project began, more than ten thousand native seedlings [ have been planted / have planted ] by volunteers from neighboring towns.",
-   "ans": "have been planted"
+   "ans": "have been planted",
+   "gl": [
+    [
+     "dune",
+     "모래 언덕"
+    ],
+    [
+     "project",
+     "사업"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "neighboring town",
+     "이웃 마을"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Applications that arrive after the deadline [ will not be accepted / will not accept ] under any circumstances, according to the strict criteria set by the scholarship committee.",
-   "ans": "will not be accepted"
+   "ans": "will not be accepted",
+   "gl": [
+    [
+     "application",
+     "지원서"
+    ],
+    [
+     "deadline",
+     "마감일"
+    ],
+    [
+     "under any circumstances",
+     "어떤 경우에도"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "criteria",
+     "기준"
+    ],
+    [
+     "scholarship committee",
+     "장학 위원회"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The outdoor concert [ was called / was called off ] at the last minute because heavy rain was expected, which disappointed thousands of spectators who had already arrived at the venue.",
-   "ans": "was called off"
+   "ans": "was called off",
+   "gl": [
+    [
+     "outdoor concert",
+     "야외 공연"
+    ],
+    [
+     "at the last minute",
+     "막판에"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ],
+    [
+     "disappoint",
+     "실망시키다"
+    ],
+    [
+     "spectator",
+     "관중"
+    ],
+    [
+     "venue",
+     "공연장"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Stray cats in the neighborhood [ are looked / are looked after ] by an elderly couple who feed them every morning and take sick ones to the vet.",
-   "ans": "are looked after"
+   "ans": "are looked after",
+   "gl": [
+    [
+     "stray cat",
+     "길고양이"
+    ],
+    [
+     "neighborhood",
+     "동네"
+    ],
+    [
+     "elderly couple",
+     "노부부"
+    ],
+    [
+     "feed",
+     "먹이를 주다"
+    ],
+    [
+     "vet",
+     "수의사"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Several unexpected problems [ occurred / were occurred ] during the renovation of the theater, so the opening night had to be postponed by two weeks.",
-   "ans": "occurred"
+   "ans": "occurred",
+   "gl": [
+    [
+     "unexpected",
+     "예상치 못한"
+    ],
+    [
+     "renovation",
+     "보수 공사"
+    ],
+    [
+     "theater",
+     "극장"
+    ],
+    [
+     "opening night",
+     "개막 공연"
+    ],
+    [
+     "postpone",
+     "연기하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The new building downtown closely [ is resembled / resembles ] the old railway station demolished in the 1970s, so many tourists mistake it for a historic landmark.",
-   "ans": "resembles"
+   "ans": "resembles",
+   "gl": [
+    [
+     "downtown",
+     "시내의"
+    ],
+    [
+     "closely",
+     "매우, 꼭"
+    ],
+    [
+     "railway station",
+     "기차역"
+    ],
+    [
+     "demolish",
+     "철거하다"
+    ],
+    [
+     "tourist",
+     "관광객"
+    ],
+    [
+     "mistake A for B",
+     "A를 B로 착각하다"
+    ],
+    [
+     "historic landmark",
+     "역사적 명소"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Hundreds of rare plant species [ disappeared / were disappeared ] from the island after goats were introduced by sailors in the nineteenth century, a loss that has severely reduced the island’s biodiversity.",
-   "ans": "disappeared"
+   "ans": "disappeared",
+   "gl": [
+    [
+     "rare",
+     "희귀한"
+    ],
+    [
+     "plant species",
+     "식물 종"
+    ],
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "goat",
+     "염소"
+    ],
+    [
+     "introduce",
+     "들여오다"
+    ],
+    [
+     "sailor",
+     "선원"
+    ],
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "loss",
+     "손실"
+    ],
+    [
+     "biodiversity",
+     "생물 다양성"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The judges found the band’s final performance so [ amazed / amazing ] that they gave it the highest score in the history of the contest.",
-   "ans": "amazing"
+   "ans": "amazing",
+   "gl": [
+    [
+     "judge",
+     "심사위원"
+    ],
+    [
+     "final performance",
+     "마지막 공연"
+    ],
+    [
+     "score",
+     "점수"
+    ],
+    [
+     "contest",
+     "대회"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Many volunteers were [ astonishing / astonished ] to see how quickly the seedlings they had planted the year before had grown into young trees.",
-   "ans": "astonished"
+   "ans": "astonished",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "quickly",
+     "빨리"
+    ],
+    [
+     "grow into",
+     "자라서 ~이 되다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The news that the dance program would be canceled was deeply [ disappointed / disappointing ] to the teenagers who had practiced for months and invited their families to the final performance.",
-   "ans": "disappointing"
+   "ans": "disappointing",
+   "gl": [
+    [
+     "cancel",
+     "취소하다"
+    ],
+    [
+     "deeply",
+     "몹시"
+    ],
+    [
+     "teenager",
+     "십대"
+    ],
+    [
+     "practice",
+     "연습하다"
+    ],
+    [
+     "invite",
+     "초대하다"
+    ],
+    [
+     "final performance",
+     "마지막 공연"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It [ is said / says ] that the first public park in the city was designed by a young architect who had never studied landscape design.",
-   "ans": "is said"
+   "ans": "is said",
+   "gl": [
+    [
+     "public park",
+     "공원"
+    ],
+    [
+     "architect",
+     "건축가"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The famous landscape architect is believed [ to have drawn / to draw ] the plans for the park while recovering from a serious illness in the 1850s.",
-   "ans": "to have drawn"
+   "ans": "to have drawn",
+   "gl": [
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "plan",
+     "설계도"
+    ],
+    [
+     "recover from",
+     "~에서 회복하다"
+    ],
+    [
+     "serious illness",
+     "중병"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Most young dancers hate [ criticizing / being criticized ] in front of their peers, especially during their first few weeks in a new and demanding program.",
-   "ans": "being criticized"
+   "ans": "being criticized",
+   "gl": [
+    [
+     "peer",
+     "또래"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "demanding",
+     "힘든, 까다로운"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Having weakened / Having been weakened ] by a severe illness at a young age, the architect could not attend college and worked as a clerk instead.",
-   "ans": "Having been weakened"
+   "ans": "Having been weakened",
+   "gl": [
+    [
+     "illness",
+     "병"
+    ],
+    [
+     "at a young age",
+     "어린 나이에"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "attend",
+     "다니다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The brochures [ produced / producing ] by the new printing company were of much higher quality than the ones the school had received in previous years.",
-   "ans": "produced"
+   "ans": "produced",
+   "gl": [
+    [
+     "printing company",
+     "인쇄 회사"
+    ],
+    [
+     "quality",
+     "품질"
+    ],
+    [
+     "previous",
+     "이전의"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Teenagers [ participated / participating ] in the summer dance program must submit a short video of themselves performing before the end of May, according to the criteria posted on the website.",
-   "ans": "participating"
+   "ans": "participating",
+   "gl": [
+    [
+     "teenager",
+     "십대"
+    ],
+    [
+     "submit",
+     "제출하다"
+    ],
+    [
+     "perform",
+     "공연하다"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "criteria",
+     "기준"
+    ],
+    [
+     "post",
+     "게시하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The paintings that the museum borrowed from private collectors <u>were displayed</u> in a special exhibition that attracted a record number of visitors.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "painting",
+     "그림"
+    ],
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "borrow from",
+     "~에게서 빌리다"
+    ],
+    [
+     "private collector",
+     "개인 수집가"
+    ],
+    [
+     "special exhibition",
+     "특별 전시회"
+    ],
+    [
+     "attract",
+     "끌어들이다"
+    ],
+    [
+     "record number",
+     "기록적인 수"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The old bridge, which thousands of commuters crossed every day, <u>closed</u> by the city after engineers found serious cracks in its foundations.",
-   "ans": "X → was closed"
+   "ans": "X → was closed",
+   "gl": [
+    [
+     "commuter",
+     "통근자"
+    ],
+    [
+     "cross",
+     "건너다"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "serious",
+     "심한"
+    ],
+    [
+     "crack",
+     "균열"
+    ],
+    [
+     "foundation",
+     "기초, 토대"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Detailed instructions on how to plant the seedlings safely <u>will give</u> to every volunteer at the registration desk before the mandatory safety briefing begins.",
-   "ans": "X → will be given"
+   "ans": "X → will be given",
+   "gl": [
+    [
+     "detailed",
+     "자세한"
+    ],
+    [
+     "instruction",
+     "설명, 지시"
+    ],
+    [
+     "safely",
+     "안전하게"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "registration desk",
+     "접수처"
+    ],
+    [
+     "mandatory",
+     "의무적인"
+    ],
+    [
+     "safety briefing",
+     "안전 교육"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A scholarship worth five thousand dollars <u>was offered</u> to the student whose essay impressed the members of the committee the most.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "scholarship",
+     "장학금"
+    ],
+    [
+     "worth",
+     "~의 가치가 있는"
+    ],
+    [
+     "essay",
+     "글, 에세이"
+    ],
+    [
+     "impress",
+     "깊은 인상을 주다"
+    ],
+    [
+     "committee",
+     "위원회"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A traditional meal was cooked <u>to</u> the exchange students by their host families on their last night in the village.",
-   "ans": "X → for"
+   "ans": "X → for",
+   "gl": [
+    [
+     "traditional meal",
+     "전통 음식"
+    ],
+    [
+     "exchange student",
+     "교환 학생"
+    ],
+    [
+     "host family",
+     "홈스테이 가정"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Participants in the workshop are expected <u>to bring</u> comfortable clothes and a bottle of water to every session, since rehearsals are physically intensive and can last three hours.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "workshop",
+     "강습회"
+    ],
+    [
+     "comfortable",
+     "편안한"
+    ],
+    [
+     "session",
+     "수업 시간"
+    ],
+    [
+     "since",
+     "~ 때문에"
+    ],
+    [
+     "rehearsal",
+     "리허설"
+    ],
+    [
+     "physically",
+     "육체적으로"
+    ],
+    [
+     "intensive",
+     "강도 높은"
+    ],
+    [
+     "last",
+     "계속되다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The children were made <u>to clean</u> up the classroom before they were allowed to go outside for lunch, a rule that the new principal had implemented to teach responsibility.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "principal",
+     "교장"
+    ],
+    [
+     "implement",
+     "시행하다"
+    ],
+    [
+     "responsibility",
+     "책임"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The lead singer was made <u>rehearse</u> the difficult song again and again by the demanding director before the final round.",
-   "ans": "X → to rehearse"
+   "ans": "X → to rehearse",
+   "gl": [
+    [
+     "lead singer",
+     "리드 보컬"
+    ],
+    [
+     "demanding",
+     "까다로운"
+    ],
+    [
+     "director",
+     "감독"
+    ],
+    [
+     "final round",
+     "결승"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The local history museum <u>is being renovated</u> this year, so its collection of rare manuscripts has been moved to a temporary building downtown.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "collection",
+     "소장품"
+    ],
+    [
+     "rare",
+     "희귀한"
+    ],
+    [
+     "manuscript",
+     "필사본"
+    ],
+    [
+     "temporary",
+     "임시의"
+    ],
+    [
+     "downtown",
+     "시내에"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Many of the native trees in the region <u>have destroyed</u> by wildfires over the past decade, leaving the hills bare and vulnerable to erosion.",
-   "ans": "X → have been destroyed"
+   "ans": "X → have been destroyed",
+   "gl": [
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "wildfire",
+     "산불"
+    ],
+    [
+     "decade",
+     "10년"
+    ],
+    [
+     "bare",
+     "헐벗은"
+    ],
+    [
+     "vulnerable to",
+     "~에 취약한"
+    ],
+    [
+     "erosion",
+     "침식"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The shy new student <u>was laughed</u> by some classmates when she mispronounced a word, but the teacher quickly stopped them.",
-   "ans": "X → was laughed at"
+   "ans": "X → was laughed at",
+   "gl": [
+    [
+     "shy",
+     "수줍은"
+    ],
+    [
+     "classmate",
+     "반 친구"
+    ],
+    [
+     "mispronounce",
+     "잘못 발음하다"
+    ],
+    [
+     "quickly",
+     "재빨리"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The festival <u>was put off</u> until next month because the venue was needed as an emergency shelter after the flood.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "venue",
+     "행사장"
+    ],
+    [
+     "emergency shelter",
+     "긴급 대피소"
+    ],
+    [
+     "flood",
+     "홍수"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "A strange silence <u>fell</u> over the audience when the curtain rose and the stage turned out to be completely empty.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "strange",
+     "이상한"
+    ],
+    [
+     "silence",
+     "침묵"
+    ],
+    [
+     "audience",
+     "관객"
+    ],
+    [
+     "curtain",
+     "막"
+    ],
+    [
+     "rise",
+     "오르다"
+    ],
+    [
+     "stage",
+     "무대"
+    ],
+    [
+     "turn out to be",
+     "~로 드러나다"
+    ],
+    [
+     "completely",
+     "완전히"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The meaning of the ancient symbols carved on the stone walls of the cave <u>is remained</u> a mystery to archaeologists, despite decades of sophisticated research.",
-   "ans": "X → remains"
+   "ans": "X → remains",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "symbol",
+     "기호"
+    ],
+    [
+     "carve",
+     "새기다"
+    ],
+    [
+     "cave",
+     "동굴"
+    ],
+    [
+     "mystery",
+     "수수께끼"
+    ],
+    [
+     "archaeologist",
+     "고고학자"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "decade",
+     "10년"
+    ],
+    [
+     "sophisticated",
+     "정교한"
+    ],
+    [
+     "research",
+     "연구"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The audience was so <u>moved</u> by the final song that many people stood up and applauded for several minutes, and critics later called it the highlight of the festival.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "audience",
+     "관객"
+    ],
+    [
+     "applaud",
+     "박수를 치다"
+    ],
+    [
+     "critic",
+     "평론가"
+    ],
+    [
+     "highlight",
+     "가장 빛난 순간"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The long wait for the results of the audition was extremely <u>frustrated</u> for the band members, who could not sit still.",
-   "ans": "X → frustrating"
+   "ans": "X → frustrating",
+   "gl": [
+    [
+     "wait",
+     "기다림"
+    ],
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "audition",
+     "오디션"
+    ],
+    [
+     "extremely",
+     "몹시"
+    ],
+    [
+     "sit still",
+     "가만히 앉아 있다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The ancient castle on the hill is said <u>to have survived</u> three major wars since it was built centuries ago by a powerful local family.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "ancient",
+     "아주 오래된"
+    ],
+    [
+     "castle",
+     "성"
+    ],
+    [
+     "hill",
+     "언덕"
+    ],
+    [
+     "major",
+     "큰, 주요한"
+    ],
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "powerful",
+     "세력 있는"
+    ],
+    [
+     "local",
+     "지역의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It <u>thinks</u> that the ancient city was abandoned after a series of severe droughts destroyed most of its farmland.",
-   "ans": "X → is thought"
+   "ans": "X → is thought",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "abandon",
+     "버리다, 떠나다"
+    ],
+    [
+     "a series of",
+     "일련의"
+    ],
+    [
+     "drought",
+     "가뭄"
+    ],
+    [
+     "destroy",
+     "파괴하다"
+    ],
+    [
+     "farmland",
+     "농지"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Having <u>been designated</u> a protected area, the wetland can no longer be used for farming or for the construction of new roads.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "protected area",
+     "보호 구역"
+    ],
+    [
+     "wetland",
+     "습지"
+    ],
+    [
+     "no longer",
+     "더 이상 ~않다"
+    ],
+    [
+     "farming",
+     "농사"
+    ],
+    [
+     "construction",
+     "건설"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The seedlings <u>planting</u> along the coast last spring have already begun to protect the dunes from strong winds and high waves.",
-   "ans": "X → planted"
+   "ans": "X → planted",
+   "gl": [
+    [
+     "coast",
+     "해안"
+    ],
+    [
+     "protect",
+     "보호하다"
+    ],
+    [
+     "dune",
+     "모래 언덕"
+    ],
+    [
+     "strong wind",
+     "강풍"
+    ],
+    [
+     "high wave",
+     "높은 파도"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The new promotional brochure for our school <u>①was designed</u> by a team of students and teachers over several months. Five hundred copies <u>②will be printed</u> in full color by a company that specializes in educational materials. The cost of the project, which the school <u>③was included</u> in this year’s budget, was lower than expected, and the brochures <u>④are expected</u> to arrive before the open house. Parents who <u>⑤are interested</u> in our programs will receive a copy at the entrance.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "several",
+     "여러"
+    ],
+    [
+     "copy",
+     "부"
+    ],
+    [
+     "in full color",
+     "컬러로"
+    ],
+    [
+     "specialize in",
+     "~을 전문으로 하다"
+    ],
+    [
+     "educational material",
+     "교육 자료"
+    ],
+    [
+     "cost",
+     "비용"
+    ],
+    [
+     "open house",
+     "학교 공개 행사"
+    ],
+    [
+     "entrance",
+     "입구"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "When the results of the audition <u>①were announced</u>, the members of the band were sitting in silence. They <u>②had been told</u> that another band had won, and their faces <u>③were filled</u> with disappointment. A moment later, however, the joke that their leader <u>④had planned</u> was revealed, and the whole room <u>⑤was erupted</u> in cheers.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "audition",
+     "오디션"
+    ],
+    [
+     "silence",
+     "침묵"
+    ],
+    [
+     "disappointment",
+     "실망"
+    ],
+    [
+     "a moment later",
+     "잠시 후"
+    ],
+    [
+     "joke",
+     "장난"
+    ],
+    [
+     "reveal",
+     "드러내다, 밝히다"
+    ],
+    [
+     "whole",
+     "전체의"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The famous garden behind the palace <u>①was designed</u> by a landscape architect from France in the eighteenth century. Over the years, many of its original trees <u>②destroyed</u> by storms and disease. In 2010, a restoration project <u>③was launched</u>, and native plants that had disappeared from the area <u>④were brought</u> back. Today, the garden <u>⑤is visited</u> by more than a million tourists every year.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "palace",
+     "궁전"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "original",
+     "원래의"
+    ],
+    [
+     "storm",
+     "폭풍"
+    ],
+    [
+     "disease",
+     "병"
+    ],
+    [
+     "disappear",
+     "사라지다"
+    ],
+    [
+     "tourist",
+     "관광객"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Large areas of the rainforest <u>①have been cleared</u> for farming over the past fifty years. As a result, many species that once lived there <u>②have disappeared</u>, and the fertile soil <u>③has been washed</u> away by heavy rains. To reverse this trend, a reforestation program <u>④has launched</u> by the government, and thousands of native trees <u>⑤are being planted</u> every month to restore the region’s biodiversity.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "rainforest",
+     "열대 우림"
+    ],
+    [
+     "farming",
+     "농사"
+    ],
+    [
+     "as a result",
+     "그 결과"
+    ],
+    [
+     "species",
+     "종"
+    ],
+    [
+     "once",
+     "한때"
+    ],
+    [
+     "fertile soil",
+     "비옥한 흙"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ],
+    [
+     "reverse",
+     "뒤집다"
+    ],
+    [
+     "trend",
+     "추세"
+    ],
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "biodiversity",
+     "생물 다양성"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "A serious accident <u>①was happened</u> at the construction site of the new stadium last week. Two workers <u>②were injured</u> when a crane collapsed, and they <u>③were taken</u> to the nearest hospital by helicopter. The construction <u>④has been suspended</u> until the cause of the accident is identified, and the opening of the stadium <u>⑤is expected</u> to be delayed by several months.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "serious accident",
+     "중대 사고"
+    ],
+    [
+     "construction site",
+     "공사 현장"
+    ],
+    [
+     "stadium",
+     "경기장"
+    ],
+    [
+     "crane",
+     "기중기"
+    ],
+    [
+     "collapse",
+     "무너지다"
+    ],
+    [
+     "nearest",
+     "가장 가까운"
+    ],
+    [
+     "cause",
+     "원인"
+    ],
+    [
+     "identify",
+     "밝혀내다"
+    ],
+    [
+     "opening",
+     "개장"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The ancient manuscripts <u>①found</u> in the cave were sent to the national museum for a thorough examination. Experts <u>②were surprised</u> to discover that some of the pages had been written in a language that <u>③had never seen</u> before. The manuscripts <u>④are now being studied</u> by a team of linguists, and they <u>⑤are expected</u> to be displayed to the public next year.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "manuscript",
+     "필사본"
+    ],
+    [
+     "cave",
+     "동굴"
+    ],
+    [
+     "national museum",
+     "국립 박물관"
+    ],
+    [
+     "thorough",
+     "철저한"
+    ],
+    [
+     "examination",
+     "조사"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "discover",
+     "발견하다"
+    ],
+    [
+     "linguist",
+     "언어학자"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The concert at the outdoor stadium <u>①was postponed</u> at the last minute because of a powerful typhoon. Many fans who <u>②had traveled</u> from other cities to see the show were deeply disappointed. It <u>③is said</u> that the typhoon was the strongest to hit the region in decades. The organizers <u>④were laughed</u> by some critics for not checking the weather forecast earlier, but the concert <u>⑤will be held</u> at the same venue next month.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "outdoor stadium",
+     "야외 경기장"
+    ],
+    [
+     "at the last minute",
+     "막판에"
+    ],
+    [
+     "powerful",
+     "강한"
+    ],
+    [
+     "typhoon",
+     "태풍"
+    ],
+    [
+     "deeply",
+     "몹시"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "decade",
+     "10년"
+    ],
+    [
+     "organizer",
+     "주최 측"
+    ],
+    [
+     "critic",
+     "평론가"
+    ],
+    [
+     "weather forecast",
+     "일기 예보"
+    ],
+    [
+     "venue",
+     "공연장"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The results of the national dance competition held in the capital last weekend were <u>①surprising</u> to almost everyone. The team that won <u>②had been formed</u> only six months earlier, and its members were <u>③amazed</u> when their name was called. The judges said they <u>④were moved</u> by the team’s energy, and the audience found the final performance truly <u>⑤thrilled</u>.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "national competition",
+     "전국 대회"
+    ],
+    [
+     "capital",
+     "수도"
+    ],
+    [
+     "judge",
+     "심사위원"
+    ],
+    [
+     "energy",
+     "활기"
+    ],
+    [
+     "audience",
+     "관객"
+    ],
+    [
+     "truly",
+     "정말로"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The old stone wall around the village <u>①is believed</u> to date back to the fifteenth century. <u>②Having repaired</u> many times over the centuries, it still protects the village from floods today. Villagers are proud of the wall and hate <u>③seeing</u> it damaged by careless tourists. Recently, a proposal to tear down part of the wall <u>④was rejected</u> by the residents, who want it <u>⑤to be preserved</u> for future generations.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "stone wall",
+     "돌담"
+    ],
+    [
+     "century",
+     "세기"
+    ],
+    [
+     "flood",
+     "홍수"
+    ],
+    [
+     "be proud of",
+     "~을 자랑스러워하다"
+    ],
+    [
+     "careless",
+     "부주의한"
+    ],
+    [
+     "tourist",
+     "관광객"
+    ],
+    [
+     "proposal",
+     "제안"
+    ],
+    [
+     "tear down",
+     "허물다"
+    ],
+    [
+     "resident",
+     "주민"
+    ],
+    [
+     "future generation",
+     "후대"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The volunteers <u>①training</u> by local experts spent the morning planting seedlings in the dunes. The seedlings, which <u>②had been grown</u> in a nearby greenhouse, were carefully placed in holes <u>③dug</u> by the children. Visitors <u>④walking</u> along the beach stopped to watch, and some of them even <u>⑤joined</u> the volunteers.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "local expert",
+     "지역 전문가"
+    ],
+    [
+     "dune",
+     "모래 언덕"
+    ],
+    [
+     "nearby",
+     "근처의"
+    ],
+    [
+     "greenhouse",
+     "온실"
+    ],
+    [
+     "carefully",
+     "조심스럽게"
+    ],
+    [
+     "hole",
+     "구멍"
+    ],
+    [
+     "beach",
+     "해변"
+    ]
+   ]
   }
  ],
  "pattern": [
   {
    "k": "chunk",
    "q": "As we wish to update the overall design of our brochure, we are considering working with a new printing company.",
-   "ans": "As we wish / to update the overall design / of our brochure, / [we] are considering / working with a new printing company. / 저희가 소책자의 전반적인 디자인을 새롭게 하기를 원하므로, 새로운 인쇄 업체와 함께 일하는 것을 고려하고 있습니다."
+   "ans": "As we wish / to update the overall design / of our brochure, / [we] are considering / working with a new printing company. / 저희가 소책자의 전반적인 디자인을 새롭게 하기를 원하므로, 새로운 인쇄 업체와 함께 일하는 것을 고려하고 있습니다.",
+   "gl": [
+    [
+     "as",
+     "~이므로"
+    ],
+    [
+     "update",
+     "새롭게 하다"
+    ],
+    [
+     "printing company",
+     "인쇄 회사"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "While reviewing several options, we felt that your design style and printing formats seemed to suit our needs well.",
-   "ans": "While reviewing several options, / [we] felt / that your design style and printing formats / seemed to suit our needs well. / 여러 선택지를 검토하던 중, 저희는 귀사의 디자인 스타일과 인쇄 형식이 저희의 요구에 잘 맞는 것 같다고 느꼈습니다."
+   "ans": "While reviewing several options, / [we] felt / that your design style and printing formats / seemed to suit our needs well. / 여러 선택지를 검토하던 중, 저희는 귀사의 디자인 스타일과 인쇄 형식이 저희의 요구에 잘 맞는 것 같다고 느꼈습니다.",
+   "gl": [
+    [
+     "review",
+     "검토하다"
+    ],
+    [
+     "option",
+     "선택지"
+    ],
+    [
+     "printing format",
+     "인쇄 형식"
+    ],
+    [
+     "seem to",
+     "~인 것 같다"
+    ],
+    [
+     "need",
+     "요구, 필요"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Before proceeding, we would like to ask you how much it would cost.",
-   "ans": "Before proceeding, / [we] would like to ask you / how much it would cost. / 진행하기에 앞서, 비용이 얼마나 들지 여쭙고 싶습니다."
+   "ans": "Before proceeding, / [we] would like to ask you / how much it would cost. / 진행하기에 앞서, 비용이 얼마나 들지 여쭙고 싶습니다.",
+   "gl": [
+    [
+     "would like to",
+     "~하고 싶다"
+    ],
+    [
+     "cost",
+     "(비용이) 들다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "This will greatly help us in setting our budget and schedule more effectively.",
-   "ans": "[This] will greatly help us / in setting our budget and schedule / more effectively. / 이것은 저희가 예산과 일정을 더 효과적으로 정하는 데 큰 도움이 될 것입니다."
+   "ans": "[This] will greatly help us / in setting our budget and schedule / more effectively. / 이것은 저희가 예산과 일정을 더 효과적으로 정하는 데 큰 도움이 될 것입니다.",
+   "gl": [
+    [
+     "greatly",
+     "크게"
+    ],
+    [
+     "set",
+     "정하다"
+    ],
+    [
+     "schedule",
+     "일정"
+    ],
+    [
+     "effectively",
+     "효과적으로"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "I had truly believed we would make it; our audition had been flawless.",
-   "ans": "[I] had truly believed / we would make it; / our audition had been flawless. / 나는 우리가 해낼 거라고 정말로 믿었었다. 우리의 오디션은 흠잡을 데가 없었다."
+   "ans": "[I] had truly believed / we would make it; / our audition had been flawless. / 나는 우리가 해낼 거라고 정말로 믿었었다. 우리의 오디션은 흠잡을 데가 없었다.",
+   "gl": [
+    [
+     "truly",
+     "정말로"
+    ],
+    [
+     "make it",
+     "해내다"
+    ],
+    [
+     "audition",
+     "오디션"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "A moment later, a big smile spread across Immy’s face, and the others began to cheer.",
-   "ans": "A moment later, / [a big smile] spread across Immy’s face, / and the others began to cheer. / 잠시 후 Immy의 얼굴에 환한 미소가 번졌고, 다른 부원들이 환호하기 시작했다."
+   "ans": "A moment later, / [a big smile] spread across Immy’s face, / and the others began to cheer. / 잠시 후 Immy의 얼굴에 환한 미소가 번졌고, 다른 부원들이 환호하기 시작했다.",
+   "gl": [
+    [
+     "a moment later",
+     "잠시 후"
+    ],
+    [
+     "the others",
+     "나머지 사람들"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Frederick Law Olmsted, known as the father of American landscape architecture, was born in 1822.",
-   "ans": "[Frederick Law Olmsted], / known as the father / of American landscape architecture, / was born in 1822. / 미국 조경 건축의 아버지로 알려진 Frederick Law Olmsted는 1822년에 태어났다."
+   "ans": "[Frederick Law Olmsted], / known as the father / of American landscape architecture, / was born in 1822. / 미국 조경 건축의 아버지로 알려진 Frederick Law Olmsted는 1822년에 태어났다.",
+   "gl": [
+    [
+     "known as",
+     "~로 알려진"
+    ],
+    [
+     "architecture",
+     "건축"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "When Olmsted was young, he often went on trips to the countryside with his father, who loved scenery.",
-   "ans": "When Olmsted was young, / [he] often went on trips / to the countryside / with his father, / who loved scenery. / Olmsted는 어렸을 때 경치를 좋아했던 아버지와 함께 자주 시골로 여행을 갔다."
+   "ans": "When Olmsted was young, / [he] often went on trips / to the countryside / with his father, / who loved scenery. / Olmsted는 어렸을 때 경치를 좋아했던 아버지와 함께 자주 시골로 여행을 갔다.",
+   "gl": [
+    [
+     "go on a trip",
+     "여행을 가다"
+    ],
+    [
+     "countryside",
+     "시골"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Instead of attending a college, he gained experience working as a clerk, a sailor, and a farmer.",
-   "ans": "Instead of attending a college, / [he] gained experience / working as a clerk, a sailor, and a farmer. / 그는 대학에 다니는 대신 점원, 선원, 농부로 일하며 경험을 쌓았다."
+   "ans": "Instead of attending a college, / [he] gained experience / working as a clerk, a sailor, and a farmer. / 그는 대학에 다니는 대신 점원, 선원, 농부로 일하며 경험을 쌓았다.",
+   "gl": [
+    [
+     "instead of",
+     "~ 대신에"
+    ],
+    [
+     "attend",
+     "다니다"
+    ],
+    [
+     "gain",
+     "얻다, 쌓다"
+    ],
+    [
+     "experience",
+     "경험"
+    ],
+    [
+     "sailor",
+     "선원"
+    ],
+    [
+     "farmer",
+     "농부"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Although he passed away in 1903, his sons and successors continued his design philosophy.",
-   "ans": "Although he passed away in 1903, / [his sons and successors] continued / his design philosophy. / 그는 1903년에 세상을 떠났지만, 그의 아들들과 후계자들은 그의 설계 철학을 이어 갔다."
+   "ans": "Although he passed away in 1903, / [his sons and successors] continued / his design philosophy. / 그는 1903년에 세상을 떠났지만, 그의 아들들과 후계자들은 그의 설계 철학을 이어 갔다.",
+   "gl": [
+    [
+     "although",
+     "비록 ~이지만"
+    ],
+    [
+     "pass away",
+     "세상을 떠나다"
+    ],
+    [
+     "continue",
+     "이어 가다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "In 1979, the National Park Service designated his home and office in Brookline, Massachusetts, as a National Historic Site to honor his legacy.",
-   "ans": "In 1979, / [the National Park Service] designated / his home and office / in Brookline, Massachusetts, / as a National Historic Site / to honor his legacy. / 1979년에 국립공원관리청은 그의 업적을 기리기 위해 매사추세츠주 Brookline에 있는 그의 집과 사무실을 국가 사적지로 지정했다."
+   "ans": "In 1979, / [the National Park Service] designated / his home and office / in Brookline, Massachusetts, / as a National Historic Site / to honor his legacy. / 1979년에 국립공원관리청은 그의 업적을 기리기 위해 매사추세츠주 Brookline에 있는 그의 집과 사무실을 국가 사적지로 지정했다.",
+   "gl": [
+    [
+     "home",
+     "자택"
+    ],
+    [
+     "office",
+     "사무실"
+    ],
+    [
+     "honor",
+     "기리다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Volunteers will plant native tree seedlings to help restore the local environment.",
-   "ans": "[Volunteers] will plant native tree seedlings / to help restore / the local environment. / 자원봉사자들은 지역 환경을 되살리는 데 도움이 되도록 토종 나무 묘목을 심을 것입니다."
+   "ans": "[Volunteers] will plant native tree seedlings / to help restore / the local environment. / 자원봉사자들은 지역 환경을 되살리는 데 도움이 되도록 토종 나무 묘목을 심을 것입니다.",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "environment",
+     "환경"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1311,62 +4431,242 @@
   {
    "k": "chunk",
    "q": "We intend to make a four-paged brochure and print 500 copies in full color.",
-   "ans": "[We] intend to make / a four-paged brochure / and print 500 copies / in full color. / 저희는 4쪽짜리 소책자를 만들어 컬러로 500부를 인쇄할 작정입니다."
+   "ans": "[We] intend to make / a four-paged brochure / and print 500 copies / in full color. / 저희는 4쪽짜리 소책자를 만들어 컬러로 500부를 인쇄할 작정입니다.",
+   "gl": [
+    [
+     "four-paged",
+     "4쪽짜리"
+    ],
+    [
+     "print",
+     "인쇄하다"
+    ],
+    [
+     "copy",
+     "부"
+    ],
+    [
+     "in full color",
+     "컬러로"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Bring a hat and gloves; shovels and water will be prepared.",
-   "ans": "Bring a hat and gloves; / [shovels and water] will be prepared. / 모자와 장갑을 가져오세요. 삽과 물은 저희가 준비해 두겠습니다."
+   "ans": "Bring a hat and gloves; / [shovels and water] will be prepared. / 모자와 장갑을 가져오세요. 삽과 물은 저희가 준비해 두겠습니다.",
+   "gl": [
+    [
+     "glove",
+     "장갑"
+    ],
+    [
+     "shovel",
+     "삽"
+    ],
+    [
+     "prepare",
+     "준비하다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "I ran into the music room, breathing heavily.",
-   "ans": "[I] ran into the music room, / breathing heavily. / 나는 숨을 가쁘게 쉬며 음악실로 뛰어 들어갔다."
+   "ans": "[I] ran into the music room, / breathing heavily. / 나는 숨을 가쁘게 쉬며 음악실로 뛰어 들어갔다.",
+   "gl": [
+    [
+     "run into",
+     "~로 뛰어 들어가다"
+    ],
+    [
+     "breathe heavily",
+     "숨을 헐떡이다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "My chest felt heavy as I asked, “So, who won?”",
-   "ans": "[My chest] felt heavy / as I asked, / “So, who won?” / “그래서, 누가 이겼어?”라고 물을 때 내 가슴은 무거웠다."
+   "ans": "[My chest] felt heavy / as I asked, / “So, who won?” / “그래서, 누가 이겼어?”라고 물을 때 내 가슴은 무거웠다.",
+   "gl": [
+    [
+     "chest",
+     "가슴"
+    ],
+    [
+     "heavy",
+     "무거운, 답답한"
+    ],
+    [
+     "as",
+     "~할 때"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Immy laughed and said, “Since you were late, we decided to play a joke on you! We made it!”",
-   "ans": "[Immy] laughed and said, / “Since you were late, / we decided to play a joke on you! / We made it!” / Immy는 웃으며 “네가 늦어서 우리가 너한테 장난을 치기로 했어! 우리가 해냈어!”라고 말했다."
+   "ans": "[Immy] laughed and said, / “Since you were late, / we decided to play a joke on you! / We made it!” / Immy는 웃으며 “네가 늦어서 우리가 너한테 장난을 치기로 했어! 우리가 해냈어!”라고 말했다.",
+   "gl": [
+    [
+     "since",
+     "~ 때문에"
+    ],
+    [
+     "play a joke on",
+     "~에게 장난치다"
+    ],
+    [
+     "make it",
+     "해내다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The rest of the band were sitting with long faces.",
-   "ans": "[The rest of the band] were sitting / with long faces. / 밴드의 나머지 부원들은 시무룩한 얼굴로 앉아 있었다."
+   "ans": "[The rest of the band] were sitting / with long faces. / 밴드의 나머지 부원들은 시무룩한 얼굴로 앉아 있었다.",
+   "gl": [
+    [
+     "the rest of",
+     "~의 나머지"
+    ],
+    [
+     "band",
+     "밴드"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "In 1858, he worked with Calvert Vaux and won the design competition for New York City’s Central Park with the “Greensward Plan.”",
-   "ans": "In 1858, / [he] worked with Calvert Vaux / and won the design competition / for New York City’s Central Park / with the “Greensward Plan.” / 1858년에 그는 Calvert Vaux와 함께 일해 ‘Greensward Plan’으로 뉴욕시 Central Park 설계 공모전에서 당선되었다."
+   "ans": "In 1858, / [he] worked with Calvert Vaux / and won the design competition / for New York City’s Central Park / with the “Greensward Plan.” / 1858년에 그는 Calvert Vaux와 함께 일해 ‘Greensward Plan’으로 뉴욕시 Central Park 설계 공모전에서 당선되었다.",
+   "gl": [
+    [
+     "work with",
+     "~와 함께 일하다"
+    ],
+    [
+     "competition",
+     "공모전"
+    ],
+    [
+     "win",
+     "따내다, 우승하다"
+    ],
+    [
+     "plan",
+     "설계안"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission.",
-   "ans": "During the Civil War, / [Olmsted] served as General Secretary / of the United States Sanitary Commission. / 남북 전쟁 동안 Olmsted는 미국 위생 위원회의 사무총장으로 일했다."
+   "ans": "During the Civil War, / [Olmsted] served as General Secretary / of the United States Sanitary Commission. / 남북 전쟁 동안 Olmsted는 미국 위생 위원회의 사무총장으로 일했다.",
+   "gl": [
+    [
+     "serve as",
+     "~로 일하다"
+    ],
+    [
+     "general secretary",
+     "사무총장"
+    ],
+    [
+     "sanitary",
+     "위생의"
+    ],
+    [
+     "commission",
+     "위원회"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Online registration is encouraged, but on-site sign-ups will be available on the day of the event.",
-   "ans": "[Online registration] is encouraged, / but on-site sign-ups will be available / on the day of the event. / 온라인 등록이 권장되지만, 행사 당일에 현장 등록도 가능할 것입니다."
+   "ans": "[Online registration] is encouraged, / but on-site sign-ups will be available / on the day of the event. / 온라인 등록이 권장되지만, 행사 당일에 현장 등록도 가능할 것입니다.",
+   "gl": [
+    [
+     "registration",
+     "등록"
+    ],
+    [
+     "on-site",
+     "현장의"
+    ],
+    [
+     "sign-up",
+     "신청"
+    ],
+    [
+     "available",
+     "이용할 수 있는"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The 2026 Footnote Dance Program is a modern dance program created for youth aged 13-18.",
-   "ans": "[The 2026 Footnote Dance Program] is / a modern dance program / created for youth / aged 13-18. / 2026 Footnote Dance Program은 13~18세 청소년을 위해 만들어진 현대 무용 프로그램이다."
+   "ans": "[The 2026 Footnote Dance Program] is / a modern dance program / created for youth / aged 13-18. / 2026 Footnote Dance Program은 13~18세 청소년을 위해 만들어진 현대 무용 프로그램이다.",
+   "gl": [
+    [
+     "modern dance",
+     "현대 무용"
+    ],
+    [
+     "create",
+     "만들다"
+    ],
+    [
+     "youth",
+     "청소년"
+    ],
+    [
+     "aged",
+     "~ 나이의"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "A free shuttle bus service will be provided for all participants and visitors.",
-   "ans": "[A free shuttle bus service] will be provided / for all participants and visitors. / 모든 참가자와 방문객에게 무료 셔틀버스 서비스가 제공될 것입니다."
+   "ans": "[A free shuttle bus service] will be provided / for all participants and visitors. / 모든 참가자와 방문객에게 무료 셔틀버스 서비스가 제공될 것입니다.",
+   "gl": [
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "shuttle bus",
+     "셔틀버스"
+    ],
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Friends and family are invited to see what participants have created!",
-   "ans": "[Friends and family] are invited / to see / what participants have created! / 친구와 가족 여러분이 참가자들이 만든 작품을 보러 오시도록 초대합니다!"
+   "ans": "[Friends and family] are invited / to see / what participants have created! / 친구와 가족 여러분이 참가자들이 만든 작품을 보러 오시도록 초대합니다!",
+   "gl": [
+    [
+     "invite",
+     "초대하다"
+    ],
+    [
+     "participant",
+     "참가자"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1977,52 +5277,244 @@
   {
    "k": "fix",
    "q": "A serious disagreement was arisen between the teachers and the printing company over the final cost of the second edition of the brochure.",
-   "ans": "was arisen → arose"
+   "ans": "was arisen → arose",
+   "gl": [
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "disagreement",
+     "의견 충돌"
+    ],
+    [
+     "printing company",
+     "인쇄 회사"
+    ],
+    [
+     "final cost",
+     "최종 비용"
+    ],
+    [
+     "edition",
+     "판"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The brochures that the school ordered last month have not delivered yet because of a technical problem at the printing factory.",
-   "ans": "have not delivered → have not been delivered"
+   "ans": "have not delivered → have not been delivered",
+   "gl": [
+    [
+     "order",
+     "주문하다"
+    ],
+    [
+     "technical problem",
+     "기술적 문제"
+    ],
+    [
+     "printing factory",
+     "인쇄 공장"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The members of the band were made practice the same song for hours until their performance became flawless enough to impress even the most demanding judges.",
-   "ans": "practice → to practice"
+   "ans": "practice → to practice",
+   "gl": [
+    [
+     "band member",
+     "밴드 단원"
+    ],
+    [
+     "performance",
+     "연주"
+    ],
+    [
+     "demanding",
+     "까다로운"
+    ],
+    [
+     "judge",
+     "심사위원"
+    ],
+    [
+     "impress",
+     "감동시키다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The results of the audition, which were announced late at night, were so shocked that nobody in the band could speak.",
-   "ans": "shocked → shocking"
+   "ans": "shocked → shocking",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "audition",
+     "오디션"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ],
+    [
+     "late at night",
+     "밤늦게"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The old garden is believed to design by a famous landscape architect in the late nineteenth century.",
-   "ans": "to design → to have been designed"
+   "ans": "to design → to have been designed",
+   "gl": [
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "late nineteenth century",
+     "19세기 후반"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The native seedlings planting by the volunteers last year have grown into healthy young trees along the coast, providing shelter for endangered birds and preventing erosion.",
-   "ans": "planting → planted"
+   "ans": "planting → planted",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "grow into",
+     "자라서 ~이 되다"
+    ],
+    [
+     "healthy",
+     "건강한"
+    ],
+    [
+     "coast",
+     "해안"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ],
+    [
+     "shelter",
+     "쉼터, 보금자리"
+    ],
+    [
+     "endangered",
+     "멸종 위기의"
+    ],
+    [
+     "prevent",
+     "막다"
+    ],
+    [
+     "erosion",
+     "침식"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The famous architect, who started his career as a simple clerk, is still looked up by many young designers today.",
-   "ans": "looked up → looked up to"
+   "ans": "looked up → looked up to",
+   "gl": [
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "architect",
+     "건축가"
+    ],
+    [
+     "career",
+     "경력"
+    ],
+    [
+     "simple",
+     "평범한"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The jury for the prestigious national dance competition is consisted of three professional dancers and two music teachers from different cities.",
-   "ans": "is consisted of → consists of"
+   "ans": "is consisted of → consists of",
+   "gl": [
+    [
+     "jury",
+     "심사위원단"
+    ],
+    [
+     "prestigious",
+     "권위 있는"
+    ],
+    [
+     "national competition",
+     "전국 대회"
+    ],
+    [
+     "professional dancer",
+     "전문 무용수"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "A beautiful dress was made to the young dancer by her grandmother, who had worked as a tailor for forty years.",
-   "ans": "to → for"
+   "ans": "to → for",
+   "gl": [
+    [
+     "dress",
+     "드레스"
+    ],
+    [
+     "young dancer",
+     "어린 무용수"
+    ],
+    [
+     "tailor",
+     "재단사"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Many students hate being interrupted while they practice, and most of them also strongly dislike to compare with their classmates.",
-   "ans": "to compare → being compared"
+   "ans": "to compare → being compared",
+   "gl": [
+    [
+     "practice",
+     "연습하다"
+    ],
+    [
+     "strongly",
+     "몹시"
+    ],
+    [
+     "classmate",
+     "반 친구"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -2125,254 +5617,958 @@
   {
    "k": "fix",
    "q": "The final round of the speech competition will hold in the main hall of the city’s cultural center next Saturday.",
-   "ans": "will hold → will be held"
+   "ans": "will hold → will be held",
+   "gl": [
+    [
+     "final round",
+     "결선"
+    ],
+    [
+     "speech competition",
+     "말하기 대회"
+    ],
+    [
+     "main hall",
+     "대강당"
+    ],
+    [
+     "cultural center",
+     "문화 회관"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Thousands of volunteers who were joined the cleanup campaign collected more than ten tons of trash from the beaches, which had been contaminated by an oil spill.",
-   "ans": "were joined → joined"
+   "ans": "were joined → joined",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "cleanup campaign",
+     "청소 캠페인"
+    ],
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "trash",
+     "쓰레기"
+    ],
+    [
+     "contaminate",
+     "오염시키다"
+    ],
+    [
+     "oil spill",
+     "기름 유출"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "A full scholarship was given for the student who had achieved the highest score on the entrance exam, which is notorious for its difficulty.",
-   "ans": "for → to"
+   "ans": "for → to",
+   "gl": [
+    [
+     "full scholarship",
+     "전액 장학금"
+    ],
+    [
+     "achieve",
+     "얻다, 이루다"
+    ],
+    [
+     "score",
+     "점수"
+    ],
+    [
+     "entrance exam",
+     "입학시험"
+    ],
+    [
+     "be notorious for",
+     "~로 악명 높다"
+    ],
+    [
+     "difficulty",
+     "어려움"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The young players were made run ten laps around the field because they had arrived late for practice.",
-   "ans": "run → to run"
+   "ans": "run → to run",
+   "gl": [
+    [
+     "player",
+     "선수"
+    ],
+    [
+     "lap",
+     "(트랙의) 바퀴"
+    ],
+    [
+     "field",
+     "운동장"
+    ],
+    [
+     "arrive",
+     "도착하다"
+    ],
+    [
+     "practice",
+     "연습"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The old theater in the city center is renovating this year, so all performances are being held at a temporary venue.",
-   "ans": "is renovating → is being renovated"
+   "ans": "is renovating → is being renovated",
+   "gl": [
+    [
+     "theater",
+     "극장"
+    ],
+    [
+     "city center",
+     "도심"
+    ],
+    [
+     "performance",
+     "공연"
+    ],
+    [
+     "temporary",
+     "임시의"
+    ],
+    [
+     "venue",
+     "공연장"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The poor families in the village were taken care by a local charity during the long and bitterly cold winter.",
-   "ans": "taken care → taken care of"
+   "ans": "taken care → taken care of",
+   "gl": [
+    [
+     "poor",
+     "가난한"
+    ],
+    [
+     "village",
+     "마을"
+    ],
+    [
+     "local charity",
+     "지역 자선 단체"
+    ],
+    [
+     "bitterly",
+     "몹시"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "A huge traffic jam was occurred on the highway when a truck carrying thousands of chickens overturned near the exit.",
-   "ans": "was occurred → occurred"
+   "ans": "was occurred → occurred",
+   "gl": [
+    [
+     "huge",
+     "엄청난"
+    ],
+    [
+     "traffic jam",
+     "교통 체증"
+    ],
+    [
+     "highway",
+     "고속도로"
+    ],
+    [
+     "carry",
+     "싣고 가다"
+    ],
+    [
+     "overturn",
+     "뒤집히다"
+    ],
+    [
+     "exit",
+     "출구"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The fireworks at the end of the festival were so amazed that the crowd kept cheering for several minutes.",
-   "ans": "amazed → amazing"
+   "ans": "amazed → amazing",
+   "gl": [
+    [
+     "firework",
+     "불꽃놀이"
+    ],
+    [
+     "festival",
+     "축제"
+    ],
+    [
+     "crowd",
+     "군중"
+    ],
+    [
+     "keep -ing",
+     "계속 ~하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The ancient coins found in the field last year are believed to be buried by a wealthy merchant who lived two thousand years ago.",
-   "ans": "to be buried → to have been buried"
+   "ans": "to be buried → to have been buried",
+   "gl": [
+    [
+     "ancient",
+     "옛날의"
+    ],
+    [
+     "coin",
+     "동전"
+    ],
+    [
+     "field",
+     "밭"
+    ],
+    [
+     "wealthy",
+     "부유한"
+    ],
+    [
+     "merchant",
+     "상인"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Damaging by the heavy storm, the old wooden fence around the botanical garden had to be replaced before spring arrived and the first visitors came.",
-   "ans": "Damaging → Damaged"
+   "ans": "Damaging → Damaged",
+   "gl": [
+    [
+     "heavy storm",
+     "폭풍"
+    ],
+    [
+     "wooden fence",
+     "나무 울타리"
+    ],
+    [
+     "botanical garden",
+     "식물원"
+    ],
+    [
+     "replace",
+     "교체하다"
+    ]
+   ]
   }
  ],
  "translation": [
   {
    "k": "tr",
    "q": "I am a teacher at Pendington High School, and we are currently preparing a new school promotional brochure.",
-   "ans": "저는 Pendington 고등학교의 교사이며, 저희는 현재 새 학교 홍보 소책자를 준비하고 있습니다."
+   "ans": "저는 Pendington 고등학교의 교사이며, 저희는 현재 새 학교 홍보 소책자를 준비하고 있습니다.",
+   "gl": [
+    [
+     "currently",
+     "현재"
+    ],
+    [
+     "prepare",
+     "준비하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As we wish to update the overall design of our brochure, we are considering working with a new printing company.",
-   "ans": "저희가 소책자의 전반적인 디자인을 새롭게 하기를 원하므로, 새로운 인쇄 업체와 함께 일하는 것을 고려하고 있습니다."
+   "ans": "저희가 소책자의 전반적인 디자인을 새롭게 하기를 원하므로, 새로운 인쇄 업체와 함께 일하는 것을 고려하고 있습니다.",
+   "gl": [
+    [
+     "wish to",
+     "~하고 싶다"
+    ],
+    [
+     "update",
+     "새롭게 하다"
+    ],
+    [
+     "printing company",
+     "인쇄 회사"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "While reviewing several options, we felt that your design style and printing formats seemed to suit our needs well.",
-   "ans": "여러 선택지를 검토하던 중, 저희는 귀사의 디자인 스타일과 인쇄 형식이 저희의 요구에 잘 맞는 것 같다고 느꼈습니다."
+   "ans": "여러 선택지를 검토하던 중, 저희는 귀사의 디자인 스타일과 인쇄 형식이 저희의 요구에 잘 맞는 것 같다고 느꼈습니다.",
+   "gl": [
+    [
+     "review",
+     "검토하다"
+    ],
+    [
+     "option",
+     "선택지"
+    ],
+    [
+     "printing format",
+     "인쇄 형식"
+    ],
+    [
+     "need",
+     "요구, 필요"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We intend to make a four-paged brochure and print 500 copies in full color.",
-   "ans": "저희는 4쪽짜리 소책자를 만들어 컬러로 500부를 인쇄하려고 합니다."
+   "ans": "저희는 4쪽짜리 소책자를 만들어 컬러로 500부를 인쇄하려고 합니다.",
+   "gl": [
+    [
+     "four-paged",
+     "4쪽짜리"
+    ],
+    [
+     "copy",
+     "부"
+    ],
+    [
+     "in full color",
+     "컬러로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Before proceeding, we would like to ask you how much it would cost.",
-   "ans": "진행하기에 앞서, 비용이 얼마나 들지 여쭙고 싶습니다."
+   "ans": "진행하기에 앞서, 비용이 얼마나 들지 여쭙고 싶습니다.",
+   "gl": [
+    [
+     "would like to",
+     "~하고 싶다"
+    ],
+    [
+     "cost",
+     "(비용이) 들다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This will greatly help us in setting our budget and schedule more effectively.",
-   "ans": "이것은 저희가 예산과 일정을 더 효과적으로 정하는 데 큰 도움이 될 것입니다."
+   "ans": "이것은 저희가 예산과 일정을 더 효과적으로 정하는 데 큰 도움이 될 것입니다.",
+   "gl": [
+    [
+     "greatly",
+     "크게"
+    ],
+    [
+     "set",
+     "정하다"
+    ],
+    [
+     "schedule",
+     "일정"
+    ],
+    [
+     "effectively",
+     "효과적으로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Thank you very much for your time and assistance.",
-   "ans": "시간을 내어 도와주셔서 대단히 감사합니다."
+   "ans": "시간을 내어 도와주셔서 대단히 감사합니다.",
+   "gl": [
+    [
+     "time",
+     "시간 내 주심"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "I look forward to your response.",
-   "ans": "답변을 기다리겠습니다."
+   "ans": "답변을 기다리겠습니다.",
+   "gl": [
+    [
+     "look forward to",
+     "~을 기대하다"
+    ],
+    [
+     "response",
+     "답장"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "I ran into the music room, breathing heavily.",
-   "ans": "나는 숨을 가쁘게 쉬며 음악실로 뛰어 들어갔다."
+   "ans": "나는 숨을 가쁘게 쉬며 음악실로 뛰어 들어갔다.",
+   "gl": [
+    [
+     "music room",
+     "음악실"
+    ],
+    [
+     "breathe heavily",
+     "숨을 헐떡이다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The rest of the band were sitting with long faces.",
-   "ans": "밴드의 나머지 부원들은 시무룩한 얼굴로 앉아 있었다."
+   "ans": "밴드의 나머지 부원들은 시무룩한 얼굴로 앉아 있었다.",
+   "gl": [
+    [
+     "the rest of",
+     "~의 나머지"
+    ],
+    [
+     "band",
+     "밴드"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Immy looked up at me and shook her head.",
-   "ans": "Immy는 나를 올려다보며 고개를 가로저었다."
+   "ans": "Immy는 나를 올려다보며 고개를 가로저었다.",
+   "gl": [
+    [
+     "shake one's head",
+     "고개를 젓다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "I sank into a chair.",
-   "ans": "나는 의자에 털썩 주저앉았다."
+   "ans": "나는 의자에 털썩 주저앉았다.",
+   "gl": [
+    [
+     "chair",
+     "의자"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "I had truly believed we would make it; our audition had been flawless.",
-   "ans": "나는 우리가 해낼 거라고 정말로 믿었었다. 우리의 오디션은 흠잡을 데가 없었다."
+   "ans": "나는 우리가 해낼 거라고 정말로 믿었었다. 우리의 오디션은 흠잡을 데가 없었다.",
+   "gl": [
+    [
+     "truly",
+     "정말로"
+    ],
+    [
+     "make it",
+     "해내다"
+    ],
+    [
+     "audition",
+     "오디션"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "My chest felt heavy as I asked, “So, who won?”",
-   "ans": "“그래서, 누가 우승했어?”라고 물을 때 내 가슴은 무거웠다."
+   "ans": "“그래서, 누가 우승했어?”라고 물을 때 내 가슴은 무거웠다.",
+   "gl": [
+    [
+     "chest",
+     "가슴"
+    ],
+    [
+     "heavy",
+     "무거운, 답답한"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "I was holding back my tears.",
-   "ans": "나는 눈물을 참고 있었다."
+   "ans": "나는 눈물을 참고 있었다.",
+   "gl": [
+    [
+     "tear",
+     "눈물"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "“A band called A Happy Accident. They were quite good,” she said calmly.",
-   "ans": "“A Happy Accident라는 밴드야. 그들 꽤 잘하더라.”라고 그녀가 차분하게 말했다."
+   "ans": "“A Happy Accident라는 밴드야. 그들 꽤 잘하더라.”라고 그녀가 차분하게 말했다.",
+   "gl": [
+    [
+     "quite",
+     "꽤"
+    ],
+    [
+     "calmly",
+     "침착하게"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "A moment later, a big smile spread across Immy’s face, and the others began to cheer.",
-   "ans": "잠시 후 Immy의 얼굴에 환한 미소가 번졌고, 다른 부원들이 환호하기 시작했다."
+   "ans": "잠시 후 Immy의 얼굴에 환한 미소가 번졌고, 다른 부원들이 환호하기 시작했다.",
+   "gl": [
+    [
+     "a moment later",
+     "잠시 후"
+    ],
+    [
+     "the others",
+     "나머지 사람들"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "“Wait, what? That’s us!” I said.",
-   "ans": "“잠깐, 뭐라고? 그거 우리잖아!” 내가 말했다."
+   "ans": "“잠깐, 뭐라고? 그거 우리잖아!” 내가 말했다.",
+   "gl": [
+    [
+     "wait",
+     "잠깐"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Immy laughed and said, “Since you were late, we decided to play a joke on you! We made it!”",
-   "ans": "Immy가 웃으며 말했다. “네가 늦어서 우리가 장난을 좀 치기로 했지! 우리가 해냈어!”"
+   "ans": "Immy가 웃으며 말했다. “네가 늦어서 우리가 장난을 좀 치기로 했지! 우리가 해냈어!”",
+   "gl": [
+    [
+     "since",
+     "~ 때문에"
+    ],
+    [
+     "play a joke on",
+     "~에게 장난치다"
+    ],
+    [
+     "make it",
+     "해내다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "I was filled with joy.",
-   "ans": "나는 기쁨으로 가득 찼다."
+   "ans": "나는 기쁨으로 가득 찼다.",
+   "gl": [
+    [
+     "joy",
+     "기쁨"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "My heart was racing with excitement.",
-   "ans": "내 심장은 흥분으로 빠르게 뛰고 있었다."
+   "ans": "내 심장은 흥분으로 빠르게 뛰고 있었다.",
+   "gl": [
+    [
+     "heart",
+     "심장"
+    ],
+    [
+     "excitement",
+     "흥분, 설렘"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Frederick Law Olmsted, known as the father of American landscape architecture, was born in 1822.",
-   "ans": "미국 조경 건축의 아버지로 알려진 Frederick Law Olmsted는 1822년에 태어났다."
+   "ans": "미국 조경 건축의 아버지로 알려진 Frederick Law Olmsted는 1822년에 태어났다.",
+   "gl": [
+    [
+     "known as",
+     "~로 알려진"
+    ],
+    [
+     "architecture",
+     "건축"
+    ],
+    [
+     "father",
+     "창시자"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "When Olmsted was young, he often went on trips to the countryside with his father, who loved scenery.",
-   "ans": "Olmsted는 어렸을 때 경치를 좋아했던 아버지와 함께 자주 시골로 여행을 갔다."
+   "ans": "Olmsted는 어렸을 때 경치를 좋아했던 아버지와 함께 자주 시골로 여행을 갔다.",
+   "gl": [
+    [
+     "trip",
+     "여행"
+    ],
+    [
+     "countryside",
+     "시골"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "At age 14, he was preparing himself to study at Yale College, but he could not enter due to a severe sumac poisoning that damaged his eyesight.",
-   "ans": "14세에 그는 Yale College에서 공부할 준비를 하고 있었지만, 시력을 손상시킨 심한 옻나무 중독 때문에 입학할 수 없었다."
+   "ans": "14세에 그는 Yale College에서 공부할 준비를 하고 있었지만, 시력을 손상시킨 심한 옻나무 중독 때문에 입학할 수 없었다.",
+   "gl": [
+    [
+     "prepare oneself to",
+     "~할 준비를 하다"
+    ],
+    [
+     "due to",
+     "~ 때문에"
+    ],
+    [
+     "sumac poisoning",
+     "옻 중독"
+    ],
+    [
+     "damage",
+     "손상시키다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Instead of attending a college, he gained experience working as a clerk, a sailor, and a farmer.",
-   "ans": "그는 대학에 다니는 대신 점원, 선원, 농부로 일하며 경험을 쌓았다."
+   "ans": "그는 대학에 다니는 대신 점원, 선원, 농부로 일하며 경험을 쌓았다.",
+   "gl": [
+    [
+     "instead of",
+     "~ 대신에"
+    ],
+    [
+     "attend",
+     "다니다"
+    ],
+    [
+     "gain",
+     "쌓다, 얻다"
+    ],
+    [
+     "experience",
+     "경험"
+    ],
+    [
+     "sailor",
+     "선원"
+    ],
+    [
+     "farmer",
+     "농부"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In 1858, he worked with Calvert Vaux and won the design competition for New York City’s Central Park with the “Greensward Plan.”",
-   "ans": "1858년에 그는 Calvert Vaux와 함께 일했고, ‘Greensward Plan’으로 뉴욕시 Central Park 설계 공모전에서 우승했다."
+   "ans": "1858년에 그는 Calvert Vaux와 함께 일했고, ‘Greensward Plan’으로 뉴욕시 Central Park 설계 공모전에서 우승했다.",
+   "gl": [
+    [
+     "competition",
+     "공모전"
+    ],
+    [
+     "plan",
+     "설계안"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "During the Civil War, Olmsted served as General Secretary of the United States Sanitary Commission.",
-   "ans": "남북 전쟁 동안 Olmsted는 미국 위생 위원회의 사무총장을 지냈다."
+   "ans": "남북 전쟁 동안 Olmsted는 미국 위생 위원회의 사무총장을 지냈다.",
+   "gl": [
+    [
+     "general secretary",
+     "사무총장"
+    ],
+    [
+     "sanitary",
+     "위생의"
+    ],
+    [
+     "commission",
+     "위원회"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Although he passed away in 1903, his sons and successors continued his design philosophy.",
-   "ans": "그는 1903년에 세상을 떠났지만, 그의 아들들과 후계자들은 그의 설계 철학을 이어 갔다."
+   "ans": "그는 1903년에 세상을 떠났지만, 그의 아들들과 후계자들은 그의 설계 철학을 이어 갔다.",
+   "gl": [
+    [
+     "although",
+     "비록 ~이지만"
+    ],
+    [
+     "pass away",
+     "세상을 떠나다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In 1979, the National Park Service designated his home and office in Brookline, Massachusetts, as a National Historic Site to honor his legacy.",
-   "ans": "1979년에 국립공원관리청은 그의 업적을 기리기 위해 매사추세츠주 Brookline에 있는 그의 집과 사무실을 국가 사적지로 지정했다."
+   "ans": "1979년에 국립공원관리청은 그의 업적을 기리기 위해 매사추세츠주 Brookline에 있는 그의 집과 사무실을 국가 사적지로 지정했다.",
+   "gl": [
+    [
+     "home",
+     "자택"
+    ],
+    [
+     "office",
+     "사무실"
+    ],
+    [
+     "honor",
+     "기리다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Join us for a meaningful morning at the annual Ashwood Dunes Reforestation.",
-   "ans": "매년 열리는 Ashwood Dunes Reforestation에서 뜻깊은 오전 시간을 함께해 주세요."
+   "ans": "매년 열리는 Ashwood Dunes Reforestation에서 뜻깊은 오전 시간을 함께해 주세요.",
+   "gl": [
+    [
+     "meaningful",
+     "의미 있는"
+    ],
+    [
+     "annual",
+     "해마다 열리는"
+    ],
+    [
+     "dune",
+     "모래 언덕"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Volunteers will plant native tree seedlings to help restore the local environment.",
-   "ans": "자원봉사자들은 지역 환경을 되살리는 데 도움이 되도록 토종 나무 묘목을 심을 것입니다."
+   "ans": "자원봉사자들은 지역 환경을 되살리는 데 도움이 되도록 토종 나무 묘목을 심을 것입니다.",
+   "gl": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "environment",
+     "환경"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "No special skills required, feel free to join us.",
-   "ans": "특별한 기술은 필요 없으니, 부담 없이 함께해 주세요."
+   "ans": "특별한 기술은 필요 없으니, 부담 없이 함께해 주세요.",
+   "gl": [
+    [
+     "special skill",
+     "특별한 기술"
+    ],
+    [
+     "feel free to",
+     "마음 편히 ~하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "All participants will get a commemorative badge.",
-   "ans": "모든 참가자는 기념 배지를 받을 것입니다."
+   "ans": "모든 참가자는 기념 배지를 받을 것입니다.",
+   "gl": [
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "badge",
+     "배지"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Online registration is encouraged, but on-site sign-ups will be available on the day of the event.",
-   "ans": "온라인 등록을 권장하지만, 행사 당일에는 현장 등록도 가능합니다."
+   "ans": "온라인 등록을 권장하지만, 행사 당일에는 현장 등록도 가능합니다.",
+   "gl": [
+    [
+     "registration",
+     "등록"
+    ],
+    [
+     "on-site",
+     "현장의"
+    ],
+    [
+     "sign-up",
+     "신청"
+    ],
+    [
+     "available",
+     "이용할 수 있는"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Bring a hat and gloves; shovels and water will be prepared.",
-   "ans": "모자와 장갑을 가져오세요. 삽과 물은 준비되어 있을 것입니다."
+   "ans": "모자와 장갑을 가져오세요. 삽과 물은 준비되어 있을 것입니다.",
+   "gl": [
+    [
+     "glove",
+     "장갑"
+    ],
+    [
+     "shovel",
+     "삽"
+    ],
+    [
+     "prepare",
+     "준비하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The 2026 Footnote Dance Program is a modern dance program created for youth aged 13-18.",
-   "ans": "2026 Footnote Dance Program은 13~18세 청소년을 위해 만들어진 현대 무용 프로그램입니다."
+   "ans": "2026 Footnote Dance Program은 13~18세 청소년을 위해 만들어진 현대 무용 프로그램입니다.",
+   "gl": [
+    [
+     "modern dance",
+     "현대 무용"
+    ],
+    [
+     "youth",
+     "청소년"
+    ],
+    [
+     "aged",
+     "~ 나이의"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Build creative confidence through guided movement exercises.",
-   "ans": "지도에 따른 동작 연습을 통해 창의적인 자신감을 기르세요."
+   "ans": "지도에 따른 동작 연습을 통해 창의적인 자신감을 기르세요.",
+   "gl": [
+    [
+     "creative",
+     "창의적인"
+    ],
+    [
+     "confidence",
+     "자신감"
+    ],
+    [
+     "guided",
+     "지도를 받는"
+    ],
+    [
+     "movement exercise",
+     "동작 연습"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Refine your performance skills and learn to connect with your audience.",
-   "ans": "공연 기술을 다듬고 관객과 교감하는 법을 배우세요."
+   "ans": "공연 기술을 다듬고 관객과 교감하는 법을 배우세요.",
+   "gl": [
+    [
+     "performance skill",
+     "공연 실력"
+    ],
+    [
+     "connect with",
+     "~와 교감하다"
+    ],
+    [
+     "audience",
+     "관객"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Friends and family are invited to see what participants have created!",
-   "ans": "친구와 가족 여러분이 참가자들이 만든 작품을 보러 오시도록 초대합니다!"
+   "ans": "친구와 가족 여러분이 참가자들이 만든 작품을 보러 오시도록 초대합니다!",
+   "gl": [
+    [
+     "invite",
+     "초대하다"
+    ],
+    [
+     "participant",
+     "참가자"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "A free shuttle bus service will be provided for all participants and visitors.",
-   "ans": "모든 참가자와 방문객에게 무료 셔틀버스 서비스가 제공될 것입니다."
+   "ans": "모든 참가자와 방문객에게 무료 셔틀버스 서비스가 제공될 것입니다.",
+   "gl": [
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "shuttle bus",
+     "셔틀버스"
+    ],
+    [
+     "participant",
+     "참가자"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ]
+   ]
   }
  ]
 }

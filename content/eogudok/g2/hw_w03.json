@@ -565,664 +565,4040 @@
   {
    "k": "pick",
    "q": "Never [ has the municipal government / the municipal government has ] allocated so much money to the restoration of historic buildings in the old district.",
-   "ans": "has the municipal government"
+   "ans": "has the municipal government",
+   "gl": [
+    [
+     "allocate A to B",
+     "A를 B에 배정하다"
+    ],
+    [
+     "restoration",
+     "복원"
+    ],
+    [
+     "historic",
+     "역사적인"
+    ],
+    [
+     "district",
+     "지구, 구역"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Little [ the young engineers realized / did the young engineers realize ] that the prototype they had assembled in a garage would eventually change the entire industry.",
-   "ans": "did the young engineers realize"
+   "ans": "did the young engineers realize",
+   "gl": [
+    [
+     "prototype",
+     "시제품, 원형"
+    ],
+    [
+     "garage",
+     "차고"
+    ],
+    [
+     "eventually",
+     "결국"
+    ],
+    [
+     "entire",
+     "전체의"
+    ],
+    [
+     "industry",
+     "산업"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Under no circumstances [ applicants should / should applicants ] submit their essays after the deadline, as late submissions will not be evaluated by the committee or returned to the students.",
-   "ans": "should applicants"
+   "ans": "should applicants",
+   "gl": [
+    [
+     "under no circumstances",
+     "어떤 경우에도 ~않다"
+    ],
+    [
+     "submit",
+     "제출하다"
+    ],
+    [
+     "essay",
+     "글, 에세이"
+    ],
+    [
+     "deadline",
+     "마감 기한"
+    ],
+    [
+     "submission",
+     "제출(물)"
+    ],
+    [
+     "evaluate",
+     "평가하다"
+    ],
+    [
+     "committee",
+     "위원회"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Only after the inspectors had thoroughly checked every wall of the damaged building [ the residents were / were the residents ] allowed to return to their homes.",
-   "ans": "were the residents"
+   "ans": "were the residents",
+   "gl": [
+    [
+     "inspector",
+     "검사관"
+    ],
+    [
+     "thoroughly",
+     "철저히"
+    ],
+    [
+     "damaged",
+     "손상된"
+    ],
+    [
+     "return to",
+     "~로 돌아가다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Only by comparing data collected from thousands of patients [ researchers can / can researchers ] determine whether the new treatment is truly effective.",
-   "ans": "can researchers"
+   "ans": "can researchers",
+   "gl": [
+    [
+     "compare",
+     "비교하다"
+    ],
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "determine",
+     "알아내다, 판단하다"
+    ],
+    [
+     "treatment",
+     "치료법"
+    ],
+    [
+     "effective",
+     "효과적인"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Only when the team members began to interact more openly [ did the project / the project did ] start to make real progress toward its goal of launching the product.",
-   "ans": "did the project"
+   "ans": "did the project",
+   "gl": [
+    [
+     "team member",
+     "팀원"
+    ],
+    [
+     "openly",
+     "터놓고"
+    ],
+    [
+     "make progress",
+     "진전을 이루다"
+    ],
+    [
+     "goal",
+     "목표"
+    ],
+    [
+     "launch",
+     "출시하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Not until the final results were published [ the scientists noticed / did the scientists notice ] the significant error in their calculations, which had been repeated in every report since the study began.",
-   "ans": "did the scientists notice"
+   "ans": "did the scientists notice",
+   "gl": [
+    [
+     "final result",
+     "최종 결과"
+    ],
+    [
+     "publish",
+     "발표하다, 게재하다"
+    ],
+    [
+     "error",
+     "오류"
+    ],
+    [
+     "calculation",
+     "계산"
+    ],
+    [
+     "repeat",
+     "되풀이하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "No sooner had the new game console gone on sale [ when / than ] thousands of customers lined up in front of stores across the country, some of whom had waited all night.",
-   "ans": "than"
+   "ans": "than",
+   "gl": [
+    [
+     "game console",
+     "게임기"
+    ],
+    [
+     "go on sale",
+     "판매되기 시작하다"
+    ],
+    [
+     "customer",
+     "고객"
+    ],
+    [
+     "line up",
+     "줄을 서다"
+    ],
+    [
+     "across the country",
+     "전국에서"
+    ],
+    [
+     "all night",
+     "밤새"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Hardly had the speaker finished her presentation [ when / than ] the audience began to ask questions about the innovation she had described and how it could be applied in their own companies.",
-   "ans": "when"
+   "ans": "when",
+   "gl": [
+    [
+     "speaker",
+     "연사"
+    ],
+    [
+     "presentation",
+     "발표"
+    ],
+    [
+     "audience",
+     "청중"
+    ],
+    [
+     "describe",
+     "설명하다"
+    ],
+    [
+     "apply",
+     "적용하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Along the walls of the museum’s main hall, which was recently renovated, [ hang / hangs ] portraits of the scientists who founded the institute.",
-   "ans": "hang"
+   "ans": "hang",
+   "gl": [
+    [
+     "main hall",
+     "중앙 홀"
+    ],
+    [
+     "recently",
+     "최근에"
+    ],
+    [
+     "renovate",
+     "개조하다, 보수하다"
+    ],
+    [
+     "portrait",
+     "초상화"
+    ],
+    [
+     "institute",
+     "연구소"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Deep inside the ancient cave [ lives / live ] several species of blind fish that have evolved without any sunlight for millions of years, according to biologists who explored the cave.",
-   "ans": "live"
+   "ans": "live",
+   "gl": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "cave",
+     "동굴"
+    ],
+    [
+     "species",
+     "종(種)"
+    ],
+    [
+     "blind",
+     "눈이 먼"
+    ],
+    [
+     "sunlight",
+     "햇빛"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "biologist",
+     "생물학자"
+    ],
+    [
+     "explore",
+     "탐사하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "On the top shelf of the old bookcase in the archive [ was / were ] a collection of letters written by a renowned astronomer who had observed Orion for forty years.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "shelf",
+     "선반"
+    ],
+    [
+     "bookcase",
+     "책장"
+    ],
+    [
+     "archive",
+     "기록 보관소"
+    ],
+    [
+     "collection",
+     "모음, 묶음"
+    ],
+    [
+     "renowned",
+     "유명한"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "So convincing [ the evidence was / was the evidence ] presented by the researchers that even the most skeptical critics changed their minds.",
-   "ans": "was the evidence"
+   "ans": "was the evidence",
+   "gl": [
+    [
+     "convincing",
+     "설득력 있는"
+    ],
+    [
+     "present",
+     "제시하다"
+    ],
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "skeptical",
+     "회의적인"
+    ],
+    [
+     "critic",
+     "비평가"
+    ],
+    [
+     "change one's mind",
+     "생각을 바꾸다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Buried beneath the floor of the ancient temple [ was / were ] dozens of clay pots that archaeologists believe were used in religious ceremonies more than two thousand years ago.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "bury",
+     "묻다"
+    ],
+    [
+     "beneath",
+     "~ 아래에"
+    ],
+    [
+     "temple",
+     "사원, 신전"
+    ],
+    [
+     "dozens of",
+     "수십 개의"
+    ],
+    [
+     "clay pot",
+     "점토 항아리"
+    ],
+    [
+     "archaeologist",
+     "고고학자"
+    ],
+    [
+     "religious ceremony",
+     "종교 의식"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Equally significant [ is / are ] the fact that the new currency reduced transaction costs for small companies across the region, allowing them to compete with much larger international firms.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "equally",
+     "똑같이, 마찬가지로"
+    ],
+    [
+     "currency",
+     "통화"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "region",
+     "지역"
+    ],
+    [
+     "allow A to",
+     "A가 ~할 수 있게 하다"
+    ],
+    [
+     "compete with",
+     "~와 경쟁하다"
+    ],
+    [
+     "international firm",
+     "국제 기업"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The administrator did not notice the error in the test results, and [ neither did / so did ] the head of IT, who assumed someone else was in charge.",
-   "ans": "neither did"
+   "ans": "neither did",
+   "gl": [
+    [
+     "error",
+     "오류"
+    ],
+    [
+     "test result",
+     "시험 결과"
+    ],
+    [
+     "head of IT",
+     "IT 책임자"
+    ],
+    [
+     "in charge",
+     "책임을 맡은"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "People who play the lottery are often optimistic about winning, and [ so are / so do ] those who invest all their savings in risky stocks.",
-   "ans": "so are"
+   "ans": "so are",
+   "gl": [
+    [
+     "lottery",
+     "복권"
+    ],
+    [
+     "invest",
+     "투자하다"
+    ],
+    [
+     "savings",
+     "저축한 돈"
+    ],
+    [
+     "risky",
+     "위험한"
+    ],
+    [
+     "stock",
+     "주식"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Humans excel at imagining future events, and [ so are / so do ] some animals, such as crows, which can plan how to obtain food later.",
-   "ans": "so do"
+   "ans": "so do",
+   "gl": [
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "future event",
+     "미래의 일"
+    ],
+    [
+     "crow",
+     "까마귀"
+    ],
+    [
+     "obtain",
+     "얻다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ seem / seems ] to be several reasons why people overestimate the likelihood of rare events such as plane crashes, even when they know the real statistics.",
-   "ans": "seem"
+   "ans": "seem",
+   "gl": [
+    [
+     "likelihood",
+     "가능성"
+    ],
+    [
+     "rare",
+     "드문"
+    ],
+    [
+     "plane crash",
+     "비행기 추락 사고"
+    ],
+    [
+     "statistics",
+     "통계"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ is / are ] a growing body of evidence suggesting that the brain uses the same regions to imagine a scene as to view one, as several brain-imaging studies have shown.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "growing",
+     "늘어나는"
+    ],
+    [
+     "body of evidence",
+     "많은 증거"
+    ],
+    [
+     "suggest",
+     "시사하다"
+    ],
+    [
+     "region",
+     "부위, 영역"
+    ],
+    [
+     "scene",
+     "장면"
+    ],
+    [
+     "view",
+     "보다"
+    ],
+    [
+     "brain-imaging",
+     "뇌 영상"
+    ],
+    [
+     "study",
+     "연구"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ used to being / used to be ] a small observatory on the hill where local students could look at distant stars through a large telescope donated by a retired astronomer.",
-   "ans": "used to be"
+   "ans": "used to be",
+   "gl": [
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "donate",
+     "기증하다"
+    ],
+    [
+     "retired",
+     "은퇴한"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The researchers wanted to find out [ why do people / why people ] treat a one-percent chance as if it were much more likely, even after the real odds are explained.",
-   "ans": "why people"
+   "ans": "why people",
+   "gl": [
+    [
+     "find out",
+     "알아내다"
+    ],
+    [
+     "treat",
+     "여기다, 대하다"
+    ],
+    [
+     "chance",
+     "확률, 가능성"
+    ],
+    [
+     "as if",
+     "마치 ~인 것처럼"
+    ],
+    [
+     "likely",
+     "있을 법한, 가능성 있는"
+    ],
+    [
+     "odds",
+     "확률"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Nobody on the team could explain [ how the error was / how was the error ] discovered so late in the development of the prototype.",
-   "ans": "how the error was"
+   "ans": "how the error was",
+   "gl": [
+    [
+     "discover",
+     "발견하다"
+    ],
+    [
+     "development",
+     "개발"
+    ],
+    [
+     "prototype",
+     "시제품, 원형"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The survey asked hundreds of investors [ whether they / did they ] believed that a common currency would help their businesses grow over the next decade.",
-   "ans": "whether they"
+   "ans": "whether they",
+   "gl": [
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "investor",
+     "투자자"
+    ],
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "business",
+     "사업"
+    ],
+    [
+     "decade",
+     "10년"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Do you think why / Why do you think ] some highly skilled teams fail even when every member is productive and efficient and the project has enough funding?",
-   "ans": "Why do you think"
+   "ans": "Why do you think",
+   "gl": [
+    [
+     "highly skilled",
+     "매우 숙련된"
+    ],
+    [
+     "fail",
+     "실패하다"
+    ],
+    [
+     "funding",
+     "자금"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ What do you suppose / Do you suppose what ] the astronomers will discover when the new telescope begins collecting light from distant galaxies?",
-   "ans": "What do you suppose"
+   "ans": "What do you suppose",
+   "gl": [
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "discover",
+     "발견하다"
+    ],
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "galaxy",
+     "은하"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Do you know who / Who do you know ] was in charge of collating the test results before the product was released to the public?",
-   "ans": "Do you know who"
+   "ans": "Do you know who",
+   "gl": [
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "collate",
+     "취합하다, 대조하다"
+    ],
+    [
+     "test result",
+     "시험 결과"
+    ],
+    [
+     "release",
+     "출시하다"
+    ],
+    [
+     "the public",
+     "대중"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "It was [ so an incredible / such an incredible ] discovery that astronomers from around the world gathered at the observatory to study the data together for several weeks.",
-   "ans": "such an incredible"
+   "ans": "such an incredible",
+   "gl": [
+    [
+     "discovery",
+     "발견"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "gather",
+     "모이다"
+    ],
+    [
+     "data",
+     "자료"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The new conference hall is [ enough large / large enough ] to hold all the delegates from the twenty countries that share the common currency, along with hundreds of journalists.",
-   "ans": "large enough"
+   "ans": "large enough",
+   "gl": [
+    [
+     "conference hall",
+     "회의장"
+    ],
+    [
+     "hold",
+     "수용하다"
+    ],
+    [
+     "delegate",
+     "대표"
+    ],
+    [
+     "share",
+     "함께 쓰다"
+    ],
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "along with",
+     "~와 함께"
+    ],
+    [
+     "journalist",
+     "기자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Few investors realize [ how quickly / how quick ] small transaction costs can add up when funds are converted between different currencies every month.",
-   "ans": "how quickly"
+   "ans": "how quickly",
+   "gl": [
+    [
+     "investor",
+     "투자자"
+    ],
+    [
+     "realize",
+     "깨닫다"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "add up",
+     "불어나다, 쌓이다"
+    ],
+    [
+     "fund",
+     "자금"
+    ],
+    [
+     "currency",
+     "통화"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Seldom <u>do investors consider</u> how much they lose to transaction costs when they convert funds between currencies, even though these costs can add up to a significant amount every year.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "lose",
+     "잃다"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "fund",
+     "자금"
+    ],
+    [
+     "currency",
+     "통화"
+    ],
+    [
+     "even though",
+     "비록 ~이지만"
+    ],
+    [
+     "add up to",
+     "(합계가) ~에 이르다"
+    ],
+    [
+     "amount",
+     "액수"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Rarely <u>the team members discussed</u> their roles openly, so nobody noticed that two people were doing the same task.",
-   "ans": "X → did the team members discuss"
+   "ans": "X → did the team members discuss",
+   "gl": [
+    [
+     "role",
+     "역할"
+    ],
+    [
+     "openly",
+     "터놓고"
+    ],
+    [
+     "notice",
+     "알아차리다"
+    ],
+    [
+     "task",
+     "일, 과제"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Only after the prototype had failed several tests <u>did the engineers realize</u> that the team lacked a stable center and that nobody was in charge of the final decision.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "fail",
+     "통과하지 못하다"
+    ],
+    [
+     "lack",
+     "~이 없다"
+    ],
+    [
+     "stable",
+     "안정된"
+    ],
+    [
+     "center",
+     "중심"
+    ],
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "final decision",
+     "최종 결정"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Not until the results were announced <u>the investors understood</u> how badly they had overestimated their chances of success.",
-   "ans": "X → did the investors understand"
+   "ans": "X → did the investors understand",
+   "gl": [
+    [
+     "result",
+     "결과"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ],
+    [
+     "badly",
+     "심하게"
+    ],
+    [
+     "chance",
+     "가능성"
+    ],
+    [
+     "success",
+     "성공"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "No sooner had the astronomer pointed the telescope at the sky <u>when</u> a bright light appeared near the constellation.",
-   "ans": "X → than"
+   "ans": "X → than",
+   "gl": [
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "point A at B",
+     "A를 B로 향하게 하다"
+    ],
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "bright",
+     "밝은"
+    ],
+    [
+     "appear",
+     "나타나다"
+    ],
+    [
+     "constellation",
+     "별자리"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Among the most significant innovations of the last century <u>is</u> the ability to send information instantly across the world.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "century",
+     "세기, 100년"
+    ],
+    [
+     "ability",
+     "능력"
+    ],
+    [
+     "information",
+     "정보"
+    ],
+    [
+     "instantly",
+     "즉시"
+    ],
+    [
+     "across the world",
+     "전 세계로"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "In the corner of the laboratory <u>was</u> several prototypes that the engineers had assembled during the previous year.",
-   "ans": "X → were"
+   "ans": "X → were",
+   "gl": [
+    [
+     "corner",
+     "구석"
+    ],
+    [
+     "laboratory",
+     "실험실"
+    ],
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "previous",
+     "이전의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "So efficient <u>was</u> the new system that the company was able to reinvest its savings in research within a year.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "be able to",
+     "~할 수 있다"
+    ],
+    [
+     "savings",
+     "절약한 돈"
+    ],
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "within a year",
+     "1년 안에"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The administrator didn’t check the data, and <u>neither the head of IT did</u>, so the error went unnoticed for weeks.",
-   "ans": "X → neither did the head of IT"
+   "ans": "X → neither did the head of IT",
+   "gl": [
+    [
+     "data",
+     "자료"
+    ],
+    [
+     "error",
+     "오류"
+    ],
+    [
+     "go unnoticed",
+     "눈에 띄지 않고 넘어가다"
+    ],
+    [
+     "for weeks",
+     "몇 주 동안"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "There <u>seem</u> to be a common belief among lottery players that their chances of winning are much higher than they are, even though the odds are printed on every ticket.",
-   "ans": "X → seems"
+   "ans": "X → seems",
+   "gl": [
+    [
+     "belief",
+     "믿음"
+    ],
+    [
+     "lottery player",
+     "복권 사는 사람"
+    ],
+    [
+     "chance of winning",
+     "당첨 확률"
+    ],
+    [
+     "odds",
+     "확률"
+    ],
+    [
+     "print",
+     "인쇄하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The professor asked the students <u>what they had learned</u> from the experiment on visual imagery that they had conducted in the laboratory last week.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "professor",
+     "교수"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "visual imagery",
+     "시각적 심상"
+    ],
+    [
+     "conduct",
+     "하다, 수행하다"
+    ],
+    [
+     "laboratory",
+     "실험실"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Nobody knows <u>what caused</u> the sudden failure of the satellite shortly after it was launched into orbit from the space center in southern France.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "sudden",
+     "갑작스러운"
+    ],
+    [
+     "failure",
+     "고장"
+    ],
+    [
+     "satellite",
+     "인공위성"
+    ],
+    [
+     "launch",
+     "쏘아 올리다"
+    ],
+    [
+     "orbit",
+     "궤도"
+    ],
+    [
+     "space center",
+     "우주 센터"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The manager wondered <u>why did the two skilled workers</u> assume that the other was in charge of the task.",
-   "ans": "X → why the two skilled workers"
+   "ans": "X → why the two skilled workers",
+   "gl": [
+    [
+     "manager",
+     "관리자, 부장"
+    ],
+    [
+     "wonder",
+     "궁금해하다"
+    ],
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "task",
+     "업무"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "<u>Who do you think</u> should be responsible for collating the test results before the product is released?",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "be responsible for",
+     "~을 책임지다"
+    ],
+    [
+     "collate",
+     "취합하다, 대조하다"
+    ],
+    [
+     "test result",
+     "시험 결과"
+    ],
+    [
+     "release",
+     "출시하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "<u>Do you think what</u> the government should do first to reduce the transaction costs of small companies?",
-   "ans": "X → What do you think"
+   "ans": "X → What do you think",
+   "gl": [
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It was <u>so complex a problem</u> that even experienced economists could not agree on how to solve it.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "experienced",
+     "경험 많은"
+    ],
+    [
+     "economist",
+     "경제학자"
+    ],
+    [
+     "agree on",
+     "~에 의견을 모으다"
+    ],
+    [
+     "solve",
+     "해결하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The conference hall was <u>enough spacious</u> to hold all the delegates who had come from more than twenty countries.",
-   "ans": "X → spacious enough"
+   "ans": "X → spacious enough",
+   "gl": [
+    [
+     "conference hall",
+     "회의장"
+    ],
+    [
+     "hold",
+     "수용하다"
+    ],
+    [
+     "delegate",
+     "대표"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Few people realize <u>how distant</u> the stars in Orion’s belt really are from our planet, even though they can easily see them at night.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "realize",
+     "깨닫다"
+    ],
+    [
+     "belt",
+     "띠, 허리띠"
+    ],
+    [
+     "planet",
+     "행성"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Under no circumstances <u>you should share</u> your password with anyone, even if the person claims to work for the bank.",
-   "ans": "X → should you share"
+   "ans": "X → should you share",
+   "gl": [
+    [
+     "password",
+     "비밀번호"
+    ],
+    [
+     "even if",
+     "비록 ~라도"
+    ],
+    [
+     "claim",
+     "주장하다"
+    ],
+    [
+     "work for",
+     "~에서 일하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Little <u>did the players know</u> that the odds of winning the national lottery were roughly one in 175 million, far lower than they had imagined.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "odds",
+     "확률"
+    ],
+    [
+     "national lottery",
+     "국가 복권"
+    ],
+    [
+     "roughly",
+     "대략"
+    ],
+    [
+     "imagine",
+     "상상하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Rarely <u>①do people stop</u> to think carefully about how they make important decisions about money, health, and safety. When they face a choice, they <u>②often rely</u> on feelings rather than numbers. Only after they lose money <u>③do they realize</u> how badly they misjudged the odds, and there <u>④seems</u> to be many reasons for this. Psychologists who study decision making want to know <u>⑤why people overestimate</u> rare events such as plane crashes.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "carefully",
+     "신중하게"
+    ],
+    [
+     "decision",
+     "결정"
+    ],
+    [
+     "face",
+     "직면하다"
+    ],
+    [
+     "rather than",
+     "~보다는"
+    ],
+    [
+     "misjudge",
+     "잘못 판단하다"
+    ],
+    [
+     "odds",
+     "확률"
+    ],
+    [
+     "psychologist",
+     "심리학자"
+    ],
+    [
+     "decision making",
+     "의사 결정"
+    ],
+    [
+     "rare",
+     "드문"
+    ],
+    [
+     "plane crash",
+     "비행기 추락 사고"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Never <u>①the company has</u> spent so much on transaction costs as it did last year. Not until the managers studied the budget <u>②did they notice</u> how much money was lost when funds were converted. So significant <u>③was</u> the loss that they decided to use a single currency, and so <u>④did</u> their main partners. Now the managers wonder <u>⑤how much they will save</u> next year if their other partners join the system.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "budget",
+     "예산"
+    ],
+    [
+     "fund",
+     "자금"
+    ],
+    [
+     "loss",
+     "손실"
+    ],
+    [
+     "single currency",
+     "단일 통화"
+    ],
+    [
+     "partner",
+     "협력사"
+    ],
+    [
+     "wonder",
+     "궁금해하다"
+    ],
+    [
+     "join",
+     "가입하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "In the center of the old observatory <u>①stands</u> a telescope that is more than a century old. Through it, several generations of astronomers <u>②have watched</u> distant stars and recorded how their light changes. Do you know <u>③how far does the light travel</u> before it reaches the lens? Few visitors realize <u>④how long</u> the journey takes, and so <u>⑤incredible</u> is the fact that many of them cannot believe it.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "century",
+     "세기, 100년"
+    ],
+    [
+     "generation",
+     "세대"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "record",
+     "기록하다"
+    ],
+    [
+     "reach",
+     "닿다, 도달하다"
+    ],
+    [
+     "lens",
+     "렌즈"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "journey",
+     "여정"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "When we assemble a team, we often assume that skilled members will make a skilled team. Hardly <u>①had</u> the new team started working on the prototype <u>②when</u> serious problems appeared in the test results. Neither the administrator nor the engineers <u>③knew</u> who was in charge of the test results. Only after a month <u>④did</u> the leader see the problem, and then the leader asked the team <u>⑤what should they do</u> to fix it.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "skilled",
+     "숙련된"
+    ],
+    [
+     "work on",
+     "~을 작업하다"
+    ],
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "serious",
+     "심각한"
+    ],
+    [
+     "appear",
+     "나타나다"
+    ],
+    [
+     "test result",
+     "시험 결과"
+    ],
+    [
+     "engineer",
+     "기술자"
+    ],
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "leader",
+     "지도자, 책임자"
+    ],
+    [
+     "fix",
+     "고치다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "There <u>①are</u> many barriers to trade between countries, and transaction costs are among the most significant. Many small companies that sell their products abroad want to know <u>②how can they reduce</u> these costs. Only by using a common currency <u>③can they save</u> a large amount of money. So great <u>④are</u> the savings that the companies can reinvest them in innovation, which <u>⑤benefits</u> the whole economy.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "barrier",
+     "장벽"
+    ],
+    [
+     "trade",
+     "무역"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "abroad",
+     "해외에"
+    ],
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "amount",
+     "액수"
+    ],
+    [
+     "savings",
+     "절약한 돈"
+    ],
+    [
+     "economy",
+     "경제"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Humans excel at visual imagery, and this ability has helped our species survive for thousands of years. Inside our brains <u>①is</u> a model of the world in which we can rehearse future actions. Little <u>②did</u> early scientists know that the brain uses the same regions to imagine a scene as to see one. Do you know <u>③why is this ability</u> limited even though it is so useful for planning? Not until we feel hungry <u>④do we notice</u> that imagining a feast is not enough, and <u>⑤such a wise limit</u> keeps us alive.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "visual imagery",
+     "시각적 심상"
+    ],
+    [
+     "species",
+     "종(種)"
+    ],
+    [
+     "survive",
+     "살아남다"
+    ],
+    [
+     "model",
+     "모형"
+    ],
+    [
+     "region",
+     "부위, 영역"
+    ],
+    [
+     "scene",
+     "장면"
+    ],
+    [
+     "planning",
+     "계획 세우기"
+    ],
+    [
+     "feast",
+     "잔치 음식"
+    ],
+    [
+     "alive",
+     "살아 있는"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Low-probability events, such as winning the lottery, <u>①tend</u> to factor more into our decisions than they should. Rarely <u>②do</u> lottery players consider the real odds, and few of them know <u>③how small</u> the chance of winning is. There <u>④are</u> many studies on this, and in one of them the researchers asked <u>⑤why did people</u> buy so many tickets.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "low-probability event",
+     "일어날 확률이 낮은 일"
+    ],
+    [
+     "factor into",
+     "~에 영향을 미치다"
+    ],
+    [
+     "decision",
+     "결정"
+    ],
+    [
+     "lottery player",
+     "복권 사는 사람"
+    ],
+    [
+     "consider",
+     "고려하다"
+    ],
+    [
+     "odds",
+     "확률"
+    ],
+    [
+     "chance of winning",
+     "당첨 확률"
+    ],
+    [
+     "study",
+     "연구"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "At the edge of the small town <u>①stand</u> an old library that was built by the town’s founder. Inside it <u>②are</u> thousands of books that were donated by local families over the past two centuries. Never <u>③have</u> the townspeople allowed it to close, and so important <u>④is</u> the library to them that they raise money for it every year. Visitors who come from other cities often ask the librarian <u>⑤how old</u> the building really is.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "edge",
+     "가장자리"
+    ],
+    [
+     "founder",
+     "설립자"
+    ],
+    [
+     "donate",
+     "기증하다"
+    ],
+    [
+     "local",
+     "지역의"
+    ],
+    [
+     "century",
+     "세기, 100년"
+    ],
+    [
+     "townspeople",
+     "마을 사람들"
+    ],
+    [
+     "allow A to",
+     "A가 ~하게 놓아두다"
+    ],
+    [
+     "raise money",
+     "모금하다"
+    ],
+    [
+     "librarian",
+     "사서"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Our brains <u>①evolved</u> the ability to create a mental model of the world. Only in this model <u>②can we</u> rehearse forthcoming actions without the risks of doing them in the real world. If such models were perfect, we would have no reason to find real food, and neither <u>③would</u> any other animal. <u>④Do you think what would</u> happen to a hungry animal that could satisfy itself with imagination alone? Few people realize <u>⑤how quickly</u> such an animal would starve in the wild.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "mental model",
+     "마음속 모형"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "perfect",
+     "완벽한"
+    ],
+    [
+     "satisfy",
+     "만족시키다"
+    ],
+    [
+     "imagination",
+     "상상(력)"
+    ],
+    [
+     "starve",
+     "굶어 죽다"
+    ],
+    [
+     "in the wild",
+     "야생에서"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "The light from distant stars <u>①takes</u> hundreds or even thousands of years to reach our planet. When we look at Betelgeuse, so far away <u>②the star is</u> that we see it as it was six hundred years ago. Beyond it <u>③lie</u> the even more distant stars in Orion’s belt, whose light left them a thousand years ago. Few people realize <u>④how much</u> history is stored in starlight, and <u>⑤such a gift</u> helps us understand the universe.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "reach",
+     "도달하다"
+    ],
+    [
+     "planet",
+     "행성"
+    ],
+    [
+     "beyond",
+     "~ 너머에"
+    ],
+    [
+     "belt",
+     "띠, 허리띠"
+    ],
+    [
+     "history",
+     "역사"
+    ],
+    [
+     "store",
+     "저장하다"
+    ],
+    [
+     "starlight",
+     "별빛"
+    ],
+    [
+     "universe",
+     "우주"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Seldom [ economists have seen / have economists seen ] such a sudden drop in the value of the national currency, which unsettled even the most experienced fiscal experts.",
-   "ans": "have economists seen"
+   "ans": "have economists seen",
+   "gl": [
+    [
+     "sudden",
+     "갑작스러운"
+    ],
+    [
+     "drop",
+     "하락"
+    ],
+    [
+     "value",
+     "가치"
+    ],
+    [
+     "national currency",
+     "국가 통화"
+    ],
+    [
+     "unsettle",
+     "불안하게 하다"
+    ],
+    [
+     "experienced",
+     "경험 많은"
+    ],
+    [
+     "fiscal expert",
+     "재정 전문가"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Not only [ the startup missed / did the startup miss ] the deadline for the prototype, but it also exceeded its budget by nearly forty percent, which seriously damaged its credibility with investors.",
-   "ans": "did the startup miss"
+   "ans": "did the startup miss",
+   "gl": [
+    [
+     "deadline",
+     "마감 기한"
+    ],
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "exceed",
+     "초과하다"
+    ],
+    [
+     "budget",
+     "예산"
+    ],
+    [
+     "nearly",
+     "거의"
+    ],
+    [
+     "seriously",
+     "심각하게"
+    ],
+    [
+     "credibility",
+     "신뢰(도)"
+    ],
+    [
+     "investor",
+     "투자자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Never before [ had so many entrepreneurs applied / so many entrepreneurs had applied ] for government funding as during the first year of the new program for young business owners.",
-   "ans": "had so many entrepreneurs applied"
+   "ans": "had so many entrepreneurs applied",
+   "gl": [
+    [
+     "government funding",
+     "정부 자금 지원"
+    ],
+    [
+     "program",
+     "사업, 프로그램"
+    ],
+    [
+     "business owner",
+     "사업주"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Only when the members of the team shared their progress every morning [ did the manager discover / the manager discovered ] that two of them had been doing the same task.",
-   "ans": "did the manager discover"
+   "ans": "did the manager discover",
+   "gl": [
+    [
+     "share",
+     "공유하다"
+    ],
+    [
+     "progress",
+     "진행 상황"
+    ],
+    [
+     "task",
+     "업무"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Only by observing the sky from the mountain observatory for several years [ the astronomers were able to record / were the astronomers able to record ] the faint light of the distant comet.",
-   "ans": "were the astronomers able to record"
+   "ans": "were the astronomers able to record",
+   "gl": [
+    [
+     "observe",
+     "관찰하다"
+    ],
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "faint",
+     "희미한"
+    ],
+    [
+     "comet",
+     "혜성"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Only then [ did the lottery players realize / the lottery players realized ] that their brains had been treating a tiny chance as a real possibility, according to a study on intuition and risk.",
-   "ans": "did the lottery players realize"
+   "ans": "did the lottery players realize",
+   "gl": [
+    [
+     "treat A as B",
+     "A를 B로 여기다"
+    ],
+    [
+     "tiny",
+     "아주 작은"
+    ],
+    [
+     "possibility",
+     "가능성"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "intuition",
+     "직관"
+    ],
+    [
+     "risk",
+     "위험"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Not until the two neighboring countries agreed to use a common currency [ their companies’ profits began / did their companies’ profits begin ] to grow faster than those of their competitors.",
-   "ans": "did their companies’ profits begin"
+   "ans": "did their companies’ profits begin",
+   "gl": [
+    [
+     "neighboring",
+     "이웃한"
+    ],
+    [
+     "agree to",
+     "~하기로 합의하다"
+    ],
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "competitor",
+     "경쟁자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "No sooner had the new telescope been switched on [ when / than ] it captured light from a galaxy so distant that astronomers had considered it invisible.",
-   "ans": "than"
+   "ans": "than",
+   "gl": [
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "switch on",
+     "켜다"
+    ],
+    [
+     "capture",
+     "포착하다"
+    ],
+    [
+     "galaxy",
+     "은하"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "consider",
+     "여기다"
+    ],
+    [
+     "invisible",
+     "보이지 않는"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Hardly had the merger between the two banks been announced [ than / when ] their share prices rose sharply, reaching an unprecedented level within a few hours.",
-   "ans": "when"
+   "ans": "when",
+   "gl": [
+    [
+     "merger",
+     "합병"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ],
+    [
+     "share price",
+     "주가"
+    ],
+    [
+     "rise sharply",
+     "급등하다"
+    ],
+    [
+     "reach",
+     "도달하다"
+    ],
+    [
+     "unprecedented",
+     "전례 없는"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "At the bottom of the drawer in the old wooden desk [ was / were ] a bundle of letters written by a famous astronomer to her young students.",
-   "ans": "was"
+   "ans": "was",
+   "gl": [
+    [
+     "drawer",
+     "서랍"
+    ],
+    [
+     "wooden",
+     "나무로 된"
+    ],
+    [
+     "bundle",
+     "묶음"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Far beyond the stars of Orion’s belt [ lie / lies ] countless galaxies whose light began its journey long before humans existed, according to astronomers.",
-   "ans": "lie"
+   "ans": "lie",
+   "gl": [
+    [
+     "belt",
+     "띠, 허리띠"
+    ],
+    [
+     "countless",
+     "셀 수 없이 많은"
+    ],
+    [
+     "galaxy",
+     "은하"
+    ],
+    [
+     "journey",
+     "여정"
+    ],
+    [
+     "long before",
+     "훨씬 전에"
+    ],
+    [
+     "exist",
+     "존재하다"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "On the wall behind the manager’s desk [ hangs / hang ] a large chart showing how each member of the team was expected to interact with the others.",
-   "ans": "hangs"
+   "ans": "hangs",
+   "gl": [
+    [
+     "behind",
+     "~ 뒤에"
+    ],
+    [
+     "manager",
+     "관리자"
+    ],
+    [
+     "chart",
+     "도표"
+    ],
+    [
+     "be expected to",
+     "~하기로 되어 있다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "So persuasive [ the young entrepreneur’s presentation was / was the young entrepreneur’s presentation ] that the investors, who had rejected dozens of similar proposals that year, agreed to fund the project on the spot.",
-   "ans": "was the young entrepreneur’s presentation"
+   "ans": "was the young entrepreneur’s presentation",
+   "gl": [
+    [
+     "persuasive",
+     "설득력 있는"
+    ],
+    [
+     "investor",
+     "투자자"
+    ],
+    [
+     "reject",
+     "거절하다"
+    ],
+    [
+     "dozens of",
+     "수십 개의"
+    ],
+    [
+     "similar",
+     "비슷한"
+    ],
+    [
+     "proposal",
+     "제안(서)"
+    ],
+    [
+     "fund",
+     "자금을 대다"
+    ],
+    [
+     "on the spot",
+     "그 자리에서"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Buried beneath the floor of the abandoned observatory [ was / were ] two old telescopes that had been missing since the war.",
-   "ans": "were"
+   "ans": "were",
+   "gl": [
+    [
+     "bury",
+     "묻다"
+    ],
+    [
+     "beneath",
+     "~ 아래에"
+    ],
+    [
+     "abandoned",
+     "버려진"
+    ],
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "missing",
+     "사라진, 행방불명된"
+    ],
+    [
+     "war",
+     "전쟁"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Equally important for a successful team [ is / are ] the ability of its members to communicate openly and to admit their own mistakes.",
-   "ans": "is"
+   "ans": "is",
+   "gl": [
+    [
+     "successful",
+     "성공적인"
+    ],
+    [
+     "ability",
+     "능력"
+    ],
+    [
+     "communicate",
+     "의사소통하다"
+    ],
+    [
+     "openly",
+     "터놓고"
+    ],
+    [
+     "admit",
+     "인정하다"
+    ],
+    [
+     "mistake",
+     "실수"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The first prototype did not pass the safety test, and [ so did / neither did ] the second one, which the engineers had deliberately simplified in order to save time and money.",
-   "ans": "neither did"
+   "ans": "neither did",
+   "gl": [
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "pass",
+     "통과하다"
+    ],
+    [
+     "safety test",
+     "안전 검사"
+    ],
+    [
+     "deliberately",
+     "일부러"
+    ],
+    [
+     "simplify",
+     "단순화하다"
+    ],
+    [
+     "in order to",
+     "~하기 위해"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Professional investors tend to overestimate the chances of rare successes, and [ so are / so do ] ordinary people who buy lottery tickets every week, according to several empirical studies.",
-   "ans": "so do"
+   "ans": "so do",
+   "gl": [
+    [
+     "professional investor",
+     "전문 투자자"
+    ],
+    [
+     "tend to",
+     "~하는 경향이 있다"
+    ],
+    [
+     "rare",
+     "드문"
+    ],
+    [
+     "success",
+     "성공"
+    ],
+    [
+     "ordinary",
+     "평범한"
+    ],
+    [
+     "lottery ticket",
+     "복권"
+    ],
+    [
+     "empirical",
+     "실증적인, 경험적인"
+    ],
+    [
+     "study",
+     "연구"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The astronomer had never seen such a bright comet before, and [ neither had / neither did ] any of her colleagues at the observatory.",
-   "ans": "neither had"
+   "ans": "neither had",
+   "gl": [
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "comet",
+     "혜성"
+    ],
+    [
+     "colleague",
+     "동료"
+    ],
+    [
+     "observatory",
+     "천문대"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ seems / seem ] to be a widespread belief among novice investors that past success guarantees future profits.",
-   "ans": "seems"
+   "ans": "seems",
+   "gl": [
+    [
+     "widespread",
+     "널리 퍼진"
+    ],
+    [
+     "belief",
+     "믿음"
+    ],
+    [
+     "novice investor",
+     "초보 투자자"
+    ],
+    [
+     "past",
+     "과거의"
+    ],
+    [
+     "guarantee",
+     "보장하다"
+    ],
+    [
+     "profit",
+     "이익"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "There [ are / is ] a number of reasons why a team of talented individuals can still fail to produce good results, even when the collaboration among them seems smooth.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "talented",
+     "재능 있는"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "fail to",
+     "~하지 못하다"
+    ],
+    [
+     "produce",
+     "내다"
+    ],
+    [
+     "collaboration",
+     "협력"
+    ],
+    [
+     "smooth",
+     "순조로운"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Here [ is / are ] the results of the survey on consumer confidence that the committee requested before the meeting on monetary policy.",
-   "ans": "are"
+   "ans": "are",
+   "gl": [
+    [
+     "survey",
+     "설문 조사"
+    ],
+    [
+     "consumer confidence",
+     "소비자 신뢰"
+    ],
+    [
+     "committee",
+     "위원회"
+    ],
+    [
+     "request",
+     "요청하다"
+    ],
+    [
+     "monetary policy",
+     "통화 정책"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The committee wanted to know [ how much money had the company spent / how much money the company had spent ] on the failed project before it was finally canceled last spring.",
-   "ans": "how much money the company had spent"
+   "ans": "how much money the company had spent",
+   "gl": [
+    [
+     "committee",
+     "위원회"
+    ],
+    [
+     "failed",
+     "실패한"
+    ],
+    [
+     "cancel",
+     "취소하다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Using sophisticated brain-imaging technology, researchers are still trying to find out [ why the brain uses / why does the brain use ] the same regions for imagining a scene and for actually seeing one.",
-   "ans": "why the brain uses"
+   "ans": "why the brain uses",
+   "gl": [
+    [
+     "sophisticated",
+     "정교한"
+    ],
+    [
+     "brain-imaging technology",
+     "뇌 영상 기술"
+    ],
+    [
+     "try to",
+     "~하려고 애쓰다"
+    ],
+    [
+     "find out",
+     "알아내다"
+    ],
+    [
+     "region",
+     "부위, 영역"
+    ],
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "scene",
+     "장면"
+    ],
+    [
+     "actually",
+     "실제로"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Nobody could tell the worried investors [ what / whether ] the new currency would actually reduce their transaction costs in the long run or simply increase the government’s deficit.",
-   "ans": "whether"
+   "ans": "whether",
+   "gl": [
+    [
+     "worried",
+     "걱정하는"
+    ],
+    [
+     "investor",
+     "투자자"
+    ],
+    [
+     "currency",
+     "통화"
+    ],
+    [
+     "actually",
+     "실제로"
+    ],
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "in the long run",
+     "장기적으로"
+    ],
+    [
+     "simply",
+     "그저"
+    ],
+    [
+     "increase",
+     "늘리다"
+    ],
+    [
+     "government",
+     "정부"
+    ],
+    [
+     "deficit",
+     "적자"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ Do you suppose how long / How long do you suppose ] it will take for the economies that share the new currency to recover from the recession?",
-   "ans": "How long do you suppose"
+   "ans": "How long do you suppose",
+   "gl": [
+    [
+     "economy",
+     "경제"
+    ],
+    [
+     "share",
+     "함께 쓰다"
+    ],
+    [
+     "currency",
+     "통화"
+    ],
+    [
+     "recover from",
+     "~에서 회복하다"
+    ],
+    [
+     "recession",
+     "불경기"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "[ What do you believe / Do you believe what ] the most important quality of a team leader is when a project begins to fall apart, honesty or intelligence?",
-   "ans": "What do you believe"
+   "ans": "What do you believe",
+   "gl": [
+    [
+     "quality",
+     "자질"
+    ],
+    [
+     "team leader",
+     "팀장"
+    ],
+    [
+     "fall apart",
+     "무너지다"
+    ],
+    [
+     "honesty",
+     "정직"
+    ],
+    [
+     "intelligence",
+     "지능"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Can you tell me [ when the comet will appear / when will the comet appear ] so that I can watch it with my students from the roof of the school?",
-   "ans": "when the comet will appear"
+   "ans": "when the comet will appear",
+   "gl": [
+    [
+     "tell",
+     "알려 주다"
+    ],
+    [
+     "roof",
+     "옥상, 지붕"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The final match turned out to be [ so an exciting game / such an exciting game ] that the fans who had left early regretted missing the last ten minutes.",
-   "ans": "such an exciting game"
+   "ans": "such an exciting game",
+   "gl": [
+    [
+     "final match",
+     "결승전"
+    ],
+    [
+     "turn out to be",
+     "~로 판명되다"
+    ],
+    [
+     "fan",
+     "팬"
+    ],
+    [
+     "regret",
+     "후회하다"
+    ],
+    [
+     "miss",
+     "놓치다"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "The new observatory is [ sensitive enough / enough sensitive ] to detect the faint light of galaxies billions of light-years away, which older telescopes could never see.",
-   "ans": "sensitive enough"
+   "ans": "sensitive enough",
+   "gl": [
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "detect",
+     "감지하다"
+    ],
+    [
+     "faint",
+     "희미한"
+    ],
+    [
+     "galaxy",
+     "은하"
+    ],
+    [
+     "billions of",
+     "수십억의"
+    ],
+    [
+     "light-year",
+     "광년"
+    ]
+   ]
   },
   {
    "k": "pick",
    "q": "Few people realize [ how skilled / how skillfully ] their brains are at creating vivid images of events that have not happened yet, a capability that even the most advanced computers struggle to match.",
-   "ans": "how skilled"
+   "ans": "how skilled",
+   "gl": [
+    [
+     "create",
+     "만들어 내다"
+    ],
+    [
+     "vivid",
+     "생생한"
+    ],
+    [
+     "image",
+     "이미지"
+    ],
+    [
+     "capability",
+     "능력"
+    ],
+    [
+     "advanced",
+     "발전된"
+    ],
+    [
+     "struggle to",
+     "~하려고 애쓰다"
+    ],
+    [
+     "match",
+     "따라잡다, 필적하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Rarely <u>has the company</u> admitted in public that its own managers were responsible for the failure of a major project.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "admit",
+     "인정하다"
+    ],
+    [
+     "in public",
+     "공개적으로"
+    ],
+    [
+     "manager",
+     "관리자"
+    ],
+    [
+     "be responsible for",
+     "~에 책임이 있다"
+    ],
+    [
+     "failure",
+     "실패"
+    ],
+    [
+     "major",
+     "주요한"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Never <u>the investors had</u> lost so much money in a single day as they did when the currency suddenly collapsed.",
-   "ans": "X → had the investors"
+   "ans": "X → had the investors",
+   "gl": [
+    [
+     "single",
+     "단 하나의"
+    ],
+    [
+     "currency",
+     "통화"
+    ],
+    [
+     "suddenly",
+     "갑자기"
+    ],
+    [
+     "collapse",
+     "폭락하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Only after the data had been checked by three different experts <u>was the report</u> sent to the minister of finance, who insisted on strict criteria for accuracy.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "data",
+     "자료"
+    ],
+    [
+     "expert",
+     "전문가"
+    ],
+    [
+     "minister of finance",
+     "재무 장관"
+    ],
+    [
+     "insist on",
+     "~을 고집하다"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "criteria",
+     "기준"
+    ],
+    [
+     "accuracy",
+     "정확성"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Only by working closely together <u>the two teams could</u> finish the prototype before the deadline set by the client.",
-   "ans": "X → could the two teams"
+   "ans": "X → could the two teams",
+   "gl": [
+    [
+     "closely",
+     "긴밀히"
+    ],
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "deadline",
+     "마감 기한"
+    ],
+    [
+     "set",
+     "정하다"
+    ],
+    [
+     "client",
+     "고객, 의뢰인"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Not until the comet appeared in the night sky <u>did most people believe</u> the astronomers’ prediction about its return.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "comet",
+     "혜성"
+    ],
+    [
+     "appear",
+     "나타나다"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "prediction",
+     "예측"
+    ],
+    [
+     "return",
+     "돌아옴, 귀환"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Hardly had the lottery results been announced <u>than</u> the phones at the ticket office began to ring nonstop.",
-   "ans": "X → when"
+   "ans": "X → when",
+   "gl": [
+    [
+     "lottery",
+     "복권"
+    ],
+    [
+     "result",
+     "(추첨) 결과"
+    ],
+    [
+     "announce",
+     "발표하다"
+    ],
+    [
+     "ticket office",
+     "매표소"
+    ],
+    [
+     "nonstop",
+     "쉬지 않고"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Inside the glass case at the entrance of the museum <u>lies</u> a meteorite that fell to Earth in the Middle Ages.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "glass case",
+     "유리 진열장"
+    ],
+    [
+     "entrance",
+     "입구"
+    ],
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "meteorite",
+     "운석"
+    ],
+    [
+     "the Middle Ages",
+     "중세"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Behind the old observatory on the hill <u>stands</u> two tall trees that were planted by the first astronomer who worked there.",
-   "ans": "X → stand"
+   "ans": "X → stand",
+   "gl": [
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "So vivid <u>were the images</u> in the patient’s mind that she could describe the room in great detail with her eyes closed.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "vivid",
+     "생생한"
+    ],
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "describe",
+     "묘사하다"
+    ],
+    [
+     "in great detail",
+     "아주 자세히"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Attached to the final report <u>was</u> several charts showing how transaction costs had fallen after the currency was unified.",
-   "ans": "X → were"
+   "ans": "X → were",
+   "gl": [
+    [
+     "attach A to B",
+     "A를 B에 첨부하다"
+    ],
+    [
+     "final report",
+     "최종 보고서"
+    ],
+    [
+     "chart",
+     "도표"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "fall",
+     "떨어지다"
+    ],
+    [
+     "currency",
+     "통화"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The new employees were not familiar with the system, and <u>neither was the manager</u>, who had joined the company only a week earlier.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "employee",
+     "직원"
+    ],
+    [
+     "be familiar with",
+     "~에 익숙하다"
+    ],
+    [
+     "join",
+     "입사하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The first team finished the difficult task on time, and <u>so the second team did</u>, despite having far fewer members.",
-   "ans": "X → so did the second team"
+   "ans": "X → so did the second team",
+   "gl": [
+    [
+     "task",
+     "일, 과제"
+    ],
+    [
+     "on time",
+     "제시간에"
+    ],
+    [
+     "despite",
+     "~에도 불구하고"
+    ],
+    [
+     "far fewer",
+     "훨씬 더 적은"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "There <u>are</u> little doubt among economists that a common currency lowers the cost of trade between neighboring countries.",
-   "ans": "X → is"
+   "ans": "X → is",
+   "gl": [
+    [
+     "doubt",
+     "의심"
+    ],
+    [
+     "economist",
+     "경제학자"
+    ],
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "lower",
+     "낮추다"
+    ],
+    [
+     "trade",
+     "무역"
+    ],
+    [
+     "neighboring",
+     "이웃한"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "There <u>seem</u> to be several explanations for why people buy more lottery tickets when the prize grows larger, according to researchers who study consumer behavior.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "explanation",
+     "설명"
+    ],
+    [
+     "lottery ticket",
+     "복권"
+    ],
+    [
+     "prize",
+     "상금"
+    ],
+    [
+     "according to",
+     "~에 따르면"
+    ],
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "consumer behavior",
+     "소비자 행동"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "The teacher asked the students <u>how far the light from Betelgeuse had traveled</u> before it reached their eyes.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "reach",
+     "도달하다"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Scientists still do not know exactly <u>what does the brain do</u> when it creates a picture of an event that has never happened.",
-   "ans": "X → what the brain does"
+   "ans": "X → what the brain does",
+   "gl": [
+    [
+     "exactly",
+     "정확히"
+    ],
+    [
+     "create",
+     "만들어 내다"
+    ],
+    [
+     "event",
+     "일, 사건"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "<u>What do you think</u> would happen if every member of the team assumed that someone else was in charge?",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "member",
+     "구성원"
+    ],
+    [
+     "in charge",
+     "책임을 맡은"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "<u>Do you suppose why</u> so many talented people fail when they are put together on a single team?",
-   "ans": "X → Why do you suppose"
+   "ans": "X → Why do you suppose",
+   "gl": [
+    [
+     "talented",
+     "재능 있는"
+    ],
+    [
+     "fail",
+     "실패하다"
+    ],
+    [
+     "put together",
+     "한데 모으다"
+    ],
+    [
+     "single",
+     "하나의"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "It was <u>such a rare event</u> that people from all over the country traveled to the mountains to watch it together.",
-   "ans": "O"
+   "ans": "O",
+   "gl": [
+    [
+     "travel",
+     "이동하다"
+    ],
+    [
+     "from all over the country",
+     "전국 각지에서"
+    ]
+   ]
   },
   {
    "k": "ox",
    "q": "Few novice investors understand <u>how quick</u> small fees can grow into a significant amount over many years, especially when inflation is high.",
-   "ans": "X → how quickly"
+   "ans": "X → how quickly",
+   "gl": [
+    [
+     "novice investor",
+     "초보 투자자"
+    ],
+    [
+     "fee",
+     "수수료"
+    ],
+    [
+     "grow into",
+     "~로 불어나다"
+    ],
+    [
+     "amount",
+     "액수"
+    ],
+    [
+     "especially",
+     "특히"
+    ],
+    [
+     "inflation",
+     "물가 상승"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Rarely <u>①does a team of talented people</u> fail because of a lack of skill alone. More often, the problem lies in how the members interact, and there <u>②are</u> many examples of this in business history. Only after a project collapses <u>③the managers realize</u> that nobody was in charge of the overall view. Not until they study what went wrong <u>④do they understand</u> how important cooperation is, and few of them can explain <u>⑤why they ignored</u> the warning signs.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "lack of",
+     "~의 부족"
+    ],
+    [
+     "skill",
+     "기술"
+    ],
+    [
+     "lie in",
+     "~에 있다"
+    ],
+    [
+     "business history",
+     "경영의 역사"
+    ],
+    [
+     "collapse",
+     "무너지다"
+    ],
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "overall view",
+     "전체적인 시야"
+    ],
+    [
+     "go wrong",
+     "잘못되다"
+    ],
+    [
+     "cooperation",
+     "협력"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "warning sign",
+     "경고 신호"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "So vivid <u>①the mental images are</u> that we can rehearse future actions in our minds before doing them. Inside our heads <u>②is</u> a model of the world in which mistakes cost nothing. A picture of a meal cannot fill an empty stomach, however, and neither <u>③can</u> a vivid memory of one. Have you ever wondered <u>④why evolution</u> made our imagination less real than reality? Few people realize <u>⑤how important</u> this limit is for the survival of humans and other animals.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "vivid",
+     "생생한"
+    ],
+    [
+     "model",
+     "모형"
+    ],
+    [
+     "mistake",
+     "실수"
+    ],
+    [
+     "cost",
+     "(비용이) 들다"
+    ],
+    [
+     "meal",
+     "식사"
+    ],
+    [
+     "fill",
+     "채우다"
+    ],
+    [
+     "empty stomach",
+     "빈속"
+    ],
+    [
+     "however",
+     "그러나"
+    ],
+    [
+     "memory",
+     "기억"
+    ],
+    [
+     "wonder",
+     "궁금해하다"
+    ],
+    [
+     "imagination",
+     "상상력"
+    ],
+    [
+     "reality",
+     "현실"
+    ],
+    [
+     "limit",
+     "한계"
+    ],
+    [
+     "survival",
+     "생존"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Investors who buy risky stocks <u>①are</u> often more confident than the numbers justify. Seldom <u>②do they stop</u> to calculate the real chance of losing money before they invest. There <u>③seems</u> to be a strong tendency in the human mind to remember rare successes and forget common failures. Economists have long asked <u>④why do investors</u> ignore such simple facts, and so <u>⑤have</u> many psychologists who study decision making.",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "risky stock",
+     "위험한 주식"
+    ],
+    [
+     "confident",
+     "자신 있는"
+    ],
+    [
+     "justify",
+     "정당화하다, 뒷받침하다"
+    ],
+    [
+     "calculate",
+     "계산하다"
+    ],
+    [
+     "invest",
+     "투자하다"
+    ],
+    [
+     "lose money",
+     "돈을 잃다"
+    ],
+    [
+     "tendency",
+     "경향"
+    ],
+    [
+     "rare",
+     "드문"
+    ],
+    [
+     "common",
+     "흔한"
+    ],
+    [
+     "failure",
+     "실패"
+    ],
+    [
+     "economist",
+     "경제학자"
+    ],
+    [
+     "ignore",
+     "무시하다"
+    ],
+    [
+     "psychologist",
+     "심리학자"
+    ],
+    [
+     "decision making",
+     "의사 결정"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Many barriers to trade exist not because of a lack of customers but because of high transaction costs. Not only <u>①do companies pay</u> for exchanging money, but they also pay for converting and hedging funds. Only by using a common currency <u>②companies can avoid</u> many of these costs. So great <u>③are</u> the savings that firms can reinvest them in research and innovation every year. Few business owners realize <u>④how much</u> they lose each year, and the government wants to know <u>⑤whether a new currency</u> would help them.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "barrier",
+     "장벽"
+    ],
+    [
+     "trade",
+     "무역"
+    ],
+    [
+     "exist",
+     "존재하다"
+    ],
+    [
+     "lack of",
+     "~의 부족"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "exchange",
+     "환전하다, 교환하다"
+    ],
+    [
+     "hedge",
+     "(위험을) 피하다, 헤지하다"
+    ],
+    [
+     "fund",
+     "자금"
+    ],
+    [
+     "savings",
+     "절약한 돈"
+    ],
+    [
+     "firm",
+     "회사"
+    ],
+    [
+     "research",
+     "연구"
+    ],
+    [
+     "business owner",
+     "사업주"
+    ],
+    [
+     "government",
+     "정부"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "When we look at the stars at night, we are actually looking back in time. Among the stars we can see tonight <u>①are</u> some whose light left them centuries ago. Never <u>②have astronomers</u> been able to see the present state of these distant stars directly. So long <u>③is</u> the journey of starlight that Betelgeuse appears to us as it was more than six hundred years ago. Do you know <u>④how long</u> the light from the stars in Orion’s belt has been traveling? It has traveled for at least a thousand years, and it is <u>⑤so an incredible fact</u> that many people find it hard to believe.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "look back in time",
+     "과거를 돌아보다"
+    ],
+    [
+     "century",
+     "세기, 100년"
+    ],
+    [
+     "present state",
+     "현재 상태"
+    ],
+    [
+     "directly",
+     "직접"
+    ],
+    [
+     "journey",
+     "여정"
+    ],
+    [
+     "starlight",
+     "별빛"
+    ],
+    [
+     "appear",
+     "보이다"
+    ],
+    [
+     "belt",
+     "띠, 허리띠"
+    ],
+    [
+     "at least",
+     "적어도"
+    ],
+    [
+     "find it hard to",
+     "~하기 어렵다고 여기다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Under no circumstances <u>①managers should assume</u> that a team of skilled individuals will automatically work well together. Only when each member knows his or her role <u>②can the team</u> avoid confusion. On the wall of the team’s office <u>③hangs</u> a clear plan that shows who is responsible for each task. Equally important <u>④is</u> regular communication, and few leaders realize <u>⑤how often</u> problems arise from simple misunderstandings.",
-   "ans": "①"
+   "ans": "①",
+   "gl": [
+    [
+     "under no circumstances",
+     "어떤 경우에도 ~않다"
+    ],
+    [
+     "skilled",
+     "숙련된"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "automatically",
+     "저절로, 자동으로"
+    ],
+    [
+     "role",
+     "역할"
+    ],
+    [
+     "confusion",
+     "혼란"
+    ],
+    [
+     "be responsible for",
+     "~을 맡다"
+    ],
+    [
+     "task",
+     "업무"
+    ],
+    [
+     "equally",
+     "똑같이, 마찬가지로"
+    ],
+    [
+     "regular",
+     "정기적인"
+    ],
+    [
+     "communication",
+     "의사소통"
+    ],
+    [
+     "arise from",
+     "~에서 생기다"
+    ],
+    [
+     "misunderstanding",
+     "오해"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Hardly <u>①had</u> the investors heard the news of the merger when share prices began to rise. Not until the next morning <u>②did</u> they learn that the deal had been canceled. Seldom <u>③has</u> the stock market experienced such a sudden and dramatic change in mood within a single day. Many investors <u>④were</u> furious that day, and so were the managers who had made the announcement. The analysts later asked <u>⑤why did the managers</u> announce the merger before the contract was signed.",
-   "ans": "⑤"
+   "ans": "⑤",
+   "gl": [
+    [
+     "merger",
+     "합병"
+    ],
+    [
+     "share price",
+     "주가"
+    ],
+    [
+     "deal",
+     "거래"
+    ],
+    [
+     "cancel",
+     "취소하다"
+    ],
+    [
+     "stock market",
+     "주식 시장"
+    ],
+    [
+     "experience",
+     "겪다"
+    ],
+    [
+     "sudden",
+     "갑작스러운"
+    ],
+    [
+     "dramatic",
+     "극적인"
+    ],
+    [
+     "mood",
+     "분위기"
+    ],
+    [
+     "furious",
+     "몹시 화난"
+    ],
+    [
+     "announcement",
+     "발표"
+    ],
+    [
+     "analyst",
+     "분석가"
+    ],
+    [
+     "contract",
+     "계약"
+    ],
+    [
+     "sign",
+     "서명하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Our brains developed the ability to imagine forthcoming actions without taking any real risks. Only in our imagination <u>①can we</u> make mistakes that cost us absolutely nothing. Little <u>②did</u> early scientists suspect that imagining a scene uses the same brain regions as seeing one. Do you know <u>③how does the brain create</u> such detailed pictures of things that do not exist? So detailed <u>④are</u> these pictures that we can practice difficult tasks in our minds, and few people realize <u>⑤how much</u> athletes rely on this skill.",
-   "ans": "③"
+   "ans": "③",
+   "gl": [
+    [
+     "develop",
+     "발달시키다"
+    ],
+    [
+     "take risks",
+     "위험을 무릅쓰다"
+    ],
+    [
+     "make mistakes",
+     "실수하다"
+    ],
+    [
+     "absolutely",
+     "전혀(nothing과 함께)"
+    ],
+    [
+     "suspect",
+     "짐작하다"
+    ],
+    [
+     "region",
+     "부위, 영역"
+    ],
+    [
+     "scene",
+     "장면"
+    ],
+    [
+     "exist",
+     "존재하다"
+    ],
+    [
+     "detailed",
+     "자세한"
+    ],
+    [
+     "practice",
+     "연습하다"
+    ],
+    [
+     "athlete",
+     "운동선수"
+    ],
+    [
+     "rely on",
+     "~에 의존하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Every night, our telescopes <u>①collect</u> light that left its source long before the Earth existed. Only by studying such ancient light <u>②astronomers can learn</u> about the early history of the universe. Among the most distant objects ever observed <u>③are</u> galaxies whose light began its journey billions of years ago. Not only <u>④does this light</u> show us the past, but it also helps scientists predict the future of the universe. It is <u>⑤such a remarkable</u> tool that astronomers often call it a time machine.",
-   "ans": "②"
+   "ans": "②",
+   "gl": [
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "source",
+     "근원, 출처"
+    ],
+    [
+     "long before",
+     "훨씬 전에"
+    ],
+    [
+     "ancient",
+     "아주 오래된"
+    ],
+    [
+     "universe",
+     "우주"
+    ],
+    [
+     "object",
+     "천체"
+    ],
+    [
+     "observe",
+     "관측하다"
+    ],
+    [
+     "galaxy",
+     "은하"
+    ],
+    [
+     "journey",
+     "여정"
+    ],
+    [
+     "billions of",
+     "수십억의"
+    ],
+    [
+     "past",
+     "과거"
+    ],
+    [
+     "predict",
+     "예측하다"
+    ]
+   ]
   },
   {
    "k": "mcq",
    "q": "Many people believe that a group of skilled individuals will form a skilled team, and so <u>①do</u> many managers. Rarely, however, <u>②does</u> this belief match what actually happens in offices and laboratories around the world. Behind every successful team <u>③stands</u> a leader who checks the overall view as well as the individuals. Equally useful <u>④the weekly meetings are</u> at which members share their progress and discuss their difficulties. Do you know <u>⑤how often</u> such meetings should be held in a team of more than twenty people?",
-   "ans": "④"
+   "ans": "④",
+   "gl": [
+    [
+     "skilled",
+     "숙련된"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "form",
+     "이루다"
+    ],
+    [
+     "belief",
+     "믿음"
+    ],
+    [
+     "match",
+     "일치하다"
+    ],
+    [
+     "actually",
+     "실제로"
+    ],
+    [
+     "laboratory",
+     "실험실"
+    ],
+    [
+     "overall view",
+     "전체적인 시야"
+    ],
+    [
+     "share",
+     "공유하다"
+    ],
+    [
+     "progress",
+     "진행 상황"
+    ],
+    [
+     "discuss",
+     "논의하다"
+    ],
+    [
+     "difficulty",
+     "어려움"
+    ],
+    [
+     "hold",
+     "열다"
+    ]
+   ]
   }
  ],
  "pattern": [
   {
    "k": "chunk",
    "q": "We can sometimes assume that the whole will be as good as each of its parts.",
-   "ans": "[We] can sometimes assume / that the whole will be as good / as each of its parts. / 우리는 때때로 전체가 그것의 각 부분만큼 좋을 것이라고 가정할 수 있다."
+   "ans": "[We] can sometimes assume / that the whole will be as good / as each of its parts. / 우리는 때때로 전체가 그것의 각 부분만큼 좋을 것이라고 가정할 수 있다.",
+   "gl": [
+    [
+     "the whole",
+     "전체"
+    ],
+    [
+     "as good as",
+     "~만큼 좋은"
+    ],
+    [
+     "part",
+     "부분"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "It might seem logical to assume that, as a result, the startup will be productive and efficient, too ― but this isn’t necessarily true.",
-   "ans": "[It] might seem logical / to assume / that, as a result, / the startup will be productive and efficient, too / ― but this isn’t necessarily true. / 그 결과 그 스타트업도 생산적이고 효율적일 것이라고 가정하는 것이 논리적으로 보일지도 모르지만, 이것이 반드시 사실인 것은 아니다."
+   "ans": "[It] might seem logical / to assume / that, as a result, / the startup will be productive and efficient, too / ― but this isn’t necessarily true. / 그 결과 그 스타트업도 생산적이고 효율적일 것이라고 가정하는 것이 논리적으로 보일지도 모르지만, 이것이 반드시 사실인 것은 아니다.",
+   "gl": [
+    [
+     "as a result",
+     "그 결과"
+    ],
+    [
+     "startup",
+     "신생 기업"
+    ],
+    [
+     "not necessarily",
+     "반드시 ~인 것은 아닌"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center.",
-   "ans": "Equally, / [a unit composed of good people] / can still be working / on a doomed project, / and a project composed of good ideas / may lack a stable center. / 마찬가지로, 좋은 사람들로 구성된 부서도 여전히 운이 다한 프로젝트를 진행하고 있을 수 있으며, 좋은 아이디어들로 구성된 프로젝트도 안정적인 중심이 없을 수 있다."
+   "ans": "Equally, / [a unit composed of good people] / can still be working / on a doomed project, / and a project composed of good ideas / may lack a stable center. / 마찬가지로, 좋은 사람들로 구성된 부서도 여전히 운이 다한 프로젝트를 진행하고 있을 수 있으며, 좋은 아이디어들로 구성된 프로젝트도 안정적인 중심이 없을 수 있다.",
+   "gl": [
+    [
+     "equally",
+     "마찬가지로"
+    ],
+    [
+     "unit",
+     "조직, 부서"
+    ],
+    [
+     "doomed",
+     "실패할 운명의"
+    ],
+    [
+     "lack",
+     "~이 없다"
+    ],
+    [
+     "stable",
+     "안정된"
+    ],
+    [
+     "center",
+     "중심"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Our brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world.",
-   "ans": "[Our brains] evolved this ability / to create an internal mental picture / or model of the world / in which we can rehearse forthcoming actions, / without the risks or the penalties / of doing them in the real world. / 우리의 뇌는 세상에 대한 내적인 마음속 그림이나 모델을 만드는 이 능력을 진화시켰는데, 그 안에서 우리는 다가올 행동을 실제 세계에서 하는 것의 위험이나 불이익 없이 예행연습할 수 있다."
+   "ans": "[Our brains] evolved this ability / to create an internal mental picture / or model of the world / in which we can rehearse forthcoming actions, / without the risks or the penalties / of doing them in the real world. / 우리의 뇌는 세상에 대한 내적인 마음속 그림이나 모델을 만드는 이 능력을 진화시켰는데, 그 안에서 우리는 다가올 행동을 실제 세계에서 하는 것의 위험이나 불이익 없이 예행연습할 수 있다.",
+   "gl": [
+    [
+     "ability",
+     "능력"
+    ],
+    [
+     "internal",
+     "내부의"
+    ],
+    [
+     "mental picture",
+     "마음속 그림"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "real world",
+     "현실 세계"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast.",
-   "ans": "If your internal model of the world / were a perfect substitute, / then anytime you felt hungry / [you] could simply imagine yourself / at a banquet, / consuming a feast. / 만약 세상에 대한 여러분의 내적 모델이 완벽한 대체물이라면, 배가 고플 때마다 여러분은 그저 연회에서 진수성찬을 먹고 있는 자신을 상상하기만 하면 될 것이다."
+   "ans": "If your internal model of the world / were a perfect substitute, / then anytime you felt hungry / [you] could simply imagine yourself / at a banquet, / consuming a feast. / 만약 세상에 대한 여러분의 내적 모델이 완벽한 대체물이라면, 배가 고플 때마다 여러분은 그저 연회에서 진수성찬을 먹고 있는 자신을 상상하기만 하면 될 것이다.",
+   "gl": [
+    [
+     "internal model",
+     "내적 모형"
+    ],
+    [
+     "perfect",
+     "완벽한"
+    ],
+    [
+     "anytime",
+     "~할 때마다"
+    ],
+    [
+     "banquet",
+     "연회"
+    ],
+    [
+     "consume",
+     "먹다"
+    ],
+    [
+     "feast",
+     "잔치 음식"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Low-probability events tend to factor more into decisions than they should.",
-   "ans": "[Low-probability events] tend to factor more / into decisions / than they should. / 낮은 확률 사건들은 그래야 하는 것보다 더 크게 의사 결정에 반영되는 경향이 있다."
+   "ans": "[Low-probability events] tend to factor more / into decisions / than they should. / 낮은 확률 사건들은 그래야 하는 것보다 더 크게 의사 결정에 반영되는 경향이 있다.",
+   "gl": [
+    [
+     "low-probability event",
+     "일어날 확률이 낮은 일"
+    ],
+    [
+     "factor into",
+     "(결정에) 영향을 미치다"
+    ],
+    [
+     "decision",
+     "결정"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices.",
-   "ans": "[Many of the barriers to trade] exist / not because of a lack of markets or customers, / but because there are major barriers / to getting products to market / at competitive prices. / 무역에 대한 장벽 중 많은 것은 시장이나 고객이 부족해서가 아니라 경쟁력 있는 가격으로 상품을 시장에 내놓는 데 큰 장벽이 있기 때문에 존재한다."
+   "ans": "[Many of the barriers to trade] exist / not because of a lack of markets or customers, / but because there are major barriers / to getting products to market / at competitive prices. / 무역에 대한 장벽 중 많은 것은 시장이나 고객이 부족해서가 아니라 경쟁력 있는 가격으로 상품을 시장에 내놓는 데 큰 장벽이 있기 때문에 존재한다.",
+   "gl": [
+    [
+     "barrier",
+     "장벽"
+    ],
+    [
+     "trade",
+     "무역"
+    ],
+    [
+     "exist",
+     "존재하다"
+    ],
+    [
+     "lack",
+     "부족"
+    ],
+    [
+     "competitive price",
+     "경쟁력 있는 가격"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation.",
-   "ans": "[Having a common currency] means / that many of those transaction costs disappear / and the savings can be reinvested / back into firms’ productivity and innovation. / 공동 통화를 갖는다는 것은 그러한 거래 비용 중 많은 것이 사라지고, 절약된 돈이 기업의 생산성과 혁신에 다시 투자될 수 있다는 것을 의미한다."
+   "ans": "[Having a common currency] means / that many of those transaction costs disappear / and the savings can be reinvested / back into firms’ productivity and innovation. / 공동 통화를 갖는다는 것은 그러한 거래 비용 중 많은 것이 사라지고, 절약된 돈이 기업의 생산성과 혁신에 다시 투자될 수 있다는 것을 의미한다.",
+   "gl": [
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "disappear",
+     "사라지다"
+    ],
+    [
+     "savings",
+     "절약한 돈"
+    ],
+    [
+     "firm",
+     "회사"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "By unifying some of the currencies, whole economies benefit and grow more than they would as independents.",
-   "ans": "By unifying some of the currencies, / [whole economies] benefit and grow more / than they would as independents. / 일부 통화를 통합함으로써, 경제 전체가 이익을 얻고 각자 독립적으로 있을 때보다 더 많이 성장한다."
+   "ans": "By unifying some of the currencies, / [whole economies] benefit and grow more / than they would as independents. / 일부 통화를 통합함으로써, 경제 전체가 이익을 얻고 각자 독립적으로 있을 때보다 더 많이 성장한다.",
+   "gl": [
+    [
+     "currency",
+     "통화"
+    ],
+    [
+     "economy",
+     "경제"
+    ],
+    [
+     "benefit",
+     "이익을 얻다"
+    ],
+    [
+     "independent",
+     "독립국"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "The light from even our nearest stellar neighbour takes four years to reach us.",
-   "ans": "[The light / from even our nearest stellar neighbour] / takes four years / to reach us. / 우리와 가장 가까운 이웃 별에서 오는 빛조차 우리에게 도달하는 데 4년이 걸린다."
+   "ans": "[The light / from even our nearest stellar neighbour] / takes four years / to reach us. / 우리와 가장 가까운 이웃 별에서 오는 빛조차 우리에게 도달하는 데 4년이 걸린다.",
+   "gl": [
+    [
+     "nearest",
+     "가장 가까운"
+    ],
+    [
+     "stellar",
+     "별의, 항성의"
+    ],
+    [
+     "neighbour",
+     "이웃"
+    ],
+    [
+     "reach",
+     "도달하다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "If you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years.",
-   "ans": "If you look at the bright star Betelgeuse, / which glows in the Orion constellation, / [you] wind time back / more than six hundred years. / 오리온자리에서 빛나는 밝은 별 베텔게우스를 보면, 여러분은 시간을 600년 넘게 되감는 것이다."
+   "ans": "If you look at the bright star Betelgeuse, / which glows in the Orion constellation, / [you] wind time back / more than six hundred years. / 오리온자리에서 빛나는 밝은 별 베텔게우스를 보면, 여러분은 시간을 600년 넘게 되감는 것이다.",
+   "gl": [
+    [
+     "glow",
+     "빛나다"
+    ],
+    [
+     "constellation",
+     "별자리"
+    ],
+    [
+     "wind back",
+     "되감다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us.",
-   "ans": "[Their light], / familiar to generations of humans, / has travelled at least 1,000 years / to reach us. / 여러 세대의 인류에게 친숙한 그 별들의 빛은 우리에게 도달하기 위해 적어도 1,000년을 이동해 왔다."
+   "ans": "[Their light], / familiar to generations of humans, / has travelled at least 1,000 years / to reach us. / 여러 세대의 인류에게 친숙한 그 별들의 빛은 우리에게 도달하기 위해 적어도 1,000년을 이동해 왔다.",
+   "gl": [
+    [
+     "familiar to",
+     "~에게 익숙한"
+    ],
+    [
+     "generation",
+     "세대"
+    ],
+    [
+     "at least",
+     "적어도"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1311,62 +4687,278 @@
   {
    "k": "chunk",
    "q": "Suppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient.",
-   "ans": "Suppose, for example, / you’re in charge of a startup, / and you know / that everyone you’ve brought on board / is productive and efficient. / 예를 들어 여러분이 한 신생 기업을 책임지고 있고, 여러분이 영입한 모든 사람이 생산적이고 효율적이라는 것을 안다고 가정해 보라."
+   "ans": "Suppose, for example, / you’re in charge of a startup, / and you know / that everyone you’ve brought on board / is productive and efficient. / 예를 들어 여러분이 한 신생 기업을 책임지고 있고, 여러분이 영입한 모든 사람이 생산적이고 효율적이라는 것을 안다고 가정해 보라.",
+   "gl": [
+    [
+     "suppose",
+     "가정하다"
+    ],
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "startup",
+     "신생 기업"
+    ],
+    [
+     "bring A on board",
+     "A를 (팀에) 들이다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "When assembling a team with a common goal, always check the overall view as well as the individuals involved.",
-   "ans": "When assembling a team / with a common goal, / always check the overall view / as well as the individuals involved. / 공동의 목표를 가진 팀을 꾸릴 때는, 관련된 개개인뿐 아니라 전체적인 모습도 늘 확인하라."
+   "ans": "When assembling a team / with a common goal, / always check the overall view / as well as the individuals involved. / 공동의 목표를 가진 팀을 꾸릴 때는, 관련된 개개인뿐 아니라 전체적인 모습도 늘 확인하라.",
+   "gl": [
+    [
+     "common goal",
+     "공동 목표"
+    ],
+    [
+     "overall view",
+     "전체적인 시야"
+    ],
+    [
+     "as well as",
+     "~뿐만 아니라"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "involved",
+     "관련된"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "There are even hints from brain-imaging studies by Harvard University psychologist Steve Kosslyn showing that your brain uses the same regions to imagine a scene as when you actually view one.",
-   "ans": "There are even [hints] / from brain-imaging studies / by Harvard University psychologist Steve Kosslyn / showing that your brain uses the same regions / to imagine a scene / as when you actually view one. / 하버드 대학교 심리학자 Steve Kosslyn의 뇌 영상 연구에서 나온, 여러분의 뇌가 실제로 장면을 볼 때와 같은 영역을 사용해 장면을 상상한다는 것을 보여 주는 단서들도 있다."
+   "ans": "There are even [hints] / from brain-imaging studies / by Harvard University psychologist Steve Kosslyn / showing that your brain uses the same regions / to imagine a scene / as when you actually view one. / 하버드 대학교 심리학자 Steve Kosslyn의 뇌 영상 연구에서 나온, 여러분의 뇌가 실제로 장면을 볼 때와 같은 영역을 사용해 장면을 상상한다는 것을 보여 주는 단서들도 있다.",
+   "gl": [
+    [
+     "hint",
+     "암시, 단서"
+    ],
+    [
+     "brain-imaging study",
+     "뇌 영상 연구"
+    ],
+    [
+     "psychologist",
+     "심리학자"
+    ],
+    [
+     "region",
+     "부위, 영역"
+    ],
+    [
+     "scene",
+     "장면"
+    ],
+    [
+     "actually",
+     "실제로"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "But evolution has seen to it that such internally generated representations are never as authentic as the real thing.",
-   "ans": "But [evolution] has seen to it / that such internally generated representations / are never as authentic / as the real thing. / 그러나 진화는 그러한 내적으로 생성된 표상들이 결코 실제만큼 진짜일 수는 없도록 해 왔다."
+   "ans": "But [evolution] has seen to it / that such internally generated representations / are never as authentic / as the real thing. / 그러나 진화는 그러한 내적으로 생성된 표상들이 결코 실제만큼 진짜일 수는 없도록 해 왔다.",
+   "gl": [
+    [
+     "see to it that",
+     "반드시 ~하도록 하다"
+    ],
+    [
+     "internally",
+     "내부에서"
+    ],
+    [
+     "generate",
+     "만들어 내다"
+    ],
+    [
+     "representation",
+     "(마음속) 표상, 그림"
+    ],
+    [
+     "the real thing",
+     "실물"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "For each objective probability ― from one percent to 100 percent ― we want to know the subjective probability weight.",
-   "ans": "For each objective probability / ― from one percent to 100 percent ― / [we] want to know / the subjective probability weight. / 1퍼센트에서 100퍼센트까지 각각의 객관적 확률에 대해, 우리는 주관적 확률 가중치를 알고 싶다."
+   "ans": "For each objective probability / ― from one percent to 100 percent ― / [we] want to know / the subjective probability weight. / 1퍼센트에서 100퍼센트까지 각각의 객관적 확률에 대해, 우리는 주관적 확률 가중치를 알고 싶다.",
+   "gl": [
+    [
+     "probability",
+     "확률"
+    ],
+    [
+     "weight",
+     "가중치"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Events that could happen but aren’t likely ― low-probability events ― can be defined as probabilities up to about 25 percent.",
-   "ans": "[Events / that could happen but aren’t likely] / ― low-probability events ― / can be defined as probabilities / up to about 25 percent. / 일어날 수는 있지만 그럴 것 같지 않은 사건들, 즉 낮은 확률 사건들은 대략 25퍼센트까지의 확률로 정의될 수 있다."
+   "ans": "[Events / that could happen but aren’t likely] / ― low-probability events ― / can be defined as probabilities / up to about 25 percent. / 일어날 수는 있지만 그럴 것 같지 않은 사건들, 즉 낮은 확률 사건들은 대략 25퍼센트까지의 확률로 정의될 수 있다.",
+   "gl": [
+    [
+     "likely",
+     "일어날 것 같은"
+    ],
+    [
+     "low-probability event",
+     "일어날 확률이 낮은 일"
+    ],
+    [
+     "up to",
+     "~까지"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "That is, an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring.",
-   "ans": "That is, / [an event / that has an objective one-percent chance of occurring] / could subjectively seem like / it has a five-percent chance / of occurring. / 즉, 객관적으로 1퍼센트의 발생 가능성을 가진 사건이 주관적으로는 5퍼센트의 발생 가능성을 가진 것처럼 보일 수 있다."
+   "ans": "That is, / [an event / that has an objective one-percent chance of occurring] / could subjectively seem like / it has a five-percent chance / of occurring. / 즉, 객관적으로 1퍼센트의 발생 가능성을 가진 사건이 주관적으로는 5퍼센트의 발생 가능성을 가진 것처럼 보일 수 있다.",
+   "gl": [
+    [
+     "that is",
+     "즉"
+    ],
+    [
+     "chance",
+     "확률, 가능성"
+    ],
+    [
+     "occur",
+     "일어나다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "However, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million.",
-   "ans": "However, / [the odds / of a single ticket winning / the largest, most popular U.S. lotteries] / are on the order of / one in 175 million. / 그러나 복권 한 장이 미국에서 가장 크고 인기 있는 복권에 당첨될 확률은 약 1억 7,500만분의 1 정도이다."
+   "ans": "However, / [the odds / of a single ticket winning / the largest, most popular U.S. lotteries] / are on the order of / one in 175 million. / 그러나 복권 한 장이 미국에서 가장 크고 인기 있는 복권에 당첨될 확률은 약 1억 7,500만분의 1 정도이다.",
+   "gl": [
+    [
+     "odds",
+     "확률"
+    ],
+    [
+     "single",
+     "단 하나의"
+    ],
+    [
+     "lottery",
+     "복권"
+    ],
+    [
+     "on the order of",
+     "대략 ~ 정도의"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "Transaction costs are significant for companies ― not only the straight exchange costs, but also the cost of converting, paying, and hedging funds just to pay for the goods and services.",
-   "ans": "[Transaction costs] are significant / for companies / ― not only the straight exchange costs, / but also the cost of converting, paying, and hedging funds / just to pay for the goods and services. / 거래 비용은 기업들에게 상당한데, 직접적인 교환 비용뿐 아니라 상품과 서비스 값을 치르기 위해 자금을 바꾸고, 지급하고, 헤지 거래를 하는 비용도 있다."
+   "ans": "[Transaction costs] are significant / for companies / ― not only the straight exchange costs, / but also the cost of converting, paying, and hedging funds / just to pay for the goods and services. / 거래 비용은 기업들에게 상당한데, 직접적인 교환 비용뿐 아니라 상품과 서비스 값을 치르기 위해 자금을 바꾸고, 지급하고, 헤지 거래를 하는 비용도 있다.",
+   "gl": [
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "straight",
+     "단순한"
+    ],
+    [
+     "exchange cost",
+     "환전 비용"
+    ],
+    [
+     "hedge",
+     "(위험을) 피하다, 헤지하다"
+    ],
+    [
+     "fund",
+     "자금"
+    ],
+    [
+     "goods and services",
+     "상품과 서비스"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "So a common currency provides for a strong economic foundation that all can benefit from.",
-   "ans": "So / [a common currency] provides for / a strong economic foundation / that all can benefit from. / 그러므로 공동 통화는 모두가 이익을 얻을 수 있는 강력한 경제적 토대를 제공한다."
+   "ans": "So / [a common currency] provides for / a strong economic foundation / that all can benefit from. / 그러므로 공동 통화는 모두가 이익을 얻을 수 있는 강력한 경제적 토대를 제공한다.",
+   "gl": [
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "provide for",
+     "~을 마련하다"
+    ],
+    [
+     "economic",
+     "경제의"
+    ],
+    [
+     "benefit from",
+     "~로부터 이익을 얻다"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "We can see parts of space, parts of our universe, as they were many years ago.",
-   "ans": "[We] can see parts of space, / parts of our universe, / as they were / many years ago. / 우리는 우주의 일부, 즉 우리 우주의 일부를 여러 해 전의 모습 그대로 볼 수 있다."
+   "ans": "[We] can see parts of space, / parts of our universe, / as they were / many years ago. / 우리는 우주의 일부, 즉 우리 우주의 일부를 여러 해 전의 모습 그대로 볼 수 있다.",
+   "gl": [
+    [
+     "space",
+     "우주, 공간"
+    ],
+    [
+     "universe",
+     "우주"
+    ]
+   ]
   },
   {
    "k": "chunk",
    "q": "This means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past, thousands or millions or billions of years ago.",
-   "ans": "[This] means / we have a chance / of understanding the history of the universe / because we can see the more distant parts of it / as they were in the past, / thousands or millions or billions of years ago. / 이것은 우리가 우주의 더 먼 부분을 수천, 수백만, 혹은 수십억 년 전 과거의 모습 그대로 볼 수 있기 때문에 우주의 역사를 이해할 기회를 가진다는 것을 뜻한다."
+   "ans": "[This] means / we have a chance / of understanding the history of the universe / because we can see the more distant parts of it / as they were in the past, / thousands or millions or billions of years ago. / 이것은 우리가 우주의 더 먼 부분을 수천, 수백만, 혹은 수십억 년 전 과거의 모습 그대로 볼 수 있기 때문에 우주의 역사를 이해할 기회를 가진다는 것을 뜻한다.",
+   "gl": [
+    [
+     "chance",
+     "기회"
+    ],
+    [
+     "universe",
+     "우주"
+    ],
+    [
+     "history",
+     "역사"
+    ],
+    [
+     "in the past",
+     "과거에"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -1977,52 +5569,248 @@
   {
    "k": "fix",
    "q": "Rarely do the members of a skilled team discusses how their roles interact, so problems often go unnoticed for months.",
-   "ans": "discusses → discuss"
+   "ans": "discusses → discuss",
+   "gl": [
+    [
+     "skilled",
+     "숙련된"
+    ],
+    [
+     "role",
+     "역할"
+    ],
+    [
+     "go unnoticed",
+     "눈에 띄지 않고 넘어가다"
+    ],
+    [
+     "for months",
+     "몇 달 동안"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Only after the project had failed did the manager realized that nobody had checked the overall view of the team, even though everyone was highly skilled.",
-   "ans": "realized → realize"
+   "ans": "realized → realize",
+   "gl": [
+    [
+     "fail",
+     "실패하다"
+    ],
+    [
+     "manager",
+     "관리자"
+    ],
+    [
+     "overall view",
+     "전체적인 시야"
+    ],
+    [
+     "even though",
+     "비록 ~이지만"
+    ],
+    [
+     "highly skilled",
+     "매우 숙련된"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Not until the final report was published the public learned how much money had been wasted on the doomed project.",
-   "ans": "the public learned → did the public learn"
+   "ans": "the public learned → did the public learn",
+   "gl": [
+    [
+     "final report",
+     "최종 보고서"
+    ],
+    [
+     "publish",
+     "발표하다"
+    ],
+    [
+     "waste",
+     "낭비하다"
+    ],
+    [
+     "doomed",
+     "실패할 운명의"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "No sooner had the investors bought the lottery tickets when they began to imagine how they would spend the prize money.",
-   "ans": "when → than"
+   "ans": "when → than",
+   "gl": [
+    [
+     "investor",
+     "투자자"
+    ],
+    [
+     "lottery ticket",
+     "복권"
+    ],
+    [
+     "imagine",
+     "상상하다"
+    ],
+    [
+     "prize money",
+     "상금"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Inside the old observatory on the hill stands two telescopes that astronomers once used to study the stars in Orion’s belt during the long winter nights.",
-   "ans": "stands → stand"
+   "ans": "stands → stand",
+   "gl": [
+    [
+     "observatory",
+     "천문대"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "once",
+     "한때"
+    ],
+    [
+     "belt",
+     "띠, 허리띠"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "So incredible were the discovery that astronomers from around the world came to see the images of the distant galaxy captured by the new telescope.",
-   "ans": "were → was"
+   "ans": "were → was",
+   "gl": [
+    [
+     "discovery",
+     "발견"
+    ],
+    [
+     "astronomer",
+     "천문학자"
+    ],
+    [
+     "image",
+     "영상, 이미지"
+    ],
+    [
+     "galaxy",
+     "은하"
+    ],
+    [
+     "capture",
+     "포착하다"
+    ],
+    [
+     "telescope",
+     "망원경"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The administrator didn’t check the prototype test results, and neither didn’t the head of IT, so the problem went unnoticed.",
-   "ans": "neither didn’t → neither did"
+   "ans": "neither didn’t → neither did",
+   "gl": [
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "test result",
+     "시험 결과"
+    ],
+    [
+     "head of IT",
+     "IT 책임자"
+    ],
+    [
+     "go unnoticed",
+     "눈에 띄지 않고 넘어가다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The researchers tried to find out why do people overestimate the likelihood of rare events such as plane crashes.",
-   "ans": "why do people overestimate → why people overestimate"
+   "ans": "why do people overestimate → why people overestimate",
+   "gl": [
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "find out",
+     "알아내다"
+    ],
+    [
+     "likelihood",
+     "가능성"
+    ],
+    [
+     "rare",
+     "드문"
+    ],
+    [
+     "plane crash",
+     "비행기 추락 사고"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Do you think what the company should do first to reduce the transaction costs of converting funds between different currencies every month?",
-   "ans": "Do you think what → What do you think"
+   "ans": "Do you think what → What do you think",
+   "gl": [
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "fund",
+     "자금"
+    ],
+    [
+     "currency",
+     "통화"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The new telescope is enough powerful to collect light that started its journey to Earth in the Middle Ages, more than six hundred years ago.",
-   "ans": "enough powerful → powerful enough"
+   "ans": "enough powerful → powerful enough",
+   "gl": [
+    [
+     "telescope",
+     "망원경"
+    ],
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "journey",
+     "여정"
+    ],
+    [
+     "the Middle Ages",
+     "중세"
+    ]
+   ]
   },
   {
    "k": "arrange",
@@ -2125,249 +5913,1051 @@
   {
    "k": "fix",
    "q": "Seldom the museum has received so many visitors in a single week as it did during the free summer festival.",
-   "ans": "the museum has → has the museum"
+   "ans": "the museum has → has the museum",
+   "gl": [
+    [
+     "receive",
+     "맞이하다, 받다"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ],
+    [
+     "single",
+     "단 한"
+    ],
+    [
+     "free",
+     "무료의"
+    ],
+    [
+     "festival",
+     "축제"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Only by reading the instructions carefully you can avoid making the same mistake that ruined your first experiment.",
-   "ans": "you can → can you"
+   "ans": "you can → can you",
+   "gl": [
+    [
+     "instructions",
+     "사용 설명서"
+    ],
+    [
+     "carefully",
+     "주의 깊게"
+    ],
+    [
+     "avoid",
+     "피하다"
+    ],
+    [
+     "mistake",
+     "실수"
+    ],
+    [
+     "ruin",
+     "망치다"
+    ],
+    [
+     "experiment",
+     "실험"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Not until the final whistle blew did the fans finally believed that their team had won the championship.",
-   "ans": "believed → believe"
+   "ans": "believed → believe",
+   "gl": [
+    [
+     "final whistle",
+     "경기 종료 휘슬"
+    ],
+    [
+     "blow",
+     "울리다"
+    ],
+    [
+     "championship",
+     "선수권 대회, 우승"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Hardly had the plane taken off than the passengers heard a loud noise coming from one of the engines.",
-   "ans": "than → when"
+   "ans": "than → when",
+   "gl": [
+    [
+     "take off",
+     "이륙하다"
+    ],
+    [
+     "passenger",
+     "승객"
+    ],
+    [
+     "noise",
+     "소음"
+    ],
+    [
+     "engine",
+     "엔진"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Between the two tall buildings on the corner stand a small coffee shop that has been there for fifty years.",
-   "ans": "stand → stands"
+   "ans": "stand → stands",
+   "gl": [
+    [
+     "between",
+     "~ 사이에"
+    ],
+    [
+     "corner",
+     "모퉁이"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "So surprising the result was that the researchers repeated the experiment five times before publishing it.",
-   "ans": "the result was → was the result"
+   "ans": "the result was → was the result",
+   "gl": [
+    [
+     "researcher",
+     "연구자"
+    ],
+    [
+     "repeat",
+     "반복하다"
+    ],
+    [
+     "experiment",
+     "실험"
+    ],
+    [
+     "publish",
+     "발표하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The hotel did not accept credit cards, and neither the restaurant across the street did, so we had to find a bank.",
-   "ans": "neither the restaurant across the street did → neither did the restaurant across the street"
+   "ans": "neither the restaurant across the street did → neither did the restaurant across the street",
+   "gl": [
+    [
+     "accept",
+     "받다"
+    ],
+    [
+     "credit card",
+     "신용카드"
+    ],
+    [
+     "bank",
+     "은행"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The guide asked the tourists where did they want to go after lunch on the last day of the tour.",
-   "ans": "where did they want → where they wanted"
+   "ans": "where did they want → where they wanted",
+   "gl": [
+    [
+     "guide",
+     "안내원"
+    ],
+    [
+     "tourist",
+     "관광객"
+    ],
+    [
+     "tour",
+     "여행"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "Do you think who will be the next captain of the soccer team after the current one graduates in February?",
-   "ans": "Do you think who → Who do you think"
+   "ans": "Do you think who → Who do you think",
+   "gl": [
+    [
+     "captain",
+     "주장"
+    ],
+    [
+     "current",
+     "현재의"
+    ],
+    [
+     "graduate",
+     "졸업하다"
+    ]
+   ]
   },
   {
    "k": "fix",
    "q": "The water in the lake was enough warm for the children to swim in safely during the afternoon.",
-   "ans": "enough warm → warm enough"
+   "ans": "enough warm → warm enough",
+   "gl": [
+    [
+     "lake",
+     "호수"
+    ],
+    [
+     "safely",
+     "안전하게"
+    ]
+   ]
   }
  ],
  "translation": [
   {
    "k": "tr",
    "q": "We can sometimes assume that the whole will be as good as each of its parts.",
-   "ans": "우리는 때때로 전체가 그것의 각 부분만큼 좋을 것이라고 가정할 수 있다."
+   "ans": "우리는 때때로 전체가 그것의 각 부분만큼 좋을 것이라고 가정할 수 있다.",
+   "gl": [
+    [
+     "the whole",
+     "전체"
+    ],
+    [
+     "as good as",
+     "~만큼 좋은"
+    ],
+    [
+     "part",
+     "부분"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Suppose, for example, you’re in charge of a startup, and you know that everyone you’ve brought on board is productive and efficient.",
-   "ans": "예를 들어, 여러분이 한 스타트업을 책임지고 있고, 여러분이 영입한 모든 사람이 생산적이고 효율적이라는 것을 알고 있다고 가정해 보자."
+   "ans": "예를 들어, 여러분이 한 스타트업을 책임지고 있고, 여러분이 영입한 모든 사람이 생산적이고 효율적이라는 것을 알고 있다고 가정해 보자.",
+   "gl": [
+    [
+     "suppose",
+     "가정하다"
+    ],
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "startup",
+     "신생 기업"
+    ],
+    [
+     "bring A on board",
+     "A를 (팀에) 들이다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "It might seem logical to assume that, as a result, the startup will be productive and efficient, too ― but this isn’t necessarily true.",
-   "ans": "그 결과 그 스타트업도 생산적이고 효율적일 것이라고 가정하는 것이 논리적으로 보일지도 모르지만, 이것이 반드시 사실인 것은 아니다."
+   "ans": "그 결과 그 스타트업도 생산적이고 효율적일 것이라고 가정하는 것이 논리적으로 보일지도 모르지만, 이것이 반드시 사실인 것은 아니다.",
+   "gl": [
+    [
+     "as a result",
+     "그 결과"
+    ],
+    [
+     "startup",
+     "신생 기업"
+    ],
+    [
+     "not necessarily",
+     "반드시 ~인 것은 아닌"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The fallacy of composition fails to allow for how the different “parts” interact with each other ― if, for example, your efficient administrator and your highly skilled head of IT each assumes the other is in charge of collating prototype test results, then you have a problem.",
-   "ans": "합성의 오류는 서로 다른 ‘부분들’이 서로 어떻게 상호작용하는지를 고려하지 못하는데, 예를 들어 여러분의 효율적인 관리자와 매우 숙련된 IT 책임자가 각자 상대방이 시제품 시험 결과를 대조 확인하는 일을 맡고 있다고 가정한다면, 여러분에게는 문제가 생긴다."
+   "ans": "합성의 오류는 서로 다른 ‘부분들’이 서로 어떻게 상호작용하는지를 고려하지 못하는데, 예를 들어 여러분의 효율적인 관리자와 매우 숙련된 IT 책임자가 각자 상대방이 시제품 시험 결과를 대조 확인하는 일을 맡고 있다고 가정한다면, 여러분에게는 문제가 생긴다.",
+   "gl": [
+    [
+     "fail to",
+     "~하지 못하다"
+    ],
+    [
+     "allow for",
+     "~을 고려하다"
+    ],
+    [
+     "highly skilled",
+     "매우 숙련된"
+    ],
+    [
+     "head of IT",
+     "IT 책임자"
+    ],
+    [
+     "in charge of",
+     "~을 맡은"
+    ],
+    [
+     "collate",
+     "취합하다, 대조하다"
+    ],
+    [
+     "prototype",
+     "시제품"
+    ],
+    [
+     "test result",
+     "시험 결과"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Equally, a unit composed of good people can still be working on a doomed project, and a project composed of good ideas may lack a stable center.",
-   "ans": "마찬가지로, 좋은 사람들로 구성된 부서도 여전히 운이 다한 프로젝트를 진행하고 있을 수 있으며, 좋은 아이디어들로 구성된 프로젝트도 안정적인 중심이 없을 수 있다."
+   "ans": "마찬가지로, 좋은 사람들로 구성된 부서도 여전히 운이 다한 프로젝트를 진행하고 있을 수 있으며, 좋은 아이디어들로 구성된 프로젝트도 안정적인 중심이 없을 수 있다.",
+   "gl": [
+    [
+     "equally",
+     "마찬가지로"
+    ],
+    [
+     "unit",
+     "조직, 부서"
+    ],
+    [
+     "doomed",
+     "실패할 운명의"
+    ],
+    [
+     "lack",
+     "~이 없다"
+    ],
+    [
+     "stable",
+     "안정된"
+    ],
+    [
+     "center",
+     "중심"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "When assembling a team with a common goal, always check the overall view as well as the individuals involved.",
-   "ans": "공동의 목표를 가진 팀을 꾸릴 때는, 관련된 개인들뿐 아니라 전체적인 모습도 항상 확인하라."
+   "ans": "공동의 목표를 가진 팀을 꾸릴 때는, 관련된 개인들뿐 아니라 전체적인 모습도 항상 확인하라.",
+   "gl": [
+    [
+     "common goal",
+     "공동 목표"
+    ],
+    [
+     "overall view",
+     "전체적인 시야"
+    ],
+    [
+     "as well as",
+     "~뿐만 아니라"
+    ],
+    [
+     "individual",
+     "개인"
+    ],
+    [
+     "involved",
+     "관련된"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Humans excel at visual imagery.",
-   "ans": "인간은 시각적 심상에 뛰어나다."
+   "ans": "인간은 시각적 심상에 뛰어나다.",
+   "gl": [
+    [
+     "visual imagery",
+     "시각적 심상"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Our brains evolved this ability to create an internal mental picture or model of the world in which we can rehearse forthcoming actions, without the risks or the penalties of doing them in the real world.",
-   "ans": "우리의 뇌는 세상에 대한 내적인 마음속 그림이나 모델을 만드는 이 능력을 진화시켰는데, 그 안에서 우리는 다가올 행동을 실제 세계에서 하는 것의 위험이나 불이익 없이 예행연습할 수 있다."
+   "ans": "우리의 뇌는 세상에 대한 내적인 마음속 그림이나 모델을 만드는 이 능력을 진화시켰는데, 그 안에서 우리는 다가올 행동을 실제 세계에서 하는 것의 위험이나 불이익 없이 예행연습할 수 있다.",
+   "gl": [
+    [
+     "ability",
+     "능력"
+    ],
+    [
+     "internal",
+     "내부의"
+    ],
+    [
+     "mental picture",
+     "마음속 그림"
+    ],
+    [
+     "risk",
+     "위험"
+    ],
+    [
+     "real world",
+     "현실 세계"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "There are even hints from brain-imaging studies by Harvard University psychologist Steve Kosslyn showing that your brain uses the same regions to imagine a scene as when you actually view one.",
-   "ans": "하버드 대학교 심리학자 Steve Kosslyn의 뇌 영상 연구에서 나온, 여러분의 뇌가 실제로 장면을 볼 때와 같은 영역을 사용하여 장면을 상상한다는 것을 보여 주는 단서들도 있다."
+   "ans": "하버드 대학교 심리학자 Steve Kosslyn의 뇌 영상 연구에서 나온, 여러분의 뇌가 실제로 장면을 볼 때와 같은 영역을 사용하여 장면을 상상한다는 것을 보여 주는 단서들도 있다.",
+   "gl": [
+    [
+     "hint",
+     "암시, 단서"
+    ],
+    [
+     "brain-imaging study",
+     "뇌 영상 연구"
+    ],
+    [
+     "psychologist",
+     "심리학자"
+    ],
+    [
+     "region",
+     "부위, 영역"
+    ],
+    [
+     "scene",
+     "장면"
+    ],
+    [
+     "actually",
+     "실제로"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "But evolution has seen to it that such internally generated representations are never as authentic as the real thing.",
-   "ans": "그러나 진화는 그러한 내적으로 생성된 표상들이 결코 실제만큼 진짜일 수는 없도록 해 왔다."
+   "ans": "그러나 진화는 그러한 내적으로 생성된 표상들이 결코 실제만큼 진짜일 수는 없도록 해 왔다.",
+   "gl": [
+    [
+     "see to it that",
+     "반드시 ~하도록 하다"
+    ],
+    [
+     "internally",
+     "내부에서"
+    ],
+    [
+     "generate",
+     "만들어 내다"
+    ],
+    [
+     "representation",
+     "(마음속) 표상, 그림"
+    ],
+    [
+     "the real thing",
+     "실물"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This is a wise bit of self-restraint on your genes’ part.",
-   "ans": "이것은 여러분의 유전자가 발휘한 현명한 자기 절제이다."
+   "ans": "이것은 여러분의 유전자가 발휘한 현명한 자기 절제이다.",
+   "gl": [
+    [
+     "wise",
+     "현명한"
+    ],
+    [
+     "a bit of",
+     "약간의"
+    ],
+    [
+     "gene",
+     "유전자"
+    ],
+    [
+     "on one's part",
+     "~ 쪽의"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast.",
-   "ans": "만약 세상에 대한 여러분의 내적 모델이 완벽한 대체물이라면, 배가 고플 때마다 여러분은 그저 연회에서 진수성찬을 먹고 있는 자신을 상상하기만 하면 될 것이다."
+   "ans": "만약 세상에 대한 여러분의 내적 모델이 완벽한 대체물이라면, 배가 고플 때마다 여러분은 그저 연회에서 진수성찬을 먹고 있는 자신을 상상하기만 하면 될 것이다.",
+   "gl": [
+    [
+     "internal model",
+     "내적 모형"
+    ],
+    [
+     "perfect",
+     "완벽한"
+    ],
+    [
+     "anytime",
+     "~할 때마다"
+    ],
+    [
+     "banquet",
+     "연회"
+    ],
+    [
+     "consume",
+     "먹다"
+    ],
+    [
+     "feast",
+     "잔치 음식"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "You would have no incentive to find real food and would soon starve to death.",
-   "ans": "여러분은 진짜 음식을 찾을 동기가 없을 것이고 곧 굶어 죽을 것이다."
+   "ans": "여러분은 진짜 음식을 찾을 동기가 없을 것이고 곧 굶어 죽을 것이다.",
+   "gl": [
+    [
+     "starve to death",
+     "굶어 죽다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "As the Bard said, “You cannot cloy the hungry edge of appetite by bare imagination of a feast.”",
-   "ans": "그 시인(셰익스피어)이 말했듯이, “진수성찬을 상상하기만 해서는 배고픈 식욕을 채울 수 없다.”"
+   "ans": "그 시인(셰익스피어)이 말했듯이, “진수성찬을 상상하기만 해서는 배고픈 식욕을 채울 수 없다.”",
+   "gl": [
+    [
+     "the Bard",
+     "시인(셰익스피어)"
+    ],
+    [
+     "cloy",
+     "물리게 하다, 채우다"
+    ],
+    [
+     "edge",
+     "날카로움, 예리함"
+    ],
+    [
+     "appetite",
+     "식욕"
+    ],
+    [
+     "bare",
+     "단순한, 그저 ~뿐인"
+    ],
+    [
+     "feast",
+     "잔치 음식"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "For each objective probability ― from one percent to 100 percent ― we want to know the subjective probability weight.",
-   "ans": "1퍼센트에서 100퍼센트까지 각각의 객관적 확률에 대해, 우리는 주관적 확률 가중치를 알고 싶다."
+   "ans": "1퍼센트에서 100퍼센트까지 각각의 객관적 확률에 대해, 우리는 주관적 확률 가중치를 알고 싶다.",
+   "gl": [
+    [
+     "probability",
+     "확률"
+    ],
+    [
+     "weight",
+     "가중치"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "When we make decisions, do we treat a one-percent chance just like one percent, or like something else?",
-   "ans": "우리가 의사 결정을 할 때, 우리는 1퍼센트의 가능성을 단순히 1퍼센트로 취급하는가, 아니면 다른 것으로 취급하는가?"
+   "ans": "우리가 의사 결정을 할 때, 우리는 1퍼센트의 가능성을 단순히 1퍼센트로 취급하는가, 아니면 다른 것으로 취급하는가?",
+   "gl": [
+    [
+     "decision",
+     "결정"
+    ],
+    [
+     "chance",
+     "확률"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Events that could happen but aren’t likely ― low-probability events ― can be defined as probabilities up to about 25 percent.",
-   "ans": "일어날 수는 있지만 그럴 것 같지 않은 사건들, 즉 낮은 확률 사건들은 대략 25퍼센트까지의 확률로 정의될 수 있다."
+   "ans": "일어날 수는 있지만 그럴 것 같지 않은 사건들, 즉 낮은 확률 사건들은 대략 25퍼센트까지의 확률로 정의될 수 있다.",
+   "gl": [
+    [
+     "likely",
+     "일어날 것 같은"
+    ],
+    [
+     "low-probability event",
+     "일어날 확률이 낮은 일"
+    ],
+    [
+     "up to",
+     "~까지"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Low-probability events tend to factor more into decisions than they should.",
-   "ans": "낮은 확률 사건들은 그래야 하는 것보다 더 크게 의사 결정에 반영되는 경향이 있다."
+   "ans": "낮은 확률 사건들은 그래야 하는 것보다 더 크게 의사 결정에 반영되는 경향이 있다.",
+   "gl": [
+    [
+     "low-probability event",
+     "일어날 확률이 낮은 일"
+    ],
+    [
+     "factor into",
+     "(결정에) 영향을 미치다"
+    ],
+    [
+     "decision",
+     "결정"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "That is, an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring.",
-   "ans": "즉, 객관적으로 1퍼센트의 발생 가능성을 가진 사건이 주관적으로는 5퍼센트의 발생 가능성을 가진 것처럼 보일 수 있다."
+   "ans": "즉, 객관적으로 1퍼센트의 발생 가능성을 가진 사건이 주관적으로는 5퍼센트의 발생 가능성을 가진 것처럼 보일 수 있다.",
+   "gl": [
+    [
+     "that is",
+     "즉"
+    ],
+    [
+     "chance",
+     "확률, 가능성"
+    ],
+    [
+     "occur",
+     "일어나다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We overestimate the likelihood of these low-probability events.",
-   "ans": "우리는 이러한 낮은 확률 사건들의 가능성을 과대평가한다."
+   "ans": "우리는 이러한 낮은 확률 사건들의 가능성을 과대평가한다.",
+   "gl": [
+    [
+     "likelihood",
+     "가능성"
+    ],
+    [
+     "low-probability event",
+     "일어날 확률이 낮은 일"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "In general, the smaller the probability, the more we overestimate its likelihood.",
-   "ans": "일반적으로, 확률이 더 작을수록 우리는 그것의 가능성을 더 과대평가한다."
+   "ans": "일반적으로, 확률이 더 작을수록 우리는 그것의 가능성을 더 과대평가한다.",
+   "gl": [
+    [
+     "in general",
+     "일반적으로"
+    ],
+    [
+     "probability",
+     "확률"
+    ],
+    [
+     "likelihood",
+     "가능성"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "For example, people who play the lottery are often optimistic about winning.",
-   "ans": "예를 들어, 복권을 사는 사람들은 흔히 당첨에 대해 낙관적이다."
+   "ans": "예를 들어, 복권을 사는 사람들은 흔히 당첨에 대해 낙관적이다.",
+   "gl": [
+    [
+     "play the lottery",
+     "복권을 사다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "However, the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million.",
-   "ans": "그러나 가장 규모가 크고 가장 인기 있는 미국 복권에 단 한 장의 표가 당첨될 가능성은 1억 7,500만 분의 1 정도이다."
+   "ans": "그러나 가장 규모가 크고 가장 인기 있는 미국 복권에 단 한 장의 표가 당첨될 가능성은 1억 7,500만 분의 1 정도이다.",
+   "gl": [
+    [
+     "odds",
+     "확률"
+    ],
+    [
+     "single",
+     "단 하나의"
+    ],
+    [
+     "lottery",
+     "복권"
+    ],
+    [
+     "on the order of",
+     "대략 ~ 정도의"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Many of the barriers to trade exist not because of a lack of markets or customers, but because there are major barriers to getting products to market at competitive prices.",
-   "ans": "무역에 대한 장벽 중 많은 것은 시장이나 고객이 부족해서가 아니라 경쟁력 있는 가격으로 상품을 시장에 내놓는 데 큰 장벽이 있기 때문에 존재한다."
+   "ans": "무역에 대한 장벽 중 많은 것은 시장이나 고객이 부족해서가 아니라 경쟁력 있는 가격으로 상품을 시장에 내놓는 데 큰 장벽이 있기 때문에 존재한다.",
+   "gl": [
+    [
+     "barrier",
+     "장벽"
+    ],
+    [
+     "trade",
+     "무역"
+    ],
+    [
+     "exist",
+     "존재하다"
+    ],
+    [
+     "lack",
+     "부족"
+    ],
+    [
+     "competitive price",
+     "경쟁력 있는 가격"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Transaction costs are significant for companies ― not only the straight exchange costs, but also the cost of converting, paying, and hedging funds just to pay for the goods and services.",
-   "ans": "거래 비용은 기업에 상당한 부담인데, 직접적인 교환 비용뿐 아니라 상품과 서비스의 값을 치르기 위해 자금을 바꾸고, 지급하고, 헤지 거래를 하는 비용도 있다."
+   "ans": "거래 비용은 기업에 상당한 부담인데, 직접적인 교환 비용뿐 아니라 상품과 서비스의 값을 치르기 위해 자금을 바꾸고, 지급하고, 헤지 거래를 하는 비용도 있다.",
+   "gl": [
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "straight",
+     "단순한"
+    ],
+    [
+     "exchange cost",
+     "환전 비용"
+    ],
+    [
+     "hedge",
+     "(위험을) 피하다, 헤지하다"
+    ],
+    [
+     "fund",
+     "자금"
+    ],
+    [
+     "goods and services",
+     "상품과 서비스"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Having a common currency means that many of those transaction costs disappear and the savings can be reinvested back into firms’ productivity and innovation.",
-   "ans": "공동 통화를 갖는다는 것은 그러한 거래 비용 중 많은 것이 사라지고, 절약된 돈이 기업의 생산성과 혁신에 다시 투자될 수 있다는 것을 의미한다."
+   "ans": "공동 통화를 갖는다는 것은 그러한 거래 비용 중 많은 것이 사라지고, 절약된 돈이 기업의 생산성과 혁신에 다시 투자될 수 있다는 것을 의미한다.",
+   "gl": [
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "transaction cost",
+     "거래 비용"
+    ],
+    [
+     "disappear",
+     "사라지다"
+    ],
+    [
+     "savings",
+     "절약한 돈"
+    ],
+    [
+     "firm",
+     "회사"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Basically, useless costs turn into productive costs ― with longer-term benefits to the whole economy.",
-   "ans": "기본적으로, 쓸모없는 비용이 생산적인 비용으로 바뀌며, 경제 전체에 더 장기적인 이익을 가져다준다."
+   "ans": "기본적으로, 쓸모없는 비용이 생산적인 비용으로 바뀌며, 경제 전체에 더 장기적인 이익을 가져다준다.",
+   "gl": [
+    [
+     "basically",
+     "결국, 기본적으로"
+    ],
+    [
+     "useless",
+     "쓸모없는"
+    ],
+    [
+     "long-term",
+     "장기적인"
+    ],
+    [
+     "benefit",
+     "이익"
+    ],
+    [
+     "economy",
+     "경제"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "By unifying some of the currencies, whole economies benefit and grow more than they would as independents.",
-   "ans": "일부 통화를 통합함으로써, 경제 전체가 이익을 얻고 각자 독립적으로 있을 때보다 더 많이 성장한다."
+   "ans": "일부 통화를 통합함으로써, 경제 전체가 이익을 얻고 각자 독립적으로 있을 때보다 더 많이 성장한다.",
+   "gl": [
+    [
+     "currency",
+     "통화"
+    ],
+    [
+     "economy",
+     "경제"
+    ],
+    [
+     "benefit",
+     "이익을 얻다"
+    ],
+    [
+     "independent",
+     "독립국"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "So a common currency provides for a strong economic foundation that all can benefit from.",
-   "ans": "그러므로 공동 통화는 모두가 이익을 얻을 수 있는 강력한 경제적 토대를 제공한다."
+   "ans": "그러므로 공동 통화는 모두가 이익을 얻을 수 있는 강력한 경제적 토대를 제공한다.",
+   "gl": [
+    [
+     "common currency",
+     "공동 통화"
+    ],
+    [
+     "provide for",
+     "~을 마련하다"
+    ],
+    [
+     "economic",
+     "경제의"
+    ],
+    [
+     "benefit from",
+     "~로부터 이익을 얻다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The light from even our nearest stellar neighbour takes four years to reach us.",
-   "ans": "우리와 가장 가까운 이웃 별에서 오는 빛조차 우리에게 도달하는 데 4년이 걸린다."
+   "ans": "우리와 가장 가까운 이웃 별에서 오는 빛조차 우리에게 도달하는 데 4년이 걸린다.",
+   "gl": [
+    [
+     "nearest",
+     "가장 가까운"
+    ],
+    [
+     "stellar",
+     "별의, 항성의"
+    ],
+    [
+     "neighbour",
+     "이웃"
+    ],
+    [
+     "reach",
+     "도달하다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "When we look at the stars, we are looking back in time.",
-   "ans": "우리가 별을 볼 때, 우리는 시간을 거슬러 과거를 보고 있는 것이다."
+   "ans": "우리가 별을 볼 때, 우리는 시간을 거슬러 과거를 보고 있는 것이다.",
+   "gl": [
+    [
+     "look back in time",
+     "과거를 돌아보다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This is an incredible gift.",
-   "ans": "이것은 놀라운 선물이다."
+   "ans": "이것은 놀라운 선물이다.",
+   "gl": [
+    [
+     "gift",
+     "선물"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "We can see parts of space, parts of our universe, as they were many years ago.",
-   "ans": "우리는 우주의 일부, 즉 우리 우주의 부분들을 여러 해 전의 모습 그대로 볼 수 있다."
+   "ans": "우리는 우주의 일부, 즉 우리 우주의 부분들을 여러 해 전의 모습 그대로 볼 수 있다.",
+   "gl": [
+    [
+     "space",
+     "우주, 공간"
+    ],
+    [
+     "universe",
+     "우주"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The further we can collect light from, the further back in time we can look.",
-   "ans": "우리가 더 먼 곳에서 빛을 모을 수 있을수록, 우리는 시간을 더 멀리 거슬러 볼 수 있다."
+   "ans": "우리가 더 먼 곳에서 빛을 모을 수 있을수록, 우리는 시간을 더 멀리 거슬러 볼 수 있다.",
+   "gl": [
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "further",
+     "더 멀리"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "If you look at the bright star Betelgeuse, which glows in the Orion constellation, you wind time back more than six hundred years.",
-   "ans": "오리온자리에서 빛나는 밝은 별 베텔게우스를 보면, 여러분은 시간을 600년 넘게 되감는 것이다."
+   "ans": "오리온자리에서 빛나는 밝은 별 베텔게우스를 보면, 여러분은 시간을 600년 넘게 되감는 것이다.",
+   "gl": [
+    [
+     "glow",
+     "빛나다"
+    ],
+    [
+     "constellation",
+     "별자리"
+    ],
+    [
+     "wind back",
+     "되감다"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Its reddish glow started its journey to Earth in the Middle Ages.",
-   "ans": "그것의 불그스름한 빛은 중세 시대에 지구로의 여정을 시작했다."
+   "ans": "그것의 불그스름한 빛은 중세 시대에 지구로의 여정을 시작했다.",
+   "gl": [
+    [
+     "reddish",
+     "불그스름한"
+    ],
+    [
+     "glow",
+     "빛"
+    ],
+    [
+     "journey",
+     "여정"
+    ],
+    [
+     "the Middle Ages",
+     "중세"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "The stars in Orion’s belt are even further away.",
-   "ans": "오리온자리 띠에 있는 별들은 훨씬 더 멀리 있다."
+   "ans": "오리온자리 띠에 있는 별들은 훨씬 더 멀리 있다.",
+   "gl": [
+    [
+     "belt",
+     "띠, 허리띠"
+    ],
+    [
+     "further away",
+     "더 멀리 떨어진"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us.",
-   "ans": "여러 세대의 인류에게 친숙한 그 별들의 빛은 우리에게 도달하기 위해 적어도 1,000년을 이동해 왔다."
+   "ans": "여러 세대의 인류에게 친숙한 그 별들의 빛은 우리에게 도달하기 위해 적어도 1,000년을 이동해 왔다.",
+   "gl": [
+    [
+     "familiar to",
+     "~에게 익숙한"
+    ],
+    [
+     "generation",
+     "세대"
+    ],
+    [
+     "at least",
+     "적어도"
+    ]
+   ]
   },
   {
    "k": "tr",
    "q": "This means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past, thousands or millions or billions of years ago.",
-   "ans": "이것은 우리가 우주의 더 먼 부분들을 과거의 모습, 즉 수천, 수백만, 수십억 년 전의 모습 그대로 볼 수 있기 때문에 우주의 역사를 이해할 기회를 가진다는 것을 의미한다."
+   "ans": "이것은 우리가 우주의 더 먼 부분들을 과거의 모습, 즉 수천, 수백만, 수십억 년 전의 모습 그대로 볼 수 있기 때문에 우주의 역사를 이해할 기회를 가진다는 것을 의미한다.",
+   "gl": [
+    [
+     "chance",
+     "기회"
+    ],
+    [
+     "universe",
+     "우주"
+    ],
+    [
+     "history",
+     "역사"
+    ],
+    [
+     "in the past",
+     "과거에"
+    ]
+   ]
   }
  ]
 }

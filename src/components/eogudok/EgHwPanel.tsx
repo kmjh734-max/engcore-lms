@@ -11,6 +11,8 @@ export function EgHwPanel({ g, w, color, max, userKey }: { g: number; w: number;
   const storeKey = `eg-hw:${userKey}:g${g}`;
   const [counts, setCounts] = useState<EgHwCounts>(EG_HW_DEFAULT);
   const [saved, setSaved] = useState(false);
+  const glKey = `eg-hw-gl:${userKey}`;
+  const [gloss, setGloss] = useState(true);
 
   useEffect(() => {
     try {
@@ -19,7 +21,12 @@ export function EgHwPanel({ g, w, color, max, userKey }: { g: number; w: number;
     } catch {
       /* 기억한 값이 없거나 깨졌으면 기본값 */
     }
-  }, [storeKey]);
+    try {
+      setGloss(localStorage.getItem(glKey) !== "0");
+    } catch {
+      /* */
+    }
+  }, [storeKey, glKey]);
 
   const set = (p: EgHwPart, v: number) => {
     const next = { ...counts, [p]: Math.max(0, Math.min(200, Math.round(v) || 0)) };
@@ -35,7 +42,7 @@ export function EgHwPanel({ g, w, color, max, userKey }: { g: number; w: number;
   const eff = (p: EgHwPart, c: EgHwCounts) => Math.min(c[p], max[p] ?? 0);
   const url = (round: 1 | 2, only?: EgHwPart) => {
     const qs = EG_HW_PARTS.map((p) => `${p}=${only && only !== p ? 0 : eff(p, counts)}`).join("&");
-    return `/api/eogudok/hw?g=${g}&w=${w}&round=${round}&${qs}`;
+    return `/api/eogudok/hw?g=${g}&w=${w}&round=${round}${gloss ? "" : "&gl=0"}&${qs}`;
   };
   const total = EG_HW_PARTS.reduce((a, p) => a + eff(p, counts), 0);
 
@@ -77,6 +84,17 @@ export function EgHwPanel({ g, w, color, max, userKey }: { g: number; w: number;
         <button className="rounded-md bg-white px-3 py-1.5 ring-1 ring-slate-300 disabled:opacity-40" disabled={total === 0} onClick={() => window.open(url(2), "_blank", "noopener")}>
           재숙제 뽑기 (다른 문항)
         </button>
+        <label className="flex items-center gap-1.5 text-xs text-slate-700">
+          <input
+            type="checkbox"
+            checked={gloss}
+            onChange={(e) => {
+              setGloss(e.target.checked);
+              try { localStorage.setItem(glKey, e.target.checked ? "1" : "0"); } catch { /* */ }
+            }}
+          />
+          문장 밑에 단어 풀이 달기
+        </label>
         <button className="text-xs text-slate-500 underline" onClick={() => { setCounts(EG_HW_DEFAULT); try { localStorage.removeItem(storeKey); } catch { /* */ } setSaved(false); }}>
           기본 양으로
         </button>

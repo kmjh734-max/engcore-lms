@@ -8,6 +8,8 @@ export type EgHwItem = {
   k: "meaning" | "spell" | "context" | "pick" | "ox" | "mcq" | "chunk" | "arrange" | "fix" | "tr";
   q?: string; ans: string; hint?: string; ko?: string; bogi?: string; change?: boolean;
   passage?: string; pid?: number; src?: string; choices?: string[];
+  /** 문장 속 어려운 낱말 풀이 [낱말, 문맥 뜻] — 이번 주 VOCA 낱말·어법에서 묻는 낱말은 넣지 않는다 */
+  gl?: [string, string][];
 };
 export type EgHw = Record<EgHwPart, EgHwItem[]>;
 export type EgHwCounts = Record<EgHwPart, number>;
