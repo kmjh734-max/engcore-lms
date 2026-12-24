@@ -1067,28 +1067,93 @@ export function VocabSetPrintView({
       <div className="flex min-h-screen print:block">
         <aside className="no-print w-[min(100%,340px)] shrink-0 border-r border-slate-200 bg-white">
           <div className="sticky top-0 flex max-h-screen flex-col gap-3 overflow-y-auto p-4">
-            <div className="px-1">
-              <Link
-                href={backHref}
-                className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-500 hover:text-slate-900"
-              >
-                <Icon name="left" size={16} />
-                돌아가기
-              </Link>
-              <h1 className="mt-2 text-base font-bold leading-snug text-slate-900">
-                {title}
-              </h1>
-              <p className="mt-1 text-[13px] text-slate-500">
-                {totalItems}단어 · {pageCount}페이지
-                {cover.enabled ? " (표지 포함)" : ""} ·{" "}
-                {VOCAB_PRINT_SIZE_LABELS[size]}
-                {mode !== "exam"
-                  ? ` · ${VOCAB_PRINT_FONT_LABELS[fontScale]} · ${VOCAB_PRINT_SPACING_LABELS[lineSpacing]}`
-                  : ""}
-                {mode === "exam" && examGenerated.questions.length > 0
-                  ? ` · 문항 ${examGenerated.questions.length}개`
-                  : ""}
-              </p>
+            {/* 인쇄·PDF 단추는 맨 위에 붙여 둔다 — 전에는 맨 아래라 한참 내려야 보였다(선생님 2026-12-24 시안 A) */}
+            <div className="sticky -top-4 z-10 -mx-4 -mt-4 shrink-0 space-y-2 border-b border-slate-200 bg-white px-5 py-4">
+              <div className="flex items-center justify-between gap-2">
+                <Link
+                  href={backHref}
+                  className="inline-flex shrink-0 items-center gap-1 text-[13px] font-medium text-slate-500 hover:text-slate-900"
+                >
+                  <Icon name="left" size={16} />
+                  돌아가기
+                </Link>
+                <span className="text-right text-xs text-slate-500">
+                  {totalItems}단어
+                  {mode === "exam" && examGenerated.questions.length > 0
+                    ? ` · 문항 ${examGenerated.questions.length}개`
+                    : ""}{" "}
+                  · {pageCount}페이지{cover.enabled ? " (표지 포함)" : ""}
+                </span>
+              </div>
+              <h1 className="text-base font-bold leading-snug text-slate-900">{title}</h1>
+              {mode === "exam" ? (
+                <>
+                  {/* 시험지+정답지가 주 단추(선생님 2026-12-16 「시험지 정답지 인쇄가 메인 파란색으로」) */}
+                  <button
+                    type="button"
+                    onClick={handlePrintExamWithAnswers}
+                    disabled={printPreparing || examGenerated.questions.length === 0}
+                    className="flex w-full items-center justify-center gap-1.5 rounded-md bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50"
+                  >
+                    <Icon name="print" size={16} strokeWidth={2} />
+                    시험지 + 정답지 인쇄
+                  </button>
+                  <div className="flex gap-1.5">
+                    {(
+                      [
+                        ["시험지만", handlePrint],
+                        ["정답지만", handlePrintAnswerKey],
+                      ] as const
+                    ).map(([label, onClick]) => (
+                      <button
+                        key={label}
+                        type="button"
+                        onClick={onClick}
+                        disabled={printPreparing || examGenerated.questions.length === 0}
+                        className="flex-1 rounded-md border border-slate-300 bg-white px-3 py-2 text-[13px] font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50"
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
+                </>
+              ) : (
+                <button
+                  type="button"
+                  onClick={handlePrint}
+                  disabled={printPreparing}
+                  className="flex w-full items-center justify-center gap-1.5 rounded-md bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50"
+                >
+                  <Icon name="print" size={16} strokeWidth={2} />
+                  {printPreparing ? "인쇄 준비 중…" : "인쇄"}
+                </button>
+              )}
+              <div className="flex items-center gap-1.5">
+                <span className="mr-auto text-xs font-medium text-slate-500">PDF로 저장</span>
+                {(mode === "exam"
+                  ? ([
+                      ["시험지", "exam"],
+                      ["정답지", "answers"],
+                      ["전체", "all"],
+                    ] as const)
+                  : ([["단어장", "all"]] as const)
+                ).map(([label, part]) => (
+                  <button
+                    key={label}
+                    type="button"
+                    onClick={() => void savePdf(label, part)}
+                    disabled={
+                      !!pdf.busy || printPreparing || (mode === "exam" && examGenerated.questions.length === 0)
+                    }
+                    className="rounded border border-slate-300 bg-white px-2 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-50"
+                  >
+                    {mode === "exam" ? label : "저장"}
+                  </button>
+                ))}
+              </div>
+              {pdf.status ? (
+                <p className={`text-xs font-semibold ${pdf.busy ? "text-brand-700" : "text-rose-600"}`}>{pdf.status}</p>
+              ) : null}
             </div>
 
             <label className="flex flex-col gap-1 px-1">
@@ -1509,93 +1574,15 @@ export function VocabSetPrintView({
               )}
             </PanelSection>
 
-            <div className="mt-auto flex flex-col gap-2 border-t border-slate-100 pt-4">
+            <div className="mt-auto space-y-1.5 border-t border-slate-100 pt-4 text-xs leading-snug text-slate-500">
               {mode === "exam" ? (
-                <>
-                  {/* 시험지+정답지가 주 단추(선생님 2026-12-16 「시험지 정답지 인쇄가 메인 파란색으로」) */}
-                  <button
-                    type="button"
-                    onClick={handlePrintExamWithAnswers}
-                    disabled={
-                      printPreparing || examGenerated.questions.length === 0
-                    }
-                    className="flex w-full items-center justify-center gap-1.5 rounded-md bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50"
-                  >
-                    <Icon name="print" size={16} strokeWidth={2} />
-                    시험지 → 정답지 따로 인쇄
-                  </button>
-                  <div className="flex gap-2">
-                    <button
-                      type="button"
-                      onClick={handlePrint}
-                      disabled={
-                        printPreparing || examGenerated.questions.length === 0
-                      }
-                      className="flex-1 rounded-md border border-slate-300 bg-white px-3 py-2.5 text-[13px] font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50"
-                    >
-                      시험지만
-                    </button>
-                    <button
-                      type="button"
-                      onClick={handlePrintAnswerKey}
-                      disabled={
-                        printPreparing || examGenerated.questions.length === 0
-                      }
-                      className="flex-1 rounded-md border border-slate-300 bg-white px-3 py-2.5 text-[13px] font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50"
-                    >
-                      정답지만
-                    </button>
-                  </div>
-                  <p className="text-[12px] leading-snug text-slate-500">
-                    인쇄 창이 두 번 떠요. 처음은 <b className="text-slate-700">시험지</b>, 다음은 <b className="text-slate-700">정답지</b> — 따로 인쇄라 양면 프린터여도 뒷면에 겹치지 않아요.
-                  </p>
-                </>
-              ) : (
-                <button
-                  type="button"
-                  onClick={handlePrint}
-                  disabled={printPreparing}
-                  className="flex w-full items-center justify-center gap-1.5 rounded-md bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50"
-                >
-                  <Icon name="print" size={16} strokeWidth={2} />
-                  {printPreparing ? "인쇄 준비 중…" : "인쇄"}
-                </button>
-              )}
-              <p className="text-xs font-semibold text-slate-600">PDF로 저장</p>
-              {mode === "exam" ? (
-                <div className="grid grid-cols-3 gap-1.5">
-                  {(
-                    [
-                      ["시험지", "exam"],
-                      ["정답지", "answers"],
-                      ["전체", "all"],
-                    ] as const
-                  ).map(([label, part]) => (
-                    <button
-                      key={part}
-                      type="button"
-                      onClick={() => void savePdf(label, part)}
-                      disabled={!!pdf.busy || printPreparing || examGenerated.questions.length === 0}
-                      className="rounded-md border border-brand-300 bg-white px-2 py-2 text-[13px] font-semibold text-brand-800 hover:bg-brand-50 disabled:opacity-50"
-                    >
-                      {label}
-                    </button>
-                  ))}
-                </div>
-              ) : (
-                <button
-                  type="button"
-                  onClick={() => void savePdf("단어장", "all")}
-                  disabled={!!pdf.busy || printPreparing}
-                  className="w-full rounded-md border border-brand-300 bg-white px-3 py-2.5 text-[13px] font-semibold text-brand-800 hover:bg-brand-50 disabled:opacity-50"
-                >
-                  PDF로 저장
-                </button>
-              )}
-              {pdf.status ? (
-                <p className={`text-xs font-semibold ${pdf.busy ? "text-brand-700" : "text-rose-600"}`}>{pdf.status}</p>
+                <p>
+                  「시험지 + 정답지 인쇄」는 인쇄 창이 두 번 떠요. 처음은{" "}
+                  <b className="text-slate-700">시험지</b>, 다음은 <b className="text-slate-700">정답지</b> — 따로
+                  인쇄라 양면 프린터여도 뒷면에 겹치지 않아요.
+                </p>
               ) : null}
-              <p className="text-xs leading-snug text-slate-500">
+              <p>
                 PDF로 저장할 때는 용지를 따로 고르지 않아요. 위에서 고른{" "}
                 <strong className="font-semibold text-slate-700">
                   {size === "b5" ? "B5 (JIS) 182×257mm" : "A4 210×297mm"}

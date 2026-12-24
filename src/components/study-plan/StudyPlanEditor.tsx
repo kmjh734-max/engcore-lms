@@ -281,6 +281,8 @@ export function StudyPlanEditor({
       word_sa: "25",
       meaning_sa: "25",
       exam_reuse: "1",
+      // 누를 때마다 다른 단어·다른 순서로(선생님 2026-12-24). 주소에 남아 새로 고침해도 그 시험지·정답지는 그대로다
+      exam_seed: String(Date.now()),
     });
     const url = `${base}/vocab/print?${params.toString()}`;
     if (win) win.location.href = url;
