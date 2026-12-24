@@ -34,6 +34,7 @@ import {
   type StudyPlan,
 } from "@/lib/study-plan";
 import { WEEKDAY_LABELS, weeksInMonth } from "@/lib/study-plan/weekday-dates";
+import { usualDaysPerSession } from "@/lib/study-plan/vocab-continue";
 import { hasHolidayTable, holidayNameOf } from "@/lib/study-plan/holidays";
 import { UnitPickerModal } from "@/components/textbooks/UnitPickerModal";
 import { TodayStatusPanel, type PlanTodayItem, type SessionHomework } from "@/components/study-plan/TodayStatusPanel";
@@ -312,7 +313,9 @@ export function StudyPlanEditor({
   /** 듣기·단어에서 끌어오는 중인 영역 이름 */
   const [filling, setFilling] = useState<string | null>(null);
   /** 단어를 한 회차에 며칠 치씩 볼지 */
-  const [vocabDays, setVocabDays] = useState(2);
+  const [vocabDays, setVocabDays] = useState(
+    () => usualDaysPerSession((plan?.rows ?? []).filter((r) => autoFillArea(r.area) === "vocab").flatMap((r) => r.entries.map((e) => e.progress))) ?? 2,
+  );
   /** 칸과 맞춰 볼 학생 기록(단어장별·듣기 과제별·영상별) — 진도를 고치면 이것으로 바로 다시 맞춘다 */
   const [facts, setFacts] = useState<PlanFacts | null>(initialFacts);
   /** 이 학생이 듣는 강좌 이름 — 교재명과 맞춰 강좌 줄을 찾는다 */
@@ -380,7 +383,9 @@ export function StudyPlanEditor({
       const have = new Set(prev.map((r) => r.week));
       const missing = weeks.filter((w) => !have.has(w));
       if (missing.length === 0) return prev;
-      const shape = [...new Map(prev.filter((r) => r.week === weeks[0]).map((r) => [r.area, r])).values()];
+      // 첫 주차를 뺐다 되돌리면 그 주차에는 줄이 없다 — 줄이 있는 첫 주차를 본뜬다
+      const from = weeks.find((w) => have.has(w));
+      const shape = [...new Map(prev.filter((r) => r.week === from).map((r) => [r.area, r])).values()];
       return [
         ...prev,
         ...missing.flatMap((week) =>
@@ -423,8 +428,12 @@ export function StudyPlanEditor({
     });
   }, [dates, weeks, sessions, year]);
 
+  /** 뺀 주차의 날짜 — 되돌리면 그대로 돌려놓아야 듣기·단어도 다시 채워진다 */
+  const droppedDates = useRef<Record<string, string[]>>({});
+
   /** 이 주차를 표에서 뺀다 — 달 중간에 들어온 학생의 앞 주차를 지울 때 */
   function removeWeek(week: number) {
+    droppedDates.current[String(week)] = dates[String(week)] ?? [];
     setWeeks((prev) => prev.filter((w) => w !== week));
     setRows((prev) => prev.filter((r) => r.week !== week));
     setDates((prev) => {
@@ -442,7 +451,7 @@ export function StudyPlanEditor({
   /** 뺐던 주차를 되돌린다 */
   function restoreWeek(week: number) {
     setWeeks((prev) => [...prev, week].sort((a, b) => a - b));
-    setDates((prev) => ({ ...prev, [String(week)]: [] }));
+    setDates((prev) => ({ ...prev, [String(week)]: droppedDates.current[String(week)] ?? [] }));
   }
 
   /** 날짜가 아직 하나도 없으면 반 요일로 알아서 채운다 */
@@ -856,19 +865,35 @@ export function StudyPlanEditor({
   }
 
   /**
-   * 배정된 듣기·단어를 일정표 회차에 그대로 깔아 넣는다.
-   * '듣기'·'영단어' 영역이 없으면 만들어서 넣는다.
+   * 배정된 듣기·단어를 일정표 회차에 깔아 넣는다. 지운 칸·줄도 다시 채운다(선생님 2026-12-24).
+   * '듣기'·'영단어' 영역이 없으면 만들어서 넣는다. 단어는 적힌 칸을 두고 빈칸만 앞에 이어 채운다.
    */
-  async function pullAssigned() {
-    setFilling("배정");
+  async function pullAssigned(kind: "listening" | "vocab") {
+    setFilling(kind);
     setMsg(null);
+    const shownDates: Record<string, string[]> = {};
+    for (const w of weeks) shownDates[String(w)] = (dates[String(w)] ?? []).slice(0, sessions);
+    const vocabArea = rows.find((x) => autoFillArea(x.area) === "vocab")?.area;
+    const vocabRows = rows.filter((x) => x.area === vocabArea);
     try {
       const r = await loadAssignedPlan({
         studentId: student.id,
         year,
         month,
-        sessionDates: dates,
+        sessionDates: shownDates,
         vocabDaysPerSession: vocabDays,
+        kind,
+        vocabNow: {
+          textbook: vocabRows.find((x) => x.textbook.trim())?.textbook ?? "",
+          cells: weeks.flatMap((week) =>
+            Array.from({ length: sessions }, (_, index) => ({
+              week,
+              index,
+              text: vocabRows.find((x) => x.week === week)?.entries[index]?.progress ?? "",
+              skip: ["absent", "holiday"].includes(attendanceAt(week, index)),
+            })),
+          ),
+        },
       });
       if (!r.ok) {
         setMsg({ ok: false, text: r.message });
@@ -879,7 +904,6 @@ export function StudyPlanEditor({
         let next = [...prev];
         let order = areas.length;
         for (const fill of r.rows) {
-          const kind = autoFillArea(fill.area);
           const target = next.find((row) => autoFillArea(row.area) === kind);
           const name = target?.area ?? fill.area;
           if (!target) {
@@ -910,8 +934,14 @@ export function StudyPlanEditor({
         return next;
       });
 
-      const filled = r.rows.map((f) => `${f.area} ${f.cells.filter((c) => c.text.trim()).length}칸`);
-      setMsg({ ok: true, text: `${filled.join(" · ")}을 채웠어요. 저장을 눌러 주세요.` });
+      const filled = r.rows
+        .map((f) => ({ area: f.area, n: f.cells.filter((c) => c.text.trim()).length }))
+        .filter((f) => f.n > 0)
+        .map((f) => `${f.area} ${f.n}칸`);
+      setMsg({
+        ok: true,
+        text: filled.length ? `${filled.join(" · ")}을 채웠어요. 저장을 눌러 주세요.` : "새로 채울 빈칸이 없어요.",
+      });
     } finally {
       setFilling(null);
     }
@@ -1013,23 +1043,24 @@ export function StudyPlanEditor({
           </select>
         </label>
         <div className="flex flex-wrap items-center gap-2">
-          <label className="text-sm text-slate-600">
-            단어 한 회차에
-            <select value={vocabDays} onChange={(e) => setVocabDays(Number(e.target.value))} className="ui-input mx-1 inline-block h-9 w-20">
-              {[1, 2, 3, 4, 5].map((n) => (
-                <option key={n} value={n}>
-                  {n}일
-                </option>
-              ))}
-            </select>
-            치
-          </label>
           <Button variant="secondary" onClick={() => void applyClassWeekdays()} disabled={filling !== null}>
             {filling === "요일" ? "채우는 중…" : "반 요일로 날짜 채우기"}
           </Button>
-          <Button variant="secondary" onClick={() => void pullAssigned()} disabled={filling !== null}>
-            {filling === "배정" ? "가져오는 중…" : "배정된 듣기·단어 채우기"}
+          <Button variant="secondary" onClick={() => void pullAssigned("listening")} disabled={filling !== null} title="배정된 듣기를 날짜에 맞춰 채워요. 지운 칸도 다시 채워져요.">
+            {filling === "listening" ? "채우는 중…" : "듣기 채우기"}
           </Button>
+          <div className="flex items-center gap-1">
+            <Button variant="secondary" onClick={() => void pullAssigned("vocab")} disabled={filling !== null} title="적힌 칸은 두고 빈칸만 앞에 하던 Day에 이어서 채워요.">
+              {filling === "vocab" ? "채우는 중…" : "단어 채우기"}
+            </Button>
+            <select value={vocabDays} onChange={(e) => setVocabDays(Number(e.target.value))} className="ui-input h-9 w-28" aria-label="단어 한 회차에 며칠 치">
+              {[1, 2, 3, 4, 5].map((n) => (
+                <option key={n} value={n}>
+                  회차당 {n}일
+                </option>
+              ))}
+            </select>
+          </div>
           <Button variant="secondary" onClick={() => void openAutoPlan()} disabled={filling !== null}>
             {filling === "배치" ? "여는 중…" : "진도 자동 배치"}
           </Button>

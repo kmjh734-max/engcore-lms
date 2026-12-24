@@ -10,9 +10,11 @@ import {
   loadPlanFacts,
   monthEnd,
   one,
+  planAreaKind,
   type AutoFillArea,
 } from "@/lib/study-plan/plan-done";
-import type { PlanFacts } from "@/lib/study-plan/plan-match";
+import { plannedDaysOf, type PlanFacts } from "@/lib/study-plan/plan-match";
+import { continueVocabDays } from "@/lib/study-plan/vocab-continue";
 
 /** 일정표 회차 하나에 채워 넣을 한 줄 */
 export interface AutoFillCell {
@@ -268,7 +270,7 @@ function bookNameOf(titles: string[]): string {
  *
  * 듣기는 배정할 때 이미 날짜별로 몇 번 문항을 풀지가 정해져 있으므로,
  * 회차 날짜부터 다음 회차 날짜 사이에 풀 것을 "중3 20회 1~5번" 꼴로 모은다.
- * 단어는 Day 번호 순서대로, 한 회차에 며칠 치씩 "Day 1, 2" 꼴로 나눠 넣는다.
+ * 단어는 적힌 칸을 두고 빈칸만, 앞에 하던 Day 에 이어서 "Day 1, 2" 꼴로 넣는다.
  */
 export async function loadAssignedPlan(input: {
   studentId: string;
@@ -279,6 +281,10 @@ export async function loadAssignedPlan(input: {
   sessionDates: Record<string, string[]>;
   /** 단어 한 회차에 며칠 치를 볼지 */
   vocabDaysPerSession: number;
+  /** 「듣기 채우기」·「단어 채우기」 — 누른 것만 채운다 */
+  kind: AutoFillArea;
+  /** 지금 화면의 단어 줄 — 교재명과 적힌 칸(저장 전 것). 지운 칸을 앞에 이어 채우려고 본다 */
+  vocabNow?: { textbook: string; cells: { week: number; index: number; text: string; skip?: boolean }[] };
 }): Promise<{ ok: true; rows: PlanFillRow[] } | { ok: false; message: string }> {
   const profile = await getCurrentProfile();
   if (!profile || !["admin", "teacher"].includes(profile.role) || !profile.academy_id) {
@@ -309,6 +315,11 @@ export async function loadAssignedPlan(input: {
     return { ok: false, message: "우리 학원 학생이 아니에요." };
   }
 
+  if (input.kind === "vocab") {
+    const vocab = await vocabPlanRow(admin, input, slots);
+    return vocab ? { ok: true, rows: [vocab] } : { ok: false, message: "이 학생에게 배정된 단어장이 아직 없어요." };
+  }
+
   /*
    * 듣기 일일 과제는 학생이 듣기 화면을 열 때 앞으로 30일 치씩 만들어진다. 오늘 배정하고 학생이 아직
    * 열지 않았으면 과제가 하나도 없어 「배정된 것이 없다」고 나왔다(2026-10-05 장하은: 오늘 배정, 과제 0).
@@ -325,16 +336,10 @@ export async function loadAssignedPlan(input: {
     }
   }
 
-  const rows: PlanFillRow[] = [];
   const listening = await listeningPlanRow(admin, input.studentId, slots, lastDay);
-  if (listening) rows.push(listening);
-  const vocab = await vocabPlanRow(admin, input.studentId, slots, input.vocabDaysPerSession);
-  if (vocab) rows.push(vocab);
-
-  if (rows.length === 0) {
-    return { ok: false, message: "이 학생에게 배정된 듣기·단어가 아직 없어요." };
-  }
-  return { ok: true, rows };
+  return listening
+    ? { ok: true, rows: [listening] }
+    : { ok: false, message: "이 달에 배정된 듣기가 아직 없어요." };
 }
 
 
@@ -445,13 +450,43 @@ export async function listeningPlanRow(
   };
 }
 
-/** 배정된 단어장을 Day 순서대로 회차마다 "Day 1, 2"로 */
-async function vocabPlanRow(
+/** 이 달보다 앞선 가장 가까운 일정표의 단어 줄 — 교재명과 마지막 Day */
+async function previousVocab(
   admin: ReturnType<typeof createAdminClient>,
   studentId: string,
+  year: number,
+  month: number,
+): Promise<{ textbook: string; lastDay: number } | null> {
+  const { data: plans } = await admin
+    .from("study_plans")
+    .select("id, year, month")
+    .eq("student_id", studentId)
+    .lte("year", year)
+    .order("year", { ascending: false })
+    .order("month", { ascending: false })
+    .limit(14);
+  const prev = (plans ?? []).find((p) => Number(p.year) < year || Number(p.month) < month);
+  if (!prev) return null;
+  const { data: rows } = await admin.from("study_plan_rows").select("week, area, textbook, entries").eq("plan_id", prev.id).order("week");
+  let textbook = "";
+  let lastDay = 0;
+  for (const r of rows ?? []) {
+    if (planAreaKind(String(r.area ?? "")) !== "vocab") continue;
+    if (r.textbook) textbook = String(r.textbook);
+    for (const e of (Array.isArray(r.entries) ? r.entries : []) as { progress?: string }[]) {
+      lastDay = Math.max(lastDay, ...plannedDaysOf(String(e?.progress ?? "")));
+    }
+  }
+  return { textbook, lastDay };
+}
+
+/** 배정된 단어장으로 빈칸을 앞에 이어 "Day 1, 2"로 — 적힌 칸은 빈 글로 돌려준다(화면이 그대로 둔다) */
+async function vocabPlanRow(
+  admin: ReturnType<typeof createAdminClient>,
+  input: Pick<Parameters<typeof loadAssignedPlan>[0], "studentId" | "year" | "month" | "vocabDaysPerSession" | "vocabNow">,
   slots: { week: number; index: number; date: string }[],
-  daysPerSession: number,
 ): Promise<PlanFillRow | null> {
+  const { studentId } = input;
   const { data: members } = await admin
     .from("class_students")
     .select("class_id")
@@ -474,29 +509,50 @@ async function vocabPlanRow(
   }
   if (titles.length === 0) return null;
 
-  const per = Math.max(1, Math.floor(daysPerSession || 1));
-  const withDay = titles
+  const nowOf = new Map((input.vocabNow?.cells ?? []).map((c) => [`${c.week}-${c.index}`, c]));
+  const all = titles
     .map((title) => ({ title, day: dayNumberOf(title) }))
     .filter((x): x is { title: string; day: number } => x.day !== null)
     .sort((a, b) => a.day - b.day);
 
-  // Day 번호가 없는 단어장은 회차마다 하나씩 그대로 넣는다
-  if (withDay.length === 0) {
+  // Day 번호가 없는 단어장은 회차마다 하나씩 그대로 넣는다(적힌 칸과 이미 넣은 단어장은 건너뛴다)
+  if (all.length === 0) {
+    const written = [...nowOf.values()].map((c) => c.text.trim()).filter(Boolean);
+    const left = titles.filter((t) => !written.some((w) => w.includes(t)));
     return {
       area: "영단어",
-      textbook: bookNameOf(titles),
-      cells: slots.map((s, i) => ({ week: s.week, index: s.index, text: titles[i] ?? "" })),
+      textbook: input.vocabNow?.textbook.trim() || bookNameOf(titles),
+      cells: slots.map((s) => {
+        const now = nowOf.get(`${s.week}-${s.index}`);
+        const text = now?.skip || now?.text.trim() ? "" : (left.shift() ?? "");
+        return { week: s.week, index: s.index, text };
+      }),
     };
   }
 
-  const days = withDay.map((x) => x.day);
+  // 책이 여러 권이면 이 줄(없으면 지난 일정표)의 교재명과 맞는 책만 잇는다
+  const norm = (t: string) => t.toLowerCase().replace(/\s+/g, "");
+  const prev = await previousVocab(admin, studentId, input.year, input.month);
+  const nowBook = input.vocabNow?.textbook.trim() ?? "";
+  const book = nowBook || prev?.textbook || "";
+  const same = book ? all.filter((x) => norm(x.title).includes(norm(book))) : [];
+  const withDay = same.length ? same : all;
+  const samePrev = prev && (!nowBook || norm(nowBook) === norm(prev.textbook));
+
+  const chunks = continueVocabDays({
+    cells: slots.map((s) => nowOf.get(`${s.week}-${s.index}`) ?? { text: "" }),
+    days: withDay.map((x) => x.day),
+    lastDay: samePrev ? prev.lastDay : 0,
+    perSession: input.vocabDaysPerSession,
+  });
   return {
     area: "영단어",
-    textbook: bookNameOf(withDay.map((x) => x.title)),
-    cells: slots.map((s, i) => {
-      const chunk = days.slice(i * per, i * per + per);
-      return { week: s.week, index: s.index, text: chunk.length ? `Day ${chunk.join(", ")}` : "" };
-    }),
+    textbook: same.length ? book : bookNameOf(withDay.map((x) => x.title)),
+    cells: slots.map((s, i) => ({
+      week: s.week,
+      index: s.index,
+      text: chunks[i]!.length ? `Day ${chunks[i]!.join(", ")}` : "",
+    })),
   };
 }
 
