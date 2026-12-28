@@ -78,8 +78,52 @@ export async function buildEgBook(g: EgGrade, mode: "student" | "teacher", weeks
   return `${book.head}\n${PRINT_BAR}\n${pages.map((p) => p.html).join("\n")}\n</body></html>`;
 }
 
+/** 정답은 흐르는 글이라 화면에서 창 너비로 퍼진다 → 학생용처럼 A4(210×297mm) 종이에 두 단으로 나눠 담는다 */
+const ANSWER_SHEETS = `
+<style>
+@page{size:A4;margin:0}
+html,body{margin:0;padding:0}body{background:#e9e9ee;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.asheet{box-sizing:border-box;width:210mm;height:297mm;margin:8mm auto;padding:14mm 13mm;background:#fff;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.18)}
+.asheet .ahead{flex:none}
+.asheet .abook{flex:1;min-height:0;column-fill:auto}
+.asheet:last-child .abook{column-fill:balance}
+#asrc{box-sizing:border-box;width:210mm;margin:8mm auto;padding:14mm 13mm;background:#fff}
+@media print{body{background:#fff}.asheet{margin:0;box-shadow:none;break-after:page}.asheet:last-child{break-after:auto}}
+</style>`;
+
+const ANSWER_PAGINATE_JS = `
+(async function(){
+  try{await Promise.race([document.fonts.ready,new Promise(function(r){setTimeout(r,4000)})])}catch(e){}
+  var src=document.getElementById("asrc"),out=document.getElementById("asheets"),book;
+  function sheet(){var s=document.createElement("section");s.className="asheet";book=document.createElement("div");book.className="abook";s.appendChild(book);out.appendChild(s);return s}
+  function over(){return book.scrollWidth>book.clientWidth+2||book.scrollHeight>book.clientHeight+2}
+  function isHead(n){return n&&(n.tagName==="H4"||n.classList.contains("wkh"))}
+  // 새 종이로 넘길 때 끝에 홀로 남은 제목은 함께 데려간다
+  function next(){var old=book,carry=[];while(isHead(old.lastElementChild)&&old.children.length>1){carry.unshift(old.lastElementChild);old.lastElementChild.remove()}sheet();carry.forEach(function(n){book.appendChild(n)})}
+  var items=[].slice.call(src.querySelector(".abook").children);
+  sheet().insertBefore(src.querySelector(".ahead"),book);
+  items.forEach(function(it){
+    book.appendChild(it);
+    if(!over())return;
+    it.remove();
+    if(isHead(it)||it.children.length<2){next();book.appendChild(it);return}
+    var kids=[].slice.call(it.children),box=it.cloneNode(false);
+    book.appendChild(box);
+    kids.forEach(function(k){
+      box.appendChild(k);
+      if(!over())return;
+      k.remove();
+      if(!box.children.length)box.remove();
+      next();box=it.cloneNode(false);book.appendChild(box);box.appendChild(k);
+    });
+  });
+  src.remove();
+})();`;
+
 export async function buildEgAnswers(g: EgGrade, weeks: number[]) {
   const a = await readJson<AnswersJson>(g, "answers.json");
   const keys = Object.keys(a.blocks).map(Number).sort((x, y) => x - y).filter((k) => weeks.length === 0 || weeks.includes(k));
-  return `${a.head}\n${PRINT_BAR}\n${a.ahead}<div class="abook">${keys.map((k) => a.blocks[String(k)]).join("")}</div></body></html>`;
+  const two = (n: number) => String(n).padStart(2, "0");
+  const ahead = keys.length === 12 ? a.ahead : a.ahead.replace(/WEEK 01—12/, `WEEK ${keys.map(two).join(" · ")}`);
+  return `${a.head}\n${ANSWER_SHEETS}\n${PRINT_BAR}\n<div id="asrc">${ahead}<div class="abook">${keys.map((k) => a.blocks[String(k)]).join("")}</div></div><div id="asheets"></div><script>${ANSWER_PAGINATE_JS}</script></body></html>`;
 }
