@@ -1285,6 +1285,7 @@ function ExamQuestionBlock({
       question_text: q.question_text,
       blank_speaker: q.blank_speaker,
       table_data: q.table_data,
+      choices: q.choices,
       segments: q.segments.map((s) => ({ speaker: s.speaker_type })),
     },
     { forStudent: true }

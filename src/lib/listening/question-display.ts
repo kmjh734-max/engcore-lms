@@ -3,6 +3,7 @@
  * 예전에는 19·20번 = 응답으로 보고 "Woman: ____"을 찍었는데, 중3 20번은 상황에 맞는 말이고
  * 중3 17번(응답)은 빈칸 줄이 빠졌다. 서버·클라이언트 공용(DB 호출 없음).
  */
+import { isLabelOnlyChoiceSet } from "@/lib/listening/balance-correct-answer";
 import type { ListeningGradeLevel } from "@/lib/listening/grade-level";
 import { resolveQuestionTypeKey, type TypedQuestionLike } from "@/lib/listening/legacy-type-map";
 import {
@@ -13,7 +14,18 @@ import {
   type ResponseDirection,
 } from "@/lib/listening/type-catalog";
 
-export type DisplayQuestionLike = TypedQuestionLike & { table_data?: unknown };
+export type DisplayQuestionLike = TypedQuestionLike & {
+  table_data?: unknown;
+  choices?: string[] | null;
+};
+
+/**
+ * 보기를 소리로만 들려주는 응답 문항(초등: "Number one." … — 화면 보기는 ①~④ 번호뿐).
+ * 응답 줄이 곧 보기라서 음원에서 자르면 안 되고, 빈칸 줄도 찍지 않는다.
+ */
+function hasSpokenChoices(q: DisplayQuestionLike): boolean {
+  return isLabelOnlyChoiceSet(q.choices ?? []);
+}
 
 /** 문항의 유형 키 (학년을 알면 넘긴다 — 모르면 이름·지시문으로 짐작) */
 export function displayTypeKey(
@@ -42,7 +54,7 @@ function middleResponseDirection(q: DisplayQuestionLike): ResponseDirection | nu
  * 고등 짧은·긴 응답은 예전처럼 저장된 question_text를 쓴다.
  */
 export function responseBlankLine(q: DisplayQuestionLike, grade?: ListeningGradeLevel): string | null {
-  if (displayTypeKey(q, grade) !== "M_RESPONSE") return null;
+  if (displayTypeKey(q, grade) !== "M_RESPONSE" || hasSpokenChoices(q)) return null;
   const dir = middleResponseDirection(q);
   if (!dir) return null;
   return dir === "wm" ? "Man: ________" : "Woman: ________";
@@ -50,7 +62,7 @@ export function responseBlankLine(q: DisplayQuestionLike, grade?: ListeningGrade
 
 /** 응답 줄을 잘라 낼 마지막 화자 (중등 응답: 여→남이면 W까지) — 응답 문항이 아니면 null */
 export function responseEndSpeaker(q: DisplayQuestionLike, grade?: ListeningGradeLevel): "M" | "W" | null {
-  if (displayTypeKey(q, grade) !== "M_RESPONSE") return null;
+  if (displayTypeKey(q, grade) !== "M_RESPONSE" || hasSpokenChoices(q)) return null;
   const dir = middleResponseDirection(q);
   if (!dir) return null;
   return dir === "wm" ? "W" : "M";

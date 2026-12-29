@@ -51,7 +51,7 @@ export async function mergeQuestionAudioFromSegments(opts: {
 
   const { data: questionMeta } = await admin
     .from("listening_questions")
-    .select("order_index, question_type, instruction, blank_speaker, question_text")
+    .select("order_index, question_type, instruction, blank_speaker, question_text, choices")
     .eq("id", questionId)
     .maybeSingle();
 
@@ -74,6 +74,7 @@ export async function mergeQuestionAudioFromSegments(opts: {
       instruction: questionMeta?.instruction as string | null | undefined,
       blank_speaker: questionMeta?.blank_speaker as string | null | undefined,
       question_text: questionMeta?.question_text as string | null | undefined,
+      choices: questionMeta?.choices as string[] | null | undefined,
     },
     await fetchListeningSetGradeLevel(setId)
   );

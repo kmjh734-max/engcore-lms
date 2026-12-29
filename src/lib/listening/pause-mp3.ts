@@ -15,7 +15,7 @@ const cache = new Map<number, Buffer>();
 export function silenceBufferMs(ms: number): Buffer {
   const cached = cache.get(ms);
   if (cached) return cached;
-  const out = join(tmpdir(), `listening-pause-${ms}.mp3`);
+  const out = join(tmpdir(), `listening-pause-${ms}-${process.pid}.mp3`);
   execFileSync(
     ffmpeg.path,
     [

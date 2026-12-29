@@ -158,7 +158,7 @@ export async function generateQuestionAudio(opts: {
 
   const { data: questionMeta } = await admin
     .from("listening_questions")
-    .select("order_index, question_text, audio_url, question_type, instruction, blank_speaker")
+    .select("order_index, question_text, audio_url, question_type, instruction, blank_speaker, choices")
     .eq("id", questionId)
     .maybeSingle();
 
@@ -171,6 +171,7 @@ export async function generateQuestionAudio(opts: {
     instruction: questionMeta?.instruction as string | null | undefined,
     blank_speaker: questionMeta?.blank_speaker as string | null | undefined,
     question_text: questionMeta?.question_text as string | null | undefined,
+    choices: questionMeta?.choices as string[] | null | undefined,
   };
   const endSpeaker = responseEndSpeaker(typeProbe, typeGrade);
 
