@@ -26,6 +26,8 @@ interface VocabSetStageHubProps {
   items?: VocabSetWord[];
   /** 변형문제 QR 학습: 예문(3단계) 생략 */
   examCompact?: boolean;
+  /** 별표 친 단어 (일반 단어장만) */
+  starredIds?: string[];
 }
 
 type CardState = "done" | "current" | "locked";
@@ -176,6 +178,7 @@ export function VocabSetStageHub({
   progress,
   items = [],
   examCompact = false,
+  starredIds,
 }: VocabSetStageHubProps) {
   const stage1Done = progress.stage1_completed;
   const stage2Done = progress.stage2_completed;
@@ -434,7 +437,7 @@ export function VocabSetStageHub({
             </StageCard>
           </div>
 
-          <VocabSetWordList items={items} />
+          <VocabSetWordList items={items} setId={setId} starredIds={starredIds} />
         </>
       )}
     </div>

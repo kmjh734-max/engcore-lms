@@ -3,6 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { VocabSetStageHub } from "@/components/vocab/VocabSetStageHub";
 import { ensureExamCompactStageSkip } from "@/lib/question-generator/exam-vocab";
+import { loadStarredItemIds } from "@/lib/vocab/stars";
 import { loadStudentVocabSetContext } from "@/lib/vocab/load-student-vocab-set";
 
 interface PageProps {
@@ -17,10 +18,13 @@ export default async function StudentVocabSetPage({ params }: PageProps) {
   ]);
 
   // 단어 목록 카드용: 단어·뜻만 1단계와 같은 순서로 가볍게 불러온다
-  const ctx = await loadStudentVocabSetContext(supabase, profile!.id, setId, {
-    items: "stage2",
-    progress: "hub",
-  });
+  const [ctx, starredIds] = await Promise.all([
+    loadStudentVocabSetContext(supabase, profile!.id, setId, {
+      items: "stage2",
+      progress: "hub",
+    }),
+    loadStarredItemIds(supabase, profile!.id, setId),
+  ]);
   if (!ctx) notFound();
 
   if (ctx.set.exam_compact) {
@@ -49,6 +53,7 @@ export default async function StudentVocabSetPage({ params }: PageProps) {
         meaning: it.meaning,
       }))}
       examCompact={Boolean(ctx.set.exam_compact)}
+      starredIds={ctx.set.exam_compact ? undefined : starredIds}
     />
   );
 }

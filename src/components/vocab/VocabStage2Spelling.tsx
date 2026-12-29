@@ -46,6 +46,8 @@ interface VocabStage2SpellingProps {
   nextHref?: string;
   nextLabel?: string;
   guestMode?: boolean;
+  /** guestMode 기록을 따로 둘 이름 (별표 단어 연습) */
+  storageId?: string;
 }
 
 type Attempt = { itemId: string; answer: string; round: number };
@@ -59,6 +61,7 @@ export function VocabStage2Spelling({
   nextHref,
   nextLabel,
   guestMode = false,
+  storageId,
 }: VocabStage2SpellingProps) {
   const setHref = hubHref ?? `/student/vocab/${setId}`;
   const inputRef = useRef<HTMLInputElement>(null);
@@ -144,8 +147,8 @@ export function VocabStage2Spelling({
 
   async function finishStage() {
     if (guestMode) {
-      const prev = loadExamGuestProgress(setId);
-      saveExamGuestProgress(setId, { ...prev, stage2Done: true });
+      const prev = loadExamGuestProgress(storageId ?? setId);
+      saveExamGuestProgress(storageId ?? setId, { ...prev, stage2Done: true });
       setPhase("done");
       return;
     }

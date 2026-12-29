@@ -5,6 +5,7 @@ import { ReportProblemButton } from "@/components/ui/ReportProblemButton";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/layout/NavIcon";
 import { VocabStudyHeader } from "@/components/vocab/VocabStudyHeader";
+import { useVocabStars, VocabStarButton } from "@/components/vocab/VocabStar";
 import { VocabStageComplete } from "@/components/vocab/VocabStageComplete";
 import { recordStage1Items } from "@/app/student/vocab/actions";
 import {
@@ -35,6 +36,10 @@ interface VocabStage1StudyProps {
   nextLabel?: string;
   /** 로그인 없이 localStorage에만 저장 */
   guestMode?: boolean;
+  /** guestMode 기록을 따로 둘 이름 (별표 단어 연습) */
+  storageId?: string;
+  /** 별표 친 단어 — 넘기면 카드에 별표가 나온다 */
+  starredIds?: string[];
 }
 
 /** 진행 칸을 하나씩 그릴 최대 단어 수 (넘으면 얇은 막대) */
@@ -79,8 +84,12 @@ export function VocabStage1Study({
   nextHref,
   nextLabel,
   guestMode = false,
+  storageId,
+  starredIds,
 }: VocabStage1StudyProps) {
   const setHref = hubHref ?? `/student/vocab/${setId}`;
+  const guestKey = storageId ?? setId;
+  const stars = useVocabStars(setId, starredIds ?? []);
   // 지금 단어장에 있는 단어만 센다 (지워진 단어 기록으로 일찍 끝나지 않게)
   const [validSeenIds] = useState(() => {
     const current = new Set(items.map((it) => it.id));
@@ -213,8 +222,8 @@ export function VocabStage1Study({
 
     if (guestMode) {
       if (trackSeen) {
-        const prev = loadExamGuestProgress(setId);
-        saveExamGuestProgress(setId, {
+        const prev = loadExamGuestProgress(guestKey);
+        saveExamGuestProgress(guestKey, {
           ...prev,
           stage1Seen: [...nextSeen],
           stage1Done: nextSeen.size >= total || prev.stage1Done,
@@ -378,6 +387,15 @@ export function VocabStage1Study({
           className="relative w-full max-w-[640px]"
           style={{ perspective: "1200px" }}
         >
+          {starredIds && (
+            <VocabStarButton
+              word={current.word}
+              on={stars.starred.has(current.id)}
+              onToggle={() => void stars.toggle(current.id)}
+              size={24}
+              className="absolute left-2.5 top-1.5 z-10 h-11 w-11"
+            />
+          )}
           <div
             key={current.id}
             role="button"
@@ -396,7 +414,7 @@ export function VocabStage1Study({
           >
             {/* 앞면: 영어 단어 */}
             <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 rounded-xl border border-slate-200 bg-white px-6 shadow-[0_10px_30px_rgba(15,26,42,0.08)] [backface-visibility:hidden] sm:gap-[18px]">
-              <span className="absolute left-5 top-5 text-xs font-semibold text-slate-400 sm:left-6">
+              <span className={`absolute top-5 text-xs font-semibold text-slate-400 ${starredIds ? "left-14" : "left-5 sm:left-6"}`}>
                 영어 단어
               </span>
               <span className="absolute right-5 top-5 text-xs font-semibold tabular-nums text-slate-400 sm:right-6">
@@ -429,7 +447,7 @@ export function VocabStage1Study({
             {/* 뒷면: 뜻 · 예문 */}
             <div className="absolute inset-0 flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-[22px] shadow-[0_10px_30px_rgba(15,26,42,0.08)] [backface-visibility:hidden] [transform:rotateY(180deg)] sm:p-7">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-400">
+                <span className={`text-xs font-semibold text-slate-400 ${starredIds ? "pl-8 sm:pl-7" : ""}`}>
                   뜻 · 예문
                 </span>
                 {speechOk && (
@@ -512,9 +530,9 @@ export function VocabStage1Study({
           </p>
         </div>
 
-        {message && (
+        {(message || stars.failed) && (
           <p className="text-center text-sm text-rose-700" role="status">
-            {message}
+            {message ?? "별표를 저장하지 못했어요. 다시 눌러 주세요."}
           </p>
         )}
       </div>

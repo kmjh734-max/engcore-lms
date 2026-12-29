@@ -107,7 +107,8 @@ export function synonymQuestionSeed(setId: string, studentId: string, attemptNum
   return `syn|${setId}|${studentId}|${attemptNumber}`;
 }
 
-export function buildSynonymQuestions(items: SynonymItem[], seed: string): SynonymQuestion[] {
+/** onlyIds를 주면 그 단어만 문항으로 내고, 오답은 단어장 전체에서 고른다 (별표 단어 연습) */
+export function buildSynonymQuestions(items: SynonymItem[], seed: string, onlyIds?: ReadonlySet<string>): SynonymQuestion[] {
   const rows = [...items]
     .filter((it) => it.word?.trim())
     .sort((a, b) => a.id.localeCompare(b.id))
@@ -142,7 +143,7 @@ export function buildSynonymQuestions(items: SynonymItem[], seed: string): Synon
   }
   const rng = seededRandom(seed);
   const eligible = shuffleWith(
-    rows.filter((r) => r.synonyms.length || r.antonyms.length),
+    rows.filter((r) => (r.synonyms.length || r.antonyms.length) && (!onlyIds || onlyIds.has(r.id))),
     rng
   ).slice(0, MAX_QUESTIONS);
 

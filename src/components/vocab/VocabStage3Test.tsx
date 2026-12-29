@@ -65,6 +65,8 @@ interface VocabStage3TestProps {
   stageNumber?: number;
   hubHref?: string;
   guestMode?: boolean;
+  /** guestMode 기록을 따로 둘 이름 (별표 단어 연습) */
+  storageId?: string;
 }
 
 export function VocabStage3Test({
@@ -75,6 +77,7 @@ export function VocabStage3Test({
   stageNumber = 4,
   hubHref,
   guestMode = false,
+  storageId,
 }: VocabStage3TestProps) {
   const router = useRouter();
   const hub = hubHref ?? "/student/vocab";
@@ -90,7 +93,7 @@ export function VocabStage3Test({
   const current = questions[index];
   const isLast = index >= questions.length - 1;
   const currentKey = current ? answerKey(current) : "";
-  const storageKey = draftKey(setId, attemptNumber);
+  const storageKey = draftKey(storageId ?? setId, attemptNumber);
   const restoredRef = useRef(false);
   const [restoredCount, setRestoredCount] = useState(0);
 
@@ -141,8 +144,8 @@ export function VocabStage3Test({
       if (ok) correct += 1;
     }
     const { score, passed } = scoreStage4(correct, questions.length);
-    const prev = loadExamGuestProgress(setId);
-    saveExamGuestProgress(setId, {
+    const prev = loadExamGuestProgress(storageId ?? setId);
+    saveExamGuestProgress(storageId ?? setId, {
       ...prev,
       stage4Last: score,
       stage4Best: Math.max(prev.stage4Best, score),

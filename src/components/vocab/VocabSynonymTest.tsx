@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { VocabStudyHeader } from "@/components/vocab/VocabStudyHeader";
 import { submitSynonymTest, type SubmitSynonymResult } from "@/app/student/vocab/actions";
-import { type SynonymClientQuestion } from "@/lib/vocab/synonym-test";
+import { scoreSynonymTest, type SynonymClientQuestion } from "@/lib/vocab/synonym-test";
 import { notifyStudentTodayChanged } from "@/lib/student/today-refresh";
 
 const LETTERS = ["①", "②", "③", "④"];
@@ -21,6 +21,7 @@ export function VocabSynonymTest({
   attemptNumber,
   alreadyPassed,
   bestScore,
+  practice,
 }: {
   setId: string;
   setTitle: string;
@@ -28,6 +29,8 @@ export function VocabSynonymTest({
   attemptNumber: number;
   alreadyPassed: boolean;
   bestScore: number;
+  /** 기록을 남기지 않는 연습 (별표 단어) — 정답을 함께 받아 화면에서 채점한다 */
+  practice?: { hubHref: string; answers: Record<string, number> };
 }) {
   const router = useRouter();
   const [picked, setPicked] = useState<Record<string, number>>({});
@@ -38,12 +41,24 @@ export function VocabSynonymTest({
   const [result, setResult] = useState<SubmitSynonymResult | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const setHref = `/student/vocab/${setId}`;
+  const setHref = practice?.hubHref ?? `/student/vocab/${setId}`;
+  const finalHref = practice ? `${setHref}/5` : `${setHref}/stage4`;
   const answered = questions.filter((q) => picked[q.itemId] !== undefined).length;
   const graded = new Map((result?.results ?? []).map((r) => [r.itemId, r] as const));
 
   async function submit() {
     if (submitting || answered < questions.length) return;
+    if (practice) {
+      const results = questions.map((q) => {
+        const answerIndex = practice.answers[q.itemId] ?? -1;
+        return { itemId: q.itemId, correct: picked[q.itemId] === answerIndex, answerIndex };
+      });
+      const { score, passed } = scoreSynonymTest(results.filter((r) => r.correct).length, results.length);
+      setSubmitted(latestQuestions);
+      setResult({ ok: true, score, passed, results } as SubmitSynonymResult);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
     setSubmitting(true);
     setError(null);
     setSubmitted(latestQuestions);
@@ -92,7 +107,7 @@ export function VocabSynonymTest({
                 : `틀린 문제의 정답을 확인해 보세요. 다시 풀어도 되고, 5단계 종합테스트로 넘어가도 돼요.`}
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
-              <ButtonLink href={`${setHref}/stage4`}>5단계 종합테스트 시작</ButtonLink>
+              <ButtonLink href={finalHref}>5단계 종합테스트 시작</ButtonLink>
               <Button
                 variant="secondary"
                 onClick={() => {

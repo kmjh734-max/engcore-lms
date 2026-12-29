@@ -44,6 +44,8 @@ interface VocabStage3ExampleBlankProps {
   /** 완료 화면의 다음 단계 버튼 */
   nextHref?: string;
   nextLabel?: string;
+  /** 기록을 남기지 않는 연습 (별표 단어) */
+  guestMode?: boolean;
 }
 
 type Attempt = { itemId: string; answer: string; round: number };
@@ -62,6 +64,7 @@ export function VocabStage3ExampleBlank({
   hubHref,
   nextHref,
   nextLabel,
+  guestMode = false,
 }: VocabStage3ExampleBlankProps) {
   const setHref = hubHref ?? `/student/vocab/${setId}`;
   const inputRef = useRef<HTMLInputElement>(null);
@@ -94,7 +97,7 @@ export function VocabStage3ExampleBlank({
   const recorder = useStudyRecorder<Attempt>({
     stage: 3,
     setId,
-    enabled: true,
+    enabled: !guestMode,
     onError: (msg) => setMessage(msg),
   });
 
@@ -136,6 +139,10 @@ export function VocabStage3ExampleBlank({
   }, [queue.length, itemCount, phase]);
 
   async function finishStage() {
+    if (guestMode) {
+      setPhase("done");
+      return;
+    }
     setPhase("saving");
     setSaveError(null);
     // 남은 입력 기록과 완료 확인을 함께 보낸다 (완료는 맞힌 답으로 서버가 다시 확인)
@@ -263,7 +270,7 @@ export function VocabStage3ExampleBlank({
           onRetry={() => void finishStage()}
           next={nextHref ? { href: nextHref, label: nextLabel ?? "종합테스트 시작" } : null}
           back={{ href: setHref, label: "단어장으로" }}
-          notifyToday
+          notifyToday={!guestMode}
         />
       </div>
     );

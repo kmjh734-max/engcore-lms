@@ -2,6 +2,7 @@ import { notFound, redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { VocabStage1Study } from "@/components/vocab/VocabStage1Study";
+import { loadStarredItemIds } from "@/lib/vocab/stars";
 import { loadStudentVocabSetContext } from "@/lib/vocab/load-student-vocab-set";
 
 interface PageProps {
@@ -15,10 +16,13 @@ export default async function StudentVocabStage1Page({ params }: PageProps) {
     createClient(),
   ]);
 
-  const ctx = await loadStudentVocabSetContext(supabase, profile!.id, setId, {
-    items: "stage1",
-    progress: "stage1",
-  });
+  const [ctx, starredIds] = await Promise.all([
+    loadStudentVocabSetContext(supabase, profile!.id, setId, {
+      items: "stage1",
+      progress: "stage1",
+    }),
+    loadStarredItemIds(supabase, profile!.id, setId),
+  ]);
   if (!ctx) notFound();
   if (ctx.itemCount < 1) redirect(`/student/vocab/${setId}`);
 
@@ -49,6 +53,7 @@ export default async function StudentVocabStage1Page({ params }: PageProps) {
       initialSeenIds={seenIds}
       stage1Completed={ctx.progress.stage1_completed}
       initialStatuses={initialStatuses}
+      starredIds={ctx.set.exam_compact ? undefined : starredIds}
       nextHref={
         ctx.progress.stage2_completed ? undefined : `/student/vocab/${setId}/stage2`
       }
