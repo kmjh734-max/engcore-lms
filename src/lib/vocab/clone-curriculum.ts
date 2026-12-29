@@ -1,4 +1,5 @@
 import { createAdminClient } from "@/lib/supabase/admin";
+import { SPECIAL_VOCAB_PREFIX } from "@/lib/vocab/module-types";
 import { runWithConcurrency } from "@/lib/run-with-concurrency";
 
 const TEMPLATE_ACADEMY_SLUG = "jeongsu";
@@ -103,6 +104,8 @@ export async function cloneVocabCurriculumToAcademy(opts: {
     .or(
       `is_locked.eq.true,description.ilike.%${VOCAB_CURRICULUM_LOCK_MARKER}%`
     )
+    // 단어특강 책은 정수학원 특강용이라 새 학원에 복사하지 않는다(2026-12-29)
+    .not("title", "like", `${SPECIAL_VOCAB_PREFIX}%`)
     .order("order_index", { ascending: true });
 
   if (setsErr) throw new Error(setsErr.message);

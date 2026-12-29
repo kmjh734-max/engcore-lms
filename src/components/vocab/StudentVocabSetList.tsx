@@ -1,8 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import Link from "next/link";
 import { Icon } from "@/components/layout/NavIcon";
+import { koreaToday, wordDayOf } from "@/lib/special-signup/word-plan";
+import { isSpecialVocab } from "@/lib/vocab/module-types";
 import { studentStageSteps } from "@/lib/vocab/stage-progress-fields";
 import type { StudentVocabSetSummary } from "@/types/database";
 
@@ -169,8 +171,17 @@ export function StudentVocabSetList({ summaries }: StudentVocabSetListProps) {
     new: 0,
   };
   for (const s of summaries) counts[statusOf(s)] += 1;
-  const shown =
+  const matched =
     filter === "all" ? summaries : summaries.filter((s) => statusOf(s) === filter);
+  // 단어특강 단어장은 맨 위에 따로 묶는다
+  const special = matched
+    .filter((s) => isSpecialVocab(s.set.title))
+    .sort((a, b) => (wordDayOf(a.set.title)?.day ?? 0) - (wordDayOf(b.set.title)?.day ?? 0));
+  const today = koreaToday();
+  const others = matched.filter((s) => !isSpecialVocab(s.set.title));
+  const shown = [...special, ...others];
+  const headingAt = (i: number) =>
+    special.length === 0 ? null : i === 0 ? "단어특강" : i === special.length ? "다른 단어장" : null;
 
   return (
     <div className="flex flex-col gap-4">
@@ -231,9 +242,16 @@ export function StudentVocabSetList({ summaries }: StudentVocabSetListProps) {
           </p>
         ) : (
           <ul>
-            {shown.map((s) => (
+            {shown.map((s, i) => {
+              const plan = i < special.length ? wordDayOf(s.set.title) : null;
+              return (
+              <Fragment key={s.set.id}>
+              {headingAt(i) ? (
+                <li className="border-t border-slate-200 bg-slate-50 px-4 py-2 text-[13px] font-bold text-slate-900 first:border-t-0 md:px-5">
+                  {headingAt(i)}
+                </li>
+              ) : null}
               <li
-                key={s.set.id}
                 className={`flex flex-col gap-3 border-t border-slate-100 px-4 py-4 first:border-t-0 md:px-5 md:py-3.5 ${ROW_GRID}`}
               >
                 <div className="flex min-w-0 flex-col gap-0.5">
@@ -250,6 +268,12 @@ export function StudentVocabSetList({ summaries }: StudentVocabSetListProps) {
                     </span>
                   )}
                   <span className="text-xs tabular-nums text-slate-500">
+                    {plan ? (
+                      <b className={plan.date === today ? "text-brand-700" : "text-slate-800"}>
+                        {plan.date === today ? "오늘 " : ""}
+                        {plan.label} 시험 ·{" "}
+                      </b>
+                    ) : null}
                     {s.itemCount > 0
                       ? `${s.itemCount}단어 · ${metaText(s)}`
                       : "등록된 단어가 아직 없어요"}
@@ -265,7 +289,9 @@ export function StudentVocabSetList({ summaries }: StudentVocabSetListProps) {
                   <ActionCell s={s} />
                 </div>
               </li>
-            ))}
+              </Fragment>
+              );
+            })}
           </ul>
         )}
       </div>

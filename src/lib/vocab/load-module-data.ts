@@ -2,6 +2,7 @@ import { cache } from "react";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createClient } from "@/lib/supabase/server";
 import { fetchAllPages } from "@/lib/vocab/fetch-all";
+import { isSpecialVocab } from "@/lib/vocab/module-types";
 import type {
   VocabModuleData,
   VocabModuleFolder,
@@ -70,7 +71,10 @@ export const loadVocabModuleData = cache(async function loadVocabModuleData(
   });
 
   const countByFolder = new Map<string, number>();
-  const lockedFolderIds = new Set<string>();
+  // 단어특강 책은 잠그기 전이라도 학원 교재처럼 다룬다(「내 세트」에 섞이지 않게)
+  const lockedFolderIds = new Set<string>(
+    (foldersRes.data ?? []).filter((f) => isSpecialVocab(f.name as string)).map((f) => f.id as string)
+  );
   let unfiledCount = 0;
   let lockedUnfiledCount = 0;
   for (const s of sets) {
@@ -115,6 +119,8 @@ export const loadVocabModuleData = cache(async function loadVocabModuleData(
 export function folderLevel(name: string): number {
   const order = ["초등", "중학기본", "중학필수", "중학고난도", "고교기본", "고교필수", "수능"];
   const compact = name.replace(/\s+/g, "");
+  // 단어특강 책: 중1 → 중2 → 중3 → 중등필수종합 → 고등필수종합
+  if (isSpecialVocab(name)) return 20 + ["중1", "중2", "중3", "중등", "고등"].findIndex((k) => compact.includes(k));
   const i = order.findIndex((k) => compact.includes(k));
   if (i < 0) return 100;
   // 초등은 Level 번호까지 반영

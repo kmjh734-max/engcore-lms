@@ -1,0 +1,70 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import { createAdminClient } from "@/lib/supabase/admin";
+import { requireSignupStaff } from "@/lib/special-signup/access";
+import { loadSettings } from "@/lib/special-signup/server";
+import { assignWordBook } from "@/lib/special-signup/word-assign";
+import { wordBook } from "@/lib/special-signup/word-plan";
+import { PROGRAMS, SEASON, STATUSES } from "@/lib/special-signup/types";
+
+type Result = { ok: true } | { ok: false; error: string };
+
+/** 권한을 확인하고, 고치는 줄이 그 학원 것인지 academy_id 로 다시 묶는다. */
+async function run(work: (academyId: string) => PromiseLike<{ error: { message: string } | null }>): Promise<Result> {
+  try {
+    const { error } = await work((await requireSignupStaff()).academyId);
+    if (error) throw new Error(error.message);
+    revalidatePath("/admin/marketing/special-signups");
+    return { ok: true };
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : String(e) };
+  }
+}
+
+export async function updateSignupAction(id: string, patch: { status?: string; staffMemo?: string }): Promise<Result> {
+  const row: Record<string, string> = { updated_at: new Date().toISOString() };
+  if (patch.status !== undefined) {
+    if (!STATUSES.some((s) => s.value === patch.status)) return { ok: false, error: "모르는 상태입니다." };
+    row.status = patch.status;
+  }
+  if (patch.staffMemo !== undefined) row.staff_memo = String(patch.staffMemo).slice(0, 500);
+  return run((academyId) => createAdminClient().from("special_signups").update(row).eq("id", id).eq("academy_id", academyId));
+}
+
+/** 단어특강 책을 고른 학생에게 배정하고, 신청 줄에 남긴다. 다른 단어특강 책은 이 책으로 바뀐다. */
+export async function assignWordAction(id: string, studentId: string, book: string): Promise<Result> {
+  if (!wordBook(book)) return { ok: false, error: "단어책을 골라 주세요." };
+  return run(async (academyId) => {
+    const admin = createAdminClient();
+    const { data: row } = await admin.from("special_signups").select("id").eq("id", id).eq("academy_id", academyId).maybeSingle();
+    if (!row) return { error: { message: "신청을 찾지 못했습니다." } };
+    const bad = await assignWordBook(academyId, studentId, book, true);
+    if (bad) return { error: { message: bad } };
+    return admin
+      .from("special_signups")
+      .update({ word_student_id: studentId, word_book: book, word_note: "", updated_at: new Date().toISOString() })
+      .eq("id", id)
+      .eq("academy_id", academyId);
+  });
+}
+
+export async function deleteSignupAction(id: string): Promise<Result> {
+  return run((academyId) => createAdminClient().from("special_signups").delete().eq("id", id).eq("academy_id", academyId));
+}
+
+/** key 가 all 이면 전체 받기·멈추기, 아니면 그 특강만 마감·다시 받기 */
+export async function setOpenAction(key: string, open: boolean): Promise<Result> {
+  if (key !== "all" && !PROGRAMS.some((p) => p.key === key)) return { ok: false, error: "모르는 특강입니다." };
+  return run(async (academyId) => {
+    const now = await loadSettings(academyId);
+    const closed = key === "all" ? now.closed : open ? now.closed.filter((k) => k !== key) : [...new Set([...now.closed, key])];
+    return createAdminClient().from("special_signup_settings").upsert({
+      academy_id: academyId,
+      season: SEASON,
+      is_open: key === "all" ? open : now.isOpen,
+      closed_programs: closed,
+      updated_at: new Date().toISOString(),
+    });
+  });
+}

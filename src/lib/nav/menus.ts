@@ -44,6 +44,7 @@ const ADMIN_NAV: NavItem[] = [
   { href: "/admin/student-records", label: "학생부 분석", group: "리포트" },
   { href: "/admin/nelt", label: "NELT 성장 리포트", group: "리포트" },
   { href: "/admin/marketing/vocab-diagnostic", label: "어휘 진단", group: "마케팅" },
+  { href: "/admin/marketing/special-signups", label: "특강 신청", group: "마케팅" },
   { href: "/admin/teachers", label: "강사 관리", group: "관리" },
   { href: "/admin/admins", label: "관리자 계정", group: "관리" },
   { href: "/admin/credits", label: "크레딧", group: "관리" },

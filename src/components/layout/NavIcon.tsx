@@ -356,6 +356,7 @@ const SEGMENT_ICON: Record<string, string> = {
   admins: "shield",
   credits: "coins",
   "vocab-diagnostic": "send",
+  "special-signups": "clipboard",
 };
 
 export function navIconName(href: string): string {

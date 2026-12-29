@@ -8,6 +8,8 @@ import * as teacherActions from "@/app/teacher/vocab/actions";
 import { Icon } from "@/components/layout/NavIcon";
 import { RowMenu, type MenuItem } from "@/components/vocab/VocabUi";
 import {
+  isSpecialVocab,
+  SPECIAL_VOCAB_PREFIX,
   vocabBasePath,
   type VocabModuleFolder,
   type VocabRole,
@@ -103,8 +105,9 @@ export function VocabFolderColumn({
   const router = useRouter();
   const base = vocabBasePath(role);
   const actions = role === "admin" ? adminActions : teacherActions;
-  const curriculum = folders.filter((f) => f.isCurriculum);
-  const mine = folders.filter((f) => !f.isCurriculum);
+  const special = folders.filter((f) => isSpecialVocab(f.name));
+  const curriculum = folders.filter((f) => f.isCurriculum && !isSpecialVocab(f.name));
+  const mine = folders.filter((f) => !f.isCurriculum && !isSpecialVocab(f.name));
 
   const [creating, setCreating] = useState(false);
   const [newName, setNewName] = useState("");
@@ -193,6 +196,22 @@ export function VocabFolderColumn({
       aria-label="폴더"
       className="w-full shrink-0 self-start rounded-lg border border-slate-200 bg-white px-2.5 py-3.5 shadow-card lg:w-[216px]"
     >
+      {special.length > 0 ? (
+        <>
+          <p className="px-1 pb-1.5 text-xs font-semibold text-slate-500">단어특강</p>
+          {special.map((f) => (
+            <FolderRow
+              key={f.id}
+              href={`${base}/folder/${f.id}`}
+              label={f.name.slice(SPECIAL_VOCAB_PREFIX.length).trim() || f.name}
+              count={f.setCount}
+              icon="book"
+              active={isActive(filter, `folder:${f.id}`)}
+            />
+          ))}
+          <div className="mx-1 my-2.5 h-px bg-slate-100" />
+        </>
+      ) : null}
       {showCurriculum ? (
         <>
           <p className="px-1 pb-1.5 text-xs font-semibold text-slate-500">학원 교재</p>

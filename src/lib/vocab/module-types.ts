@@ -8,6 +8,13 @@ export function vocabBasePath(role: VocabRole): VocabBasePath {
   return role === "admin" ? "/admin/vocab" : "/teacher/vocab";
 }
 
+/** 단어특강 책 폴더(「단어특강 중1」). 폴더 칸에서 따로 묶고, 새 학원에 교재를 복사할 때는 뺀다. */
+export const SPECIAL_VOCAB_PREFIX = "단어특강";
+
+export function isSpecialVocab(name: string | null | undefined): boolean {
+  return (name ?? "").startsWith(SPECIAL_VOCAB_PREFIX);
+}
+
 export interface VocabModuleFolder {
   id: string;
   name: string;
