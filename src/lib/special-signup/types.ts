@@ -63,6 +63,19 @@ export const WORD_TIMES: Choice[] = [
   { value: "15", label: "오후 3시" },
 ];
 
+const RAMEN_WAYS: Choice[] = [
+  { value: "bring", label: "직접 가져오기" },
+  { value: "parcel", label: "택배로 보내기" },
+  { value: "coupang", label: "쿠팡으로 보내기" },
+];
+/** 라면을 택배·쿠팡으로 보낼 때 받는 곳 */
+export const RAMEN_ADDRESS = "경기도 의정부시 발곡로 30 우리프라자 5층 정수학원 (010-8851-1196)";
+
+/** 택배·쿠팡을 골랐으면 받는 주소를 보여 준다 */
+export function ramenToAcademy(way: string | undefined): boolean {
+  return way === "parcel" || way === "coupang";
+}
+
 /** 특강마다 더 고를 것 */
 export function fieldsFor(key: ProgramKey): ProgramField[] {
   if (key === "winter") return [{ name: "mock", label: "무료 모의고사 특강", choices: [...MOCK_CLASSES, { value: "none", label: "듣지 않음" }] }];
@@ -71,6 +84,7 @@ export function fieldsFor(key: ProgramKey): ProgramField[] {
     return [
       { name: "book", label: "단어책", choices: [...WORD_BOOKS.map((b) => ({ value: b.key, label: b.label })), { value: "ask", label: "상담 후 결정" }] },
       { name: "time", label: "시험 볼 시간", choices: WORD_TIMES },
+      { name: "ramen", label: "라면 2박스 내는 방법", choices: RAMEN_WAYS },
     ];
   return [{ name: "with", label: "참석", choices: [{ value: "student", label: "학생만" }, { value: "parent", label: "학부모만" }, { value: "both", label: "학생과 학부모" }] }];
 }

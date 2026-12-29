@@ -13,6 +13,8 @@ import {
   PAYMENT,
   pickedDetail,
   programName,
+  RAMEN_ADDRESS,
+  ramenToAcademy,
   PROGRAMS,
   SEASON_TITLE,
   SIGNUP_PATH,
@@ -65,6 +67,18 @@ function Payment({ total, name }: { total: number; name: string }) {
       </div>
       <p className="mt-2 text-sm leading-relaxed text-slate-600">입금하실 때 이름은 학생 이름{name ? `(${name})` : ""}으로 적어 주세요. {PAYMENT.cash} {PAYMENT.card}</p>
     </section>
+  );
+}
+
+function RamenAddress({ way, name }: { way: string | undefined; name: string }) {
+  if (!ramenToAcademy(way)) return null;
+  return (
+    <p className="text-sm leading-relaxed text-slate-700">
+      <b className="block text-slate-900">라면 받는 곳</b>
+      {RAMEN_ADDRESS}
+      <br />
+      보내는 사람이나 배송 메모에 학생 이름{name ? `(${name})` : ""}을 꼭 적어 주세요.
+    </p>
   );
 }
 
@@ -155,6 +169,9 @@ export function SpecialSignupForm({ isOpen, closed }: { isOpen: boolean; closed:
             <a href={`${WORDS_PATH}?book=${done.find((p) => p.key === "word")?.book}`} className="mt-3 flex h-12 items-center justify-center rounded-xl border border-slate-900 text-base font-bold">날짜별 단어 계획표 보기</a>
           </section>
         )}
+        {ramenToAcademy(done.find((p) => p.key === "word")?.ramen) && (
+          <div className="mt-6"><RamenAddress way={done.find((p) => p.key === "word")?.ramen} name={f.name} /></div>
+        )}
         <Payment total={feeTotal(done.map((p) => p.key))} name={f.name} />
         <p className="mt-5 text-sm text-slate-600">바꿀 내용이 있으면 다시 신청하거나 학원으로 연락해 주세요.</p>
       </Shell>
@@ -229,6 +246,7 @@ export function SpecialSignupForm({ isOpen, closed }: { isOpen: boolean; closed:
                     {fieldsFor(p.key).map((field) => (
                       <Pills key={field.name} name={`${p.key}-${field.name}`} label={field.label} choices={field.choices} value={picked[p.key]?.[field.name] ?? ""} onPick={(v) => setPicked((o) => ({ ...o, [p.key]: { ...o[p.key], [field.name]: v } }))} />
                     ))}
+                    {p.key === "word" && <RamenAddress way={picked.word?.ramen} name={f.name.trim()} />}
                   </div>
                 )}
               </li>
