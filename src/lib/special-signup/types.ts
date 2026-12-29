@@ -163,7 +163,8 @@ export function cleanPhone(v: unknown): string {
 export function checkSignup(raw: Record<string, unknown>): { ok: true; value: SignupInput } | { ok: false; message: string } {
   const no = (message: string) => ({ ok: false as const, message });
   const name = clip(raw.name, 20);
-  if (name.length < 2) return no("학생 이름을 적어 주세요.");
+  // 이름은 안내 문자에 그대로 들어가므로 글자만 받는다
+  if (!/^[가-힣a-zA-Z ]{2,20}$/.test(name)) return no("학생 이름을 한글이나 영문으로 적어 주세요.");
   const grade = clip(raw.grade, 4);
   if (!(GRADES as readonly string[]).includes(grade)) return no("2027년 학년을 골라 주세요.");
   const parentPhone = cleanPhone(raw.parentPhone);

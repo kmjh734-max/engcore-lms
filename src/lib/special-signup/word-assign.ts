@@ -9,7 +9,7 @@ import { wordBook } from "./word-plan";
 const digits = (v: unknown) => String(v ?? "").replace(/\D/g, "");
 
 /** 이름과 전화번호(학부모·학생 중 하나)가 모두 맞는 학생이 꼭 한 명일 때만 돌려준다. */
-async function findStudent(academyId: string, input: Pick<SignupInput, "name" | "parentPhone" | "studentPhone">): Promise<string | null> {
+export async function findStudent(academyId: string, input: Pick<SignupInput, "name" | "parentPhone" | "studentPhone">): Promise<string | null> {
   const { data, error } = await createAdminClient()
     .from("profiles")
     .select("id, name, phone, parent_phone")
@@ -74,6 +74,6 @@ export async function autoAssignWordBook(academyId: string, signupId: string, in
   }
   await createAdminClient()
     .from("special_signups")
-    .update({ word_student_id: studentId, word_book: note ? "" : bookKey, word_note: note ?? "" })
+    .update({ ...(studentId ? { student_id: studentId } : {}), word_student_id: studentId, word_book: note ? "" : bookKey, word_note: note ?? "" })
     .eq("id", signupId);
 }

@@ -4,6 +4,8 @@ import { listTextbooks } from "@/lib/textbooks";
 import { bookProgressOf } from "@/lib/study-plan/book-progress";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { StudentSpecialPlan } from "@/components/special-signup/StudentSpecialPlan";
+import { loadStudentPlans } from "@/lib/special-signup/plan-server";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { HOMEWORK_CHECK_LABELS, listStudyPlans, loadStudyPlan, type HomeworkCheck } from "@/lib/study-plan";
@@ -35,7 +37,7 @@ function ActualText({ cell }: { cell: PlanMatch | null }) {
 }
 
 interface PageProps {
-  searchParams: Promise<{ year?: string; month?: string }>;
+  searchParams: Promise<{ year?: string; month?: string; special?: string }>;
 }
 
 /** 선생님이 찍어 둔 숙제 확인 — 아직 안 찍은 회차는 아무것도 안 보인다 */
@@ -68,10 +70,16 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
   const year = Number(sp.year) || now.year;
   const month = Number(sp.month) || now.month;
 
-  const [plan, months] = await Promise.all([
+  const [plan, months, specials] = await Promise.all([
     loadStudyPlan(admin, profile!.id, year, month),
     listStudyPlans(admin, profile!.id),
+    // 특강 일정표를 못 읽어도 이번 달 일정표는 보여 준다
+    loadStudentPlans(profile!.id).catch((e) => {
+      console.error("[special-plan]", e instanceof Error ? e.message : e);
+      return [];
+    }),
   ]);
+  const special = specials.find((s) => s.program === sp.special) ?? (!plan && !sp.year ? specials[0] : undefined);
   // 칸에 적힌 Day·문항·Unit 을 실제로 했는지 — 못 읽어도 일정표는 보여 준다(2026-12-16 날짜 말고 칸 내용으로)
   const facts = plan ? await loadPlanFacts(admin, { studentId: profile!.id, year, month }).catch(() => null) : null;
   const slots = plan ? planSlotsOf(plan.sessionDates, plan.sessionsPerWeek, monthEnd(year, month)) : new Map();
@@ -84,7 +92,21 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
     <div>
       <PageHeader title="내 학습일정표" description="선생님이 적어 준 이번 달 계획이에요." />
 
-      {months.length > 1 ? (
+      {specials.length ? (
+        <nav aria-label="일정표 종류" className="mb-3 flex flex-wrap gap-1.5">
+          {[{ key: "", name: "이번 달 일정표" }, ...specials.map((s) => ({ key: s.program as string, name: s.title }))].map((t) => {
+            const on = t.key === (special?.program ?? "");
+            return (
+              <Link key={t.key} href={t.key ? `/student/plan?special=${t.key}` : `/student/plan?year=${year}&month=${month}`} aria-current={on ? "page" : undefined} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${on ? "bg-slate-900 text-white" : "border border-slate-200 bg-white text-slate-600 hover:bg-slate-50"}`}>
+                {t.name}
+              </Link>
+            );
+          })}
+        </nav>
+      ) : null}
+      {special ? <StudentSpecialPlan plan={special} /> : null}
+
+      {!special && months.length > 1 ? (
         <div className="mb-3 flex flex-wrap gap-1.5">
           {months.map((m) => {
             const on = m.year === year && m.month === month;
@@ -101,7 +123,7 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
         </div>
       ) : null}
 
-      {!plan ? (
+      {special ? null : !plan ? (
         <p className="rounded-2xl border border-slate-200 bg-white px-5 py-10 text-center text-sm text-slate-500">
           {year}년 {month}월 일정표가 아직 없어요.
         </p>

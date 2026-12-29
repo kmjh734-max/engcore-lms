@@ -1,6 +1,7 @@
 "use client";
 
 import QRCode from "qrcode";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, useTransition } from "react";
 import { assignWordAction, deleteSignupAction, setOpenAction, updateSignupAction } from "@/app/admin/marketing/special-signups/actions";
@@ -144,6 +145,7 @@ export function SpecialSignupAdmin({ rows, students, isOpen, closed }: { rows: S
             <option value="all">모든 상태</option>
             {STATUSES.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
           </select>
+          {(["winter", "word"] as const).map((k) => count(k) > 0 && <a key={k} href={`/api/study-plans/special?p=${k}`} target="_blank" rel="noreferrer" className="inline-flex h-9 items-center rounded-md border border-slate-300 px-3 text-sm font-semibold text-slate-800 hover:bg-slate-50">{programName(k)} 일정표 모두 인쇄</a>)}
           <Button variant="secondary" disabled={shown.length === 0} onClick={download}>엑셀로 받기</Button>
         </div>
         {shown.length === 0 ? (
@@ -158,7 +160,7 @@ export function SpecialSignupAdmin({ rows, students, isOpen, closed }: { rows: S
                     <td className="whitespace-nowrap px-3 py-3 text-xs tabular-nums">{when(r.created_at)}</td>
                     <td className="px-3 py-3"><b className="block">{r.student_name}</b><span className="text-xs text-slate-500">{[r.grade, r.school].filter(Boolean).join(" · ")}</span>{r.status !== "canceled" && (times.get(who(r)) ?? 0) > 1 && <span className="mt-0.5 block text-xs font-semibold text-amber-700">여러 번 신청</span>}</td>
                     <td className="whitespace-nowrap px-3 py-3 text-xs tabular-nums"><a className="block hover:underline" href={`tel:${r.parent_phone}`}>학부모 {r.parent_phone}</a>{r.student_phone && <a className="block hover:underline" href={`tel:${r.student_phone}`}>학생 {r.student_phone}</a>}</td>
-                    <td className="px-3 py-3"><ul className="space-y-1">{r.programs.map((p) => <li key={p.key}><b>{programName(p.key)}</b> <span className="text-xs text-slate-600">{pickedDetail(p)}</span>{p.key === "word" && r.status !== "canceled" && <WordAssign key={`${r.word_student_id}${r.word_book}`} row={r} students={students} pending={pending} onAssign={(s, b) => act(() => assignWordAction(r.id, s, b), "배정했습니다.")} />}</li>)}</ul>{r.memo && <p className="mt-1.5 max-w-xs whitespace-pre-wrap text-xs text-slate-600">남긴 말: {r.memo}</p>}</td>
+                    <td className="px-3 py-3"><ul className="space-y-1">{r.programs.map((p) => <li key={p.key}><b>{programName(p.key)}</b> <span className="text-xs text-slate-600">{pickedDetail(p)}</span>{(p.key === "winter" || p.key === "word") && r.status !== "canceled" && <Link href={`/admin/marketing/special-signups/plan?id=${r.id}&p=${p.key}`} className="ml-2 text-xs font-semibold text-brand-700 hover:underline">학습일정표</Link>}{p.key === "word" && r.status !== "canceled" && <WordAssign key={`${r.word_student_id}${r.word_book}`} row={r} students={students} pending={pending} onAssign={(s, b) => act(() => assignWordAction(r.id, s, b), "배정했습니다.")} />}</li>)}</ul>{r.memo && <p className="mt-1.5 max-w-xs whitespace-pre-wrap text-xs text-slate-600">남긴 말: {r.memo}</p>}</td>
                     <td className="px-3 py-3"><select aria-label={`${r.student_name} 상태`} className={select} value={r.status} disabled={pending} onChange={(e) => { const v = e.target.value; act(() => updateSignupAction(r.id, { status: v }), "상태를 바꿨습니다."); }}>{STATUSES.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}</select></td>
                     <td className="px-3 py-3"><input key={r.staff_memo} aria-label={`${r.student_name} 메모`} className="h-9 w-40 rounded-md border border-slate-300 px-2 text-sm" defaultValue={r.staff_memo} maxLength={500} onBlur={(e) => { const v = e.target.value; if (v !== r.staff_memo) act(() => updateSignupAction(r.id, { staffMemo: v }), "메모를 저장했습니다."); }} /></td>
                     <td className="px-3 py-3"><Button size="sm" variant="danger" disabled={pending} onClick={() => { if (window.confirm(`${r.student_name} 학생의 신청을 지울까요? 되돌릴 수 없습니다.`)) act(() => deleteSignupAction(r.id), "지웠습니다."); }}>지우기</Button></td>

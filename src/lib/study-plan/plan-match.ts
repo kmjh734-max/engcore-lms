@@ -206,7 +206,9 @@ function matchVocab(progress: string, textbook: string, slot: PlanSlot, facts: P
   }
   const book = norm(textbook);
   const items: Item[] = days.map((day) => {
-    const all = facts.vocab.filter((v) => v.day === day);
+    // 특강 단어책은 이름이 맞는 줄에서만 본다. 평소 단어장의 같은 Day 가 완료로 찍히지 않게(2026-12-30)
+    const special = book.startsWith("단어특강");
+    const all = facts.vocab.filter((v) => v.day === day && v.title.startsWith("단어특강") === special);
     const same = book ? all.filter((v) => norm(v.title).includes(book)) : [];
     const sets = same.length ? same : all;
     const due = slot.nextDate;

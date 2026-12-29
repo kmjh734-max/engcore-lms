@@ -1,6 +1,7 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { sameOrigin, NO_STORE } from "@/app/api/diag/shared";
 import { saveSignup } from "@/lib/special-signup/server";
+import { sendSignupSms } from "@/lib/special-signup/sms";
 import { checkSignup, SEASON } from "@/lib/special-signup/types";
 
 /** 방학 특강 신청 받기(로그인 없음, 미들웨어 공개 경로) */
@@ -22,8 +23,10 @@ export async function POST(request: Request, { params }: { params: Promise<{ sea
   const checked = checkSignup(body);
   if (!checked.ok) return say(checked.message, 400);
   try {
-    const refused = await saveSignup(checked.value);
-    if (refused) return say(refused, 409);
+    const saved = await saveSignup(checked.value);
+    if (!saved.ok) return say(saved.message, 409);
+    // 문자가 늦거나 실패해도 신청 응답은 기다리지 않는다
+    after(() => sendSignupSms(saved.academyId, saved.id, checked.value));
     return NextResponse.json({ ok: true }, { headers: NO_STORE });
   } catch (e) {
     console.error("[special-signup]", e instanceof Error ? e.message : e);

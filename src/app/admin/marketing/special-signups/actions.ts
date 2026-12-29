@@ -5,6 +5,9 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { requireSignupStaff } from "@/lib/special-signup/access";
 import { loadSettings } from "@/lib/special-signup/server";
 import { assignWordBook } from "@/lib/special-signup/word-assign";
+import { cancelWaiting, sendNotice, type NoticeInput } from "@/lib/special-signup/sms";
+import type { PlanNote, PlanProgram } from "@/lib/special-signup/plan";
+import { savePlanNotes } from "@/lib/special-signup/plan-server";
 import { wordBook } from "@/lib/special-signup/word-plan";
 import { PROGRAMS, SEASON, STATUSES } from "@/lib/special-signup/types";
 
@@ -43,10 +46,51 @@ export async function assignWordAction(id: string, studentId: string, book: stri
     if (bad) return { error: { message: bad } };
     return admin
       .from("special_signups")
-      .update({ word_student_id: studentId, word_book: book, word_note: "", updated_at: new Date().toISOString() })
+      .update({ student_id: studentId, word_student_id: studentId, word_book: book, word_note: "", updated_at: new Date().toISOString() })
       .eq("id", id)
       .eq("academy_id", academyId);
   });
+}
+
+export async function sendNoticeAction(input: NoticeInput): Promise<{ ok: true; queued: number; noPhone: number } | { ok: false; error: string }> {
+  try {
+    const { academyId } = await requireSignupStaff();
+    const r = await sendNotice(academyId, input);
+    revalidatePath("/admin/marketing/special-signups");
+    return { ok: true, ...r };
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : String(e) };
+  }
+}
+
+/** 특강 학습일정표에 적은 것 저장 */
+export async function savePlanAction(signupId: string, program: PlanProgram, notes: Record<string, PlanNote>): Promise<Result> {
+  if (program !== "winter" && program !== "word") return { ok: false, error: "모르는 특강입니다." };
+  return run(async (academyId) => {
+    await savePlanNotes(academyId, signupId, program, notes);
+    return { error: null };
+  });
+}
+
+/** 신청을 학생 계정에 잇는다(특강 학습일정표가 학생 화면에 보인다) */
+export async function linkStudentAction(signupId: string, studentId: string): Promise<Result> {
+  return run(async (academyId) => {
+    const admin = createAdminClient();
+    const { data } = await admin.from("profiles").select("id").eq("id", studentId).eq("academy_id", academyId).eq("role", "student").maybeSingle();
+    if (!data) return { error: { message: "학생을 찾지 못했습니다." } };
+    return admin.from("special_signups").update({ student_id: studentId }).eq("id", signupId).eq("academy_id", academyId);
+  });
+}
+
+/** 아직 나가지 않은 문자 취소 */
+export async function cancelSmsAction(): Promise<{ ok: true; count: number } | { ok: false; error: string }> {
+  try {
+    const count = await cancelWaiting((await requireSignupStaff()).academyId);
+    revalidatePath("/admin/marketing/special-signups");
+    return { ok: true, count };
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : String(e) };
+  }
 }
 
 export async function deleteSignupAction(id: string): Promise<Result> {

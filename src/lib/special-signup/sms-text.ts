@@ -1,0 +1,68 @@
+import { JEONGSU_CONTACT } from "@/lib/vocab-diagnostic/types";
+import { feeTotal, PAYMENT, pickedDetail, programName, RAMEN_ADDRESS, ramenToAcademy, SEASON_TITLE, SIGNUP_PATH, WORDS_PATH, type PickedProgram } from "./types";
+import { wordBook } from "./word-plan";
+
+/** 문자 문구. 화면(미리보기)과 서버가 같이 쓴다. */
+
+export const SITE = "https://www.engcore.co.kr";
+export const SMS_SUBJECT = "정수학원 특강 안내";
+export const MAX_BYTES = 2000;
+
+export function smsBytes(text: string): number {
+  let n = 0;
+  for (const ch of text) n += ch.charCodeAt(0) < 128 ? 1 : 2;
+  return n;
+}
+
+/** 부가세를 넣은 한 통 값(솔라피 단문 18원·장문 45원) */
+export function smsCost(text: string): number {
+  return smsBytes(text) <= 90 ? 19.8 : 49.5;
+}
+
+function payLines(programs: PickedProgram[]): string[] {
+  const total = feeTotal(programs.map((p) => p.key));
+  if (!total) return [];
+  return ["", `참가비 ${total.toLocaleString("ko-KR")}원`, `${PAYMENT.bank} ${PAYMENT.account} (${PAYMENT.holder})`, `입금하실 때 이름은 학생 이름으로 적어 주세요. ${PAYMENT.cash} ${PAYMENT.card}`];
+}
+
+/** 신청한 학부모께 바로 가는 접수·입금 안내 */
+export function receiptText(name: string, grade: string, programs: PickedProgram[]): string {
+  const word = programs.find((p) => p.key === "word");
+  return [
+    `[정수학원] ${SEASON_TITLE} 신청이 접수되었습니다.`,
+    "",
+    `학생: ${name} (${grade})`,
+    ...programs.map((p) => `- ${programName(p.key)}: ${pickedDetail(p)}`),
+    ...payLines(programs),
+    ...(word && ramenToAcademy(word.ramen) ? ["", `라면 받는 곳: ${RAMEN_ADDRESS}`, "보내실 때 학생 이름을 꼭 적어 주세요."] : []),
+    ...(word && wordBook(word.book) ? ["", "날짜별 단어 계획표", `${SITE}${WORDS_PATH}?book=${word.book}`] : []),
+    "",
+    `문의 ${JEONGSU_CONTACT}`,
+  ].join("\n");
+}
+
+/** 원장님 휴대폰으로 가는 새 신청 알림 */
+export function alertText(name: string, grade: string, phone: string, programs: PickedProgram[]): string {
+  return `[특강 신청] ${name} (${grade})\n${programs.map((p) => programName(p.key)).join(", ")}\n학부모 ${phone}`;
+}
+
+export const NOTICE_TEMPLATES = [
+  {
+    key: "signup",
+    label: "특강 안내",
+    text: `안녕하세요, 정수학원입니다.\n{이름} 학생 학부모님께 겨울방학 특강을 안내드립니다.\n\n1. 윈터스쿨: 1/11~2/26 평일, 오전 9시~오후 4시, 30만원 (모의고사 특강 한 반 무료)\n2. 모의고사 특강: 1/12~2/25 화·목, 15만원\n3. 단어특강: 1/18~2/16 평일, 라면 2박스(기부)\n4. 진로진학특강: 1/23(토) 낮 12시~3시, 무료 (예비고1·2·3 전용)\n\n신청하기\n${SITE}${SIGNUP_PATH}\n\n문의 ${JEONGSU_CONTACT}`,
+  },
+  {
+    key: "pay",
+    label: "입금 안내",
+    text: `[정수학원] {이름} 학생 겨울방학 특강 참가비 안내드립니다.\n\n{참가비}\n${PAYMENT.bank} ${PAYMENT.account} (${PAYMENT.holder})\n입금하실 때 이름은 학생 이름으로 적어 주세요. ${PAYMENT.cash}\n이미 입금하셨다면 감사드립니다.\n\n문의 ${JEONGSU_CONTACT}`,
+  },
+  { key: "free", label: "직접 쓰기", text: `[정수학원] {이름} 학생 학부모님, 안녕하세요.\n\n\n\n문의 ${JEONGSU_CONTACT}` },
+] as const;
+
+/** {이름}·{참가비}를 채우고, 광고 문자면 법에서 정한 표시를 붙인다. */
+export function fillNotice(text: string, name: string, programs: PickedProgram[], ad: { on: boolean; optOut: string }): string {
+  const fee = feeTotal(programs.map((p) => p.key));
+  const body = text.replaceAll("{이름}", name).replaceAll("{참가비}", `참가비 ${fee.toLocaleString("ko-KR")}원`).trim();
+  return ad.on ? `(광고) ${body}\n\n무료 수신거부 ${ad.optOut}` : body;
+}
