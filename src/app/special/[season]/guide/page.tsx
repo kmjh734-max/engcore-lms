@@ -7,10 +7,12 @@ import { JEONGSU_CONTACT } from "@/lib/vocab-diagnostic/types";
 export const metadata: Metadata = {
   title: `정수학원 ${SEASON_TITLE} 안내`,
   robots: { index: false, follow: false },
-  openGraph: { title: `정수학원 ${SEASON_TITLE} 안내`, description: "특강 안내 사진과 PDF" },
+  openGraph: { title: `정수학원 ${SEASON_TITLE} 안내`, description: "설명 영상과 안내 사진, PDF" },
 };
 
 const PDF = "/special/2027-winter-guide.pdf";
+/** 원장님 설명 영상(비메오 일부공개, 11분). */
+const VIDEO = "https://player.vimeo.com/video/1258733644?h=4c12cc4d52&title=0&byline=0&portrait=0&dnt=1";
 const SHEETS = [
   { id: "word", name: "단어특강", files: ["word"] },
   { id: "winter", name: "윈터스쿨", files: ["winter"] },
@@ -32,6 +34,10 @@ export default async function SpecialGuidePage({ params }: { params: Promise<{ s
           <h1 className="text-xl font-extrabold">{SEASON_TITLE} 안내</h1>
         </div>
       </header>
+      <section className="mb-5">
+        <h2 className="mb-2 text-lg font-extrabold">원장님 설명 영상 (11분)</h2>
+        <iframe src={VIDEO} title="2027 겨울방학 특강 설명 영상" allow="fullscreen; picture-in-picture" allowFullScreen className="aspect-video w-full border-0 bg-slate-900" />
+      </section>
       <nav aria-label="특강" className="flex flex-wrap gap-2">
         {SHEETS.map((s) => <a key={s.id} href={`#${s.id}`} className="flex min-h-11 items-center rounded-lg border border-slate-300 px-3.5 text-sm font-semibold">{s.name}</a>)}
       </nav>

@@ -3,6 +3,7 @@
 import { useState, type ReactNode } from "react";
 import { JEONGSU_CONTACT } from "@/lib/vocab-diagnostic/types";
 import {
+  GUIDE_PATH,
   checkSignup,
   feeTotal,
   fieldsFor,
@@ -94,6 +95,7 @@ function Shell({ children }: { children: ReactNode }) {
           <h1 className="text-xl font-extrabold">{SEASON_TITLE} 신청</h1>
         </div>
       </header>
+      <a href={GUIDE_PATH} className="mb-6 flex min-h-12 items-center justify-center rounded-xl border border-slate-900 text-base font-bold">안내문·안내영상 보기</a>
       {children}
       <p className="mt-8 border-t border-slate-200 pt-4 text-sm text-slate-600">문의 {JEONGSU_CONTACT}</p>
     </main>
