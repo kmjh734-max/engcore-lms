@@ -11,6 +11,8 @@ export const SIGNUP_ACADEMY_SLUG = "jeongsu";
 export const KEEP_UNTIL = "2027년 8월 31일";
 /** 단어특강 날짜별 단어 계획표 */
 export const WORDS_PATH = `${SIGNUP_PATH}/words`;
+/** 안내 사진과 PDF */
+export const GUIDE_PATH = `${SIGNUP_PATH}/guide`;
 /** 참가비 내는 방법 */
 export const PAYMENT = {
   bank: "케이뱅크",
