@@ -106,8 +106,8 @@ export async function cloneVocabCurriculumToAcademy(opts: {
     )
     // 단어특강 책은 정수학원 특강용이라 새 학원에 복사하지 않는다(2026-12-29)
     .not("title", "like", `${SPECIAL_VOCAB_PREFIX}%`)
-    // 2027 개정 단어장은 아직 정수학원만 쓴다(2026-12-30)
-    .not("title", "like", "EngCore % 2027 Day%")
+    // 난이도 조절 버전 단어장은 아직 정수학원만 쓴다(2026-12-30)
+    .not("title", "like", "EngCore %난이도 조절 버전%")
     .order("order_index", { ascending: true });
 
   if (setsErr) throw new Error(setsErr.message);
