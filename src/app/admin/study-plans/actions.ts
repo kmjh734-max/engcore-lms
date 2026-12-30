@@ -55,7 +55,7 @@ export async function createPlanAction(input: {
   const prevYear = input.month === 1 ? input.year - 1 : input.year;
   try {
     // 지난달 표가 있으면 단어·듣기·교재까지 이어서 만든다(선생님 2026-12-30)
-    if (await ensureContinuedPlan(admin, { academyId: profile.academy_id as string, studentId: input.studentId, year: input.year, month: input.month })) {
+    if (await ensureContinuedPlan({ academyId: profile.academy_id as string, studentId: input.studentId, year: input.year, month: input.month })) {
       revalidatePath("/admin/study-plans");
       revalidatePath("/teacher/study-plans");
       return { ok: true, message: "지난달에 이어서 만들었어요." };
@@ -138,7 +138,7 @@ export async function savePlanAction(input: {
   }
   // 다음 달 표를 여기에 이어 미리 만들어 둔다 — 저장은 기다리지 않는다
   const next = Number(plan.month) === 12 ? { year: Number(plan.year) + 1, month: 1 } : { year: Number(plan.year), month: Number(plan.month) + 1 };
-  after(() => ensureContinuedPlanQuietly(admin, { academyId: String(plan.academy_id), studentId: String(plan.student_id), ...next }));
+  after(() => ensureContinuedPlanQuietly({ academyId: String(plan.academy_id), studentId: String(plan.student_id), ...next }));
   revalidatePath("/admin/study-plans");
   revalidatePath("/teacher/study-plans");
   // 학생이 보는 화면도 다시 그리게 한다
@@ -305,7 +305,7 @@ export async function assignToStudentsAction(input: {
     const name = own.get(id);
     if (!name) continue;
     try {
-      await ensureContinuedPlanQuietly(admin, { academyId: String(profile.academy_id), studentId: id, year: input.year, month: input.month });
+      await ensureContinuedPlanQuietly({ academyId: String(profile.academy_id), studentId: id, year: input.year, month: input.month });
       let plan = await loadStudyPlan(admin, id, input.year, input.month);
       if (!plan) {
         const weekdays = await studentClassWeekdays(admin, id);

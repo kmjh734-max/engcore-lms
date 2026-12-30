@@ -71,7 +71,7 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
   const year = Number(sp.year) || now.year;
   const month = Number(sp.month) || now.month;
 
-  if (profile?.academy_id) await ensureContinuedPlanQuietly(admin, { academyId: profile.academy_id, studentId: profile.id, year, month });
+  if (profile?.academy_id) await ensureContinuedPlanQuietly({ academyId: profile.academy_id, studentId: profile.id, year, month });
   const [plan, months, specials] = await Promise.all([
     loadStudyPlan(admin, profile!.id, year, month),
     listStudyPlans(admin, profile!.id),

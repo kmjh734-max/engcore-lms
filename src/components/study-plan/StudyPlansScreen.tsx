@@ -62,7 +62,7 @@ export async function StudyPlansScreen({
 
   /** 다음 달 표가 아직 없으면 지난달에 이어 만든 뒤 읽는다(선생님 2026-12-30 「만들 필요 없이 쫙」) */
   const readPlan = async (id: string) => {
-    if (academyId) await ensureContinuedPlanQuietly(admin, { academyId, studentId: id, year, month });
+    if (academyId) await ensureContinuedPlanQuietly({ academyId, studentId: id, year, month });
     return loadStudyPlan(admin, id, year, month);
   };
 

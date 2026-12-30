@@ -1,4 +1,4 @@
-import type { SupabaseClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { ensureStudentScheduleDailyTasks } from "@/lib/listening/schedule/today-summary";
 import { createStudyPlan, emptyEntry, loadStudyPlan, saveStudyPlanRows, type Attendance, type PlanEntry, type StudyPlan } from "@/lib/study-plan";
@@ -175,6 +175,17 @@ async function build(
   return rows;
 }
 
+/**
+ * 화면을 그리는 동안 같은 주소의 읽기는 처음 읽은 값이 되풀이해 나온다(React·Next 의 fetch 묶기).
+ * 그래서 만들기 전에 읽은 빈 표가 만든 뒤에도 화면에 나왔다. signal 을 붙이면 묶이지 않아 늘 새로 읽는다.
+ */
+function freshClient(): SupabaseClient {
+  return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, {
+    auth: { persistSession: false, autoRefreshToken: false },
+    global: { fetch: (url, init) => fetch(url, { ...init, cache: "no-store", signal: init?.signal ?? new AbortController().signal }) },
+  });
+}
+
 /** 표 하나를 만드는 데 넉넉히 걸리는 시간 — 이보다 오래 비어 있으면 만들다 끊긴 것이다 */
 const BUILDING_MS = 20_000;
 
@@ -198,10 +209,10 @@ async function waitUntilBuilt(admin: SupabaseClient, planId: string): Promise<bo
  * 만들거나 고쳤으면 true.
  */
 export async function ensureContinuedPlan(
-  admin: SupabaseClient,
   input: { academyId: string; studentId: string; year: number; month: number; books?: Textbook[] },
 ): Promise<boolean> {
   const { academyId, studentId, year, month } = input;
+  const admin = freshClient();
   const ym = (y: number, m: number) => y * 12 + m - 1;
   const today = getTodayIsoKorea();
   const ahead = ym(year, month) - ym(Number(today.slice(0, 4)), Number(today.slice(5, 7)));
@@ -272,9 +283,9 @@ export async function ensureContinuedPlan(
 }
 
 /** 화면·저장 뒤에 부른다 — 못 이어 만들어도 화면과 저장을 막지 않는다 */
-export async function ensureContinuedPlanQuietly(admin: SupabaseClient, input: Parameters<typeof ensureContinuedPlan>[1]): Promise<void> {
+export async function ensureContinuedPlanQuietly(input: Parameters<typeof ensureContinuedPlan>[0]): Promise<void> {
   try {
-    await ensureContinuedPlan(admin, input);
+    await ensureContinuedPlan(input);
   } catch (e) {
     console.error("[study-plan] continue failed", e instanceof Error ? e.message : e);
   }
