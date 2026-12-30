@@ -175,6 +175,24 @@ async function build(
   return rows;
 }
 
+/** 표 하나를 만드는 데 넉넉히 걸리는 시간 — 이보다 오래 비어 있으면 만들다 끊긴 것이다 */
+const BUILDING_MS = 20_000;
+
+function hasDates(v: unknown): boolean {
+  return Object.values((v ?? {}) as Record<string, string[]>).some((ds) => ds.some(Boolean));
+}
+
+/** 다른 요청이 만들고 있는 표가 다 채워지기를 기다린다 */
+async function waitUntilBuilt(admin: SupabaseClient, planId: string): Promise<boolean> {
+  for (let i = 0; i < 16; i++) {
+    const { data } = await admin.from("study_plans").select("session_dates").eq("id", planId).maybeSingle();
+    if (!data) return false;
+    if (hasDates(data.session_dates)) return true;
+    await new Promise((r) => setTimeout(r, 600));
+  }
+  return false;
+}
+
 /**
  * 이 달 표가 없거나 저절로 만든 채 그대로면 지난달에 이어 만든다. 지난달 표가 없으면 아무것도 안 한다.
  * 만들거나 고쳤으면 true.
@@ -193,7 +211,7 @@ export async function ensureContinuedPlan(
 
   const { data: metas, error } = await admin
     .from("study_plans")
-    .select("id, year, month, created_by, updated_at, academy_id")
+    .select("id, year, month, created_by, updated_at, academy_id, session_dates")
     .eq("student_id", studentId)
     .eq("academy_id", academyId)
     .in("year", [p.year, year])
@@ -202,7 +220,10 @@ export async function ensureContinuedPlan(
   const before = metas?.find((x) => x.year === p.year && x.month === p.month);
   const now = metas?.find((x) => x.year === year && x.month === month);
   if (!before || now?.created_by) return false;
-  if (now && now.updated_at > before.updated_at && Date.now() - Date.parse(now.updated_at) < 86_400_000) return false;
+  // 날짜가 비어 있으면 아직 만드는 중이거나 만들다 끊긴 표다 — 잠깐 기다리고, 끝내 안 채워지면 아래에서 다시 만든다
+  const unfinished = Boolean(now) && !hasDates(now?.session_dates);
+  if (now && unfinished && Date.now() - Date.parse(now.updated_at) < BUILDING_MS && (await waitUntilBuilt(admin, now.id))) return false;
+  if (now && !unfinished && now.updated_at > before.updated_at && Date.now() - Date.parse(now.updated_at) < 86_400_000) return false;
 
   const prev = await loadStudyPlan(admin, studentId, p.year, p.month);
   if (!prev?.rows.some((r) => r.entries.some((e) => e.progress.trim() || e.units?.length))) return false;
@@ -230,7 +251,14 @@ export async function ensureContinuedPlan(
       ),
     };
   } else {
-    shell = await createStudyPlan(admin, { academyId, studentId, year, month, sessionsPerWeek: sessions, teacherId: prev.teacherId, copyFrom: p });
+    try {
+      shell = await createStudyPlan(admin, { academyId, studentId, year, month, sessionsPerWeek: sessions, teacherId: prev.teacherId, copyFrom: p });
+    } catch (e) {
+      // 같은 화면이 동시에 두 번 읽혀 저쪽이 먼저 만들었다 — 다 채워질 때까지 기다렸다가 그것을 보여 준다
+      const { data: other } = await admin.from("study_plans").select("id").eq("student_id", studentId).eq("year", year).eq("month", month).maybeSingle();
+      if (other && (await waitUntilBuilt(admin, other.id))) return false;
+      throw e;
+    }
     planId = shell.id;
   }
   const rows = await build(admin, input, prev, shell, sessionDates, input.books ?? (await listTextbooks(admin, academyId)));
