@@ -60,9 +60,9 @@ export const NOTICE_TEMPLATES = [
   { key: "free", label: "직접 쓰기", text: `[정수학원] {이름} 학생 학부모님, 안녕하세요.\n\n\n\n문의 ${JEONGSU_CONTACT}` },
 ] as const;
 
-/** {이름}·{참가비}를 채우고, 광고 문자면 법에서 정한 표시를 붙인다. */
-export function fillNotice(text: string, name: string, programs: PickedProgram[], ad: { on: boolean; optOut: string }): string {
+/** {이름}·{참가비}를 채우고, 광고 문자면 앞에 (광고)를 붙인다. */
+export function fillNotice(text: string, name: string, programs: PickedProgram[], ad: boolean): string {
   const fee = feeTotal(programs.map((p) => p.key));
   const body = text.replaceAll("{이름}", name).replaceAll("{참가비}", `참가비 ${fee.toLocaleString("ko-KR")}원`).trim();
-  return ad.on ? `(광고) ${body}\n\n${ad.optOut ? `무료 수신거부 ${ad.optOut}` : "수신거부 031-837-1939"}` : body;
+  return ad ? `(광고) ${body}` : body;
 }

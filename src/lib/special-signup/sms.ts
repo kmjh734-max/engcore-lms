@@ -52,7 +52,7 @@ export async function sendSignupSms(academyId: string, signupId: string, input: 
   }
 }
 
-export type NoticeInput = { source: "signup" | "student"; ids: string[]; to: "parent" | "student"; text: string; ad: boolean; optOut: string };
+export type NoticeInput = { source: "signup" | "student"; ids: string[]; to: "parent" | "student"; text: string; ad: boolean };
 
 /** 관리 화면에서 고른 사람에게 보낸다. 번호는 화면에서 받지 않고 서버가 다시 찾는다. */
 export async function sendNotice(academyId: string, input: NoticeInput): Promise<{ queued: number; noPhone: number }> {
@@ -61,7 +61,6 @@ export async function sendNotice(academyId: string, input: NoticeInput): Promise
   if (!ids.length) throw new Error("받을 사람을 골라 주세요.");
   if (!input.text.trim()) throw new Error("보낼 내용을 적어 주세요.");
   if (input.ad) {
-    if (input.optOut.trim() && !/^080-?\d{3,4}-?\d{4}$/.test(input.optOut.trim())) throw new Error("080 번호를 확인해 주세요. 없으면 비워 두세요.");
     const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Seoul", hour: "2-digit", hour12: false }).format(new Date()));
     if (hour >= 21 || hour < 8) throw new Error("광고 문자는 밤 9시부터 아침 8시까지 보낼 수 없습니다.");
   }
@@ -86,7 +85,7 @@ export async function sendNotice(academyId: string, input: NoticeInput): Promise
       noPhone++;
       continue;
     }
-    const body = fillNotice(input.text, p.name, p.programs, { on: input.ad, optOut: input.optOut.trim() });
+    const body = fillNotice(input.text, p.name, p.programs, input.ad);
     if (smsBytes(body) > MAX_BYTES) throw new Error("문자가 너무 깁니다. 줄여 주세요.");
     // 같은 번호로 똑같은 글은 한 번만
     rows.set(`${phone.replace(/\D/g, "")}|${body}`, { signup_id: input.source === "signup" ? p.id : null, student_id: input.source === "student" ? p.id : null, kind: "notice", phone, body });
