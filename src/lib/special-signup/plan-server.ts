@@ -31,7 +31,7 @@ async function build(targets: Row[], all: Row[], program: PlanProgram): Promise<
   const admin = createAdminClient();
   const students = [...new Set(rows.map((r) => r.student_id).filter((s): s is string => Boolean(s)))];
   const [notes, progress] = await Promise.all([
-    admin.from("special_plan_days").select("signup_id, date, study, score, note").eq("program", program).in("signup_id", rows.map((r) => r.id)).limit(5000),
+    admin.from("special_plan_days").select("signup_id, date, study, score, note, done").eq("program", program).in("signup_id", rows.map((r) => r.id)).limit(5000),
     program === "word" && students.length
       ? admin
           .from("vocab_stage_progress")
@@ -63,7 +63,7 @@ async function build(targets: Row[], all: Row[], program: PlanProgram): Promise<
       title: PLAN_NAMES[program],
       book,
       days: planDays(program, programs),
-      notes: Object.fromEntries((notes.data ?? []).filter((n) => n.signup_id === r.id).map((n) => [String(n.date), { study: n.study, score: n.score, note: n.note } as PlanNote])),
+      notes: Object.fromEntries((notes.data ?? []).filter((n) => n.signup_id === r.id).map((n) => [String(n.date), { study: n.study, score: n.score, note: n.note, done: n.done } as PlanNote])),
       words,
     };
   });
@@ -99,7 +99,7 @@ export async function savePlanNotes(academyId: string, signupId: string, program
   const clip = (v: unknown, n: number) => String(v ?? "").trim().slice(0, n);
   const rows = plan.days.filter((d) => notes[d.date]).map((d) => {
     const n = notes[d.date]!;
-    return { signup_id: signupId, program, date: d.date, study: clip(n.study, 200), score: clip(n.score, 10), note: clip(n.note, 200), updated_at: new Date().toISOString() };
+    return { signup_id: signupId, program, date: d.date, study: clip(n.study, 200), score: clip(n.score, 10), note: clip(n.note, 200), done: n.done === true, updated_at: new Date().toISOString() };
   });
   if (!rows.length) return;
   const { error } = await createAdminClient().from("special_plan_days").upsert(rows, { onConflict: "signup_id,program,date" });

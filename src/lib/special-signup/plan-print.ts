@@ -1,4 +1,4 @@
-import { MINI_TOTAL, wordResultText } from "./plan";
+import { isDone, MINI_TOTAL, wordResultText } from "./plan";
 import type { SpecialPlan } from "./plan-server";
 import { SEASON_TITLE } from "./types";
 
@@ -12,7 +12,7 @@ export function planPrintHtml(plans: SpecialPlan[]): string {
     const body = p.days.map((d, i) => {
       const n = p.notes[d.date];
       const top = i > 0 && p.days[i - 1]!.week !== d.week ? ' class="wk"' : "";
-      return `<tr${top}><td class="c b">${d.no}</td><td class="c">${d.label}</td><td>${esc(winter ? d.todo.join(" · ") : `단어 50개 · ${d.todo[2]}`)}</td><td>${esc(winter ? n?.study : wordResultText(p.words[d.no]))}</td><td class="c">${esc(n?.score)}</td><td>${esc(n?.note)}</td></tr>`;
+      return `<tr${top}><td class="c b">${d.no}</td><td class="c">${d.label}</td><td>${esc(winter ? d.todo.join(" · ") : `단어 50개 · ${d.todo[2]}`)}</td><td>${esc(winter ? n?.study : wordResultText(p.words[d.no]))}</td><td class="c">${esc(n?.score)}</td><td>${isDone(n, p.words[d.no]) ? "<b>완료</b> " : ""}${esc(n?.note)}</td></tr>`;
     });
     return `<section class="${p.program}"><header><img src="/image/logo-jeongsu.png" alt=""><div><p>${SEASON_TITLE}</p><h1>${p.title} 학습일정표</h1></div><dl><dt>이름</dt><dd>${esc(p.name)}</dd><dt>학년</dt><dd>${esc(p.grade)}</dd>${p.book ? `<dt>단어책</dt><dd>${esc(p.book)}</dd>` : ""}</dl></header><table><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${body.join("")}</tbody></table><footer>2월 8일과 9일은 설 연휴로 쉽니다.</footer></section>`;
   });

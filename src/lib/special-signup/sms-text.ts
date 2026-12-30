@@ -64,5 +64,5 @@ export const NOTICE_TEMPLATES = [
 export function fillNotice(text: string, name: string, programs: PickedProgram[], ad: { on: boolean; optOut: string }): string {
   const fee = feeTotal(programs.map((p) => p.key));
   const body = text.replaceAll("{이름}", name).replaceAll("{참가비}", `참가비 ${fee.toLocaleString("ko-KR")}원`).trim();
-  return ad.on ? `(광고) ${body}\n\n무료 수신거부 ${ad.optOut}` : body;
+  return ad.on ? `(광고) ${body}\n\n${ad.optOut ? `무료 수신거부 ${ad.optOut}` : "수신거부 031-837-1939"}` : body;
 }

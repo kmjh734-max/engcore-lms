@@ -36,7 +36,7 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
   const grades = [...new Set(students.map((s) => s.grade).filter(Boolean))].sort();
   const chosen = list.filter((p) => picked.has(p.id));
   const sample = chosen[0] ?? list[0];
-  const preview = fillNotice(text, sample?.name ?? "홍길동", sample?.programs ?? [], { on: ad, optOut: optOut || "080-0000-0000" });
+  const preview = fillNotice(text, sample?.name ?? "홍길동", sample?.programs ?? [], { on: ad, optOut: optOut.trim() });
   const bytes = smsBytes(preview);
   const cost = chosen.length * smsCost(preview);
 
@@ -124,7 +124,7 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
           <p className="text-xs text-slate-500">{"{이름}"}은 학생 이름으로 바뀝니다.{source === "signup" ? " {참가비}는 그 학생이 낼 금액으로 바뀝니다." : ""} <span className={bytes > MAX_BYTES ? "font-semibold text-red-700" : ""}>{bytes}바이트 · {bytes <= 90 ? "단문" : "장문"}</span></p>
           <div className="flex flex-wrap items-center gap-2 text-sm">
             <label className="flex items-center gap-2"><input type="checkbox" className="h-4 w-4" checked={ad} onChange={(e) => setAd(e.target.checked)} />광고 문자 표시 (특강 모집·홍보)</label>
-            {ad && <input aria-label="무료 수신거부 번호" className={`${box} w-44`} placeholder="무료 수신거부 080 번호" value={optOut} onChange={(e) => setOptOut(e.target.value)} />}
+            {ad && <input aria-label="무료 수신거부 번호" className={`${box} w-44`} placeholder="080 번호 (없으면 비움)" value={optOut} onChange={(e) => setOptOut(e.target.value)} />}
           </div>
           <div className="flex flex-wrap items-center gap-3">
             <Button disabled={!worker || pending || !chosen.length || bytes > MAX_BYTES} onClick={send}>{pending ? "보내는 중…" : `${chosen.length}명에게 보내기`}</Button>

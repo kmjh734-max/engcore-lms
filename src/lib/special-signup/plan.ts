@@ -11,7 +11,7 @@ export const MINI_TOTAL = 15;
 
 export type PlanDay = { date: string; label: string; week: number; no: number; todo: string[] };
 /** 선생님이 적는 칸 */
-export type PlanNote = { study: string; score: string; note: string };
+export type PlanNote = { study: string; score: string; note: string; done: boolean };
 /** 잉코어 단어 학습 결과 */
 export type WordResult = { stages: number; passed: boolean; score: number };
 
@@ -61,6 +61,11 @@ export function planDays(program: PlanProgram, programs: PickedProgram[]): PlanD
 export function planBook(programs: PickedProgram[], assigned = ""): string {
   const book = wordBook(assigned) ?? wordBook(programs.find((p) => p.key === "word")?.book);
   return book?.label ?? "단어책 상담 후 결정";
+}
+
+/** 그날을 끝냈는지. 선생님이 체크했거나, 단어특강이면 잉코어 종합테스트에 합격했을 때 */
+export function isDone(note: PlanNote | undefined, word: WordResult | undefined): boolean {
+  return Boolean(note?.done || word?.passed);
 }
 
 export function wordResultText(r: WordResult | undefined): string {

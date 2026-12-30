@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MINI_TOTAL, wordResultText } from "@/lib/special-signup/plan";
+import { isDone, MINI_TOTAL, wordResultText } from "@/lib/special-signup/plan";
 import type { SpecialPlan } from "@/lib/special-signup/plan-server";
 import { koreaToday } from "@/lib/special-signup/word-plan";
 
@@ -7,10 +7,11 @@ import { koreaToday } from "@/lib/special-signup/word-plan";
 export function StudentSpecialPlan({ plan }: { plan: SpecialPlan }) {
   const today = koreaToday();
   const winter = plan.program === "winter";
+  const count = plan.days.filter((d) => isDone(plan.notes[d.date], plan.words[d.no])).length;
   return (
     <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 className="text-base font-bold text-slate-900">{plan.title} 학습일정표{plan.book ? ` · ${plan.book}` : ""}</h2>
+        <h2 className="text-base font-bold text-slate-900">{plan.title} 학습일정표{plan.book ? ` · ${plan.book}` : ""} <span className="ml-1 text-sm font-semibold tabular-nums text-emerald-700">완료 {count}/{plan.days.length}일</span></h2>
         {!winter && <Link href="/student/vocab" className="text-sm font-semibold text-brand-700 hover:underline">단어 학습하러 가기</Link>}
       </div>
       <ol className="mt-2">
@@ -31,6 +32,7 @@ export function StudentSpecialPlan({ plan }: { plan: SpecialPlan }) {
                 {n?.note && <p className="text-xs text-slate-500">{n.note}</p>}
               </div>
               <div className="shrink-0 text-right text-xs">
+                {isDone(n, plan.words[d.no]) && <p className="text-sm font-bold text-emerald-700">완료</p>}
                 {word && <p className="font-semibold text-emerald-700">잉코어 {word}</p>}
                 {n?.score && <p className="font-semibold text-slate-800">{winter ? `${n.score} / ${MINI_TOTAL}` : `시험 ${n.score}`}</p>}
               </div>

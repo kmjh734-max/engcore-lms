@@ -61,7 +61,7 @@ export async function sendNotice(academyId: string, input: NoticeInput): Promise
   if (!ids.length) throw new Error("받을 사람을 골라 주세요.");
   if (!input.text.trim()) throw new Error("보낼 내용을 적어 주세요.");
   if (input.ad) {
-    if (!/^080-?\d{3,4}-?\d{4}$/.test(input.optOut.trim())) throw new Error("광고 문자에는 080 무료 수신거부 번호가 필요합니다.");
+    if (input.optOut.trim() && !/^080-?\d{3,4}-?\d{4}$/.test(input.optOut.trim())) throw new Error("080 번호를 확인해 주세요. 없으면 비워 두세요.");
     const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Seoul", hour: "2-digit", hour12: false }).format(new Date()));
     if (hour >= 21 || hour < 8) throw new Error("광고 문자는 밤 9시부터 아침 8시까지 보낼 수 없습니다.");
   }
