@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, useTransition } from "react";
 import { assignWordAction, deleteSignupAction, setOpenAction, updateSignupAction } from "@/app/admin/marketing/special-signups/actions";
+import { SpecialSignupEdit } from "./SpecialSignupEdit";
 import { Button } from "@/components/ui/Button";
 import { pickedDetail, programName, PROGRAMS, SEASON_TITLE, SIGNUP_PATH, STATUSES, type SignupRow } from "@/lib/special-signup/types";
 import { WORD_BOOKS, wordBook } from "@/lib/special-signup/word-plan";
@@ -69,6 +70,7 @@ export function SpecialSignupAdmin({ rows, students, isOpen, closed }: { rows: S
   const [url, setUrl] = useState("");
   const [qr, setQr] = useState("");
   const [toast, setToast] = useState("");
+  const [editing, setEditing] = useState<SignupRow | null>(null);
 
   useEffect(() => {
     const u = `${window.location.origin}${SIGNUP_PATH}`;
@@ -163,7 +165,11 @@ export function SpecialSignupAdmin({ rows, students, isOpen, closed }: { rows: S
                     <td className="px-3 py-3"><ul className="space-y-1">{r.programs.map((p) => <li key={p.key}><b>{programName(p.key)}</b> <span className="text-xs text-slate-600">{pickedDetail(p)}</span>{(p.key === "winter" || p.key === "word") && r.status !== "canceled" && <Link href={`/admin/marketing/special-signups/plan?id=${r.id}&p=${p.key}`} className="ml-2 text-xs font-semibold text-brand-700 hover:underline">학습일정표</Link>}{p.key === "word" && r.status !== "canceled" && <WordAssign key={`${r.word_student_id}${r.word_book}`} row={r} students={students} pending={pending} onAssign={(s, b) => act(() => assignWordAction(r.id, s, b), "배정했습니다.")} />}</li>)}</ul>{r.memo && <p className="mt-1.5 max-w-xs whitespace-pre-wrap text-xs text-slate-600">남긴 말: {r.memo}</p>}</td>
                     <td className="px-3 py-3"><select aria-label={`${r.student_name} 상태`} className={select} value={r.status} disabled={pending} onChange={(e) => { const v = e.target.value; act(() => updateSignupAction(r.id, { status: v }), "상태를 바꿨습니다."); }}>{STATUSES.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}</select></td>
                     <td className="px-3 py-3"><input key={r.staff_memo} aria-label={`${r.student_name} 메모`} className="h-9 w-40 rounded-md border border-slate-300 px-2 text-sm" defaultValue={r.staff_memo} maxLength={500} onBlur={(e) => { const v = e.target.value; if (v !== r.staff_memo) act(() => updateSignupAction(r.id, { staffMemo: v }), "메모를 저장했습니다."); }} /></td>
-                    <td className="px-3 py-3"><Button size="sm" variant="danger" disabled={pending} onClick={() => { if (window.confirm(`${r.student_name} 학생의 신청을 지울까요? 되돌릴 수 없습니다.`)) act(() => deleteSignupAction(r.id), "지웠습니다."); }}>지우기</Button></td>
+                    <td className="px-3 py-3"><div className="flex w-[84px] flex-col gap-1.5"><Button size="sm" variant="secondary" disabled={pending} onClick={() => setEditing(r)}>수정</Button>
+                      {r.status === "canceled"
+                        ? <Button size="sm" variant="secondary" disabled={pending} onClick={() => act(() => updateSignupAction(r.id, { status: "new" }), "취소를 되돌렸습니다.")}>되돌리기</Button>
+                        : <Button size="sm" variant="secondary" disabled={pending} onClick={() => { if (window.confirm(`${r.student_name} 학생의 신청을 취소할까요? 배정된 단어특강 책도 빠집니다. 나중에 되돌릴 수 있습니다.`)) act(() => updateSignupAction(r.id, { status: "canceled" }), "신청을 취소했습니다."); }}>신청 취소</Button>}
+                      <Button size="sm" variant="danger" disabled={pending} onClick={() => { if (window.confirm(`${r.student_name} 학생의 신청을 지울까요? 되돌릴 수 없습니다.`)) act(() => deleteSignupAction(r.id), "지웠습니다."); }}>지우기</Button></div></td>
                   </tr>
                 ))}
               </tbody>
@@ -171,6 +177,7 @@ export function SpecialSignupAdmin({ rows, students, isOpen, closed }: { rows: S
           </div>
         )}
       </section>
+      {editing && <SpecialSignupEdit key={editing.id} row={editing} onClose={() => setEditing(null)} onSaved={() => { setEditing(null); say("신청을 고쳤습니다."); router.refresh(); }} />}
       {toast && <div role="status" className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-sm text-white shadow-lg">{toast}</div>}
     </div>
   );

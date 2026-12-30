@@ -1,7 +1,7 @@
 import { createAdminClient } from "@/lib/supabase/admin";
 import { bulkAssignSets } from "@/lib/vocab/bulk-assign-sets";
 import { SPECIAL_VOCAB_PREFIX } from "@/lib/vocab/module-types";
-import type { SignupInput } from "./types";
+import { SEASON, type PickedProgram, type SignupInput } from "./types";
 import { wordBook } from "./word-plan";
 
 /** 서버 전용. 단어특강 신청을 잉코어 학생 계정의 단어장 배정으로 잇는다. */
@@ -59,7 +59,7 @@ export async function assignWordBook(academyId: string, studentId: string, bookK
 }
 
 /** 신청이 들어왔을 때 부른다. 절대 던지지 않고 결과를 신청 줄에 남긴다. */
-export async function autoAssignWordBook(academyId: string, signupId: string, input: SignupInput, bookKey: string): Promise<void> {
+export async function autoAssignWordBook(academyId: string, signupId: string, input: Pick<SignupInput, "name" | "parentPhone" | "studentPhone">, bookKey: string): Promise<void> {
   let studentId: string | null = null;
   let note: string | null;
   try {
@@ -76,4 +76,63 @@ export async function autoAssignWordBook(academyId: string, signupId: string, in
     .from("special_signups")
     .update({ ...(studentId ? { student_id: studentId } : {}), word_student_id: studentId, word_book: note ? "" : bookKey, word_note: note ?? "" })
     .eq("id", signupId);
+}
+
+type WordRow = { id: string; student_name: string; parent_phone: string; student_phone: string; programs: PickedProgram[]; status: string; word_student_id: string | null; word_book: string };
+
+/** 이 신청으로 넣은 책을 학생에게서 뺀다. 같은 책을 쓰는 다른 신청이 살아 있으면 그대로 둔다. 학습 기록은 지우지 않는다. */
+async function takeBackWordBook(academyId: string, row: WordRow): Promise<void> {
+  const book = wordBook(row.word_book);
+  if (!book || !row.word_student_id) return;
+  const admin = createAdminClient();
+  const { count, error } = await admin
+    .from("special_signups")
+    .select("id", { count: "exact", head: true })
+    .eq("academy_id", academyId)
+    .eq("season", SEASON)
+    .eq("word_student_id", row.word_student_id)
+    .eq("word_book", row.word_book)
+    .neq("status", "canceled")
+    .neq("id", row.id);
+  if (error) throw new Error(error.message);
+  if (count) return;
+  const { data, error: e2 } = await admin
+    .from("vocab_assignments")
+    .select("id, set:vocab_sets!inner(academy_id, folder:vocab_folders!inner(name))")
+    .eq("student_id", row.word_student_id)
+    .eq("set.academy_id", academyId)
+    .eq("set.folder.name", `${SPECIAL_VOCAB_PREFIX} ${book.label}`);
+  if (e2) throw new Error(e2.message);
+  const ids = (data ?? []).map((a) => a.id as string);
+  if (!ids.length) return;
+  const { error: e3 } = await admin.from("vocab_assignments").delete().in("id", ids);
+  if (e3) throw new Error(e3.message);
+}
+
+/** 신청을 고치거나 취소한 뒤 단어책 배정을 새 내용에 맞춘다. next 가 null 이면 지우는 신청이다. */
+export async function syncWordBook(academyId: string, prev: WordRow, next: WordRow | null): Promise<void> {
+  const bookOf = (r: WordRow | null) => (r && r.status !== "canceled" ? (r.programs.find((p) => p.key === "word")?.book ?? "") : "");
+  const want = bookOf(next);
+  const admin = createAdminClient();
+  const samePerson = next?.student_name === prev.student_name;
+  if (!want || !samePerson) {
+    await takeBackWordBook(academyId, prev);
+    if (!next) return;
+    const { error } = await admin
+      .from("special_signups")
+      .update({ word_book: "", word_note: "", ...(samePerson ? {} : { word_student_id: null }) })
+      .eq("id", next.id);
+    if (error) throw new Error(error.message);
+    if (!want) return;
+  } else if (prev.word_book && want === bookOf(prev)) return; // 책이 그대로면 손대지 않는다(직접 바꿔 준 배정도 지킨다)
+
+  if (samePerson && prev.word_student_id && wordBook(want)) {
+    const note = await assignWordBook(academyId, prev.word_student_id, want, true);
+    const { error } = await admin.from("special_signups").update({ word_book: note ? "" : want, word_note: note ?? "" }).eq("id", prev.id);
+    if (error) throw new Error(error.message);
+    return;
+  }
+  if (samePerson) await takeBackWordBook(academyId, prev);
+  const n = next!;
+  await autoAssignWordBook(academyId, n.id, { name: n.student_name, parentPhone: n.parent_phone, studentPhone: n.student_phone }, want);
 }
