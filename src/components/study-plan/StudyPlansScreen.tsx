@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { loadStudyPlan } from "@/lib/study-plan";
+import { ensureContinuedPlanQuietly } from "@/lib/study-plan/continue-month";
 import { loadPlanFacts } from "@/lib/study-plan/plan-done";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
 import { weekdayLabel } from "@/lib/study-plan/weekday-dates";
@@ -59,12 +60,18 @@ export async function StudyPlansScreen({
   const year = Number(sp.year) || now.getFullYear();
   const month = Number(sp.month) || now.getMonth() + 1;
 
+  /** 다음 달 표가 아직 없으면 지난달에 이어 만든 뒤 읽는다(선생님 2026-12-30 「만들 필요 없이 쫙」) */
+  const readPlan = async (id: string) => {
+    if (academyId) await ensureContinuedPlanQuietly(admin, { academyId, studentId: id, year, month });
+    return loadStudyPlan(admin, id, year, month);
+  };
+
   // 주소에 학생이 있으면(학생을 바꿀 때) 일정표·한 것·교재를 학생 목록과 함께 처음부터 읽는다.
   // 그 학생이 볼 수 있는 학생인지는 아래에서 확인한 뒤에만 쓴다(2026-12-17 「학생별 이동이 너무 오래」)
   const early = sp.student
     ? {
         id: sp.student,
-        plan: loadStudyPlan(admin, sp.student, year, month).catch(() => null),
+        plan: readPlan(sp.student).catch(() => null),
         facts: loadPlanFacts(admin, { studentId: sp.student, year, month }).catch(() => null),
       }
     : null;
@@ -187,7 +194,7 @@ export async function StudyPlansScreen({
   // 한꺼번에 읽는다 — 학생을 바꿀 때마다 차례로 기다리던 것을 줄임(2026-12-16 「다른 학생으로 넘어갈 때 너무 느려」)
   const useEarly = early && early.id === studentId;
   const [plan, books, branding, cumulative, initialFacts] = await Promise.all([
-    useEarly ? early.plan : studentId ? loadStudyPlan(admin, studentId, year, month) : Promise.resolve(null),
+    useEarly ? early.plan : studentId ? readPlan(studentId) : Promise.resolve(null),
     booksPromise,
     brandingPromise,
     // 2027 본수업 교재의 누적 테스트 범위 — 일정표 칸에 「누적 1~3」 꼬리표를 붙인다

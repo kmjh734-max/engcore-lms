@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { LessonDoneDialog } from "@/components/progress/LessonDoneDialog";
 import { Button } from "@/components/ui/Button";
 import {
   SingleKakaoNudgeDialog,
@@ -124,6 +125,7 @@ export function TodayStatusPanel({
   homework,
   sessionLabel,
   plan,
+  onLessonsChanged,
 }: {
   studentId: string;
   studentName: string;
@@ -137,7 +139,10 @@ export function TodayStatusPanel({
    * 있으면 왼쪽은 이것을 먼저 보이고, 진도표에 없는 영역만 「오늘 한 것」으로 붙인다.
    */
   plan?: { current: PlanTodayItem[]; past: PlanTodayItem[] } | null;
+  /** 강의를 손으로 완료 표시했다 — 진도표 칸도 기록을 다시 읽는다 */
+  onLessonsChanged?: () => void;
 }) {
+  const [lessonsOpen, setLessonsOpen] = useState(false);
   const [status, setStatus] = useState<TodayStudyStatus | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
@@ -233,6 +238,9 @@ export function TodayStatusPanel({
           </div>
           <Button variant="secondary" size="sm" onClick={() => void load()} disabled={loading}>
             {loading ? "읽는 중…" : "새로 고침"}
+          </Button>
+          <Button variant="secondary" size="sm" onClick={() => setLessonsOpen(true)}>
+            강의 완료 표시
           </Button>
           <Button size="sm" onClick={() => setOpen(true)} disabled={!status}>
             카카오톡 알림
@@ -351,6 +359,18 @@ export function TodayStatusPanel({
         </div>
       </div>
 
+      {lessonsOpen ? (
+        <LessonDoneDialog
+          studentId={studentId}
+          studentName={studentName}
+          onClose={(changed) => {
+            setLessonsOpen(false);
+            if (!changed) return;
+            void load();
+            onLessonsChanged?.();
+          }}
+        />
+      ) : null}
       {open ? (
         <SingleKakaoNudgeDialog
           title={recipient === "student" ? `${studentName} 학생에게 알림` : `${studentName} 학부모께 알림`}

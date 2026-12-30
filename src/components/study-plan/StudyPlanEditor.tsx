@@ -1028,6 +1028,11 @@ export function StudyPlanEditor({
           homework={todayHomework}
           sessionLabel={todaySessionLabel}
           plan={todayPlan()}
+          onLessonsChanged={() => {
+            void loadPlanDoneStatus({ studentId: student.id, year, month, sessionDates: {} }).then((r) => {
+              if (r.ok) setFacts(r.facts);
+            });
+          }}
         />
       ) : null}
 

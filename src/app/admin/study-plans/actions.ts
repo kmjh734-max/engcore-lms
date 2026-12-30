@@ -1,10 +1,12 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { after } from "next/server";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createStudyPlan, loadStudyPlan, saveStudyPlanRows, type Attendance, type PlanRow } from "@/lib/study-plan";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
+import { ensureContinuedPlan, ensureContinuedPlanQuietly } from "@/lib/study-plan/continue-month";
 import { syncPlan } from "@/lib/study-plan/auto-check";
 import { monthSessionDates, sessionsPerWeekFrom, weekdayLabel } from "@/lib/study-plan/weekday-dates";
 import { studentClassWeekdays } from "@/lib/study-plan/student-weekdays";
@@ -18,6 +20,11 @@ async function staff() {
   if (!profile || !["admin", "teacher"].includes(profile.role) || !profile.academy_id) return null;
   if (!(await isStudyPlanEnabled(profile.academy_id))) return null;
   return profile;
+}
+
+async function claimPlan(admin: ReturnType<typeof createAdminClient>, planId: string, profileId: string) {
+  const { error } = await admin.from("study_plans").update({ created_by: profileId }).eq("id", planId).is("created_by", null);
+  if (error) throw new Error(error.message);
 }
 
 /** 이 학생의 그 달 일정표를 만든다(지난달이 있으면 영역·교재를 물려받는다) */
@@ -47,6 +54,12 @@ export async function createPlanAction(input: {
   const prevMonth = input.month === 1 ? 12 : input.month - 1;
   const prevYear = input.month === 1 ? input.year - 1 : input.year;
   try {
+    // 지난달 표가 있으면 단어·듣기·교재까지 이어서 만든다(선생님 2026-12-30)
+    if (await ensureContinuedPlan(admin, { academyId: profile.academy_id as string, studentId: input.studentId, year: input.year, month: input.month })) {
+      revalidatePath("/admin/study-plans");
+      revalidatePath("/teacher/study-plans");
+      return { ok: true, message: "지난달에 이어서 만들었어요." };
+    }
     const plan = await createStudyPlan(admin, {
       academyId: profile.academy_id as string,
       studentId: input.studentId,
@@ -85,7 +98,7 @@ export async function savePlanAction(input: {
 
   const { data: plan } = await admin
     .from("study_plans")
-    .select("id, academy_id, student_id, year, month, session_dates")
+    .select("id, academy_id, student_id, year, month, session_dates, created_by")
     .eq("id", input.planId)
     .maybeSingle();
   if (!plan || plan.academy_id !== profile.academy_id) {
@@ -93,6 +106,8 @@ export async function savePlanAction(input: {
   }
 
   try {
+    // 저절로 이어 만든 표를 선생님이 저장하면 그때부터 선생님 표다 — 지난달을 고쳐도 덮지 않는다
+    if (!plan.created_by) await claimPlan(admin, input.planId, profile.id);
     await saveStudyPlanRows(
       admin,
       input.planId,
@@ -121,6 +136,9 @@ export async function savePlanAction(input: {
   } catch (e) {
     console.error("[study-plan] sync after save failed", e);
   }
+  // 다음 달 표를 여기에 이어 미리 만들어 둔다 — 저장은 기다리지 않는다
+  const next = Number(plan.month) === 12 ? { year: Number(plan.year) + 1, month: 1 } : { year: Number(plan.year), month: Number(plan.month) + 1 };
+  after(() => ensureContinuedPlanQuietly(admin, { academyId: String(plan.academy_id), studentId: String(plan.student_id), ...next }));
   revalidatePath("/admin/study-plans");
   revalidatePath("/teacher/study-plans");
   // 학생이 보는 화면도 다시 그리게 한다
@@ -287,6 +305,7 @@ export async function assignToStudentsAction(input: {
     const name = own.get(id);
     if (!name) continue;
     try {
+      await ensureContinuedPlanQuietly(admin, { academyId: String(profile.academy_id), studentId: id, year: input.year, month: input.month });
       let plan = await loadStudyPlan(admin, id, input.year, input.month);
       if (!plan) {
         const weekdays = await studentClassWeekdays(admin, id);
@@ -307,6 +326,7 @@ export async function assignToStudentsAction(input: {
       }
       if (!plan) throw new Error("일정표를 만들지 못했어요.");
 
+      await claimPlan(admin, plan.id, profile.id);
       const sessions = plan.sessionsPerWeek;
       const weeks = [...new Set([...plan.rows.map((r) => r.week), ...src.rows.map((r) => r.week)])].sort((a, b) => a - b);
       const rows = plan.rows.map((r) => ({ week: r.week, area: r.area, textbook: r.textbook, orderIndex: r.orderIndex, entries: r.entries.map((e) => ({ ...e })) }));

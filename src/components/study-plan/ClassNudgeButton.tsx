@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { saveLessonDone } from "@/components/progress/LessonDoneDialog";
 import { Button } from "@/components/ui/Button";
 import {
   KakaoNudgeDialogFrame,
@@ -69,9 +70,11 @@ export function ClassNudgeButton({
   /** 「완료」 — 그 진도표 칸에 완료를 찍고 알림에서 뺀다(선생님 2026-12-23) */
   async function markDone(studentId: string, us: ClassNudgeStudent["undone"]) {
     const plans = us.flatMap((u) => (u.plan ? [u.plan] : []));
-    if (plans.length === 0) return;
+    const lessonIds = us.flatMap((u) => (!u.plan && u.lessonId ? [u.lessonId] : []));
+    if (plans.length + lessonIds.length === 0) return;
     setMarking(`${studentId}|${us[0]!.kind}|${us[0]!.title}`);
     try {
+      for (const id of lessonIds) await saveLessonDone(studentId, id, true);
       for (const plan of plans) {
         const res = await fetch("/api/study-plans/nudge", {
           method: "POST",
@@ -209,7 +212,7 @@ export function ClassNudgeButton({
                                   · {TODAY_STUDY_KIND_LABELS[u.kind]} — {u.title}
                                   {u.state === "partial" ? " (덜 함)" : " (안 함)"}
                                 </span>
-                                {us.some((x) => x.plan) ? (
+                                {us.some((x) => x.plan || x.lessonId) ? (
                                   <button
                                     type="button"
                                     disabled={marking !== null}

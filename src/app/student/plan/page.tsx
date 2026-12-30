@@ -8,6 +8,7 @@ import { StudentSpecialPlan } from "@/components/special-signup/StudentSpecialPl
 import { loadStudentPlans } from "@/lib/special-signup/plan-server";
 import { getCurrentProfile } from "@/lib/auth/get-profile";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { ensureContinuedPlanQuietly } from "@/lib/study-plan/continue-month";
 import { HOMEWORK_CHECK_LABELS, listStudyPlans, loadStudyPlan, type HomeworkCheck } from "@/lib/study-plan";
 import { weeksInMonth } from "@/lib/study-plan/weekday-dates";
 import { isStudyPlanEnabled } from "@/lib/study-plan/access";
@@ -70,6 +71,7 @@ export default async function StudentPlanPage({ searchParams }: PageProps) {
   const year = Number(sp.year) || now.year;
   const month = Number(sp.month) || now.month;
 
+  if (profile?.academy_id) await ensureContinuedPlanQuietly(admin, { academyId: profile.academy_id, studentId: profile.id, year, month });
   const [plan, months, specials] = await Promise.all([
     loadStudyPlan(admin, profile!.id, year, month),
     listStudyPlans(admin, profile!.id),

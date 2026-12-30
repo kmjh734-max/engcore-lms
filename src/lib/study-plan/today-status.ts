@@ -42,6 +42,8 @@ export interface TodayStudyItem {
   area?: string;
   /** 진도표 칸에서 온 것이면 그 칸 — 알림 창 「완료」 */
   plan?: { rowId: string; index: number };
+  /** 강좌면 그 강의 — 알림 창에서 「완료」를 누르면 이 강의를 들은 것으로 남긴다 */
+  lessonId?: string;
 }
 
 export interface TodayStudyStatus {
@@ -298,6 +300,7 @@ async function courseItem(admin: SupabaseClient, studentId: string, todayIso: st
     return {
       kind: "course",
       state: "partial",
+      lessonId: first.lesson_id,
       title: titleOf.get(first.lesson_id) ?? "영상",
       detail: `시청 ${Math.round(first.progress_percent ?? 0)}% (완료 기준 90%) · ${remainNote}`,
       details,
@@ -311,6 +314,7 @@ async function courseItem(admin: SupabaseClient, studentId: string, todayIso: st
   return {
     kind: "course",
     state: "missing",
+    lessonId: next.id,
     title: [course?.title, next.title].filter(Boolean).join(" · "),
     detail: `다음 볼 영상 · ${remainNote}`,
     details,

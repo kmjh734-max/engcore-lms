@@ -1,6 +1,8 @@
 "use client";
 
 import { Fragment, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { LessonDoneDialog } from "@/components/progress/LessonDoneDialog";
 import { MiniBar, SearchBox, Segmented } from "@/components/classes/ClassUi";
 import { Icon } from "@/components/layout/NavIcon";
 import { relativeStudyDay } from "@/lib/classes/week";
@@ -59,6 +61,8 @@ export function ProgressOverview({
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState<SortKey>("behind");
   const [openKey, setOpenKey] = useState<string | null>(null);
+  const router = useRouter();
+  const [marking, setMarking] = useState<ProgressRow | null>(null);
 
   const weekStartMs = Date.parse(weekStart);
 
@@ -319,6 +323,13 @@ export function ProgressOverview({
                   {open ? (
                     <li className="border-t border-slate-100 bg-slate-50/60 px-4 py-3 md:px-[18px]">
                       <LessonChips lessons={row.lessons} />
+                      <button
+                        type="button"
+                        onClick={() => setMarking(row)}
+                        className="mt-3 rounded-md border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+                      >
+                        강의 완료 표시
+                      </button>
                     </li>
                   ) : null}
                 </Fragment>
@@ -328,6 +339,16 @@ export function ProgressOverview({
         )}
       </div>
 
+      {marking ? (
+        <LessonDoneDialog
+          studentId={marking.studentId}
+          studentName={marking.studentName}
+          onClose={(changed) => {
+            setMarking(null);
+            if (changed) router.refresh();
+          }}
+        />
+      ) : null}
       {truncated ? (
         <p className="text-xs text-slate-400">최근 배정된 수강 {limit}건까지 보여요.</p>
       ) : null}
