@@ -7,10 +7,10 @@ import { SEASON, type PickedProgram, type SignupInput } from "./types";
 type Row = { signup_id: string | null; student_id: string | null; kind: "receipt" | "alert" | "notice"; phone: string; body: string };
 
 /** 대기열에 쌓는다. 실제로 보내는 것은 학원 컴퓨터(scripts/sms-worker)다. */
-async function enqueue(academyId: string, rows: Row[], ad = false): Promise<void> {
+async function enqueue(academyId: string, rows: Row[]): Promise<void> {
   const { error } = await createAdminClient()
     .from("special_sms_logs")
-    .insert(rows.map((r) => ({ ...r, academy_id: academyId, season: SEASON, ok: false, state: "wait", ad, subject: smsBytes(r.body) > 90 ? SMS_SUBJECT : "" })));
+    .insert(rows.map((r) => ({ ...r, academy_id: academyId, season: SEASON, ok: false, state: "wait", subject: smsBytes(r.body) > 90 ? SMS_SUBJECT : "" })));
   if (error) throw new Error(error.message);
 }
 
@@ -52,7 +52,7 @@ export async function sendSignupSms(academyId: string, signupId: string, input: 
   }
 }
 
-export type NoticeInput = { source: "signup" | "student"; ids: string[]; to: "parent" | "student"; text: string; ad: boolean };
+export type NoticeInput = { source: "signup" | "student"; ids: string[]; to: "parent" | "student"; text: string };
 
 /** 관리 화면에서 고른 사람에게 보낸다. 번호는 화면에서 받지 않고 서버가 다시 찾는다. */
 export async function sendNotice(academyId: string, input: NoticeInput): Promise<{ queued: number; noPhone: number }> {
@@ -60,10 +60,6 @@ export async function sendNotice(academyId: string, input: NoticeInput): Promise
   const ids = [...new Set(input.ids)].slice(0, 300);
   if (!ids.length) throw new Error("받을 사람을 골라 주세요.");
   if (!input.text.trim()) throw new Error("보낼 내용을 적어 주세요.");
-  if (input.ad) {
-    const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Seoul", hour: "2-digit", hour12: false }).format(new Date()));
-    if (hour >= 21 || hour < 8) throw new Error("광고 문자는 밤 9시부터 아침 8시까지 보낼 수 없습니다.");
-  }
   const admin = createAdminClient();
   type Person = { id: string; name: string; parent: string; student: string; programs: PickedProgram[] };
   let people: Person[];
@@ -85,7 +81,7 @@ export async function sendNotice(academyId: string, input: NoticeInput): Promise
       noPhone++;
       continue;
     }
-    const body = fillNotice(input.text, p.name, p.programs, input.ad);
+    const body = fillNotice(input.text, p.name, p.programs);
     if (smsBytes(body) > MAX_BYTES) throw new Error("문자가 너무 깁니다. 줄여 주세요.");
     // 같은 번호로 똑같은 글은 한 번만
     rows.set(`${phone.replace(/\D/g, "")}|${body}`, { signup_id: input.source === "signup" ? p.id : null, student_id: input.source === "student" ? p.id : null, kind: "notice", phone, body });
@@ -94,7 +90,7 @@ export async function sendNotice(academyId: string, input: NoticeInput): Promise
   const { data: just } = await admin.from("special_sms_logs").select("phone, body").eq("academy_id", academyId).or("ok.eq.true,state.neq.done").gte("created_at", new Date(Date.now() - 600_000).toISOString()).limit(1000);
   for (const j of just ?? []) rows.delete(`${String(j.phone).replace(/\D/g, "")}|${j.body}`);
   if (!rows.size) throw new Error(noPhone ? "보낼 수 있는 번호가 없습니다." : "10분 안에 같은 문자를 이미 보냈습니다.");
-  await enqueue(academyId, [...rows.values()], input.ad);
+  await enqueue(academyId, [...rows.values()]);
   return { queued: rows.size, noPhone };
 }
 

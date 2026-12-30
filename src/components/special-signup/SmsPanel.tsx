@@ -21,7 +21,6 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
   const [picked, setPicked] = useState<Set<string>>(new Set());
   const [to, setTo] = useState<"parent" | "student">("parent");
   const [text, setText] = useState<string>(NOTICE_TEMPLATES[rows.length ? 1 : 0].text);
-  const [ad, setAd] = useState(!rows.length);
   const [result, setResult] = useState("");
   const waiting = logs.filter((l) => l.state === "wait").length;
 
@@ -35,7 +34,7 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
   const grades = [...new Set(students.map((s) => s.grade).filter(Boolean))].sort();
   const chosen = list.filter((p) => picked.has(p.id));
   const sample = chosen[0] ?? list[0];
-  const preview = fillNotice(text, sample?.name ?? "홍길동", sample?.programs ?? [], ad);
+  const preview = fillNotice(text, sample?.name ?? "홍길동", sample?.programs ?? []);
   const bytes = smsBytes(preview);
   const cost = chosen.length * smsCost(preview);
 
@@ -43,13 +42,12 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
     setSource(next);
     setFilter("all");
     setPicked(new Set());
-    setAd(next === "student");
     setText(NOTICE_TEMPLATES[next === "student" ? 0 : 1].text);
   };
   const send = () => {
     if (!window.confirm(`${chosen.length}명의 ${to === "parent" ? "학부모" : "학생"} 휴대폰으로 보낼까요? 약 ${won(cost)}이 듭니다. 보낸 문자는 되돌릴 수 없습니다.`)) return;
     start(async () => {
-      const r = await sendNoticeAction({ source, ids: chosen.map((c) => c.id), to, text, ad });
+      const r = await sendNoticeAction({ source, ids: chosen.map((c) => c.id), to, text });
       setResult(r.ok ? `${r.queued}통 접수 · ${worker?.on ? "1분 안에 나갑니다" : "발송 컴퓨터가 켜지면 나갑니다"}${r.noPhone ? ` · 번호 없음 ${r.noPhone}명` : ""}` : r.error);
       if (r.ok) setPicked(new Set());
       router.refresh();
@@ -105,7 +103,7 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
         <div className="space-y-3">
           <div className="flex flex-wrap items-center gap-2">
             {NOTICE_TEMPLATES.filter((t) => source === "signup" || t.key !== "pay").map((t) => (
-              <Button key={t.key} size="sm" variant="secondary" onClick={() => { setText(t.text); setAd(t.key === "signup"); }}>{t.label}</Button>
+              <Button key={t.key} size="sm" variant="secondary" onClick={() => setText(t.text)}>{t.label}</Button>
             ))}
             <select aria-label="받는 분" className={`${box} ml-auto`} value={to} onChange={(e) => setTo(e.target.value as "parent" | "student")}>
               <option value="parent">학부모 휴대폰으로</option>
@@ -121,9 +119,6 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
             </div>
           </div>
           <p className="text-xs text-slate-500">{"{이름}"}은 학생 이름으로 바뀝니다.{source === "signup" ? " {참가비}는 그 학생이 낼 금액으로 바뀝니다." : ""} <span className={bytes > MAX_BYTES ? "font-semibold text-red-700" : ""}>{bytes}바이트 · {bytes <= 90 ? "단문" : "장문"}</span></p>
-          <div className="flex flex-wrap items-center gap-2 text-sm">
-            <label className="flex items-center gap-2"><input type="checkbox" className="h-4 w-4" checked={ad} onChange={(e) => setAd(e.target.checked)} />광고 문자 표시 (특강 모집·홍보)</label>
-          </div>
           <div className="flex flex-wrap items-center gap-3">
             <Button disabled={!worker || pending || !chosen.length || bytes > MAX_BYTES} onClick={send}>{pending ? "보내는 중…" : `${chosen.length}명에게 보내기`}</Button>
             {chosen.length > 0 && <span className="text-sm tabular-nums text-slate-600">약 {won(cost)}</span>}
