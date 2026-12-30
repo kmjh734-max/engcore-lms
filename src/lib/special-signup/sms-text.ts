@@ -4,6 +4,9 @@ import { wordBook } from "./word-plan";
 
 /** 문자 문구. 화면(미리보기)과 서버가 같이 쓴다. */
 
+/** 신청이 들어올 때 저절로 나가는 문자(접수 안내·원장님 알림). 선생님이 멈추라고 하심(2026-12-30) — 다시 켤 때 true */
+export const AUTO_SMS: boolean = false;
+
 export const SITE = "https://www.engcore.co.kr";
 export const SMS_SUBJECT = "정수학원 특강 안내";
 export const MAX_BYTES = 2000;
@@ -25,6 +28,20 @@ function payLines(programs: PickedProgram[]): string[] {
   return ["", `참가비 ${total.toLocaleString("ko-KR")}원`, `${PAYMENT.bank} ${PAYMENT.account} (${PAYMENT.holder})`, `입금하실 때 이름은 학생 이름으로 적어 주세요. ${PAYMENT.cash} ${PAYMENT.card}`];
 }
 
+/** 단어특강은 돈 대신 라면 2박스를 받는다 — 고른 방법에 맞춰 적는다 */
+function ramenLines(programs: PickedProgram[]): string[] {
+  const word = programs.find((p) => p.key === "word");
+  if (!word) return [];
+  const away = ramenToAcademy(word.ramen);
+  return [
+    "",
+    "단어특강은 참가비 대신 라면 2박스를 받아 기부합니다.",
+    ...(away
+      ? [`${word.ramen === "coupang" ? "쿠팡" : "택배"}으로 보내실 곳: ${RAMEN_ADDRESS}`.replace("택배으로", "택배로"), "보내실 때 학생 이름을 꼭 적어 주세요."]
+      : ["학원으로 직접 가져와 주시면 됩니다."]),
+  ];
+}
+
 /** 신청한 학부모께 바로 가는 접수·입금 안내 */
 export function receiptText(name: string, grade: string, programs: PickedProgram[]): string {
   const word = programs.find((p) => p.key === "word");
@@ -36,7 +53,7 @@ export function receiptText(name: string, grade: string, programs: PickedProgram
     ...programs.map((p) => `- ${programName(p.key)}: ${pickedDetail(p)}`),
     ...payLines(programs),
     ...(book ? ["", "모의고사 특강 교재(직접 구매)", `${book.title} (NE능률)`, `교보문고 ${book.kyobo}`, `알라딘 ${book.aladin}`] : []),
-    ...(word && ramenToAcademy(word.ramen) ? ["", `라면 받는 곳: ${RAMEN_ADDRESS}`, "보내실 때 학생 이름을 꼭 적어 주세요."] : []),
+    ...ramenLines(programs),
     ...(word && wordBook(word.book) ? ["", "날짜별 단어 계획표", `${SITE}${WORDS_PATH}?book=${word.book}`] : []),
     "",
     `문의 ${JEONGSU_CONTACT}`,
@@ -56,15 +73,14 @@ export const NOTICE_TEMPLATES = [
   },
   {
     key: "pay",
-    label: "입금 안내",
-    text: `[정수학원] {이름} 학생 겨울방학 특강 참가비 안내드립니다.\n\n{참가비}\n${PAYMENT.bank} ${PAYMENT.account} (${PAYMENT.holder})\n입금하실 때 이름은 학생 이름으로 적어 주세요. ${PAYMENT.cash}\n이미 입금하셨다면 감사드립니다.\n\n문의 ${JEONGSU_CONTACT}`,
+    label: "입금·라면 안내",
+    text: `[정수학원] {이름} 학생 겨울방학 특강 준비 안내드립니다.\n\n{참가비}\n\n이미 하셨다면 감사드립니다.\n\n문의 ${JEONGSU_CONTACT}`,
   },
   { key: "free", label: "직접 쓰기", text: `[정수학원] {이름} 학생 학부모님, 안녕하세요.\n\n\n\n문의 ${JEONGSU_CONTACT}` },
 ] as const;
 
 /** {이름}·{참가비}를 채운다. */
 export function fillNotice(text: string, name: string, programs: PickedProgram[]): string {
-  const fee = feeTotal(programs.map((p) => p.key));
-  const body = text.replaceAll("{이름}", name).replaceAll("{참가비}", `참가비 ${fee.toLocaleString("ko-KR")}원`).trim();
-  return body;
+  const pay = [...payLines(programs), ...ramenLines(programs)].join("\n").trim() || "따로 내실 참가비는 없습니다.";
+  return text.replaceAll("{이름}", name).replaceAll("{참가비}", pay).trim();
 }

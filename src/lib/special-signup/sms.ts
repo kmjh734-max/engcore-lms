@@ -1,5 +1,5 @@
 import { createAdminClient } from "@/lib/supabase/admin";
-import { alertText, fillNotice, MAX_BYTES, receiptText, SMS_SUBJECT, smsBytes } from "./sms-text";
+import { AUTO_SMS, alertText, fillNotice, MAX_BYTES, receiptText, SMS_SUBJECT, smsBytes } from "./sms-text";
 import { SEASON, type PickedProgram, type SignupInput } from "./types";
 
 /** 서버 전용. 특강 문자를 보내고 기록을 남긴다. */
@@ -33,6 +33,7 @@ export async function cancelWaiting(academyId: string): Promise<number> {
 
 /** 신청 직후 학부모께 접수 안내, 원장님께 알림. 던지지 않는다. 누구나 부를 수 있는 신청이라 번호·하루 횟수를 막는다. */
 export async function sendSignupSms(academyId: string, signupId: string, input: SignupInput): Promise<void> {
+  if (!AUTO_SMS) return;
   try {
     const worker = await loadWorker(academyId);
     if (!worker) return;

@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState, useTransition } from "react";
 import { cancelSmsAction, sendNoticeAction } from "@/app/admin/marketing/special-signups/actions";
 import { Button } from "@/components/ui/Button";
-import { fillNotice, MAX_BYTES, NOTICE_TEMPLATES, smsBytes, smsCost } from "@/lib/special-signup/sms-text";
+import { AUTO_SMS, fillNotice, MAX_BYTES, NOTICE_TEMPLATES, smsBytes, smsCost } from "@/lib/special-signup/sms-text";
 import type { SmsLog, SmsWorker } from "@/lib/special-signup/sms";
 import { PROGRAMS, type SignupRow } from "@/lib/special-signup/types";
 
@@ -71,7 +71,7 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
       </div>
       {worker && !worker.on && <p className="mt-1 text-sm font-semibold text-red-700">발송 컴퓨터가 꺼져 있습니다. 문자는 기다렸다가 컴퓨터가 켜지면 나갑니다.</p>}
       {worker?.problem && <p className="mt-1 text-sm font-semibold text-red-700">{worker.problem}</p>}
-      <p className="mt-1 text-sm text-slate-600">신청이 들어오면 학부모 접수·입금 안내와 원장님 알림은 자동으로 나갑니다.</p>
+      <p className="mt-1 text-sm text-slate-600">{AUTO_SMS ? "신청이 들어오면 학부모 접수·입금 안내와 원장님 알림은 자동으로 나갑니다." : "자동 문자는 꺼 두었습니다. 신청이 들어와도 문자가 나가지 않고, 여기서 직접 보낸 것만 나갑니다."}</p>
 
       <div className="mt-4 grid gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
         <div>
@@ -118,7 +118,7 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
               <p className="mt-1 h-72 overflow-y-auto whitespace-pre-wrap rounded-md bg-slate-100 p-2.5 font-normal leading-relaxed">{preview}</p>
             </div>
           </div>
-          <p className="text-xs text-slate-500">{"{이름}"}은 학생 이름으로 바뀝니다.{source === "signup" ? " {참가비}는 그 학생이 낼 금액으로 바뀝니다." : ""} <span className={bytes > MAX_BYTES ? "font-semibold text-red-700" : ""}>{bytes}바이트 · {bytes <= 90 ? "단문" : "장문"}</span></p>
+          <p className="text-xs text-slate-500">{"{이름}"}은 학생 이름으로 바뀝니다.{source === "signup" ? " {참가비}는 그 학생이 낼 금액과 계좌로, 단어특강은 라면 2박스 안내로 바뀝니다." : ""} <span className={bytes > MAX_BYTES ? "font-semibold text-red-700" : ""}>{bytes}바이트 · {bytes <= 90 ? "단문" : "장문"}</span></p>
           <div className="flex flex-wrap items-center gap-3">
             <Button disabled={!worker || pending || !chosen.length || bytes > MAX_BYTES} onClick={send}>{pending ? "보내는 중…" : `${chosen.length}명에게 보내기`}</Button>
             {chosen.length > 0 && <span className="text-sm tabular-nums text-slate-600">약 {won(cost)}</span>}
