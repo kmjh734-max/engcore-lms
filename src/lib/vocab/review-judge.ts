@@ -1,10 +1,12 @@
+import { gradeSpellingAnswer } from "@/lib/vocab/grade-spelling";
+
 /**
  * 복습 답 채점. 학생 화면(바로 알려 주기)과 서버(기록)가 같은 식을 쓴다.
  * 다른 단어학습 단계와 같게, 기록에 남는 정답 여부는 서버가 다시 매긴다.
  */
 export type ReviewStage = "meaning" | "spelling" | "example";
 
-/** 철자·예문은 대소문자와 앞뒤 공백만 무시하고, 뜻은 여러 뜻 가운데 하나만 맞아도 맞다고 본다 */
+/** 철자·예문은 다른 단계와 같은 철자 채점을 쓰고, 뜻은 여러 뜻 가운데 하나만 맞아도 맞다고 본다 */
 export function judgeReviewAnswer(
   stage: ReviewStage,
   word: string,
@@ -13,7 +15,7 @@ export function judgeReviewAnswer(
 ): boolean {
   const given = (answer ?? "").trim().toLowerCase();
   if (!given) return false;
-  if (stage !== "meaning") return given === (word ?? "").trim().toLowerCase();
+  if (stage !== "meaning") return gradeSpellingAnswer(word ?? "", answer);
 
   const squeeze = (s: string) => s.replace(/\s+/g, "");
   const mine = squeeze(given);
