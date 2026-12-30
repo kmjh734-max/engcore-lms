@@ -9,6 +9,7 @@ import {
   GRADES,
   hasTimeClash,
   KEEP_UNTIL,
+  mockBook,
   openTo,
   PAYMENT,
   pickedDetail,
@@ -148,7 +149,8 @@ export function SpecialSignupForm({ isOpen, closed }: { isOpen: boolean; closed:
       </Shell>
     );
 
-  if (done)
+  if (done) {
+    const book = mockBook(done);
     return (
       <Shell>
         <h2 className="text-2xl font-extrabold">신청이 접수되었습니다</h2>
@@ -162,6 +164,18 @@ export function SpecialSignupForm({ isOpen, closed }: { isOpen: boolean; closed:
             </div>
           ))}
         </dl>
+        {book && (
+          <section className="mt-9">
+            <h2 className="mb-2 text-base font-bold">모의고사 특강 교재 구매</h2>
+            <p className="text-sm leading-relaxed text-slate-700">첫 수업 전까지 아래 책을 직접 구매해 주세요.</p>
+            <p className="mt-1 text-base font-bold">{book.title} <span className="text-sm font-normal text-slate-600">(NE능률)</span></p>
+            <div className="mt-3 grid grid-cols-2 gap-2">
+              {[["교보문고", book.kyobo], ["알라딘", book.aladin]].map(([shop, url]) => (
+                <a key={shop} href={url} target="_blank" rel="noreferrer" className="flex h-12 items-center justify-center rounded-xl border border-slate-900 text-base font-bold">{shop}에서 사기</a>
+              ))}
+            </div>
+          </section>
+        )}
         {wordBook(done.find((p) => p.key === "word")?.book) && (
           <section className="mt-9">
             <h2 className="mb-2 text-base font-bold">단어특강 준비</h2>
@@ -176,6 +190,7 @@ export function SpecialSignupForm({ isOpen, closed }: { isOpen: boolean; closed:
         <p className="mt-5 text-sm text-slate-600">바꿀 내용이 있으면 다시 신청하거나 학원으로 연락해 주세요.</p>
       </Shell>
     );
+  }
 
   return (
     <Shell>

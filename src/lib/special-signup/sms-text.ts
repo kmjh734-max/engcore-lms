@@ -1,5 +1,5 @@
 import { JEONGSU_CONTACT } from "@/lib/vocab-diagnostic/types";
-import { feeTotal, PAYMENT, pickedDetail, programName, RAMEN_ADDRESS, ramenToAcademy, SEASON_TITLE, SIGNUP_PATH, WORDS_PATH, type PickedProgram } from "./types";
+import { feeTotal, mockBook, PAYMENT, pickedDetail, programName, RAMEN_ADDRESS, ramenToAcademy, SEASON_TITLE, SIGNUP_PATH, WORDS_PATH, type PickedProgram } from "./types";
 import { wordBook } from "./word-plan";
 
 /** 문자 문구. 화면(미리보기)과 서버가 같이 쓴다. */
@@ -28,12 +28,14 @@ function payLines(programs: PickedProgram[]): string[] {
 /** 신청한 학부모께 바로 가는 접수·입금 안내 */
 export function receiptText(name: string, grade: string, programs: PickedProgram[]): string {
   const word = programs.find((p) => p.key === "word");
+  const book = mockBook(programs);
   return [
     `[정수학원] ${SEASON_TITLE} 신청이 접수되었습니다.`,
     "",
     `학생: ${name} (${grade})`,
     ...programs.map((p) => `- ${programName(p.key)}: ${pickedDetail(p)}`),
     ...payLines(programs),
+    ...(book ? ["", "모의고사 특강 교재(직접 구매)", `${book.title} (NE능률)`, `교보문고 ${book.kyobo}`, `알라딘 ${book.aladin}`] : []),
     ...(word && ramenToAcademy(word.ramen) ? ["", `라면 받는 곳: ${RAMEN_ADDRESS}`, "보내실 때 학생 이름을 꼭 적어 주세요."] : []),
     ...(word && wordBook(word.book) ? ["", "날짜별 단어 계획표", `${SITE}${WORDS_PATH}?book=${word.book}`] : []),
     "",
