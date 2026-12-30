@@ -3,6 +3,9 @@
 /** "EngCore 중학필수 Day3 최빈출 단어 ★★★" → 제목 "중학필수 Day3", 꼬리 "최빈출 단어 ★★★" */
 export function splitPrintTitle(title: string): { main: string; tag: string } {
   const clean = title.replace(/^\s*EngCore\s*/i, "").trim();
+  // "중학고난도 (난이도 조절 버전) Day58"은 길어서 머리글이 두 줄이 되므로 괄호 말을 꼬리표로 뺀다
+  const v = clean.match(/^(.*?)\s*\((난이도 조절 버전)\)\s*(Day\s*\d+)$/i);
+  if (v) return { main: `${v[1]} ${v[3]}`, tag: v[2]! };
   const m = clean.match(/^(.*?Day\s*\d+)\s+(.+)$/i);
   return m ? { main: m[1]!.trim(), tag: m[2]!.trim() } : { main: clean, tag: "" };
 }
