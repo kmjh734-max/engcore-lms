@@ -37,7 +37,7 @@ export type Program = {
 
 export const PROGRAMS: Program[] = [
   { key: "winter", name: "윈터스쿨", price: "30만원", fee: 300000, when: "1월 11일(월) ~ 2월 26일(금) 평일 · 오전 9시 ~ 오후 4시", what: "오전 미니모의고사(하루 15문항, 33회 모두 495문항)와 해설 강의, 오후 자습과 학습계획 관리. 모의고사 특강 한 반을 무료로 들을 수 있습니다." },
-  { key: "mock", name: "모의고사 특강", price: "15만원", fee: 150000, when: "1월 12일(화) ~ 2월 25일(목) 화·목 13회", what: "고2 올라가는 반 오후 2~4시, 고1 올라가는 반 오후 5~7시" },
+  { key: "mock", name: "모의고사 특강", price: "15만원", fee: 150000, when: "1월 12일(화) ~ 2월 25일(목) 화·목 13회", what: "고2 올라가는 반 오후 2~4시(최유일 선생님), 고1 올라가는 반 오후 5~7시(김혜린 선생님)" },
   { key: "word", name: "단어특강", price: "라면 2박스(기부)", fee: 0, when: "1월 18일(월) ~ 2월 16일(화) 평일 20일", what: "하루 50단어씩 1000단어. 잉코어로 학습한 뒤 고른 시간에 학원에서 시험을 봅니다. 1등 장학금 30만원" },
   { key: "career", name: "진로진학특강", price: "무료", fee: 0, when: "1월 23일(토) 낮 12시 ~ 오후 3시", what: "예비고1·예비고2·예비고3 전용. 2028 대입과 고교학점제, 생활기록부 준비" },
 ];
@@ -51,8 +51,8 @@ export const GRADES = ["중1", "중2", "중3", "고1", "고2", "고3"] as const;
 export type Grade = (typeof GRADES)[number];
 
 const MOCK_CLASSES: Choice[] = [
-  { value: "g2", label: "고2 반 · 화목 2~4시" },
-  { value: "g1", label: "고1 반 · 화목 5~7시" },
+  { value: "g2", label: "고2 반(최유일 선생님) · 화목 2~4시" },
+  { value: "g1", label: "고1 반(김혜린 선생님) · 화목 5~7시" },
 ];
 export const WORD_TIMES: Choice[] = [
   { value: "9", label: "오전 9시" },
