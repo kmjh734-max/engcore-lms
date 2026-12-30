@@ -80,13 +80,13 @@ export function mdOf(iso: string | null | undefined): string {
   return `${Number(iso.slice(5, 7))}/${Number(iso.slice(8, 10))}`;
 }
 
-/** 진도 칸의 "Day 15, 16" · "Day 9,10" · "Day 1~3" 에서 Day 번호들 */
+/** 진도 칸의 "Day 15, 16" · "Day 9. 10"(쉼표를 점으로 적은 것) · "Day 1~3" 에서 Day 번호들 */
 export function plannedDaysOf(text: string): number[] {
   const out: number[] = [];
-  const re = /day\s*([\d][\d\s,~\-]*)/gi;
+  const re = /day\s*([\d][\d\s,.~\-]*)/gi;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text)) !== null) {
-    for (const part of m[1]!.split(",")) {
+    for (const part of m[1]!.split(/[,.]/)) {
       const range = /(\d+)\s*[~\-]\s*(\d+)/.exec(part);
       if (range) {
         for (let d = Number(range[1]); d <= Number(range[2]) && d - Number(range[1]) < 50; d += 1) out.push(d);

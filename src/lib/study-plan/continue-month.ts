@@ -6,9 +6,8 @@ import { syncPlan } from "@/lib/study-plan/auto-check";
 import { listeningPlanRow } from "@/lib/study-plan/auto-fill";
 import { holidayNameOf } from "@/lib/study-plan/holidays";
 import { dayNumberOf, monthEnd, planAreaKind } from "@/lib/study-plan/plan-done";
-import { plannedDaysOf } from "@/lib/study-plan/plan-match";
 import { studentClassWeekdays } from "@/lib/study-plan/student-weekdays";
-import { continueVocabDays, usualDaysPerSession } from "@/lib/study-plan/vocab-continue";
+import { continueVocabDays, lastVocabRun } from "@/lib/study-plan/vocab-continue";
 import { monthSessionDates, sessionsPerWeekFrom, weeksInMonth } from "@/lib/study-plan/weekday-dates";
 import { findBookByName, listTextbooks, type Textbook, type TextbookUnit } from "@/lib/textbooks";
 import { loadUnitMaterials } from "@/lib/textbooks/materials";
@@ -139,11 +138,10 @@ async function build(
     const past = cellsOf(prev, area);
     const kind = planAreaKind(area);
     if (kind === "vocab") {
-      const texts = past.map((c) => c.entry.progress);
-      const lastDay = Math.max(0, ...texts.flatMap((t) => plannedDaysOf(t)));
-      if (!textbook.trim() || lastDay === 0) continue;
+      const run = lastVocabRun(past.map((c) => c.entry.progress));
+      if (!textbook.trim() || !run) continue;
       const days = await bookDays(admin, academyId, textbook);
-      const chunks = continueVocabDays({ cells: slots.map((s) => ({ text: "", skip: s.skip })), days, lastDay, perSession: usualDaysPerSession(texts) ?? 2 });
+      const chunks = continueVocabDays({ cells: slots.map((s) => ({ text: "", skip: s.skip })), days, ...run });
       slots.forEach((s, i) => {
         if (chunks[i]!.length) put(area, s, { progress: `Day ${chunks[i]!.join(", ")}` });
       });
@@ -209,7 +207,7 @@ async function waitUntilBuilt(admin: SupabaseClient, planId: string): Promise<bo
  * 만들거나 고쳤으면 true.
  */
 export async function ensureContinuedPlan(
-  input: { academyId: string; studentId: string; year: number; month: number; books?: Textbook[] },
+  input: { academyId: string; studentId: string; year: number; month: number; books?: Textbook[]; force?: boolean },
 ): Promise<boolean> {
   const { academyId, studentId, year, month } = input;
   const admin = freshClient();
@@ -230,11 +228,16 @@ export async function ensureContinuedPlan(
   if (error) throw new Error(error.message);
   const before = metas?.find((x) => x.year === p.year && x.month === p.month);
   const now = metas?.find((x) => x.year === year && x.month === month);
-  if (!before || now?.created_by) return false;
+  if (!before) return false;
+  if (now?.created_by) {
+    // 사람이 만든 표는 덮지 않는다. 다만 「만들기」만 누르고 한 칸도 안 적은 표는 채워 준다
+    const mine = await loadStudyPlan(admin, studentId, year, month);
+    if (mine?.rows.some((r) => r.entries.some((e) => e.progress.trim() || e.homework.trim() || e.note.trim() || e.check || e.units?.length))) return false;
+  }
   // 날짜가 비어 있으면 아직 만드는 중이거나 만들다 끊긴 표다 — 잠깐 기다리고, 끝내 안 채워지면 아래에서 다시 만든다
-  const unfinished = Boolean(now) && !hasDates(now?.session_dates);
+  const unfinished = Boolean(now) && !now?.created_by && !hasDates(now?.session_dates);
   if (now && unfinished && Date.now() - Date.parse(now.updated_at) < BUILDING_MS && (await waitUntilBuilt(admin, now.id))) return false;
-  if (now && !unfinished && now.updated_at > before.updated_at && Date.now() - Date.parse(now.updated_at) < 86_400_000) return false;
+  if (now && !now.created_by && !unfinished && !input.force && now.updated_at > before.updated_at && Date.now() - Date.parse(now.updated_at) < 86_400_000) return false;
 
   const prev = await loadStudyPlan(admin, studentId, p.year, p.month);
   if (!prev?.rows.some((r) => r.entries.some((e) => e.progress.trim() || e.units?.length))) return false;
@@ -276,7 +279,7 @@ export async function ensureContinuedPlan(
 
   // 만드는 사이에 선생님이 저장했으면 덮지 않는다
   const { data: still } = await admin.from("study_plans").select("created_by").eq("id", planId).maybeSingle();
-  if (!still || still.created_by) return false;
+  if (!still || still.created_by !== (now?.created_by ?? null)) return false;
   await saveStudyPlanRows(admin, planId, sessions, rows, sessionDates, attendance);
   if (ahead === 0) await syncPlan(admin, { planId, studentId, year, month, sessionDates, sessions });
   return true;

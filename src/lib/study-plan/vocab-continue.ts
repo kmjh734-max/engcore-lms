@@ -65,3 +65,19 @@ export function usualDaysPerSession(texts: string[]): number | null {
   }
   return [...count].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
 }
+
+/**
+ * 지난달 단어 줄에서 이어 갈 자리 — 마지막 칸의 Day 와 그때 한 회차 분량.
+ * 달 중간에 앞 Day 로 되돌아가 다시 시작했으면(1·2 → 1·2·3) 그 뒤부터만 본다: 바뀐 분량이 다음 달로 이어져야 한다
+ * (선생님 2026-12-30 「이전 달이 3일치면 3일치」). 분량이 섞여 있으면 가장 많이 쓴 것, 같으면 먼저 쓴 것.
+ */
+export function lastVocabRun(texts: string[]): { lastDay: number; perSession: number } | null {
+  const cells = texts.map(plannedDaysOf).filter((d) => d.length > 0);
+  if (cells.length === 0) return null;
+  let from = 0;
+  for (let i = 1; i < cells.length; i++) if (Math.min(...cells[i]!) <= Math.min(...cells[i - 1]!)) from = i;
+  const run = cells.slice(from).map((d) => d.length);
+  const times = (n: number) => run.filter((x) => x === n).length;
+  const perSession = run.reduce((best, n) => (times(n) > times(best) ? n : best), run[0]!);
+  return { lastDay: Math.max(...cells.at(-1)!), perSession: Math.min(5, perSession) };
+}

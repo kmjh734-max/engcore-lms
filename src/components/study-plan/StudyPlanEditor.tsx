@@ -312,9 +312,9 @@ export function StudyPlanEditor({
   }, [books]);
   /** 듣기·단어에서 끌어오는 중인 영역 이름 */
   const [filling, setFilling] = useState<string | null>(null);
-  /** 단어를 한 회차에 며칠 치씩 볼지 */
+  /** 단어를 한 회차에 며칠 치씩 볼지 — 0은 지난달만큼 */
   const [vocabDays, setVocabDays] = useState(
-    () => usualDaysPerSession((plan?.rows ?? []).filter((r) => autoFillArea(r.area) === "vocab").flatMap((r) => r.entries.map((e) => e.progress))) ?? 2,
+    () => usualDaysPerSession((plan?.rows ?? []).filter((r) => autoFillArea(r.area) === "vocab").flatMap((r) => r.entries.map((e) => e.progress))) ?? 0,
   );
   /** 칸과 맞춰 볼 학생 기록(단어장별·듣기 과제별·영상별) — 진도를 고치면 이것으로 바로 다시 맞춘다 */
   const [facts, setFacts] = useState<PlanFacts | null>(initialFacts);
@@ -1059,6 +1059,7 @@ export function StudyPlanEditor({
               {filling === "vocab" ? "채우는 중…" : "단어 채우기"}
             </Button>
             <select value={vocabDays} onChange={(e) => setVocabDays(Number(e.target.value))} className="ui-input h-9 w-28" aria-label="단어 한 회차에 며칠 치">
+              <option value={0}>지난달만큼</option>
               {[1, 2, 3, 4, 5].map((n) => (
                 <option key={n} value={n}>
                   회차당 {n}일

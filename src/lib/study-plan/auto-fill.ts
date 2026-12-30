@@ -13,8 +13,8 @@ import {
   planAreaKind,
   type AutoFillArea,
 } from "@/lib/study-plan/plan-done";
-import { plannedDaysOf, type PlanFacts } from "@/lib/study-plan/plan-match";
-import { continueVocabDays } from "@/lib/study-plan/vocab-continue";
+import { type PlanFacts } from "@/lib/study-plan/plan-match";
+import { continueVocabDays, lastVocabRun } from "@/lib/study-plan/vocab-continue";
 
 /** 일정표 회차 하나에 채워 넣을 한 줄 */
 export interface AutoFillCell {
@@ -456,7 +456,7 @@ async function previousVocab(
   studentId: string,
   year: number,
   month: number,
-): Promise<{ textbook: string; lastDay: number } | null> {
+): Promise<{ textbook: string; lastDay: number; perSession: number | null } | null> {
   const { data: plans } = await admin
     .from("study_plans")
     .select("id, year, month")
@@ -469,15 +469,16 @@ async function previousVocab(
   if (!prev) return null;
   const { data: rows } = await admin.from("study_plan_rows").select("week, area, textbook, entries").eq("plan_id", prev.id).order("week");
   let textbook = "";
-  let lastDay = 0;
+  const texts: string[] = [];
   for (const r of rows ?? []) {
     if (planAreaKind(String(r.area ?? "")) !== "vocab") continue;
     if (r.textbook) textbook = String(r.textbook);
     for (const e of (Array.isArray(r.entries) ? r.entries : []) as { progress?: string }[]) {
-      lastDay = Math.max(lastDay, ...plannedDaysOf(String(e?.progress ?? "")));
+      texts.push(String(e?.progress ?? ""));
     }
   }
-  return { textbook, lastDay };
+  const run = lastVocabRun(texts);
+  return { textbook, lastDay: run?.lastDay ?? 0, perSession: run?.perSession ?? null };
 }
 
 /** 배정된 단어장으로 빈칸을 앞에 이어 "Day 1, 2"로 — 적힌 칸은 빈 글로 돌려준다(화면이 그대로 둔다) */
@@ -543,7 +544,8 @@ async function vocabPlanRow(
     cells: slots.map((s) => nowOf.get(`${s.week}-${s.index}`) ?? { text: "" }),
     days: withDay.map((x) => x.day),
     lastDay: samePrev ? prev.lastDay : 0,
-    perSession: input.vocabDaysPerSession,
+    // 0 = 지난달만큼
+    perSession: input.vocabDaysPerSession || prev?.perSession || 2,
   });
   return {
     area: "영단어",
