@@ -36,6 +36,7 @@ const ADMIN_NAV: NavItem[] = [
   { href: "/admin/students", label: "학생·수강", group: "수업 운영" },
   { href: "/admin/progress", label: "수강 현황", group: "수업 운영" },
   { href: "/admin/study-plans", label: "학습일정표", group: "수업 운영" },
+  { href: "/admin/special-plans", label: "특강 일정표", group: "수업 운영" },
   { href: "/admin/courses", label: "동영상강좌 관리", group: "학생 학습" },
   { href: "/admin/vocab", label: "단어학습", group: "학생 학습" },
   { href: "/admin/listening", label: "듣기학습", group: "학생 학습" },
@@ -65,7 +66,7 @@ export async function getAdminNavItems(academyId: string | null | undefined): Pr
   // 문법 문제 은행은 열어 준 학원에서만 메뉴에 둔다.
   if (!grammarOpen) items = items.filter((i) => i.href !== "/admin/grammar");
   // 마케팅 > 어휘 진단도 정수학원처럼 켜 준 학원에서만.
-  if (!diagOpen) items = items.filter((i) => !i.href.startsWith("/admin/marketing"));
+  if (!diagOpen) items = items.filter((i) => !i.href.startsWith("/admin/marketing") && i.href !== "/admin/special-plans");
   // 중학교 수업자료는 정수학원만(선생님 2026-10-29).
   if (!middleOpen) items = items.filter((i) => i.href !== "/admin/middle-school" && i.href !== "/admin/main-books");
   return filterNavItems(items);

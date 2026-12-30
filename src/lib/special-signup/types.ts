@@ -109,7 +109,7 @@ export function programName(key: string): string {
 export function pickedDetail(p: PickedProgram): string {
   const parts = fieldsFor(p.key).map((f) => {
     const label = f.choices.find((c) => c.value === p[f.name])?.label ?? "";
-    return p.key === "winter" && label ? (p[f.name] === "none" ? "모의고사 특강 안 들음" : `무료 ${label}`) : label;
+    return p.key === "winter" && label ? (p[f.name] === "none" ? "모의고사 특강 안 들음" : `무료 모의고사 특강 ${label}`) : label;
   });
   return parts.filter(Boolean).join(" · ");
 }

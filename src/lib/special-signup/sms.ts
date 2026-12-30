@@ -69,7 +69,7 @@ export async function sendNotice(academyId: string, input: NoticeInput): Promise
     if (error) throw new Error(error.message);
     people = (data ?? []).map((r) => ({ id: r.id, name: r.student_name, parent: r.parent_phone, student: r.student_phone, programs: r.programs as PickedProgram[] }));
   } else {
-    if (input.text.includes("{참가비}")) throw new Error("{참가비}는 특강을 신청한 학생에게만 쓸 수 있습니다.");
+    if (/\{(참가비|신청내용)\}/.test(input.text)) throw new Error("{신청내용}과 {참가비}는 특강을 신청한 학생에게만 쓸 수 있습니다.");
     const { data, error } = await admin.from("profiles").select("id, name, phone, parent_phone").eq("academy_id", academyId).eq("role", "student").eq("is_active", true).in("id", ids);
     if (error) throw new Error(error.message);
     people = (data ?? []).map((r) => ({ id: r.id, name: r.name, parent: r.parent_phone ?? "", student: r.phone ?? "", programs: [] }));

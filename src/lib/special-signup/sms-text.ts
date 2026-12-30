@@ -1,5 +1,5 @@
 import { JEONGSU_CONTACT } from "@/lib/vocab-diagnostic/types";
-import { feeTotal, mockBook, PAYMENT, pickedDetail, programName, RAMEN_ADDRESS, ramenToAcademy, SEASON_TITLE, SIGNUP_PATH, WORDS_PATH, type PickedProgram } from "./types";
+import { feeTotal, mockBook, PAYMENT, pickedDetail, programName, PROGRAMS, RAMEN_ADDRESS, ramenToAcademy, SEASON_TITLE, SIGNUP_PATH, WORDS_PATH, type PickedProgram } from "./types";
 import { wordBook } from "./word-plan";
 
 /** 문자 문구. 화면(미리보기)과 서버가 같이 쓴다. */
@@ -42,19 +42,29 @@ function ramenLines(programs: PickedProgram[]): string[] {
   ];
 }
 
-/** 신청한 학부모께 바로 가는 접수·입금 안내 */
-export function receiptText(name: string, grade: string, programs: PickedProgram[]): string {
+/** 신청한 특강마다 필요한 것만: 날짜와 고른 것 → 참가비(있을 때만) → 라면 → 교재 → 단어 계획표 */
+function signupLines(programs: PickedProgram[]): string[] {
   const word = programs.find((p) => p.key === "word");
   const book = mockBook(programs);
+  return [
+    ...programs.flatMap((p) => {
+      const detail = pickedDetail(p);
+      return [`- ${programName(p.key)}${detail ? `: ${detail}` : ""}`, `  ${PROGRAMS.find((x) => x.key === p.key)?.when ?? ""}`];
+    }),
+    ...payLines(programs),
+    ...ramenLines(programs),
+    ...(book ? ["", "모의고사 특강 교재(직접 구매)", `${book.title} (NE능률)`, `교보문고 ${book.kyobo}`, `알라딘 ${book.aladin}`] : []),
+    ...(word && wordBook(word.book) ? ["", "날짜별 단어 계획표", `${SITE}${WORDS_PATH}?book=${word.book}`] : []),
+  ];
+}
+
+/** 신청한 학부모께 바로 가는 접수·입금 안내 */
+export function receiptText(name: string, grade: string, programs: PickedProgram[]): string {
   return [
     `[정수학원] ${SEASON_TITLE} 신청이 접수되었습니다.`,
     "",
     `학생: ${name} (${grade})`,
-    ...programs.map((p) => `- ${programName(p.key)}: ${pickedDetail(p)}`),
-    ...payLines(programs),
-    ...(book ? ["", "모의고사 특강 교재(직접 구매)", `${book.title} (NE능률)`, `교보문고 ${book.kyobo}`, `알라딘 ${book.aladin}`] : []),
-    ...ramenLines(programs),
-    ...(word && wordBook(word.book) ? ["", "날짜별 단어 계획표", `${SITE}${WORDS_PATH}?book=${word.book}`] : []),
+    ...signupLines(programs),
     "",
     `문의 ${JEONGSU_CONTACT}`,
   ].join("\n");
@@ -73,8 +83,8 @@ export const NOTICE_TEMPLATES = [
   },
   {
     key: "pay",
-    label: "입금·라면 안내",
-    text: `[정수학원] {이름} 학생 겨울방학 특강 준비 안내드립니다.\n\n{참가비}\n\n이미 하셨다면 감사드립니다.\n\n문의 ${JEONGSU_CONTACT}`,
+    label: "신청 확인·준비 안내",
+    text: `[정수학원] {이름} 학생 겨울방학 특강 신청 내용을 안내드립니다.\n\n{신청내용}\n\n문의 ${JEONGSU_CONTACT}`,
   },
   { key: "free", label: "직접 쓰기", text: `[정수학원] {이름} 학생 학부모님, 안녕하세요.\n\n\n\n문의 ${JEONGSU_CONTACT}` },
 ] as const;
@@ -82,5 +92,5 @@ export const NOTICE_TEMPLATES = [
 /** {이름}·{참가비}를 채운다. */
 export function fillNotice(text: string, name: string, programs: PickedProgram[]): string {
   const pay = [...payLines(programs), ...ramenLines(programs)].join("\n").trim() || "따로 내실 참가비는 없습니다.";
-  return text.replaceAll("{이름}", name).replaceAll("{참가비}", pay).trim();
+  return text.replaceAll("{이름}", name).replaceAll("{참가비}", pay).replaceAll("{신청내용}", signupLines(programs).join("\n")).trim();
 }

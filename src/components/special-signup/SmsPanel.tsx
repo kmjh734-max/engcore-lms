@@ -118,7 +118,7 @@ export function SmsPanel({ rows, students, logs, worker }: { rows: SignupRow[]; 
               <p className="mt-1 h-72 overflow-y-auto whitespace-pre-wrap rounded-md bg-slate-100 p-2.5 font-normal leading-relaxed">{preview}</p>
             </div>
           </div>
-          <p className="text-xs text-slate-500">{"{이름}"}은 학생 이름으로 바뀝니다.{source === "signup" ? " {참가비}는 그 학생이 낼 금액과 계좌로, 단어특강은 라면 2박스 안내로 바뀝니다." : ""} <span className={bytes > MAX_BYTES ? "font-semibold text-red-700" : ""}>{bytes}바이트 · {bytes <= 90 ? "단문" : "장문"}</span></p>
+          <p className="text-xs text-slate-500">{"{이름}"}은 학생 이름으로 바뀝니다.{source === "signup" ? " {신청내용}은 그 학생이 신청한 특강에 맞는 안내로 바뀝니다(윈터·모의고사는 참가비와 계좌, 단어특강은 라면 2박스)." : ""} <span className={bytes > MAX_BYTES ? "font-semibold text-red-700" : ""}>{bytes}바이트 · {bytes <= 90 ? "단문" : "장문"}</span></p>
           <div className="flex flex-wrap items-center gap-3">
             <Button disabled={!worker || pending || !chosen.length || bytes > MAX_BYTES} onClick={send}>{pending ? "보내는 중…" : `${chosen.length}명에게 보내기`}</Button>
             {chosen.length > 0 && <span className="text-sm tabular-nums text-slate-600">약 {won(cost)}</span>}

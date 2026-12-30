@@ -7,7 +7,7 @@ import { loadSettings } from "@/lib/special-signup/server";
 import { assignWordBook, findStudent, syncWordBook } from "@/lib/special-signup/word-assign";
 import { cancelWaiting, sendNotice, type NoticeInput } from "@/lib/special-signup/sms";
 import type { PlanNote, PlanProgram } from "@/lib/special-signup/plan";
-import { savePlanNotes } from "@/lib/special-signup/plan-server";
+import { savePlanDay, savePlanNotes } from "@/lib/special-signup/plan-server";
 import { wordBook } from "@/lib/special-signup/word-plan";
 import { checkSignup, PROGRAMS, SEASON, STATUSES } from "@/lib/special-signup/types";
 
@@ -19,6 +19,7 @@ async function run(work: (academyId: string) => PromiseLike<{ error: { message: 
     const { error } = await work((await requireSignupStaff()).academyId);
     if (error) throw new Error(error.message);
     revalidatePath("/admin/marketing/special-signups");
+    revalidatePath("/admin/special-plans");
     return { ok: true };
   } catch (e) {
     return { ok: false, error: e instanceof Error ? e.message : String(e) };
@@ -101,6 +102,15 @@ export async function savePlanAction(signupId: string, program: PlanProgram, not
   if (program !== "winter" && program !== "word") return { ok: false, error: "모르는 특강입니다." };
   return run(async (academyId) => {
     await savePlanNotes(academyId, signupId, program, notes);
+    return { error: null };
+  });
+}
+
+/** 특강 일정표 하루치(학생 여럿) 저장 */
+export async function savePlanDayAction(program: PlanProgram, date: string, notes: Record<string, PlanNote>): Promise<Result> {
+  if (program !== "winter" && program !== "word") return { ok: false, error: "모르는 특강입니다." };
+  return run(async (academyId) => {
+    await savePlanDay(academyId, program, date, notes);
     return { error: null };
   });
 }

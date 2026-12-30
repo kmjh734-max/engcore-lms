@@ -6,6 +6,8 @@ import { wordBook, WORD_DAYS } from "./word-plan";
 
 export type PlanProgram = "winter" | "word";
 export const PLAN_NAMES: Record<PlanProgram, string> = { winter: "윈터스쿨", word: "단어특강" };
+/** 하루를 해냈을 때 적는 말 */
+export const DONE_WORD: Record<PlanProgram, string> = { winter: "완료", word: "통과" };
 /** 미니모의고사 한 회 문항 수 */
 export const MINI_TOTAL = 15;
 
