@@ -56,7 +56,6 @@ export default async function TeacherClassDetailPage({ params, searchParams }: P
             students={vocabPanel.students}
             setOptions={vocabPanel.setOptions}
             onAssign={classActions.teacherAssignVocabSetToStudent}
-            onRemove={classActions.teacherRemoveVocabSetFromStudent}
           />
         ) : null
       }

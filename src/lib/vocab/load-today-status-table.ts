@@ -1,3 +1,4 @@
+import { exclusionKey, loadExclusionKeys } from "@/lib/vocab/exclusions";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { getKoreaDayUtcBounds, getTodayIsoKorea } from "@/lib/date/korea-today";
 import type { VocabTodayStatusRow, VocabTodayStatusTable } from "@/lib/learning-status/types";
@@ -77,7 +78,7 @@ async function loadAssignedPairs(
 
   const select =
     "set_id, student_id, class_id, assigned_by, set:vocab_sets(title, teacher_id, is_locked)";
-  const [byStudent, byClass] = await Promise.all([
+  const [byStudent, byClass, excluded] = await Promise.all([
     fetchByIdChunks<AssignmentRow>(studentIds, (chunk, from, to) =>
       supabase
         .from("vocab_assignments")
@@ -94,6 +95,7 @@ async function loadAssignedPairs(
         .order("id")
         .range(from, to)
     ),
+    loadExclusionKeys({ studentIds }),
   ]);
 
   /**
@@ -115,7 +117,7 @@ async function loadAssignedPairs(
 
   function addPair(studentId: string, setId: string, setTitle: string) {
     const key = `${studentId}:${setId}`;
-    if (seen.has(key)) return;
+    if (seen.has(key) || excluded.has(exclusionKey(studentId, setId))) return;
     seen.add(key);
     pairs.push({ studentId, setId, setTitle });
   }

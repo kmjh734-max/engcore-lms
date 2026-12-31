@@ -1,4 +1,5 @@
 import { createAdminClient } from "@/lib/supabase/admin";
+import { clearExclusions } from "@/lib/vocab/exclusions";
 import { pageRows } from "@/lib/supabase/fetch-all-rows";
 import { lemmaEnglishToken } from "@/lib/question-generator/word-order-normalize";
 
@@ -731,6 +732,8 @@ export async function ensureStudentExamVocabAssignment(
     .maybeSingle();
 
   if (!set?.is_published || !set.exam_compact) return false;
+
+  await clearExclusions([studentId], [setId]);
 
   const { data: existing } = await admin
     .from("vocab_assignments")

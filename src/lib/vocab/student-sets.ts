@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { loadExcludedSetIds } from "@/lib/vocab/exclusions";
 import { fetchVocabItemCountsBySetIds } from "@/lib/vocab/vocab-item-counts";
 import {
   stage3Completed,
@@ -13,7 +14,7 @@ export async function fetchStudentVocabSummaries(
   supabase: SupabaseClient,
   studentId: string
 ): Promise<StudentVocabSetSummary[]> {
-  const [{ data: classMemberships }, { data: directAssignments }] =
+  const [{ data: classMemberships }, { data: directAssignments }, excluded] =
     await Promise.all([
       supabase
         .from("class_students")
@@ -23,6 +24,7 @@ export async function fetchStudentVocabSummaries(
         .from("vocab_assignments")
         .select("set_id")
         .eq("student_id", studentId),
+      loadExcludedSetIds(studentId),
     ]);
 
   const classIds = (classMemberships ?? []).map((r) => r.class_id);
@@ -40,7 +42,7 @@ export async function fetchStudentVocabSummaries(
       ...(directAssignments ?? []).map((a) => a.set_id),
       ...(classAssignments ?? []).map((a) => a.set_id),
     ]),
-  ];
+  ].filter((id) => !excluded.has(id));
 
   if (setIds.length === 0) return [];
 

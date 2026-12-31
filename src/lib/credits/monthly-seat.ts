@@ -10,6 +10,7 @@ import {
   monthlySeatIdempotencyKey,
   type MonthlySeatKind,
 } from "@/lib/credits";
+import { hasVisibleVocabSet, loadExcludedSetIds } from "@/lib/vocab/exclusions";
 
 /*
  * 학생 월 이용료(단어·듣기, 학생마다 한 달에 한 번).
@@ -97,6 +98,12 @@ async function hasVocabAssignment(
       .limit(50),
     activeClassMemberships(admin, studentId),
   ]);
+  // 반 배정에서 이 학생만 뺀 단어장이 있으면, 남은 것이 있는지 하나하나 본다
+  const excluded = await loadExcludedSetIds(studentId);
+  if (excluded.size > 0) {
+    const ids = (memberships ?? []).map((r) => r.class_id as string).filter(Boolean);
+    return hasVisibleVocabSet(admin, studentId, ids, excluded);
+  }
   // 보관한 반에서 받은 배정은 세지 않는다
   const direct = (directRows ?? []).some((r) => {
     if (!r.class_id) return true;

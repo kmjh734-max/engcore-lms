@@ -34,13 +34,14 @@ import {
   stage4LastScore,
   stage4Passed,
 } from "@/lib/vocab/stage-progress-fields";
+import { loadExcludedSetIds } from "@/lib/vocab/exclusions";
 import type { UserRole, VocabItem, VocabStageProgress } from "@/types/database";
 
 async function getAssignedVocabSetIds(
   supabase: SupabaseClient,
   studentId: string
 ): Promise<string[]> {
-  const [{ data: direct }, { data: classMemberships }] = await Promise.all([
+  const [{ data: direct }, { data: classMemberships }, excluded] = await Promise.all([
     supabase
       .from("vocab_assignments")
       .select("set_id")
@@ -49,6 +50,7 @@ async function getAssignedVocabSetIds(
       .from("class_students")
       .select("class_id")
       .eq("student_id", studentId),
+    loadExcludedSetIds(studentId),
   ]);
 
   const classIds = (classMemberships ?? []).map((r) => r.class_id as string);
@@ -66,7 +68,7 @@ async function getAssignedVocabSetIds(
       ...(direct ?? []).map((a) => a.set_id as string),
       ...(classAssignments ?? []).map((a) => a.set_id as string),
     ]),
-  ];
+  ].filter((id) => !excluded.has(id));
 }
 
 function vocabStatusLabel(progress: VocabStageProgress): string {

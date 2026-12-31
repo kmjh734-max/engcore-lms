@@ -49,7 +49,6 @@ export default async function AdminClassDetailPage({ params, searchParams }: Pag
             students={vocabPanel.students}
             setOptions={vocabPanel.setOptions}
             onAssign={classActions.adminAssignVocabSetToStudent}
-            onRemove={classActions.adminRemoveVocabSetFromStudent}
           />
         ) : null
       }

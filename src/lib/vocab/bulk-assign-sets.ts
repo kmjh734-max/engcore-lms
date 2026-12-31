@@ -5,6 +5,7 @@ import {
   debitMonthlyStudentSeat,
 } from "@/lib/credits";
 import { loadAssignerScope } from "@/lib/vocab/assignment-scope";
+import { clearExclusions } from "@/lib/vocab/exclusions";
 import { chunkIds, fetchAllPages, fetchByIdChunks } from "@/lib/vocab/fetch-all";
 
 export interface BulkAssignResult {
@@ -125,6 +126,25 @@ export async function bulkAssignSets(
     }
   }
 
+  /*
+   * 학생에게서만 뺐던 단어장: 학생을 골라 배정하면 다시 보이게 한다.
+   * 반에 배정할 때는 그 반에 이미 있던 단어장이면 뺀 채로 두고, 새로 넣는 단어장만 다시 보이게 한다.
+   */
+  let restoreSetIds = uniqueSetIds;
+  if (classId && !options.studentIds?.length) {
+    const inClass = await fetchByIdChunks<{ set_id: string }>(uniqueSetIds, (chunk, from, to) =>
+      admin
+        .from("vocab_assignments")
+        .select("set_id")
+        .eq("class_id", classId)
+        .in("set_id", chunk)
+        .order("id")
+        .range(from, to)
+    );
+    const had = new Set(inClass.map((r) => r.set_id));
+    restoreSetIds = uniqueSetIds.filter((id) => !had.has(id));
+  }
+
   // 이미 배정된 짝은 건너뛴다
   const existingKeys = new Set<string>();
   for (const setChunk of chunkIds(uniqueSetIds)) {
@@ -149,7 +169,8 @@ export async function bulkAssignSets(
         toInsert.push({
           set_id: setId,
           student_id: studentId,
-          class_id: classId,
+          // 학생을 골라 준 것에 반 id를 적으면 반 전체 배정이 된다
+          class_id: options.studentIds?.length ? null : classId,
           assigned_by: assignedBy,
         });
       }
@@ -159,6 +180,7 @@ export async function bulkAssignSets(
   const totalPairs = uniqueSetIds.length * targetIds.length;
 
   if (toInsert.length === 0) {
+    await clearExclusions(targetIds, restoreSetIds);
     return {
       ok: true,
       assigned: 0,
@@ -260,6 +282,8 @@ export async function bulkAssignSets(
         assigned > 0 ? `${insertError} (${assigned}건은 배정됐어요)` : insertError,
     };
   }
+
+  await clearExclusions(targetIds, restoreSetIds);
 
   return {
     ok: true,

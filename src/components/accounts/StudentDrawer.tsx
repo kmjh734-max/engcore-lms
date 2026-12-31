@@ -375,7 +375,8 @@ export function StudentDrawer({
             emptyText="배정된 단어장이 없어요."
             editHref={variant === "admin" ? "/admin/vocab" : "/teacher/vocab"}
             editLabel="단어학습에서 배정"
-            removeWarning="단어 학습 기록은 그대로 남아요."
+            classRemovable
+            removeWarning="이 학생에게서만 빠지고, 같은 반 다른 학생은 그대로예요. 단어 학습 기록도 남아요."
             onRemove={async (keys) => {
               const r = await removeStudentVocabSets(student.id, keys);
               setFlash({ type: r.ok ? "success" : "error", text: r.ok ? `단어장 ${keys.length}개를 뺐어요.` : r.message });

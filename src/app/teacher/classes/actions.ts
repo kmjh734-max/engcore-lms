@@ -14,7 +14,6 @@ import {
 } from "@/lib/classes/class-assignments";
 import {
   assignVocabSetToStudent,
-  removeVocabAssignment,
 } from "@/lib/vocab/class-assignments";
 import { revalidateVocabPaths } from "@/lib/vocab/revalidate";
 
@@ -255,34 +254,4 @@ export async function teacherDeactivateClass(
     ok: true,
     message: `「${existing.name}」 반이 비활성화되었습니다.`,
   };
-}
-
-export async function teacherRemoveVocabSetFromStudent(
-  classId: string,
-  assignmentId: string
-): Promise<ClassActionResult> {
-  const auth = await requireTeacher();
-  if (!auth.ok) return { ok: false, message: auth.message };
-
-  const denied = await assertTeacherOwnsClass(auth.profileId, classId);
-  if (denied) return denied;
-
-  const supabase = await classDb(auth.academyId);
-  // 이 반 배정만 지운다(서버 권한으로 지울 때 다른 반 배정을 건드리지 않게)
-  const { data: owned } = await supabase
-    .from("vocab_assignments")
-    .select("id")
-    .eq("id", assignmentId)
-    .eq("class_id", classId)
-    .maybeSingle();
-  if (!owned) return { ok: false, message: "이 반 배정을 찾을 수 없습니다." };
-  const result = await removeVocabAssignment(supabase, assignmentId);
-
-  if (result.ok) {
-    revalidateTeacherClassPaths(classId);
-    revalidateVocabPaths("teacher", { classId });
-  }
-  return result.ok
-    ? { ok: true, message: "단어장 배정이 해제되었습니다." }
-    : { ok: false, message: result.message };
 }

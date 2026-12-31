@@ -86,15 +86,15 @@ export async function loadPlanFacts(
   const to = monthEnd(input.year, input.month + 1);
 
   // 서로 기다릴 필요 없는 것은 한꺼번에 읽는다 — 차례로 다섯 번 기다리면 학생 바꿀 때 1초 넘게 걸렸다(2026-12-17)
-  const vocabClassCount = admin
+  const hasVocabPromise = admin
     .from("class_students")
     .select("class_id")
     .eq("student_id", input.studentId)
     .then(async ({ data: members }) => {
       const classIds = [...new Set((members ?? []).map((m) => String(m.class_id)))];
-      if (!classIds.length) return 0;
-      const { count } = await admin.from("vocab_assignments").select("id", { count: "exact", head: true }).in("class_id", classIds);
-      return count ?? 0;
+      // 화면도 이 파일을 쓰므로 서버 모듈은 부를 때만 읽는다
+      const { hasVisibleVocabSet, loadExcludedSetIds } = await import("@/lib/vocab/exclusions");
+      return hasVisibleVocabSet(admin, input.studentId, classIds, await loadExcludedSetIds(input.studentId));
     });
   const listenPromise = admin
     .from("listening_daily_tasks")
@@ -142,9 +142,8 @@ export async function loadPlanFacts(
       return { courses, ls: ls ?? [] };
     });
 
-  const [vocabMine, vocabClass, vocabRows, listen, { courses, ls }, progRes] = await Promise.all([
-    admin.from("vocab_assignments").select("id", { count: "exact", head: true }).eq("student_id", input.studentId),
-    vocabClassCount,
+  const [hasVocab, vocabRows, listen, { courses, ls }, progRes] = await Promise.all([
+    hasVocabPromise,
     admin
       .from("vocab_stage_progress")
       .select(
@@ -156,7 +155,6 @@ export async function loadPlanFacts(
     coursesPromise,
     progPromise,
   ]);
-  const hasVocab = (vocabMine.count ?? 0) + vocabClass > 0;
 
   const vocab: VocabFact[] = ((vocabRows.data ?? []) as unknown as Record<string, unknown>[]).map((r) => {
     const title = one(r.set as { title: string } | { title: string }[] | null)?.title ?? "단어장";

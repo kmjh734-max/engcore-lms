@@ -14,6 +14,7 @@ import {
   type AutoFillArea,
 } from "@/lib/study-plan/plan-done";
 import { type PlanFacts } from "@/lib/study-plan/plan-match";
+import { loadExcludedSetIds } from "@/lib/vocab/exclusions";
 import { continueVocabDays, lastVocabRun } from "@/lib/study-plan/vocab-continue";
 
 /** 일정표 회차 하나에 채워 넣을 한 줄 */
@@ -177,21 +178,23 @@ export async function loadAssignedTitles(
     .eq("student_id", studentId);
   const classIds = [...new Set((members ?? []).map((m) => String(m.class_id)))];
 
-  const [listenMine, listenClass, vocabMine, vocabClass] = await Promise.all([
+  const [excluded, listenMine, listenClass, vocabMine, vocabClass] = await Promise.all([
+    loadExcludedSetIds(studentId),
     admin.from("listening_assignments").select("set:listening_sets(title)").eq("student_id", studentId),
     classIds.length
       ? admin.from("listening_assignments").select("set:listening_sets(title)").in("class_id", classIds)
       : Promise.resolve({ data: [] as { set: { title: string } | null }[] }),
-    admin.from("vocab_assignments").select("set:vocab_sets(title)").eq("student_id", studentId),
+    admin.from("vocab_assignments").select("set_id, set:vocab_sets(title)").eq("student_id", studentId),
     classIds.length
-      ? admin.from("vocab_assignments").select("set:vocab_sets(title)").in("class_id", classIds)
+      ? admin.from("vocab_assignments").select("set_id, set:vocab_sets(title)").in("class_id", classIds)
       : Promise.resolve({ data: [] as { set: { title: string } | null }[] }),
   ]);
 
   const titles = (...groups: Array<{ data: unknown }>) => {
     const out: string[] = [];
     for (const g of groups) {
-      for (const r of (g.data ?? []) as Array<{ set: unknown }>) {
+      for (const r of (g.data ?? []) as Array<{ set_id?: string; set: unknown }>) {
+        if (r.set_id && excluded.has(r.set_id)) continue; // 이 학생에게서만 뺀 단어장
         const t = one(r.set as { title: string } | { title: string }[] | null)?.title;
         if (t && !out.includes(t)) out.push(t);
       }
@@ -495,15 +498,17 @@ async function vocabPlanRow(
   const classIds = [...new Set((members ?? []).map((m) => String(m.class_id)))];
 
   const [mine, ofClass] = await Promise.all([
-    admin.from("vocab_assignments").select("set:vocab_sets(title)").eq("student_id", studentId),
+    admin.from("vocab_assignments").select("set_id, set:vocab_sets(title)").eq("student_id", studentId),
     classIds.length
-      ? admin.from("vocab_assignments").select("set:vocab_sets(title)").in("class_id", classIds)
+      ? admin.from("vocab_assignments").select("set_id, set:vocab_sets(title)").in("class_id", classIds)
       : Promise.resolve({ data: [] as Array<{ set: unknown }> }),
   ]);
 
+  const excluded = await loadExcludedSetIds(studentId);
   const titles: string[] = [];
   for (const g of [ofClass, mine]) {
-    for (const r of (g.data ?? []) as Array<{ set: unknown }>) {
+    for (const r of (g.data ?? []) as Array<{ set_id?: string; set: unknown }>) {
+      if (r.set_id && excluded.has(r.set_id)) continue;
       const t = one(r.set as { title: string } | { title: string }[] | null)?.title;
       if (t && !titles.includes(t)) titles.push(t);
     }
@@ -631,11 +636,12 @@ export async function findVocabSetsForPlanDays(input: {
       : Promise.resolve({ data: [] as Array<{ set: unknown }> }),
   ]);
 
+  const excluded = await loadExcludedSetIds(input.studentId);
   const sets = new Map<string, string>();
   for (const g of [mine, ofClass]) {
     for (const r of (g.data ?? []) as Array<{ set: unknown }>) {
       const s = one(r.set as { id: string; title: string } | { id: string; title: string }[] | null);
-      if (s?.id) sets.set(String(s.id), String(s.title ?? ""));
+      if (s?.id && !excluded.has(String(s.id))) sets.set(String(s.id), String(s.title ?? ""));
     }
   }
 

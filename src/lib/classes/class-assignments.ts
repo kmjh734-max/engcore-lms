@@ -1,3 +1,4 @@
+import { createAdminClient } from "@/lib/supabase/admin";
 import type { SupabaseClient } from "@supabase/supabase-js";
 
 export type ClassActionResult =
@@ -453,10 +454,11 @@ export async function removeStudentFromClass(
     return { ok: false, message: humanizeDbError(error.message) };
   }
 
-  // 이 반에서 받은 단어 배정도 거둔다 (남아 있으면 계속 공부·이용료가 나간다)
-  const { error: vocabError } = await supabase
+  // 반 배정 줄에 이 학생 이름이 적혀 있으면 이름만 뗀다(남아 있으면 계속 공부·이용료가 나간다).
+  // 반 배정은 반마다 한 줄뿐이라 지우면 남은 학생들 단어장까지 사라진다(2026-12-31).
+  const { error: vocabError } = await createAdminClient()
     .from("vocab_assignments")
-    .delete()
+    .update({ student_id: null })
     .eq("class_id", classId)
     .eq("student_id", studentId);
   if (vocabError) {

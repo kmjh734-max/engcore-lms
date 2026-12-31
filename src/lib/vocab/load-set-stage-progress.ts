@@ -7,6 +7,7 @@ import {
   stage4LastScore,
   stage4Passed,
 } from "@/lib/vocab/stage-progress-fields";
+import { loadExclusions } from "@/lib/vocab/exclusions";
 import { synonymStepDone } from "@/lib/vocab/synonym-test";
 import type { VocabStageProgress } from "@/types/database";
 
@@ -37,6 +38,9 @@ export async function loadSetStageProgressRows(
       studentIds.add(row.student_id);
     }
   }
+
+  // 이 학생에게서만 뺀 것
+  for (const r of await loadExclusions({ setIds: [setId] })) studentIds.delete(r.student_id);
 
   if (studentIds.size === 0) return [];
 

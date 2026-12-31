@@ -1,5 +1,6 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { clearExclusions } from "@/lib/vocab/exclusions";
 import {
   InsufficientCreditsError,
   debitMonthlyStudentSeat,
@@ -40,7 +41,8 @@ export async function assignVocabSetToStudent(
     setId,
     studentId,
     assignedBy,
-    classId,
+    // 반 id를 적으면 반 전체 배정이 된다 — 이 학생에게만 준다
+    null,
     academyId
   );
 }
@@ -70,7 +72,11 @@ export async function assignVocabSetDirect(
     .eq("student_id", studentId)
     .maybeSingle();
 
+  // 이 학생에게서만 뺐던 단어장이면 다시 보이게 한다
+  const restored = await clearExclusions([studentId], [setId]);
+
   if (existing) {
+    if (restored > 0) return { ok: true };
     return { ok: false, message: "이 학생에게 이미 배정된 단어장입니다." };
   }
 

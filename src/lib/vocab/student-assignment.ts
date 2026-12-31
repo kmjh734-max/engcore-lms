@@ -1,12 +1,13 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { loadExcludedSetIds } from "@/lib/vocab/exclusions";
 
-/** Student has direct or class-based assignment to a vocab set. */
+/** Student has direct or class-based assignment to a vocab set (이 학생에게서만 뺀 것은 아니라고 본다). */
 export async function isStudentAssignedToVocabSet(
   supabase: SupabaseClient,
   studentId: string,
   setId: string
 ): Promise<boolean> {
-  const [{ data: direct }, { data: classMemberships }] = await Promise.all([
+  const [{ data: direct }, { data: classMemberships }, excluded] = await Promise.all([
     supabase
       .from("vocab_assignments")
       .select("id")
@@ -18,8 +19,10 @@ export async function isStudentAssignedToVocabSet(
       .from("class_students")
       .select("class_id")
       .eq("student_id", studentId),
+    loadExcludedSetIds(studentId),
   ]);
 
+  if (excluded.has(setId)) return false;
   if (direct) return true;
 
   const classIds = (classMemberships ?? []).map((r) => r.class_id);

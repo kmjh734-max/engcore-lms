@@ -2,6 +2,9 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { AssignedList } from "@/components/accounts/AssignedList";
+import { removeStudentVocabSets } from "@/lib/accounts/student-assignment-actions";
+import type { StudentDetailAssignment } from "@/lib/accounts/student-detail";
 import { Button } from "@/components/ui/Button";
 import { VocabAssignModal } from "@/components/vocab/VocabAssignModal";
 import type { VocabRole } from "@/lib/vocab/module-types";
@@ -12,16 +15,10 @@ export interface VocabSetOption {
   folder_name: string | null;
 }
 
-export interface StudentVocabAssignment {
-  id: string;
-  set_id: string;
-  title: string;
-}
-
 export interface ClassStudentVocabRow {
   student_id: string;
   name: string;
-  assignments: StudentVocabAssignment[];
+  assignments: StudentDetailAssignment[];
 }
 
 interface ClassVocabPanelProps {
@@ -35,10 +32,6 @@ interface ClassVocabPanelProps {
     studentId: string,
     setId: string
   ) => Promise<{ ok: boolean; message: string }>;
-  onRemove: (
-    classId: string,
-    assignmentId: string
-  ) => Promise<{ ok: boolean; message: string }>;
 }
 
 export function ClassVocabPanel({
@@ -47,7 +40,6 @@ export function ClassVocabPanel({
   students,
   setOptions,
   onAssign,
-  onRemove,
 }: ClassVocabPanelProps) {
   const router = useRouter();
   /** 배정 창을 어디에 대고 여는지 — 반 전체인지, 학생 한 명인지 */
@@ -59,7 +51,7 @@ export function ClassVocabPanel({
 
   const selectedStudent = students.find((s) => s.student_id === studentId);
   const assignedSetIds = new Set(
-    selectedStudent?.assignments.map((a) => a.set_id) ?? []
+    selectedStudent?.assignments.map((a) => a.setId) ?? []
   );
   const availableSets = setOptions.filter((s) => !assignedSetIds.has(s.id));
 
@@ -82,18 +74,11 @@ export function ClassVocabPanel({
     }
   }
 
-  async function handleRemove(assignmentId: string) {
-    if (!confirm("이 학생의 단어장 배정을 해제할까요?")) return;
-    setLoading(true);
-    try {
-      const result = await onRemove(classId, assignmentId);
-      setMessage(result.message);
-      if (result.ok) router.refresh();
-    } catch {
-      setMessage("배정을 해제하지 못했어요. 잠시 뒤 다시 해 주세요.");
-    } finally {
-      setLoading(false);
-    }
+  async function handleRemove(student: ClassStudentVocabRow, keys: string[]) {
+    const r = await removeStudentVocabSets(student.student_id, keys);
+    setMessage(r.ok ? `${student.name} 학생에게서 단어장 ${keys.length}개를 뺐어요.` : r.message);
+    if (r.ok) router.refresh();
+    return r.ok;
   }
 
   if (students.length === 0) {
@@ -189,48 +174,26 @@ export function ClassVocabPanel({
         {students.map((student) => (
           <div
             key={student.student_id}
-            className="rounded-lg border border-slate-200 bg-white"
+            className="rounded-lg border border-slate-200 bg-white px-4 py-3"
           >
-            <div className="flex items-center gap-2 border-b border-slate-100 px-4 py-2.5">
-              <span className="font-medium text-slate-900">{student.name}</span>
-              <span className="text-xs text-slate-500">
-                {student.assignments.length}개 단어장
-              </span>
-              <Button
-                type="button"
-                variant="secondary"
-                size="sm"
-                className="ml-auto"
-                onClick={() => setAssignTo({ kind: "student", id: student.student_id })}
-              >
-                이 학생에게 배정
-              </Button>
-            </div>
-            {student.assignments.length === 0 ? (
-              <p className="px-4 py-3 text-sm text-slate-500">
-                배정된 단어장 없음
-              </p>
-            ) : (
-              <ul className="divide-y divide-slate-50">
-                {student.assignments.map((a) => (
-                  <li
-                    key={a.id}
-                    className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm"
-                  >
-                    <span className="text-slate-800">{a.title}</span>
-                    <Button
-                      type="button"
-                      variant="danger"
-                      size="sm"
-                      disabled={loading}
-                      onClick={() => handleRemove(a.id)}
-                    >
-                      해제
-                    </Button>
-                  </li>
-                ))}
-              </ul>
-            )}
+            <AssignedList
+              title={student.name}
+              items={student.assignments}
+              emptyText="배정된 단어장 없음"
+              classRemovable
+              removeWarning="이 학생에게서만 빠지고, 같은 반 다른 학생은 그대로예요. 단어 학습 기록도 남아요."
+              onRemove={(keys) => handleRemove(student, keys)}
+              action={
+                <Button
+                  type="button"
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setAssignTo({ kind: "student", id: student.student_id })}
+                >
+                  이 학생에게 배정
+                </Button>
+              }
+            />
           </div>
         ))}
       </div>

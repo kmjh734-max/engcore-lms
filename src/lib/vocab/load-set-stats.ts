@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { exclusionKey, loadExclusionKeys } from "@/lib/vocab/exclusions";
 import { fetchByIdChunks } from "@/lib/vocab/fetch-all";
 import type { VocabSetStats } from "@/lib/vocab/module-types";
 import { stage4Passed } from "@/lib/vocab/stage-progress-fields";
@@ -66,7 +67,7 @@ export async function loadVocabSetStats(
   const result = new Map<string, VocabSetStats>();
   if (setIds.length === 0) return result;
 
-  const [assignments, progressRows] = await Promise.all([
+  const [assignments, progressRows, excluded] = await Promise.all([
     fetchByIdChunks<AssignmentRow>(setIds, (chunk, from, to) =>
       supabase
         .from("vocab_assignments")
@@ -83,6 +84,7 @@ export async function loadVocabSetStats(
         .in("set_id", chunk)
         .range(from, to)
     ),
+    loadExclusionKeys({ setIds }),
   ]);
 
   const classIds = [
@@ -132,12 +134,14 @@ export async function loadVocabSetStats(
     if (a.class_id) {
       entry.classIds.add(a.class_id);
       for (const sid of membersByClass.get(a.class_id) ?? []) {
-        entry.students.add(sid);
+        if (!excluded.has(exclusionKey(sid, a.set_id))) entry.students.add(sid);
       }
     } else if (a.student_id) {
       entry.direct.add(a.student_id);
     }
-    if (a.student_id) entry.students.add(a.student_id);
+    if (a.student_id && !excluded.has(exclusionKey(a.student_id, a.set_id))) {
+      entry.students.add(a.student_id);
+    }
     bySet.set(a.set_id, entry);
   }
 

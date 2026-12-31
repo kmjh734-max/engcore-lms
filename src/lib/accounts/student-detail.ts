@@ -5,6 +5,7 @@ import { getTodayIsoKorea } from "@/lib/date/korea-today";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { teacherOwnStudentIds, teacherSeesWholeAcademy } from "@/lib/auth/teacher-scope";
+import { loadExcludedSetIds } from "@/lib/vocab/exclusions";
 import { fetchAllRows } from "@/lib/supabase/fetch-all-rows";
 
 export interface StudentDetailEnrollment {
@@ -24,6 +25,8 @@ export interface StudentDetailAssignment {
   title: string;
   /** 반에 배정돼서 따라온 것 */
   fromClass: boolean;
+  /** 단어장 폴더 이름(「EngCore 고교필수」) — 묶음째 고르게 */
+  group?: string | null;
   /** 덧붙이는 짧은 설명(듣기: 세트 수 · 시작일 · 쉬는 중) */
   note?: string | null;
 }
@@ -223,19 +226,26 @@ export async function loadStudentDetail(
   };
 }
 
-/** 세트 이름을 id로만 읽어 온다. 한 번에 200개씩 끊어 묻는다. */
-async function titlesByIds(
-  supabase: Awaited<ReturnType<typeof createClient>>,
-  table: "vocab_sets" | "listening_sets",
-  ids: string[]
-): Promise<Map<string, string>> {
-  const map = new Map<string, string>();
+type SetInfo = { title: string; order: number; group: string | null };
+
+/** 단어장 이름과 폴더를 id로만 읽어 온다. 한 번에 200개씩 끊어 묻는다. */
+async function vocabSetInfo(ids: string[]): Promise<Map<string, SetInfo>> {
+  // 배정된 id 로만 읽는다. 선생님 권한으로는 원장님 폴더 이름이 안 보여 서버 권한으로 읽는다
+  const admin = createAdminClient();
+  const map = new Map<string, SetInfo>();
   for (let i = 0; i < ids.length; i += 200) {
     const chunk = ids.slice(i, i + 200);
     if (chunk.length === 0) continue;
-    const { data } = await supabase.from(table).select("id, title").in("id", chunk);
-    for (const r of (data ?? []) as { id: string; title: string | null }[]) {
-      if (r.title) map.set(String(r.id), String(r.title));
+    const { data } = await admin
+      .from("vocab_sets")
+      .select("id, title, order_index, folder:vocab_folders(name)")
+      .in("id", chunk);
+    for (const r of data ?? []) {
+      map.set(String(r.id), {
+        title: String(r.title || "이름 없는 단어장"),
+        order: Number(r.order_index ?? 0),
+        group: one(r.folder as { name: string } | { name: string }[] | null)?.name ?? null,
+      });
     }
   }
   return map;
@@ -256,7 +266,8 @@ async function loadAssignments(
   vocab: StudentDetailAssignment[];
   listening: StudentDetailAssignment[];
 }> {
-  const [vocabMine, vocabClass, listenMine, listenClass] = await Promise.all([
+  const [excluded, vocabMine, vocabClass, listenMine, listenClass] = await Promise.all([
+    loadExcludedSetIds(studentId),
     // 학생 줄은 반에서 넣었어도 student_id 가 있다 — 반을 옮겨도 학생 화면엔 남는데 여기선 안 보였다(2026-12-22)
     supabase.from("vocab_assignments").select("id, set_id, class_id").eq("student_id", studentId),
     classIds.length
@@ -282,7 +293,7 @@ async function loadAssignments(
   const schedules = [...((listenClass.data ?? []) as ScheduleRow[]), ...((listenMine.data ?? []) as ScheduleRow[])];
   const scheduleIds = schedules.map((r) => r.id);
   const [vocabTitle, setCounts] = await Promise.all([
-    titlesByIds(supabase, "vocab_sets", vocabIds),
+    vocabSetInfo(vocabIds),
     // 세트 줄은 원장님 권한으로도 RLS에 막혀 0개로 보였다 — 위에서 읽어 온 과제 id 로만 서버 권한으로 센다
     scheduleIds.length
       ? createAdminClient()
@@ -311,33 +322,38 @@ async function loadAssignments(
   const build = (
     mine: { id?: string; set_id: string; class_id?: string | null }[],
     fromClass: { set_id: string }[],
-    titles: Map<string, string>,
-    fallback: string,
+    infos: Map<string, SetInfo>,
   ): StudentDetailAssignment[] => {
     const out: StudentDetailAssignment[] = [];
+    const titleOf = (id: string) => infos.get(id)?.title ?? "이름 없는 단어장";
     const seen = new Set<string>();
     for (const r of fromClass) {
       const sid = String(r.set_id);
-      if (seen.has(sid)) continue;
+      if (seen.has(sid) || excluded.has(sid)) continue; // 이 학생에게서만 뺀 것은 건너뛴다
       seen.add(sid);
-      out.push({ id: null, setId: sid, title: titles.get(sid) ?? fallback, fromClass: true });
+      out.push({ id: null, setId: sid, title: titleOf(sid), group: infos.get(sid)?.group, fromClass: true });
     }
     for (const r of mine) {
       const sid = String(r.set_id);
       if (r.class_id && classSet.has(r.class_id)) continue; // 지금 반에서 온 것은 위에서 셌다
-      if (seen.has(sid)) continue;
+      if (seen.has(sid) || excluded.has(sid)) continue;
       seen.add(sid);
-      out.push({ id: r.id ? String(r.id) : null, setId: sid, title: titles.get(sid) ?? fallback, fromClass: false });
+      out.push({ id: r.id ? String(r.id) : null, setId: sid, title: titleOf(sid), group: infos.get(sid)?.group, fromClass: false });
     }
-    return out;
+    // 묶음끼리 모으고 Day 차례로
+    return out.sort(
+      (a, b) =>
+        (a.group ?? "").localeCompare(b.group ?? "", "ko", { numeric: true }) ||
+        (infos.get(a.setId)?.order ?? 0) - (infos.get(b.setId)?.order ?? 0) ||
+        a.title.localeCompare(b.title, "ko", { numeric: true })
+    );
   };
 
   return {
     vocab: build(
       (vocabMine.data ?? []) as { id: string; set_id: string; class_id: string | null }[],
       (vocabClass.data ?? []) as { set_id: string }[],
-      vocabTitle,
-      "이름 없는 단어장"
+      vocabTitle
     ),
     listening,
   };

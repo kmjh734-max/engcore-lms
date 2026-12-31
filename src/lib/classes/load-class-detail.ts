@@ -7,6 +7,7 @@ import {
   stage4AttemptCount,
   stage4Passed,
 } from "@/lib/vocab/stage-progress-fields";
+import { exclusionKey, loadExclusionKeys } from "@/lib/vocab/exclusions";
 import type { VocabStageProgress } from "@/types/database";
 
 /** 듣기 하루: 끝냄 · 일부 · 안 함 · (앞으로/과제 없음) */
@@ -113,7 +114,8 @@ export async function loadClassStudentStats(
   const taskFrom = week[0]! < activitySince ? week[0]! : activitySince;
   const taskTo = week[4]! > todayIso ? week[4]! : todayIso;
 
-  const [tasks, directVocab, classVocab, stages, lessons, progress] = await Promise.all([
+  const [excluded, tasks, directVocab, classVocab, stages, lessons, progress] = await Promise.all([
+    loadExclusionKeys({ studentIds }),
     fetchInChunks<TaskRow>(
       studentIds,
       (ids, from, to) =>
@@ -216,9 +218,9 @@ export async function loadClassStudentStats(
     title: (Array.isArray(r.set) ? r.set[0]?.title : r.set?.title) ?? "—",
     createdAt: r.created_at,
   }));
-  const latestClassWide = classWide[0] ?? null;
   const latestVocab = new Map<string, Assigned>();
   for (const r of directVocab) {
+    if (excluded.has(exclusionKey(r.student_id, r.set_id))) continue;
     const current = latestVocab.get(r.student_id);
     if (!current || r.created_at > current.createdAt) {
       latestVocab.set(r.student_id, {
@@ -247,6 +249,8 @@ export async function loadClassStudentStats(
 
   return members.map((m) => {
     const direct = latestVocab.get(m.studentId) ?? null;
+    const latestClassWide =
+      classWide.find((v) => !excluded.has(exclusionKey(m.studentId, v.setId))) ?? null;
     const vocabSet =
       direct && latestClassWide
         ? direct.createdAt >= latestClassWide.createdAt
